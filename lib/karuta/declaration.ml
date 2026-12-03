@@ -28,6 +28,7 @@ let rec compile_expr (expr : Ast.Expr.t) : Beam.Builder.Expr.t =
       Builder.tuple @@ FT.to_list (FT.cons (FT.map compile_expr elements) name)
   | String str -> Builder.binary @@ FT.singleton (Builder.string str)
   | Integer number -> Builder.int number
+  | Float number -> Builder.float number
 
 let call_with_fresh (name : string) expr =
   let open Beam in

@@ -40,7 +40,9 @@ module Expression = struct
   and string_of_literal (lit : Primitives.literal) =
     match lit with
     | Atom name -> "{atom,1," ^ escape_atom name ^ "}"
-    | Float f -> "{float,1," ^ string_of_float f ^ "}"
+    | Float f ->
+        "{float,1," ^ string_of_float f ^ "0}"
+        (* string_of_float doesn't print a trailing zero when there's no decimal part, but the BEAM expects that *)
     | Integer i -> "{integer,1," ^ string_of_int i ^ "}"
     | String s -> "{string,1," ^ escape_string s ^ "}"
     | Nil -> "{nil,1}"

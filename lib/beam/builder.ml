@@ -26,6 +26,7 @@ let byte n =
 
 let binary vs = Expr.Bitstring vs
 let int i = Expr.Literal (Primitives.Integer i)
+let float n = Expr.Literal (Primitives.Float n)
 let tuple ts = Expr.Tuple ts
 let cons h t = Expr.Cons (h, t)
 let nil = lit Primitives.Nil

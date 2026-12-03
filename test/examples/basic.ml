@@ -28,4 +28,11 @@ let tests : Outcome.t BatMap.String.t =
               [ ("What", "\"🍰\"") ];
             ];
         } );
+      ( "numbers",
+        {
+          Outcome.filepaths = [ "basic/numbers.krt" ];
+          root_module = "numbers";
+          limit = None;
+          expected = [ [ ("Out", "1.02500000000000000000e+03") ] ];
+        } );
     ]
