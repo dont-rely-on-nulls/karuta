@@ -604,7 +604,7 @@ type expr_errors =
 (** Grammar rule:
 
     expr <- whitespace_and_comments (integer decimal? / !integer (variable /
-    !variable (func / !func (string / !string (binary / !binary list)))) *)
+    !variable (func / !func (string / !string (binary / !binary list))))) *)
 let rec expr : 'e. (Ast.Expr.t, ([> expr_errors ] as 'e)) parser =
  fun state ->
   state
