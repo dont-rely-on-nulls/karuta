@@ -129,12 +129,14 @@ module Expression = struct
         ^ ", {'else',1,"
         ^ comma_separated_list string_of_clause else_clauses
         ^ "}}"
+    | Match (patt, expr) ->
+        "{'match',1," ^ string_of_pattern patt ^ "," ^ to_string expr ^ "}"
     | Bitstring elements ->
         "{bin, 1, "
         ^ comma_separated_list string_of_binary_element (FT.to_list elements)
         ^ "}"
-    | Comprehension _ | Block _ | Case _ | Catch _ | If _ | Match _ | Receive _
-    | Record _ | Try _ ->
+    | Comprehension _ | Block _ | Case _ | Catch _ | If _ | Receive _ | Record _
+    | Try _ ->
         Logger.simply_unreachable "Serialization not implemented for this type";
         raise Exit
 
