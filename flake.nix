@@ -100,6 +100,8 @@
               ocamlPackages.ppxlib
               ocamlPackages.ppx_sexp_conv
               ocamlPackages.ppx_variants_conv
+              ocamlPackages.qcheck-alcotest
+              ocamlPackages.qcheck-core
               ocamlPackages.sexplib
             ];
           };
@@ -145,6 +147,8 @@
               ocamlPackages.lambda-term
               ocamlPackages.cmdliner
               ocamlPackages.alcotest
+              ocamlPackages.qcheck-core
+              ocamlPackages.qcheck-alcotest
             ];
 
             shellHook = ''
