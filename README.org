@@ -25,9 +25,11 @@ you are crazy enough to use it.
 - [X] Atom Literals
 - [X] Integer Literals
 - [X] List Literals
-- [ ] String Literals
-- [ ] Float Literals
-- [ ] Binary Literals
+- [X] Float Literals
+- [-] Binary Literals
+ - [X] String Literals
+ - [X] Binaries with integers
+ - [ ] Bitstrings
 - [ ] Tuple Literals (logic functors as records)
 - [X] Implement toolchain (i.e. compile to BEAM assembly, call ~erlc~ on that)
 - [X] Modules

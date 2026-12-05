@@ -7,7 +7,7 @@ module type ERLANG = sig
     and t =
       | Literal of Primitives.literal
       | Comprehension of comprehension
-      | Bitstring of bitstring
+      | Bitstring of bitstring FT.t
       | Block of t list
       | Case of t
       | Catch of t
@@ -84,7 +84,7 @@ module type ERLANG = sig
       type_specifier : binary_type list;
     }
 
-    and binary_type = Integer | Binary
+    and binary_type = Integer | Binary | Utf8
   end
 
   and Pattern : sig
@@ -203,7 +203,7 @@ module Erlang : ERLANG = struct
     type t =
       | Literal of Primitives.literal
       | Comprehension of comprehension
-      | Bitstring of bitstring
+      | Bitstring of bitstring FT.t
       | Block of t list
       | Case of t
       | Catch of t
@@ -282,12 +282,12 @@ module Erlang : ERLANG = struct
       type_specifier : Expr.binary_type list;
     }
 
-    and binary_type = Integer | Binary
+    and binary_type = Integer | Binary | Utf8
   end = struct
     type t =
       | Literal of Primitives.literal
       | Comprehension of comprehension
-      | Bitstring of bitstring
+      | Bitstring of bitstring FT.t
       | Block of t list
       | Case of t
       | Catch of t
@@ -366,7 +366,7 @@ module Erlang : ERLANG = struct
       type_specifier : Expr.binary_type list;
     }
 
-    and binary_type = Integer | Binary
+    and binary_type = Integer | Binary | Utf8
   end
 
   and Pattern : sig

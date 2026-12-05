@@ -22,6 +22,25 @@ let succeeds_with_integer () =
       check int "advances position by three" 3
         resulting_state.loc.coordinate.offset
 
+let succeeds_with_float () =
+  let startl = zero_point in
+
+  let state : parser_state =
+    { remaining = BatSubstring.of_string "4.13 rest"; loc = startl }
+  in
+
+  match expr state with
+  | Error _ -> fail "expr should parse a float"
+  | Ok (value, resulting_state) ->
+      check bool "parses float expression" true
+        (strip_loc value = Ast.Expr.float 4.13);
+
+      check string "leaves remaining input" " rest"
+        (BatSubstring.to_string resulting_state.remaining);
+
+      check int "advances position by four" 4
+        resulting_state.loc.coordinate.offset
+
 let succeeds_with_variable () =
   let startl = zero_point in
 
@@ -237,6 +256,7 @@ let fails_on_incomplete_functor () =
 let tests =
   [
     test_case "succeeds with integer" `Quick succeeds_with_integer;
+    test_case "succeeds with float" `Quick succeeds_with_float;
     test_case "succeeds with variable" `Quick succeeds_with_variable;
     test_case "succeeds with line comment" `Quick succeeds_with_line_comment;
     test_case "succeeds with expression comment" `Quick

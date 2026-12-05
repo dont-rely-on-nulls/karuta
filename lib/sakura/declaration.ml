@@ -52,7 +52,9 @@ let compile_persisted ({ name; arity } as head : Ast.head)
             (* TODO: the branch is always master for now *)
             (* TODO: Multi group namespace needs to be treated at some point *)
             Beam.Builder.list_expr
-            @@ List.map Beam.Builder.string
+            @@ List.map
+                 (Fun.compose Beam.Builder.binary
+                 @@ Fun.compose FT.singleton Beam.Builder.string)
                  [
                    "system";
                    "branch";

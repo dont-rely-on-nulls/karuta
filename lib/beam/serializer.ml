@@ -40,7 +40,9 @@ module Expression = struct
   and string_of_literal (lit : Primitives.literal) =
     match lit with
     | Atom name -> "{atom,1," ^ escape_atom name ^ "}"
-    | Float f -> "{float,1," ^ string_of_float f ^ "}"
+    | Float f ->
+        "{float,1," ^ string_of_float f ^ "0}"
+        (* string_of_float doesn't print a trailing zero when there's no decimal part, but the BEAM expects that *)
     | Integer i -> "{integer,1," ^ string_of_int i ^ "}"
     | String s -> "{string,1," ^ escape_string s ^ "}"
     | Nil -> "{nil,1}"
@@ -129,10 +131,26 @@ module Expression = struct
         ^ "}}"
     | Match (patt, expr) ->
         "{'match',1," ^ string_of_pattern patt ^ "," ^ to_string expr ^ "}"
-    | Comprehension _ | Bitstring _ | Block _ | Case _ | Catch _ | If _
-    | Receive _ | Record _ | Try _ ->
-        Logger.simply_unreachable "Serializer doesn't handle this case";
+    | Bitstring elements ->
+        "{bin, 1, "
+        ^ comma_separated_list string_of_binary_element (FT.to_list elements)
+        ^ "}"
+    | Comprehension _ | Block _ | Case _ | Catch _ | If _ | Receive _ | Record _
+    | Try _ ->
+        Logger.simply_unreachable "Serialization not implemented for this type";
         raise Exit
+
+  and string_of_binary_element { value; size; type_specifier } =
+    "{bin_element, 1, " ^ to_string value ^ ", "
+    ^ Option.fold size ~none:"default" ~some:to_string
+    ^ ", "
+    ^ comma_separated_list
+        (function
+          | Expr.Binary -> "binary"
+          | Expr.Integer -> "integer"
+          | Expr.Utf8 -> "utf8")
+        type_specifier
+    ^ "}"
 end
 
 module Attribute = struct

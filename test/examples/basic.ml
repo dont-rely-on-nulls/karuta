@@ -15,4 +15,24 @@ let tests : Outcome.t BatMap.String.t =
           limit = None;
           expected = [ [ ("What", "abc[def]") ] ];
         } );
+      ( "binaries",
+        {
+          Outcome.filepaths = [ "basic/binaries.krt" ];
+          root_module = "binaries";
+          limit = None;
+          expected =
+            [
+              [ ("What", "\"My String\"") ];
+              [ ("What", "\"Hello, World!\"") ];
+              [ ("What", "\"☯️\"") ];
+              [ ("What", "\"🍰\"") ];
+            ];
+        } );
+      ( "numbers",
+        {
+          Outcome.filepaths = [ "basic/numbers.krt" ];
+          root_module = "numbers";
+          limit = None;
+          expected = [ [ ("Out", "1.02500000000000000000e+03") ] ];
+        } );
     ]
