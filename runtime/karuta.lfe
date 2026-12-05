@@ -148,7 +148,7 @@
                  (lambda (n) (every-nat n 0 limit)))
            n))
 
-(defpred leq ((is_integer lhs) (is_integer rhs))
+(defpred leq ((is_number lhs) (is_number rhs))
   ((tuple 'bound 'bound) (if (=< lhs rhs) (fun kanren:true 1) (fun kanren:false 1)))
   ((tuple 'unbound 'unbound) (kanren:conj (int lhs) (leq lhs rhs)))
   ((tuple _ _)
@@ -157,7 +157,7 @@
       (kanren:conj (nat n)
         (plus lhs n rhs))))))
 
-(defpred lt ((is_integer lhs) (is_integer rhs))
+(defpred lt ((is_number lhs) (is_number rhs))
   ((tuple 'bound 'bound) (if (< lhs rhs) (fun kanren:true 1) (fun kanren:false 1)))
   ((tuple 'unbound 'unbound) (kanren:conj (int lhs) (lt lhs rhs)))
   ((tuple _ _)
@@ -168,7 +168,7 @@
           (fun kanren:false 1)
           (plus lhs n rhs)))))))
 
-(defpred plus ((is_integer lhs) (is_integer rhs) (is_integer out))
+(defpred plus ((is_number lhs) (is_number rhs) (is_number out))
   ((tuple 'bound 'bound _) (eq out (+ lhs rhs)))
   ((tuple 'unbound 'bound 'bound) (eq lhs (- out rhs)))
   ((tuple 'bound 'unbound 'bound) (eq rhs (- out lhs)))
@@ -192,7 +192,7 @@
         (tuple (+ q 1) (- r divisor)))
       (tuple q r))))
 
-(defpred mult ((is_integer lhs) (is_integer rhs) (is_integer out))
+(defpred mult ((is_number lhs) (is_number rhs) (is_number out))
   ((tuple 'bound 'bound _) (eq out (* lhs rhs)))
   ((tuple 'unbound 'bound 'bound)
    (ifte (eq rhs 0)

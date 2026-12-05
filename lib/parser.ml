@@ -210,10 +210,11 @@ let stride previous current = size previous - size current
     Corresponds to the following parsing expression:
 
     . *)
-let some : 'e. (unit, ([> `UnexpectedEOF ] as 'e)) parser = function
+let some : 'e. (unit, ([> `UnexpectedEOF of Location.point ] as 'e)) parser =
+  function
   | { remaining; loc } -> (
       match first remaining with
-      | None -> Error `UnexpectedEOF
+      | None -> Error (`UnexpectedEOF loc)
       | Some _ ->
           Ok
             ( (),
@@ -274,11 +275,6 @@ let percent = literal "%"
 
     hash <- '#' *)
 let hash = literal "#"
-
-(** Grammar rule:
-
-    single_quote <- "'" *)
-let single_quote = literal "'"
 
 (** Grammar rule:
 
@@ -357,7 +353,7 @@ let rec whitespace : 'e. (unit, 'e) parser =
     [is_character]. *)
 let ident_like is_start is_character fallthrough { remaining = current; loc } =
   match first current with
-  | None -> Error `UnexpectedEOF
+  | None -> Error (`UnexpectedEOF loc)
   | Some c when is_start c ->
       let atom, remaining = splitl is_character current in
       let next_loc =
@@ -377,7 +373,10 @@ let ident_like is_start is_character fallthrough { remaining = current; loc } =
 let atom :
     'e.
     ( string Location.with_location,
-      ([> `UnexpectedEOF | `ExpectedLowercase of Location.point ] as 'e) )
+      ([> `UnexpectedEOF of Location.point
+       | `ExpectedLowercase of Location.point ]
+       as
+       'e) )
     parser =
   ident_like BatChar.is_lowercase
     (fun c -> BatChar.is_letter c || BatChar.is_digit c || c = '_' || c = '-')
@@ -389,7 +388,8 @@ let atom :
 let variable :
     'e.
     ( string Location.with_location,
-      ([> `ExpectedUppercaseOrUnderscore of Location.point | `UnexpectedEOF ]
+      ([> `ExpectedUppercaseOrUnderscore of Location.point
+       | `UnexpectedEOF of Location.point ]
        as
        'e) )
     parser =
@@ -399,63 +399,153 @@ let variable :
     (fun c -> BatChar.is_letter c || BatChar.is_digit c || c = '_')
     (fun loc -> `ExpectedUppercaseOrUnderscore loc)
 
+type delimiters = Single of string | OpenClose of string * string
+
+let delimited_chars : delimiters -> (string Location.with_location, 'a) parser =
+ fun delimiters { remaining = current; loc } ->
+  let split_on str substr =
+    let original, start, _ = BatSubstring.base substr in
+    Result.bind
+      (try Ok (BatString.find_from original start str - start) with
+      | Not_found -> Error `UnexpectedEOF
+      | Invalid_argument _ ->
+          Logger.simply_unreachable
+            "The start index comes from the substring we are searching, so it \
+             should be valid";
+          raise Exit)
+    @@ fun size ->
+    let capture = BatSubstring.extract original start (Some size) in
+    if BatSubstring.contains capture '\n' then Error `UnexpectedNewline
+    else
+      Ok
+        ( BatString.sub original start size,
+          BatSubstring.extract original
+            (start + size + BatString.length str)
+            None )
+  in
+  let opem, close =
+    match delimiters with
+    | Single delimiter -> (delimiter, delimiter)
+    | OpenClose (opem, close) -> (opem, close)
+  in
+  if BatSubstring.is_prefix opem current then
+    match
+      BatSubstring.slice current (BatString.length opem) None |> split_on close
+    with
+    | Error `UnexpectedEOF -> Error (`UnexpectedEOF loc)
+    | Error `UnexpectedNewline -> Error (`WrongPrefix (loc, close))
+    | Ok (atom_name, remaining) ->
+        let next_loc =
+          {
+            loc with
+            coordinate = Location.step (stride current remaining) loc.coordinate;
+          }
+        in
+        Ok
+          ( Location.delimit loc next_loc atom_name,
+            { remaining; loc = next_loc } )
+  else Error (`WrongPrefix (loc, opem))
+
 (** Grammar rule:
 
     quoted_atom <- "'" (!"'" !'\n' .)* "'" *)
 let quoted_atom :
     'e.
     ( string Location.with_location,
-      ([> `UnexpectedEOF | `WrongPrefix of Location.point * string ] as 'e) )
+      ([> `WrongPrefix of Location.point * string
+       | `UnexpectedEOF of Location.point ]
+       as
+       'e) )
     parser =
- fun { remaining = current; loc } ->
-  match getc current with
-  | Some ('\'', remaining) ->
-      let atom_name, remaining =
-        splitl (function '\'' | '\n' -> false | _ -> true) remaining
-      in
-      let next_loc =
+  delimited_chars (Single "'")
+
+(** Grammar rule:
+
+    digits <- \[0-9\]+ *)
+let digits :
+    'e.
+    Location.point ->
+    ( string Location.with_location,
+      ([> `NotADigit of Location.point | `UnexpectedEOF of Location.point ]
+       as
+       'e) )
+    parser =
+ fun startl { remaining = current; loc } ->
+  match size current with
+  | 0 -> Error (`UnexpectedEOF startl)
+  | _ -> (
+      let digits, remaining = splitl BatChar.is_digit current in
+      let endl =
         {
           loc with
           coordinate = Location.step (stride current remaining) loc.coordinate;
         }
       in
-      { remaining; loc = next_loc }
-      |> single_quote @>> fun ((), ({ loc = endl; _ } as state)) ->
-         Ok (Location.delimit loc endl (to_string atom_name), state)
-  | Some _ | None -> Error (`WrongPrefix (loc, "\'"))
+      match to_string digits with
+      | "" -> Error (`NotADigit loc)
+      | digits ->
+          Ok (Location.delimit startl endl digits, { remaining; loc = endl }))
 
 (** Grammar rule:
 
-    integer <- '-'? \[0-9\]+ *)
+    integer <- '-'? digits *)
 let integer :
     'e.
     ( int Location.with_location,
-      ([> `NotADigit of Location.point | `UnexpectedEOF ] as 'e) )
+      ([> `NotADigit of Location.point | `UnexpectedEOF of Location.point ]
+       as
+       'e) )
     parser =
  fun ({ loc = startl; _ } as state) ->
-  let positive_integer { remaining = current; loc = after_minus } =
-    match size current with
-    | 0 -> Error `UnexpectedEOF
-    | _ -> (
-        let digits, remaining = splitl BatChar.is_digit current in
-        let endl =
-          {
-            after_minus with
-            coordinate =
-              Location.step (stride current remaining) after_minus.coordinate;
-          }
-        in
-        match to_string digits with
-        | "" -> Error (`NotADigit after_minus)
-        | digits ->
-            Ok
-              ( Location.delimit startl endl (int_of_string digits),
-                { remaining; loc = endl } ))
+  let positive_integer =
+    digits startl @> replace @@ Location.fmap int_of_string
   in
   state
   |> ifte (literal "-")
        (snd @> positive_integer @> replace @@ Location.fmap Int.neg)
        positive_integer
+
+(** Grammar rule:
+
+    decimal <- '.' digits *)
+let decimal :
+    'e.
+    int Location.with_location ->
+    ( float Location.with_location,
+      ([> `NotADigit of Location.point
+       | `UnexpectedEOF of Location.point
+       | `WrongPrefix of Location.point * string ]
+       as
+       'e) )
+    parser =
+ fun { loc; content = i } ->
+  let with_decimal n decimal_part =
+    BatString.backwards decimal_part
+    |> BatEnum.fold
+         (fun n digit ->
+           (digit |> String.make 1 |> float_of_string |> ( +. ) n) /. 10.0)
+         0.0
+    |> ( +. ) (float_of_int n)
+  in
+  let startl = Location.start_point loc in
+  literal "." @&& digits startl @>> capture
+  @@ fun { Location.content = decimal_part; loc = after_digits } ->
+  return
+    (Location.delimit startl (Location.end_point after_digits)
+    @@ with_decimal i decimal_part)
+
+(** Grammar rule:
+
+    string <- "\"" (!"\"" !'\n' .)* "\"" *)
+let string :
+    'e.
+    ( string Location.with_location,
+      ([> `UnexpectedEOF of Location.point
+       | `WrongPrefix of Location.point * string ]
+       as
+       'e) )
+    parser =
+  delimited_chars (Single "\"")
 
 (** [list_of ~start_delim ~separator ~end_delim item] constructs a parser with
     the following structure:
@@ -490,7 +580,7 @@ let list_of :
 let func_label :
     'e.
     ( Ast.Expr.func_label Location.with_location,
-      ([> `UnexpectedEOF
+      ([> `UnexpectedEOF of Location.point
        | `ExpectedLowercase of Location.point
        | `WrongPrefix of Location.point * string ]
        as
@@ -507,21 +597,55 @@ let func_label :
 
 type expr_errors =
   [ `ExpectedLowercase of Location.point
-  | `UnexpectedEOF
+  | `UnexpectedEOF of Location.point
+  | `NotADigit of Location.point
   | `WrongPrefix of Location.point * string ]
 
 (** Grammar rule:
 
-    expr <- whitespace_and_comments (integer / !integer (variable / !variable
-    (func / !func list))) *)
+    expr <- whitespace_and_comments (integer decimal? / !integer (variable /
+    !variable (func / !func (string / !string (binary / !binary list))))) *)
 let rec expr : 'e. (Ast.Expr.t, ([> expr_errors ] as 'e)) parser =
  fun state ->
   state
   |> whitespace_and_comments
-     @&& ifte integer (capture @@ Location.fmap Ast.Expr.integer @> return)
+     @&& ifte integer
+           ( capture @@ fun i ->
+             ifte
+               (is @@ literal ".")
+               ( capture @@ fun () ->
+                 decimal i @> replace @@ Location.fmap Ast.Expr.float )
+               (fun state ->
+                 state |> return @@ Location.fmap Ast.Expr.integer i) )
      @@ ifte variable (capture @@ Location.fmap Ast.Expr.variable @> return)
      @@ ifte func (capture @@ Location.fmap Ast.Expr.functorr @> return)
+     @@ ifte string (capture @@ Location.fmap Ast.Expr.string @> return)
+     @@ ifte binary (capture return)
      @@ list
+
+(** Grammar rule:
+
+    binary_element <- (integer / !integer string) whitespace_and_comments
+
+    binary <- "<<" whitespace_and_comments (binary_element
+    whitespace_and_comments ("," whitespace_and_comments binary_element)* )?
+    ">>" whitespace_and_comments *)
+and binary : 'e. (Ast.Expr.t, ([> expr_errors ] as 'e)) parser =
+ (* TODO: earn bits *)
+ fun ({ loc = startl; _ } as state) ->
+  state
+  |> list_of
+       ~start_delim:(literal "<<" @&& whitespace_and_comments)
+       ~separator:(literal "," @&& whitespace_and_comments)
+       ~end_delim:(literal ">>")
+       ((ifte integer (capture @@ Location.fmap Ast.Expr.byte @> return)
+        @@ string @> replace
+        @@ Location.fmap Ast.Expr.text)
+       @>> ignoring whitespace_and_comments)
+     @>> fun (bin_expr, ({ loc = endl } as state)) ->
+     state
+     |> whitespace_and_comments
+        @&& return (bin_expr |> Ast.Expr.binary |> Location.delimit startl endl)
 
 (** Grammar rule:
 
@@ -777,10 +901,15 @@ let parse (filename : string) (source : string) =
           Logger.error
             (Location.double filename coordinate)
             "Expected a lower case letter, but got something else"
-      | `UnexpectedEOF ->
-          Logger.simply_error
+      | `NotADigit { filename; coordinate } ->
+          Logger.error
+            (Location.double filename coordinate)
+            "Expected a digit here, but got something else"
+      | `UnexpectedEOF { filename; coordinate } ->
+          Logger.error
+            (Location.double filename coordinate)
             "File ended, but we expected it to continue; check for unbalanced \
-             delimiters"
+             delimiters starting here"
       | `WrongPrefix ({ coordinate; filename }, expected_prefix) ->
           Logger.error
             {

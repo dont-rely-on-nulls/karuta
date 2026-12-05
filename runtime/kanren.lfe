@@ -259,6 +259,7 @@
   (cond
    ((erlang:is_map term) (erlang:error (tuple 'compiler_error "Unreachable: Maps are not supported as values in Karuta yet")))
    ((erlang:is_atom term) (erlang:atom_to_list term))
+   ((erlang:is_bitstring term) (list "\"" term "\""))
    ((erlang:is_list term)
     (list "["
           (clj:->> term
@@ -266,6 +267,7 @@
                    (lists:join ", "))
           "]"))
    ((is_tuple term) (pretty-print-tuple term))
+   ((is_float term) (erlang:float_to_list term)) ;; TODO: custom float printing
    ((is_integer term) (erlang:integer_to_list term))
    ((is_reference term)
     ;; TODO: figure out a nice way to distinguish variables from non-variables
