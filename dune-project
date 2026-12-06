@@ -33,6 +33,8 @@
   ppx_sexp_conv
   ppx_variants_conv
   ppxlib
-  sexplib)
+  sexplib
+  (qcheck-alcotest :with-test)
+  (qcheck-core :with-test))
  (tags
   (prolog logic compiler relational warren)))
