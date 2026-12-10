@@ -7,6 +7,14 @@ type parser_state = {
 }
 (** Type representing an immutable parser state. *)
 
+(** [init filename source] creates an initial parser state given a filename and
+    a source string. *)
+let init filename source =
+  {
+    remaining = BatSubstring.all source;
+    loc = { filename; coordinate = Location.origin };
+  }
+
 type ('a, 'e) parser = parser_state -> ('a * parser_state, 'e) result
 (** The parser type. A function taking the current parser state and returning
     either an output and a new state, or an error. *)
@@ -878,10 +886,7 @@ and top_level :
     start <- top_level !. *)
 let parse (filename : string) (source : string) =
   match
-    {
-      remaining = BatSubstring.all source;
-      loc = { filename; coordinate = Location.origin };
-    }
+    init filename source
     |> top_level @>> capture
        @@ fun file ->
        is_not (is some) (fun () _ ->
