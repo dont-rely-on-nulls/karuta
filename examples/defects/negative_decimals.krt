@@ -1,0 +1,6 @@
+% Negative decimals lose their fraction's sign: the parser adds the fraction
+% to the signed integer part. 
+% Expected -1.5 and -0.25 => prints -0.5 and 0.25.
+main[A, B] :- karuta:eq[A, -1.5], karuta:eq[B, -0.25].
+
+main[A, B]?
