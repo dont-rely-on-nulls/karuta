@@ -1,20 +1,19 @@
 (* Confirmed defects, grouped by the compiler stage that owns them. [holds]
-   states the correct behaviour: the case passes while the defect reproduces
-   and fails once fixed, so the suite stays green without hiding the defect. *)
+   states the correct behaviour, so each case fails until its defect is fixed. *)
 
-type stage = Parser | Location | Serializer
+type stage = Parser | Location | Serializer | Logger
 
 let stage_name = function
   | Parser -> "parser"
   | Location -> "location"
   | Serializer -> "serializer"
+  | Logger -> "logger"
 
 type finding = { stage : stage; defect : string; holds : unit -> bool }
 
 let to_test_case { defect; holds; _ } =
   Alcotest.test_case defect `Quick @@ fun () ->
-  if holds () then
-    Alcotest.failf "No longer reproduces: make it a regular regression test."
+  if not (holds ()) then Alcotest.failf "Defect: %s" defect
 
 module Logger = Lib.Logger
 
@@ -127,14 +126,22 @@ let findings : finding list =
       holds =
         (fun () -> quoted_round_trips '\'' "{atom,1," (Atom {|a\b|}) {|a\b|});
     };
+    {
+      stage = Logger;
+      defect = "logging outside Logger.in_file raises Invalid_argument";
+      holds =
+        (fun () ->
+          match Logger.simply_error "outside any file" with
+          | () -> true
+          | exception Invalid_argument _ -> false);
+    };
   ]
 
-let stages = [ Parser; Location; Serializer ]
+let stages = [ Parser; Location; Serializer; Logger ]
 
 let suites =
   stages
   |> List.filter_map (fun stage ->
       match List.filter (fun f -> f.stage = stage) findings with
       | [] -> None
-      | fs ->
-          Some ("Known defects - " ^ stage_name stage, List.map to_test_case fs))
+      | fs -> Some ("Defects - " ^ stage_name stage, List.map to_test_case fs))
