@@ -121,6 +121,12 @@ let findings : finding list =
           && quoted_round_trips '"' "{string,1," (String {|t\there|})
                {|t\there|});
     };
+    {
+      stage = Serializer;
+      defect = "backslashes in quoted atoms are not escaped";
+      holds =
+        (fun () -> quoted_round_trips '\'' "{atom,1," (Atom {|a\b|}) {|a\b|});
+    };
   ]
 
 let stages = [ Parser; Location; Serializer ]
