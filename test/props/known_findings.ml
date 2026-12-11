@@ -13,7 +13,29 @@ let to_test_case { defect; holds; _ } =
   if holds () then
     Alcotest.failf "No longer reproduces: make it a regular regression test."
 
-let findings : finding list = []
+module Logger = Lib.Logger
+
+let parse source =
+  Logger.in_file "defect.krt" @@ fun () ->
+  Logger.with_min_level Logger.Level.Unreachable @@ fun () ->
+  Lib.Parser.parse "defect.krt" source
+
+(* Syntax errors must raise [Exit]; any other exception is a crash. *)
+let rejects_cleanly source =
+  match parse source with
+  | _ -> true
+  | exception Exit -> true
+  | exception _ -> false
+
+let findings : finding list =
+  [
+    {
+      stage = Parser;
+      defect = "integer literal wider than max_int crashes";
+      holds = (fun () -> rejects_cleanly "p[99999999999999999999].");
+    };
+  ]
+
 let stages = [ Parser ]
 
 let suites =
