@@ -1,0 +1,228 @@
+(* Confirmed defects, grouped by the compiler stage that owns them. Each case
+   reports every failing input with its expected and received values. *)
+
+type stage = Parser | Location | Serializer | Logger
+
+let stage_name = function
+  | Parser -> "parser"
+  | Location -> "location"
+  | Serializer -> "serializer"
+  | Logger -> "logger"
+
+type example = {
+  input : string;
+  expected : string;
+  received : string;
+  ok : bool;
+}
+
+type finding = {
+  stage : stage;
+  defect : string;
+  examples : unit -> example list;
+}
+
+let show { input; expected; received; _ } =
+  Printf.sprintf "  input:    %s\n  expected: %s\n  received: %s" input expected
+    received
+
+(* Backtraces are recorded only while examples run, so a crash can be located
+   without Alcotest appending a trace of its own frames to the report. *)
+let with_backtraces f =
+  let recording = Printexc.backtrace_status () in
+  Printexc.record_backtrace true;
+  Fun.protect ~finally:(fun () -> Printexc.record_backtrace recording) f
+
+let to_test_case { defect; examples; _ } =
+  Alcotest.test_case defect `Quick @@ fun () ->
+  match List.filter (fun e -> not e.ok) (with_backtraces examples) with
+  | [] -> ()
+  | failed ->
+      failwith
+        (Printf.sprintf "%s\n%s" defect
+           (String.concat "\n\n" (List.map show failed)))
+
+(* "raised <exn> at <file>:<line>", from the innermost frame in the compiler. *)
+let describe_crash e =
+  let backtrace = Printexc.get_backtrace () in
+  let frame = Str.regexp {|file "\(lib/[^"]*\)", line \([0-9]+\)|} in
+  let at =
+    match Str.search_forward frame backtrace 0 with
+    | _ ->
+        Printf.sprintf " at %s:%s"
+          (Str.matched_group 1 backtrace)
+          (Str.matched_group 2 backtrace)
+    | exception Not_found -> ""
+  in
+  "raised " ^ Printexc.to_string e ^ at
+
+module Logger = Lib.Logger
+
+let parse source =
+  Logger.in_file "defect.krt" @@ fun () ->
+  Logger.with_min_level Logger.Level.Unreachable @@ fun () ->
+  Lib.Parser.parse "defect.krt" source
+
+(* Syntax errors must raise [Exit]; any other exception is a crash. *)
+let parses_or_rejects source =
+  let received, ok =
+    match parse source with
+    | _ -> ("parsed", true)
+    | exception Exit -> ("syntax error", true)
+    | exception e -> (describe_crash e, false)
+  in
+  { input = source; expected = "parsed, or a syntax error"; received; ok }
+
+let show_float = Printf.sprintf "%.17g"
+
+(* The float in [p[<literal>].], as the parser read it. *)
+let parsed_float literal =
+  let open Lib.Ast in
+  match BatFingerTree.to_list (parse ("p[" ^ literal ^ "].")) with
+  | [ { content = ParserClause.Declaration { head; _ }; _ } ] -> (
+      match BatFingerTree.to_list head.elements with
+      | [ { content = Expr.Float f; _ } ] -> Some f
+      | _ -> None)
+  | _ -> None
+
+let reads_as_ocaml literal =
+  let expected = float_of_string literal in
+  let parsed = parsed_float literal in
+  {
+    input = literal;
+    expected = show_float expected;
+    received = Option.fold ~none:"no float parsed" ~some:show_float parsed;
+    ok = parsed = Some expected;
+  }
+
+let show_coordinate ({ offset; line_offset; line } : Lib.Location.coordinate) =
+  Printf.sprintf "line %d, column %d (offset %d)" line (offset - line_offset)
+    offset
+
+let serialize literal = Lib.Beam.Serializer.Expression.string_of_literal literal
+
+(* Erlang float syntax requires a dot before any exponent. *)
+let erlang_float = Str.regexp {|^-?[0-9]+\.[0-9]+\([eE][-+]?[0-9]+\)?$|}
+
+let float_round_trips literal =
+  let f = float_of_string literal in
+  let text = serialize (Float f) in
+  let payload = String.sub text 9 (String.length text - 10) in
+  let received, ok =
+    if not (Str.string_match erlang_float payload 0) then
+      (text ^ ", not an Erlang float", false)
+    else
+      let value = float_of_string payload in
+      (Printf.sprintf "%s, which reads as %s" text (show_float value), value = f)
+  in
+  {
+    input = literal;
+    expected = "an Erlang float equal to " ^ show_float f;
+    received;
+    ok;
+  }
+
+(* Erlang needs [\] and the delimiter escaped inside a quoted literal. *)
+let escaped quote value =
+  let buf = Buffer.create (String.length value) in
+  String.iter
+    (fun c ->
+      if c = '\\' || c = quote then Buffer.add_char buf '\\';
+      Buffer.add_char buf c)
+    value;
+  Buffer.contents buf
+
+let quoted_round_trips quote tag literal value =
+  let q = String.make 1 quote in
+  let expected = Printf.sprintf "{%s,1,%s%s%s}" tag q (escaped quote value) q in
+  let received = serialize literal in
+  { input = value; expected; received; ok = expected = received }
+
+let findings : finding list =
+  [
+    {
+      stage = Parser;
+      defect = "integer literal wider than max_int crashes";
+      examples = (fun () -> [ parses_or_rejects "p[99999999999999999999]." ]);
+    };
+    {
+      stage = Parser;
+      defect = "negative decimal adds its fraction instead of subtracting";
+      examples = (fun () -> [ reads_as_ocaml "-1.5"; reads_as_ocaml "-0.25" ]);
+    };
+    {
+      stage = Parser;
+      defect = "decimals are rounded differently from float_of_string";
+      examples = (fun () -> [ reads_as_ocaml "1.87"; reads_as_ocaml "1.38664" ]);
+    };
+    {
+      stage = Location;
+      defect = "plus_str miscounts the column after a multi-line string";
+      examples =
+        (fun () ->
+          let open Lib.Location in
+          let expected = plus_str "cd" (plus_str "ab\n" origin) in
+          let received = plus_str "ab\ncd" origin in
+          [
+            {
+              input = {|plus_str "ab\ncd" origin|};
+              expected = show_coordinate expected;
+              received = show_coordinate received;
+              ok = expected = received;
+            };
+          ]);
+    };
+    {
+      stage = Serializer;
+      defect = "float literals serialize to a different or invalid Erlang float";
+      examples =
+        (fun () ->
+          [
+            float_round_trips "0.00001"; float_round_trips "12345678901234567.0";
+          ]);
+    };
+    {
+      stage = Serializer;
+      defect = "backslashes in strings are not escaped";
+      examples =
+        (fun () ->
+          [
+            quoted_round_trips '"' "string" (String {|a\|}) {|a\|};
+            quoted_round_trips '"' "string" (String {|t\there|}) {|t\there|};
+          ]);
+    };
+    {
+      stage = Serializer;
+      defect = "backslashes in quoted atoms are not escaped";
+      examples =
+        (fun () -> [ quoted_round_trips '\'' "atom" (Atom {|a\b|}) {|a\b|} ]);
+    };
+    {
+      stage = Logger;
+      defect = "logging outside Logger.in_file raises Invalid_argument";
+      examples =
+        (fun () ->
+          let received, ok =
+            match Logger.simply_error "outside any file" with
+            | () -> ("message logged", true)
+            | exception e -> (describe_crash e, false)
+          in
+          [
+            {
+              input = {|Logger.simply_error "outside any file"|};
+              expected = "message logged";
+              received;
+              ok;
+            };
+          ]);
+    };
+  ]
+
+let stages = [ Parser; Location; Serializer; Logger ]
+
+let suites =
+  stages
+  |> List.filter_map (fun stage ->
+      match List.filter (fun f -> f.stage = stage) findings with
+      | [] -> None
+      | fs -> Some ("Defects - " ^ stage_name stage, List.map to_test_case fs))

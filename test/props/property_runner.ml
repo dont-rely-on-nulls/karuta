@@ -71,9 +71,11 @@ let parse_returns_or_rejects =
 let to_test_case = QCheck_alcotest.to_alcotest ~speed_level:`Quick
 
 let suite : (string * unit Alcotest.test_case list) list =
-  [ ("Parser - whole file", [ to_test_case parse_returns_or_rejects ]) ]
+  ("Parser - whole file", [ to_test_case parse_returns_or_rejects ])
+  :: Known_findings.suites
 
 let () =
   Eio_main.run @@ fun _ ->
   at_exit Logger.flush;
-  Alcotest.run "Karuta properties" suite
+  Alcotest.run ~record_backtrace:false ~show_errors:true "Karuta properties"
+    suite
