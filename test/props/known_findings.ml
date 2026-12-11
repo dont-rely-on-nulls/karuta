@@ -2,9 +2,12 @@
    states the correct behaviour: the case passes while the defect reproduces
    and fails once fixed, so the suite stays green without hiding the defect. *)
 
-type stage = Parser | Location
+type stage = Parser | Location | Serializer
 
-let stage_name = function Parser -> "parser" | Location -> "location"
+let stage_name = function
+  | Parser -> "parser"
+  | Location -> "location"
+  | Serializer -> "serializer"
 
 type finding = { stage : stage; defect : string; holds : unit -> bool }
 
@@ -40,6 +43,16 @@ let parsed_float literal =
 let reads_as_ocaml literal =
   parsed_float literal = Some (float_of_string literal)
 
+let serialize literal = Lib.Beam.Serializer.Expression.string_of_literal literal
+
+(* Erlang float syntax requires a dot before any exponent. *)
+let erlang_float = Str.regexp {|^-?[0-9]+\.[0-9]+\([eE][-+]?[0-9]+\)?$|}
+
+let float_round_trips f =
+  let text = serialize (Float f) in
+  let payload = String.sub text 9 (String.length text - 10) in
+  Str.string_match erlang_float payload 0 && float_of_string payload = f
+
 let findings : finding list =
   [
     {
@@ -65,9 +78,16 @@ let findings : finding list =
           let open Lib.Location in
           plus_str "ab\ncd" origin = plus_str "cd" (plus_str "ab\n" origin));
     };
+    {
+      stage = Serializer;
+      defect = "float literals serialize to a different or invalid Erlang float";
+      holds =
+        (fun () ->
+          float_round_trips 0.00001 && float_round_trips 12345678901234567.);
+    };
   ]
 
-let stages = [ Parser; Location ]
+let stages = [ Parser; Location; Serializer ]
 
 let suites =
   stages

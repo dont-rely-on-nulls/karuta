@@ -2,4 +2,4 @@
 
 (test
  (name property_runner)
- (libraries alcotest batteries eio_main lib qcheck-alcotest qcheck-core))
+ (libraries alcotest batteries eio_main lib qcheck-alcotest qcheck-core str))
