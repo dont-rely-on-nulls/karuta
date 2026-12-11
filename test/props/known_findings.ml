@@ -27,12 +27,30 @@ let rejects_cleanly source =
   | exception Exit -> true
   | exception _ -> false
 
+(* The float in [p[<literal>].], as the parser read it. *)
+let parsed_float literal =
+  let open Lib.Ast in
+  match BatFingerTree.to_list (parse ("p[" ^ literal ^ "].")) with
+  | [ { content = ParserClause.Declaration { head; _ }; _ } ] -> (
+      match BatFingerTree.to_list head.elements with
+      | [ { content = Expr.Float f; _ } ] -> Some f
+      | _ -> None)
+  | _ -> None
+
+let reads_as_ocaml literal =
+  parsed_float literal = Some (float_of_string literal)
+
 let findings : finding list =
   [
     {
       stage = Parser;
       defect = "integer literal wider than max_int crashes";
       holds = (fun () -> rejects_cleanly "p[99999999999999999999].");
+    };
+    {
+      stage = Parser;
+      defect = "negative decimal adds its fraction instead of subtracting";
+      holds = (fun () -> reads_as_ocaml "-1.5" && reads_as_ocaml "-0.25");
     };
   ]
 
