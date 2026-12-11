@@ -52,6 +52,11 @@ let findings : finding list =
       defect = "negative decimal adds its fraction instead of subtracting";
       holds = (fun () -> reads_as_ocaml "-1.5" && reads_as_ocaml "-0.25");
     };
+    {
+      stage = Parser;
+      defect = "decimals are rounded differently from float_of_string";
+      holds = (fun () -> reads_as_ocaml "1.87" && reads_as_ocaml "1.38664");
+    };
   ]
 
 let stages = [ Parser ]
