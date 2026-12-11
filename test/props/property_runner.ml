@@ -77,4 +77,5 @@ let suite : (string * unit Alcotest.test_case list) list =
 let () =
   Eio_main.run @@ fun _ ->
   at_exit Logger.flush;
-  Alcotest.run "Karuta properties" suite
+  Alcotest.run ~record_backtrace:false ~show_errors:true "Karuta properties"
+    suite
