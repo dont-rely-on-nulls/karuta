@@ -53,6 +53,33 @@ let float_round_trips f =
   let payload = String.sub text 9 (String.length text - 10) in
   Str.string_match erlang_float payload 0 && float_of_string payload = f
 
+(* Decodes a quoted Erlang literal, accepting only [\\] and an escaped quote;
+   [None] means Erlang would read different characters. *)
+let erlang_unquote quote text =
+  let n = String.length text in
+  let buf = Buffer.create n in
+  let rec go i =
+    if i = n - 1 then Some (Buffer.contents buf)
+    else
+      match text.[i] with
+      | '\\' when i + 2 < n && (text.[i + 1] = '\\' || text.[i + 1] = quote) ->
+          Buffer.add_char buf text.[i + 1];
+          go (i + 2)
+      | '\\' -> None
+      | c when c = quote -> None
+      | c ->
+          Buffer.add_char buf c;
+          go (i + 1)
+  in
+  if n >= 2 && text.[0] = quote && text.[n - 1] = quote then go 1 else None
+
+(* [prefix] is the tuple head before the quoted payload, e.g. "{atom,1,". *)
+let quoted_round_trips quote prefix literal value =
+  let text = serialize literal in
+  let p = String.length prefix in
+  erlang_unquote quote (String.sub text p (String.length text - p - 1))
+  = Some value
+
 let findings : finding list =
   [
     {
@@ -84,6 +111,15 @@ let findings : finding list =
       holds =
         (fun () ->
           float_round_trips 0.00001 && float_round_trips 12345678901234567.);
+    };
+    {
+      stage = Serializer;
+      defect = "backslashes in strings are not escaped";
+      holds =
+        (fun () ->
+          quoted_round_trips '"' "{string,1," (String {|a\|}) {|a\|}
+          && quoted_round_trips '"' "{string,1," (String {|t\there|})
+               {|t\there|});
     };
   ]
 
