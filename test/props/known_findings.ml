@@ -2,9 +2,9 @@
    states the correct behaviour: the case passes while the defect reproduces
    and fails once fixed, so the suite stays green without hiding the defect. *)
 
-type stage = Parser
+type stage = Parser | Location
 
-let stage_name = function Parser -> "parser"
+let stage_name = function Parser -> "parser" | Location -> "location"
 
 type finding = { stage : stage; defect : string; holds : unit -> bool }
 
@@ -57,9 +57,17 @@ let findings : finding list =
       defect = "decimals are rounded differently from float_of_string";
       holds = (fun () -> reads_as_ocaml "1.87" && reads_as_ocaml "1.38664");
     };
+    {
+      stage = Location;
+      defect = "plus_str miscounts the column after a multi-line string";
+      holds =
+        (fun () ->
+          let open Lib.Location in
+          plus_str "ab\ncd" origin = plus_str "cd" (plus_str "ab\n" origin));
+    };
   ]
 
-let stages = [ Parser ]
+let stages = [ Parser; Location ]
 
 let suites =
   stages
