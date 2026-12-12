@@ -933,7 +933,9 @@ let parse (filename : string) (source : string) =
 let one_expr (filename : string) (source : string) =
   match
     init filename source
-    |> expr @>> capture
+    |> expr
+       @>> ignoring whitespace_and_comments
+       @>> capture
        @@ fun file ->
        is_not (is some) (fun () _ ->
            expr @> function
