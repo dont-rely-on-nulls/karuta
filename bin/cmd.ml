@@ -1,12 +1,18 @@
 open Cmdliner
 
-type cmd = Compile of Cmds.Compile.t
+type cmd = Compile of Cmds.Compile.t | Bind of Cmds.Bind.t
 
 let compile runner =
   let combine files artifact output_path log_level =
     Compile { files; artifact; output_path; log_level } |> runner
   in
   Cmds.Compile.cmd combine
+
+let bind runner =
+  let combine files output_file log_level =
+    Bind { files; output_file; log_level } |> runner
+  in
+  Cmds.Bind.cmd combine
 
 let root_doc = "Welcome to Karuta!"
 
@@ -23,7 +29,7 @@ let help =
   let info = Cmd.info "help" in
   Cmd.v info root_term
 
-let subcommands runner = [ compile runner; help ]
+let subcommands runner = [ compile runner; bind runner; help ]
 
 let parse_command_line_and_run (runner : cmd -> unit) =
   runner |> subcommands |> Cmd.group root_info ~default:root_term |> Cmd.eval
