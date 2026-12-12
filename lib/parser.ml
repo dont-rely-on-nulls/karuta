@@ -7,6 +7,14 @@ type parser_state = {
 }
 (** Type representing an immutable parser state. *)
 
+(** [init filename source] creates an initial parser state given a filename and
+    a source string. *)
+let init filename source =
+  {
+    remaining = BatSubstring.all source;
+    loc = { filename; coordinate = Location.origin };
+  }
+
 type ('a, 'e) parser = parser_state -> ('a * parser_state, 'e) result
 (** The parser type. A function taking the current parser state and returning
     either an output and a new state, or an error. *)
@@ -878,10 +886,7 @@ and top_level :
     start <- top_level !. *)
 let parse (filename : string) (source : string) =
   match
-    {
-      remaining = BatSubstring.all source;
-      loc = { filename; coordinate = Location.origin };
-    }
+    init filename source
     |> top_level @>> capture
        @@ fun file ->
        is_not (is some) (fun () _ ->
@@ -895,6 +900,52 @@ let parse (filename : string) (source : string) =
        @&& return file
   with
   | Ok (parsed, _) -> parsed.content
+  | Error e ->
+      (match e with
+      | `ExpectedLowercase { filename; coordinate } ->
+          Logger.error
+            (Location.double filename coordinate)
+            "Expected a lower case letter, but got something else"
+      | `NotADigit { filename; coordinate } ->
+          Logger.error
+            (Location.double filename coordinate)
+            "Expected a digit here, but got something else"
+      | `UnexpectedEOF { filename; coordinate } ->
+          Logger.error
+            (Location.double filename coordinate)
+            "File ended, but we expected it to continue; check for unbalanced \
+             delimiters starting here"
+      | `WrongPrefix ({ coordinate; filename }, expected_prefix) ->
+          Logger.error
+            {
+              filename;
+              startl = coordinate;
+              endl = Location.plus_str expected_prefix coordinate;
+            }
+          @@ "We were expecting a \""
+          ^ String.escaped expected_prefix
+          ^ "\", but got this instead.");
+      raise Exit
+
+(** Grammar rule:
+
+    one_expr <- expr !. *)
+let one_expr (filename : string) (source : string) =
+  match
+    init filename source
+    |> expr @>> capture
+       @@ fun file ->
+       is_not (is some) (fun () _ ->
+           expr @> function
+           | Ok _ ->
+               Logger.simply_unreachable
+                 "If there was a valid expr here it would have been parsed \
+                  already";
+               raise Exit
+           | Error err -> err (* TODO: rethink possible parser errors. *))
+       @&& return file
+  with
+  | Ok (parsed, _) -> parsed
   | Error e ->
       (match e with
       | `ExpectedLowercase { filename; coordinate } ->

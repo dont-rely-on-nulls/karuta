@@ -13,7 +13,7 @@ let tests : Outcome.t BatMap.String.t =
           Outcome.filepaths = [ "basic/functor.krt" ];
           root_module = "functor";
           limit = None;
-          expected = [ [ ("What", "abc[def]") ] ];
+          expected = [ [ ("What", "'abc'['def']") ] ];
         } );
       ( "binaries",
         {
@@ -24,8 +24,8 @@ let tests : Outcome.t BatMap.String.t =
             [
               [ ("What", "\"My String\"") ];
               [ ("What", "\"Hello, World!\"") ];
-              [ ("What", "\"☯️\"") ];
-              [ ("What", "\"🍰\"") ];
+              [ ("What", "\"\\x{1F370}\"") ];
+              [ ("What", "\"\\x{262F}\\x{FE0F}\"") ];
             ];
         } );
       ( "numbers",
