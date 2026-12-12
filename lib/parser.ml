@@ -926,3 +926,49 @@ let parse (filename : string) (source : string) =
           ^ String.escaped expected_prefix
           ^ "\", but got this instead.");
       raise Exit
+
+(** Grammar rule:
+
+    one_expr <- expr !. *)
+let one_expr (filename : string) (source : string) =
+  match
+    init filename source
+    |> expr @>> capture
+       @@ fun file ->
+       is_not (is some) (fun () _ ->
+           expr @> function
+           | Ok _ ->
+               Logger.simply_unreachable
+                 "If there was a valid expr here it would have been parsed \
+                  already";
+               raise Exit
+           | Error err -> err (* TODO: rethink possible parser errors. *))
+       @&& return file
+  with
+  | Ok (parsed, _) -> parsed
+  | Error e ->
+      (match e with
+      | `ExpectedLowercase { filename; coordinate } ->
+          Logger.error
+            (Location.double filename coordinate)
+            "Expected a lower case letter, but got something else"
+      | `NotADigit { filename; coordinate } ->
+          Logger.error
+            (Location.double filename coordinate)
+            "Expected a digit here, but got something else"
+      | `UnexpectedEOF { filename; coordinate } ->
+          Logger.error
+            (Location.double filename coordinate)
+            "File ended, but we expected it to continue; check for unbalanced \
+             delimiters starting here"
+      | `WrongPrefix ({ coordinate; filename }, expected_prefix) ->
+          Logger.error
+            {
+              filename;
+              startl = coordinate;
+              endl = Location.plus_str expected_prefix coordinate;
+            }
+          @@ "We were expecting a \""
+          ^ String.escaped expected_prefix
+          ^ "\", but got this instead.");
+      raise Exit

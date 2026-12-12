@@ -1,5 +1,55 @@
 module Form = Beam.Core.Form (Beam.Core.Erlang)
 
+let bind (beam_files : BatSet.String.t) (output_file : string) =
+  try
+    Out_channel.with_open_text output_file @@ fun raw_out ->
+    let out = BatIO.output_channel raw_out in
+    BatIO.nwrite out "% This file was auto-generated.\n";
+    let bind_one file () =
+      let module_name = Module_name.of_filepath file in
+      BatIO.nwrite out "\n:- module[";
+      BatIO.nwrite out module_name;
+      BatIO.nwrite out "] {\n";
+      BatIO.nwrite out "  :- beam {\n";
+      BatIO.nwrite out "    :- import[";
+      BatIO.nwrite out module_name;
+      BatIO.nwrite out "].\n";
+      let rec write_exports = function
+        | {
+            Location.content =
+              Ast.Expr.Cons
+                ( {
+                    content =
+                      Ast.Expr.Functor { name = qualifiers, name; elements };
+                    _;
+                  },
+                  next );
+            _;
+          }
+          when FT.is_empty qualifiers && FT.size elements = 1 -> (
+            match FT.head_exn elements with
+            | { content = Ast.Expr.Integer n; _ } -> failwith "TODO"
+            | _ -> raise Exit)
+        | { content = Ast.Expr.Nil; _ } -> BatIO.nwrite out "}.\n"
+        | _ -> raise Exit
+      in
+      Posix.run_process
+        [|
+          "erl";
+          "-noinput";
+          "-eval";
+          "io:format(\"~ts~n\", [kanren:'pretty-print-term'(maybe {ok, {_, \
+           [{exports, Exports}]}} ?= beam_lib:chunks(\"" ^ file
+          ^ "\", [exports]), Exports end)])";
+          "-s";
+          "erlang";
+          "halt";
+        |]
+      |> Parser.one_expr file |> write_exports
+    in
+    BatSet.String.fold bind_one beam_files ()
+  with Exit -> exit 1
+
 (* let eval ((compiler, computer) : Compiler.t * Machine.t) : *)
 (*     (Compiler.t * Machine.t) option = *)
 (*   match compiler.entry_point with *)
