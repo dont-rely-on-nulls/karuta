@@ -929,7 +929,7 @@ let parse (filename : string) (source : string) =
 
 (** Grammar rule:
 
-    one_expr <- expr !. *)
+    one_expr <- expr whitespace_and_comments !. *)
 let one_expr (filename : string) (source : string) =
   match
     init filename source
