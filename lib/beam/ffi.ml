@@ -1,22 +1,33 @@
+let write_indented write n str = write @@ String.make n ' ' ^ str
+
 let write_header write module_name =
   write "\n:- module[";
   write module_name;
   write "] {\n";
-  write "  :- beam[";
+  write_indented write 2 ":- beam[";
   write module_name;
   write "].\n\n"
 
-(* TODO: make for each BEAM sibling a separate exceptions list and merge them together later *)
-let exceptions =
-  BatSet.of_list
-    [
-      ("LFE-EXPAND-EXPORTED-MACRO", 3);
-      ("__info__", 1);
-      ("module_info", 0);
-      ("module_info", 1);
-    ]
+let karuta_exceptions = [ ("", 0) ]
+let lfe_exceptions = [ ("LFE-EXPAND-EXPORTED-MACRO", 3) ]
 
-let write_indented write n str = write @@ String.make n ' ' ^ str
+let erlang_exceptions =
+  [ ("__info__", 1); ("module_info", 0); ("module_info", 1) ]
+
+let elixir_exceptions = []
+let gleam_exceptions = []
+
+let exceptions =
+  let folder = Fun.flip BatSet.add in
+  [
+    karuta_exceptions;
+    lfe_exceptions;
+    erlang_exceptions;
+    elixir_exceptions;
+    gleam_exceptions;
+  ]
+  |> List.concat
+  |> List.fold_left folder BatSet.empty
 
 let write_args write n =
   write "[";
@@ -32,7 +43,7 @@ let write_args write n =
 let write_predicate write module_name name n =
   let pure_name = Location.strip_loc name in
   if not (BatSet.mem (pure_name, n) exceptions) then (
-    write_indented write 2 @@ pure_name;
+    write_indented write 2 pure_name;
     write_args write n;
     write @@ " :- " ^ module_name ^ ":" ^ pure_name;
     write_args write n;

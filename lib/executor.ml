@@ -19,7 +19,8 @@ let bind (beam_files : BatSet.String.t) (output_path : string)
     let out = BatIO.output_channel raw_out in
     BatIO.nwrite out "% This file was auto-generated.\n";
     BatIO.nwrite out
-      "% For now, manual modifications are *always* overwritten. Be careful!\n";
+      "% For now, manual modifications are *always* overwritten. Be aware of \
+       the force (flag)!\n";
     BatSet.String.iter (FFI.bind_one output_path out) beam_files
   with Exit -> exit 1
 
