@@ -9,8 +9,8 @@ let compile runner =
   Cmds.Compile.cmd combine
 
 let bind runner =
-  let combine files output_file log_level =
-    Bind { files; output_file; log_level } |> runner
+  let combine files output_file should_force log_level =
+    Bind { files; output_file; log_level; should_force } |> runner
   in
   Cmds.Bind.cmd combine
 

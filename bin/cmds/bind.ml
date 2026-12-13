@@ -4,7 +4,15 @@ type t = {
   files : string list;
   output_file : string;
   log_level : Lib.Logger.Level.t;
+  should_force : bool;
 }
+
+let should_force_term =
+  let info =
+    Arg.info [ "f"; "force" ] ~doc:"Force overwriting existing binding files"
+      ~docv:"FLAG"
+  in
+  Arg.value @@ Arg.flag info
 
 let file_terms =
   let info = Arg.info [] ~doc:"Mandatory BEAM files." ~docv:"FILE(.beam)" in
@@ -20,7 +28,8 @@ let doc = "Generate FFI bindings for Karuta from compiled BEAM modules"
 let man = [ `S Manpage.s_description; `P doc ]
 
 let term combine =
-  Term.(const combine $ file_terms $ output_file_term $ Log.term)
+  Term.(
+    const combine $ file_terms $ output_file_term $ should_force_term $ Log.term)
 
 let cmd combine =
   let info = Cmdliner.Cmd.info "bind" ~doc ~man in

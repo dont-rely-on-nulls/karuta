@@ -2,8 +2,7 @@ let write_header write module_name =
   write "\n:- module[";
   write module_name;
   write "] {\n";
-  write "  :- beam {\n";
-  write "    :- import[";
+  write "  :- beam[";
   write module_name;
   write "].\n\n"
 
@@ -17,10 +16,15 @@ let exceptions =
       ("module_info", 1);
     ]
 
+let write_indented write n str = write @@ String.make n ' ' ^ str
+
 let write_args write n =
   write "[";
-  let loop i =
-    if i <> 0 then write "Out" else write @@ "Arg" ^ string_of_int i ^ ", "
+  let rec loop i =
+    if i = 0 then write "Out"
+    else (
+      write @@ "Arg" ^ string_of_int (n - i) ^ ", ";
+      loop (i - 1))
   in
   loop n;
   write "]"
@@ -28,7 +32,7 @@ let write_args write n =
 let write_predicate write module_name name n =
   let pure_name = Location.strip_loc name in
   if not (BatSet.mem (pure_name, n) exceptions) then (
-    write @@ pure_name;
+    write_indented write 2 @@ pure_name;
     write_args write n;
     write @@ " :- " ^ module_name ^ ":" ^ pure_name;
     write_args write n;
@@ -68,10 +72,10 @@ let bind_one output_path out file =
     | { content = Ast.Expr.Nil; _ } -> write "}.\n\n"
     | _ ->
         (* TODO: check for functor with error label. I *)
+        (* 'error'['beam_lib', 'file_error'[[107, 97, 114, 117, 116, 97, 46, 98, 101, 97, 109], 'enoent']] *)
         Logger.simply_unreachable "Generating bindings failed unexpectedly!";
         raise Exit
   in
-  Logger.simply_info file;
   Posix.run_process
     [|
       "erl";

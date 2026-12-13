@@ -23,10 +23,12 @@ let check_extensions (ext : BatSet.String.t) (files : string list) : unit =
   List.iter check_single_extension files
 
 let run : cmd -> unit = function
-  | Bind { files; output_file; log_level } ->
+  | Bind { files; output_file; log_level; should_force } ->
       Logger.with_min_level log_level @@ fun () ->
       check_extensions (BatSet.String.singleton ".beam") files;
-      Executor.bind (BatSet.String.of_list files) "runtime" output_file
+      Executor.bind
+        (BatSet.String.of_list files)
+        "runtime" output_file should_force
   | Compile { files; artifact; output_path; log_level } ->
       (* TODO: Make sakura module name as an available CLI option with db being the default *)
       Logger.with_min_level log_level @@ fun () ->
