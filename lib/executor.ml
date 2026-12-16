@@ -82,6 +82,7 @@ let compile ({ sakura; artifact } : Shared.Compiler.Options.t)
   match artifact with
   | Library -> ()
   | Executable { root_module; filename } -> (
+      Logger.in_file filename @@ fun () ->
       let module Map = BatMap.String in
       match Map.find_opt root_module compiled_modules with
       | None ->
