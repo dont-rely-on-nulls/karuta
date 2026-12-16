@@ -1,12 +1,14 @@
 let write_indented write n str = write @@ String.make n ' ' ^ str
 
-let write_header write module_name =
+let write_header write module_name directory =
   write "\n:- module[";
   write module_name;
   write "] {\n";
   write_indented write 2 ":- beam[";
   write module_name;
-  write "].\n\n"
+  write ", [";
+  write @@ Serializer.escape_string directory;
+  write "]].\n\n"
 
 let karuta_exceptions = [ ("", 0) ]
 let lfe_exceptions = [ ("LFE-EXPAND-EXPORTED-MACRO", 3) ]
@@ -73,9 +75,10 @@ let bind_one_function write module_name current : unit =
 let bind_one output_path out file =
   Logger.in_file file @@ fun () ->
   let module_name = Module_name.of_filepath file in
+  let directory = Filename.dirname file in
   Logger.simply_info @@ "Generating bindings for " ^ module_name ^ "...";
   let write = BatIO.nwrite out in
-  write_header write module_name;
+  write_header write module_name directory;
   let rec write_exports = function
     | { Location.content = Ast.Expr.Cons (current, next); _ } ->
         bind_one_function write module_name current;
