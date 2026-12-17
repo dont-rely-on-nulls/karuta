@@ -69,7 +69,7 @@ let preprocess_directive :
                      acc)
              BatMap.empty body.content
   in
-  TargetSpecificDirective
+  DialectSpecificDirective
     (if Ast.Expr.match_func head.content [ "sakura"; "persisted" ] then
        preprocess_bodies (fun env ->
            Persisted (Ast.Module.multi_declaration_env_to_declaration_env env))

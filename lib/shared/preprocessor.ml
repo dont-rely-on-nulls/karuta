@@ -126,7 +126,7 @@ type t = { filename : string }
 
 let initialize filename : t = { filename }
 
-type 'directives one_output = TargetSpecificDirective of 'directives
+type 'directives one_output = DialectSpecificDirective of 'directives
 type 'directives output = { module_ : 'directives Ast.Module.module_body }
 type 'directives recur = t -> Ast.ParserClause.t FT.t -> 'directives output
 
@@ -435,7 +435,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
               raise Exit)
           else
             match Config.preprocess_directive preprocess_clauses directive with
-            | TargetSpecificDirective directive ->
+            | DialectSpecificDirective directive ->
                 {
                   module_ =
                     {
@@ -443,7 +443,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                       directives =
                         FT.snoc module_.directives
                         @@ Location.add_loc
-                             (Ast.Module.TargetSpecific directive) loc;
+                             (Ast.Module.DialectSpecific directive) loc;
                     };
                 })
     in

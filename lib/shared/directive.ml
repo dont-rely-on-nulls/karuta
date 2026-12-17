@@ -167,7 +167,7 @@ let rec compile : type state.
             env =
               { env with modules = BatMap.String.add name compiled_sig modules };
           })
-  | TargetSpecific _ ->
+  | DialectSpecific _ ->
       Logger.simply_unreachable
         "Shared directive compilation should not handle target specific \
          directives";

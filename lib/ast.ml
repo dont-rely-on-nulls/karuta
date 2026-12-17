@@ -42,7 +42,7 @@ module ModuleF (Expr : EXPR) = struct
         name : string Location.with_location;
         body : 'directives signature_body;
       }
-    | TargetSpecific of 'directives
+    | DialectSpecific of 'directives
 
   and 'directives module_body = {
     name : string Location.with_location;

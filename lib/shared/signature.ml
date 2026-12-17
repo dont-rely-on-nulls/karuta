@@ -263,9 +263,9 @@ let rec compile_nested : type a directive.
           "The compiler should have handled all possible combinations for \
            modules inside signatures at this point.";
         raise Exit
-    | TargetSpecific _ ->
+    | DialectSpecific _ ->
         Logger.simply_unreachable
-          "Target specific directive should not be handled here";
+          "Dialect specific directive should not be handled here";
         raise Exit
   in
   Location.add_loc
