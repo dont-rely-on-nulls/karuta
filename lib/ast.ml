@@ -145,6 +145,18 @@ module Expr = struct
   let variable v = Variable v
   let binary v = Binary v
 
+  let extract_list : string -> (t -> 'a) -> t -> 'a FT.t =
+   fun error_msg extract_nested ->
+    let rec loop acc = function
+      | { Location.content = Nil; _ } -> acc
+      | { content = Cons (elem, tail); _ } ->
+          loop (FT.snoc acc (extract_nested elem)) tail
+      | { loc; _ } ->
+          Logger.error loc error_msg;
+          raise Exit
+    in
+    loop FT.empty
+
   let extract_variable : t -> string = function
     | { content = Variable name; _ } -> name
     | _ ->

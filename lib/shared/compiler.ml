@@ -245,6 +245,7 @@ module Make (Config : COMPILER_CONFIG) :
   type state = Config.state
   type directives = Config.directives
 
+  (* TODO: parameterize this so the BEAM directive works *)
   let nested_env ({ env; externals; filename; _ } : state t) imports :
       compiled_module =
     Eio.Switch.run @@ fun sw ->
