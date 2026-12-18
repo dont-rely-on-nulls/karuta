@@ -261,6 +261,11 @@ let findings : finding list =
       defect = "a nullary head directly followed by :- is a syntax error";
       examples = (fun () -> [ parses "foo:-bar." ]);
     };
+    {
+      stage = Parser;
+      defect = "a directive without a body rejects a space before its period";
+      examples = (fun () -> [ parses ":- import[m] ." ]);
+    };
   ]
 
 let stages =
