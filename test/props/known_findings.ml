@@ -1,13 +1,27 @@
 (* Confirmed defects, grouped by the compiler stage that owns them. Each case
    reports every failing input with its expected and received values. *)
 
-type stage = Parser | Location | Serializer | Logger
+type stage =
+  | Parser
+  | Location
+  | Preprocessor
+  | Code_generator
+  | Serializer
+  | Executable
+  | Runtime
+  | Logger
+  | Finger_tree
 
 let stage_name = function
   | Parser -> "parser"
   | Location -> "location"
+  | Preprocessor -> "preprocessor"
+  | Code_generator -> "code generator"
   | Serializer -> "serializer"
+  | Executable -> "executable"
+  | Runtime -> "runtime"
   | Logger -> "logger"
+  | Finger_tree -> "finger tree"
 
 type example = {
   input : string;
@@ -138,6 +152,32 @@ let quoted_round_trips quote tag literal value =
   let received = serialize literal in
   { input = value; expected; received; ok = expected = received }
 
+let parses source =
+  let received, ok =
+    match parse source with
+    | _ -> ("parsed", true)
+    | exception Exit -> ("syntax error", false)
+    | exception e -> (describe_crash e, false)
+  in
+  { input = source; expected = "parsed"; received; ok }
+
+let runs ?root ?limit ~expected ~ok source =
+  let outcome = Program.run ?root ?limit source in
+  let input =
+    match root with
+    | None -> source
+    | Some name -> Printf.sprintf "%s (in %s.krt)" source name
+  in
+  { input; expected; received = Program.show outcome; ok = ok outcome }
+
+let answers ?limit expected =
+  runs ?limit
+    ~expected:(Program.show (Answers expected))
+    ~ok:(( = ) (Program.Answers expected))
+
+(* The program [main[X] :- <goals>. main[X]?] *)
+let query goals = Printf.sprintf "main[X] :- %s. main[X]?" goals
+
 let findings : finding list =
   [
     {
@@ -218,7 +258,18 @@ let findings : finding list =
     };
   ]
 
-let stages = [ Parser; Location; Serializer; Logger ]
+let stages =
+  [
+    Parser;
+    Location;
+    Preprocessor;
+    Code_generator;
+    Serializer;
+    Executable;
+    Runtime;
+    Logger;
+    Finger_tree;
+  ]
 
 let suites =
   stages
