@@ -256,6 +256,11 @@ let findings : finding list =
             };
           ]);
     };
+    {
+      stage = Parser;
+      defect = "a nullary head directly followed by :- is a syntax error";
+      examples = (fun () -> [ parses "foo:-bar." ]);
+    };
   ]
 
 let stages =
