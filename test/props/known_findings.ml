@@ -266,6 +266,12 @@ let findings : finding list =
       defect = "a directive without a body rejects a space before its period";
       examples = (fun () -> [ parses ":- import[m] ." ]);
     };
+    {
+      stage = Preprocessor;
+      defect = "karuta:comment is not removed from queries";
+      examples =
+        (fun () -> [ answers [ "X = 1" ] "p[1]. p[X], karuta:comment[note]?" ]);
+    };
   ]
 
 let stages =
