@@ -278,6 +278,17 @@ let findings : finding list =
       examples =
         (fun () -> [ answers ~limit:1 [ "X = a" ] "p[a]. p[b] :- p[b]. p[X]?" ]);
     };
+    {
+      stage = Code_generator;
+      defect = "predicates named after an old Erlang BIF do not compile";
+      examples =
+        (fun () ->
+          [
+            answers [ "X = 1" ] "size[1]. main[X] :- size[X]. main[X]?";
+            answers [ "X = 1" ]
+              "element[1, a]. main[X] :- element[X, a]. main[X]?";
+          ]);
+    };
   ]
 
 let stages =
