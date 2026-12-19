@@ -14,13 +14,13 @@ let compile :
       Logger.error directive_loc
         "TODO: Sakura has special treatment for signatures";
       raise Exit
-  | TargetSpecific (Ephemeral _declarations) ->
+  | DialectSpecific (Ephemeral _declarations) ->
       Logger.error directive_loc
         "TODO: ephemeral directive is not yet implemented";
       raise Exit
-  | TargetSpecific (Constraint _declarations) ->
+  | DialectSpecific (Constraint _declarations) ->
       Logger.error directive_loc
         "TODO: constraint directive is not yet implemented";
       raise Exit
-  | TargetSpecific (Persisted declarations) ->
+  | DialectSpecific (Persisted declarations) ->
       BatMap.foldi Declaration.compile_persisted declarations compiler

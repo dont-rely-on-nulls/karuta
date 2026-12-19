@@ -15,13 +15,20 @@ let check_extensions (ext : BatSet.String.t) (files : string list) : unit =
   in
   let check_single_extension (file : string) : unit =
     if not @@ BatSet.String.mem (Filename.extension file) ext then (
+      Logger.in_file file @@ fun () ->
       Logger.simply_error @@ "Input file '" ^ file ^ "' has invalid extension";
       Logger.simply_info @@ ext_string ();
-      raise Exit)
+      exit 1)
   in
   List.iter check_single_extension files
 
 let run : cmd -> unit = function
+  | Bind { files; output_file; log_level; should_force } ->
+      Logger.with_min_level log_level @@ fun () ->
+      check_extensions (BatSet.String.singleton ".beam") files;
+      Executor.bind
+        (BatSet.String.of_list files)
+        "runtime" output_file should_force
   | Compile { files; artifact; output_path; log_level } ->
       (* TODO: Make sakura module name as an available CLI option with db being the default *)
       Logger.with_min_level log_level @@ fun () ->
@@ -48,6 +55,5 @@ let run : cmd -> unit = function
       Erlc.Persist.compile output_path
 
 let () =
-  Eio_main.run @@ fun _ ->
   at_exit Logger.flush;
-  exit @@ parse_command_line_and_run run
+  Eio_main.run @@ fun _ -> exit @@ parse_command_line_and_run run

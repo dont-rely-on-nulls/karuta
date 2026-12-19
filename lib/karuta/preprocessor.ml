@@ -70,9 +70,41 @@ let preprocess_directive :
     Types.directives recur ->
     Ast.ParserClause.directive ->
     Types.directives one_output =
- fun _recur (head, _bodies) ->
-  Logger.error head.loc "Unknown Karuta directive";
-  raise Exit
+ fun _recur (head, bodies) ->
+  let preprocess_beam () : directives =
+    if FT.size head.content.elements <> 2 then (
+      Logger.error head.loc "BEAM directive must have 2 arguments";
+      raise Exit);
+    FT.head bodies
+    |> Option.fold ~none:() ~some:(fun { Location.loc; _ } ->
+        Logger.error loc "BEAM directive must have no bodies";
+        raise Exit);
+    Beam
+      {
+        name =
+          (let ({ Location.loc; _ } as first) =
+             FT.head_exn head.content.elements
+           in
+           Location.add_loc (Ast.Expr.extract_unqualified_atom first) loc);
+        sources =
+          (let ({ Location.loc; _ } as last) =
+             FT.last_exn head.content.elements
+           in
+           last
+           |> Ast.Expr.extract_list
+                "Expected proper list of directory path strings" (function
+                | { Location.content = String s; loc } -> Location.add_loc s loc
+                | { loc; _ } ->
+                    Logger.error loc "Directory must be a string";
+                    raise Exit)
+           |> Fun.flip Location.add_loc loc);
+      }
+  in
+  DialectSpecificDirective
+    (if Ast.Expr.match_func head.content [ "beam" ] then preprocess_beam ()
+     else (
+       Logger.error head.loc "Unknown Karuta directive";
+       raise Exit))
 
 let preprocess_query (loc : Location.region)
     (calls : Ast.Expr.func Location.with_location FT.t)

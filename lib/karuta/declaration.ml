@@ -47,17 +47,36 @@ let compile_single_body ({ env; _ } as compiler : state Shared.Compiler.t)
     | `UnexpectedSignature loc ->
         Logger.error loc "Expected module name but found a signature instead";
         raise Exit
-    | `Ok { original_module } when original_module = env.qualifier ->
+    | `Ok { original_module; _ } when original_module = env.qualifier ->
         let args = FT.map compile_expr elements in
         Builder.call (Builder.atom @@ Ast.Expr.extract_func_label call)
         @@ FT.to_list args
-    | `Ok { original_module } ->
+    | `Ok { original_module; kind; _ } -> (
         let args = FT.map compile_expr elements in
         let _, { content = fun_name; _ } = name in
-        Builder.call_with_module
-          (original_module |> Shared.Compiler.ft_of_original_module
-         |> FT.to_list |> flat_module_name |> Builder.atom)
-          (Builder.atom fun_name) (FT.to_list args)
+        let predicate_module () =
+          original_module |> Shared.Compiler.ft_of_original_module |> FT.to_list
+          |> flat_module_name |> Builder.atom
+        in
+        match kind with
+        | Predicate ->
+            Builder.call_with_module (predicate_module ())
+              (Builder.atom fun_name) (FT.to_list args)
+        | BEAM_Function -> (
+            match FT.rear args with
+            | None ->
+                Logger.simply_unreachable
+                  "Predicates derived from BEAM functions must have at least \
+                   one argument";
+                raise Exit
+            | Some (inputs, output) ->
+                Builder.call_with_module (Builder.atom "karuta")
+                  (Builder.atom "eq")
+                  [
+                    output;
+                    Builder.call_with_module (predicate_module ())
+                      (Builder.atom fun_name) (FT.to_list inputs);
+                  ]))
   in
   content.body |> FT.map make_function |> FT.to_list |> Ukanren.conj
 
