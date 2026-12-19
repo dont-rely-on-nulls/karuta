@@ -1,9 +1,10 @@
 open Compiler
 
 let initialize_from_parent (type state) (type directives)
-    ({ name = { content = name; _ }; imports; _ } :
+    ({ name = { content = name; _ }; imports; directives; _ } :
       directives Ast.Module.module_body)
-    (initialize_nested : state initialize_nested) (parent : state t) : state t =
+    (initialize_nested : (state, directives) initialize_nested)
+    (parent : state t) : state t =
   let inner_filename =
     Module_name.of_filepath parent.filename
     ^ "." ^ name
@@ -15,6 +16,7 @@ let initialize_from_parent (type state) (type directives)
       persist = parent.persist;
       filename = inner_filename;
       imports;
+      directives;
     }
     (Some parent) name
 

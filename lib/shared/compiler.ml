@@ -186,22 +186,23 @@ type 'state t = {
   persist : Persist.t;
 }
 
-type initialization = {
+type 'directives initialization = {
   persist : Persist.t;
   filename : string;
   externals : externals;
   imports : Ast.imports;
+  directives : 'directives Ast.Module.directive Location.with_location FT.t;
 }
 
-type 'state initialize_nested =
-  initialization -> 'state t option -> string -> 'state t
+type ('state, 'directives) initialize_nested =
+  'directives initialization -> 'state t option -> string -> 'state t
 
 type ('state, 'directives) step =
   'directives Ast.Module.module_body * 'state t -> compiled_module
 
 type ('state, 'directives) runner = {
   step : ('state, 'directives) step;
-  initialize_nested : 'state initialize_nested;
+  initialize_nested : ('state, 'directives) initialize_nested;
 }
 
 module type COMPILER_CONFIG = sig
@@ -225,6 +226,12 @@ module type COMPILER_CONFIG = sig
 
   val compile_query : Ast.Module.query option -> state t -> state t
 
+  val binding_directives :
+    externals ->
+    Ast.imports ->
+    directives Ast.Module.directive Location.with_location FT.t ->
+    externals * Ast.imports
+
   module Preprocessor :
     Preprocessor.PREPROCESSOR_CONFIG with type directives = directives
 end
@@ -237,7 +244,7 @@ module type COMPILER = sig
     Preprocessor.t -> Ast.ParserClause.t FT.t -> directives Preprocessor.output
 
   val compile_files : Persist.both -> BatSet.String.t -> externals -> externals
-  val initialize : initialization -> state t
+  val initialize : directives initialization -> state t
 end
 
 module Make (Config : COMPILER_CONFIG) :
@@ -252,10 +259,13 @@ module Make (Config : COMPILER_CONFIG) :
   type state = Config.state
   type directives = Config.directives
 
-  (* TODO: parameterize this so the BEAM directive works *)
-  let nested_env ({ env; externals; filename; _ } : state t) imports :
-      compiled_module =
+  let nested_env ({ env; externals; filename; _ } : state t) imports
+      (directives : directives Ast.Module.directive Location.with_location FT.t)
+      : compiled_module =
     Eio.Switch.run @@ fun sw ->
+    let externals, imports =
+      Config.binding_directives externals imports directives
+    in
     let import_without_shadowing import_name (import_loc : Location.region)
         additions =
       match
@@ -308,8 +318,8 @@ module Make (Config : COMPILER_CONFIG) :
     }
 
   let initialize_nested
-      ({ persist; filename; externals; imports } : initialization) parent
-      module_name : Config.state t =
+      ({ persist; filename; externals; imports; directives } :
+        directives initialization) parent module_name : Config.state t =
     let state, env =
       Option.fold
         ~none:
@@ -353,9 +363,10 @@ module Make (Config : COMPILER_CONFIG) :
         persist;
       }
     in
-    { nested_compiler with env = nested_env nested_compiler imports }
+    { nested_compiler with env = nested_env nested_compiler imports directives }
 
-  let initialize ({ filename; _ } as init : initialization) : Config.state t =
+  let initialize ({ filename; _ } as init : directives initialization) :
+      Config.state t =
     let module_name = Module_name.of_filepath filename in
     initialize_nested init None module_name
 
@@ -440,6 +451,7 @@ module Make (Config : COMPILER_CONFIG) :
                      filename = filepath;
                      externals = Eio.Promise.await env;
                      imports = body.imports;
+                     directives = body.directives;
                    } )
         with Exit -> None
       in

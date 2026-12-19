@@ -7,4 +7,7 @@ let compile :
     Types.directives Ast.Module.directive Location.with_location ->
     Types.state t =
  fun runner compiler { content = directive; loc = directive_loc } ->
-  Shared.Directive.compile directive_loc directive compiler runner
+  match directive with
+  | DialectSpecific (Beam _) -> failwith "TODO"
+  | Module _ | Signature _ ->
+      Shared.Directive.compile directive_loc directive compiler runner
