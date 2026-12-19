@@ -272,6 +272,12 @@ let findings : finding list =
       examples =
         (fun () -> [ answers [ "X = 1" ] "p[1]. p[X], karuta:comment[note]?" ]);
     };
+    {
+      stage = Code_generator;
+      defect = "recursion through a clause without variables never answers";
+      examples =
+        (fun () -> [ answers ~limit:1 [ "X = a" ] "p[a]. p[b] :- p[b]. p[X]?" ]);
+    };
   ]
 
 let stages =
