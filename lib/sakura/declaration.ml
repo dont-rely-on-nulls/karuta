@@ -80,7 +80,11 @@ let compile_persisted ({ name; arity } as head : Ast.head)
         env with
         predicates =
           Shared.Compiler.PredicateMap.add head
-            { Shared.Compiler.original_module = qualifier; loc }
+            {
+              Shared.Compiler.original_module = qualifier;
+              loc;
+              kind = Predicate;
+            }
             env.predicates;
       };
   }
