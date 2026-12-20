@@ -325,6 +325,16 @@ let findings : finding list =
             answers [] (query "karuta:dum, karuta:eq[X, 1]");
           ]);
     };
+    {
+      stage = Runtime;
+      defect = "divmod finds dividends for impossible remainders";
+      examples =
+        (fun () ->
+          [
+            answers [] (query "karuta:divmod[X, 2, 3, 5]");
+            answers [] (query "karuta:divmod[X, 2, 3, -1]");
+          ]);
+    };
   ]
 
 let stages =
