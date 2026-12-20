@@ -315,6 +315,16 @@ let findings : finding list =
                 "p[1]. p[X]?")
             [ "lists"; "kanren" ]);
     };
+    {
+      stage = Runtime;
+      defect = "karuta:dee and karuta:dum compile but are undefined";
+      examples =
+        (fun () ->
+          [
+            answers [ "X = 1" ] (query "karuta:dee, karuta:eq[X, 1]");
+            answers [] (query "karuta:dum, karuta:eq[X, 1]");
+          ]);
+    };
   ]
 
 let stages =
