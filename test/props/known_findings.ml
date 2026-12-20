@@ -335,6 +335,17 @@ let findings : finding list =
             answers [] (query "karuta:divmod[X, 2, 3, -1]");
           ]);
     };
+    {
+      stage = Runtime;
+      defect = "mult crashes when solving for a factor of a float";
+      examples =
+        (fun () ->
+          [
+            runs ~expected:"X = 1.5, or no answers"
+              ~ok:(function Program.Answers _ -> true | _ -> false)
+              (query "karuta:mult[X, 2, 3.0]");
+          ]);
+    };
   ]
 
 let stages =
