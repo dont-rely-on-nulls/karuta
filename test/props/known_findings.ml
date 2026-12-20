@@ -301,6 +301,20 @@ let findings : finding list =
                 "p[1]. p[X]?")
             [ "2024"; "my module" ]);
     };
+    {
+      stage = Executable;
+      defect = "modules can take the name of an Erlang or runtime module";
+      examples =
+        (fun () ->
+          List.map
+            (fun root ->
+              runs ~root ~expected:"X = 1, or a compile error"
+                ~ok:(function
+                  | Program.Answers [ "X = 1" ] | Rejected _ -> true
+                  | _ -> false)
+                "p[1]. p[X]?")
+            [ "lists"; "kanren" ]);
+    };
   ]
 
 let stages =
