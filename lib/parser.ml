@@ -584,7 +584,7 @@ let list_of :
 
 (** Grammar rule:
 
-    func_label <- (atom colon)* (quoted_atom / atom) *)
+    func_label <- ((quoted_atom / atom) colon)* (quoted_atom / atom) *)
 let func_label :
     'e.
     ( Ast.Expr.func_label Location.with_location,
@@ -596,7 +596,7 @@ let func_label :
     parser =
  fun ({ loc = startl; _ } as state) ->
   state
-  |> star (atom @>> ignoring colon)
+  |> star ((quoted_atom @|| atom) @>> ignoring colon)
      @>> capture
      @@ fun qualifiers ->
      (quoted_atom @|| atom)

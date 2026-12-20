@@ -4,6 +4,7 @@
     (bind 2)
     (unify 3)
     (deref 2)
+    (deref-all 2)
     (is-variable 2)
     (boundedness 2)
     (ifte 3)

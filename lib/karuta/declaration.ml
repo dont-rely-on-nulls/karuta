@@ -70,15 +70,27 @@ let compile_single_body ({ env; _ } as compiler : state Shared.Compiler.t)
                    one argument";
                 raise Exit
             | Some (inputs, output) ->
-                Builder.call_with_module (Builder.atom "karuta")
-                  (Builder.atom "eq")
-                  [
-                    output;
-                    Builder.call_with_module (predicate_module ())
-                      (Builder.atom fun_name)
-                      (* TODO: fully dereference inputs *)
-                      (FT.to_list inputs);
-                  ]))
+                Builder.funn
+                @@ Builder.lambda [ "state" ]
+                     [
+                       Builder.call
+                         (Builder.call_with_module (Builder.atom "karuta")
+                            (Builder.atom "eq")
+                            [
+                              output;
+                              Builder.call_with_module (predicate_module ())
+                                (Builder.atom fun_name)
+                                (FT.to_list
+                                @@ FT.map
+                                     (fun i ->
+                                       Builder.call_with_module
+                                         (Builder.atom "kanren")
+                                         (Builder.atom "deref-all")
+                                         [ Builder.var "state"; i ])
+                                     inputs);
+                            ])
+                         [ Builder.var "state" ];
+                     ]))
   in
   content.body |> FT.map make_function |> FT.to_list |> Ukanren.conj
 
