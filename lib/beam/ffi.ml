@@ -84,6 +84,9 @@ let bind_one_function mode write module_name current : unit =
       raise Exit
 
 let bind_one output_path out file =
+  if not @@ Sys.file_exists file then (
+    Logger.simply_error @@ "BEAM file does not exist: " ^ file;
+    raise Exit);
   Logger.in_file file @@ fun () ->
   let module_name = Module_name.of_filepath file in
   let directory = Filename.dirname file in
