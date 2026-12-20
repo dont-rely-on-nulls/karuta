@@ -97,10 +97,6 @@ let preprocess_directive :
                 remove one of them.";
           raise Exit
     in
-    FT.head bodies
-    |> Option.fold ~none:() ~some:(fun { Location.loc; _ } ->
-        Logger.error loc "BEAM directive must have no bodies";
-        raise Exit);
     Beam
       {
         name =

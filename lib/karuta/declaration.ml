@@ -75,7 +75,9 @@ let compile_single_body ({ env; _ } as compiler : state Shared.Compiler.t)
                   [
                     output;
                     Builder.call_with_module (predicate_module ())
-                      (Builder.atom fun_name) (FT.to_list inputs);
+                      (Builder.atom fun_name)
+                      (* TODO: fully dereference inputs *)
+                      (FT.to_list inputs);
                   ]))
   in
   content.body |> FT.map make_function |> FT.to_list |> Ukanren.conj

@@ -239,9 +239,9 @@ module Make (Config : PREPROCESSOR_CONFIG) :
               };
           }
       | Directive (({ loc; content = header }, bodies) as directive) -> (
-          all_atoms header.elements;
           let arity = FT.size header.elements in
           if Ast.Expr.match_func header [ "module" ] then (
+            all_atoms header.elements;
             let module_name =
               match FT.front header.elements with
               | None ->
@@ -344,6 +344,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                 error_all_after 2 header.elements "Extra module argument here";
                 raise Exit)
           else if Ast.Expr.match_func header [ "signature" ] then (
+            all_atoms header.elements;
             let signature_name =
               match FT.front header.elements with
               | None ->
@@ -401,6 +402,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                 raise Exit)
           else if Ast.Expr.match_func header [ "import" ] then
             if FT.is_empty bodies then (
+              all_atoms header.elements;
               match FT.front header.elements with
               | Some (rest, singleton) when FT.is_empty rest ->
                   let external_dep =
