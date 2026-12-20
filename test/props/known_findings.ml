@@ -289,6 +289,18 @@ let findings : finding list =
               "element[1, a]. main[X] :- element[X, a]. main[X]?";
           ]);
     };
+    {
+      stage = Executable;
+      defect = "root module names are not quoted in the play script";
+      examples =
+        (fun () ->
+          List.map
+            (fun root ->
+              runs ~root ~expected:"X = 1"
+                ~ok:(( = ) (Program.Answers [ "X = 1" ]))
+                "p[1]. p[X]?")
+            [ "2024"; "my module" ]);
+    };
   ]
 
 let stages =
