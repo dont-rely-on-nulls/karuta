@@ -346,6 +346,18 @@ let findings : finding list =
               (query "karuta:mult[X, 2, 3.0]");
           ]);
     };
+    {
+      stage = Runtime;
+      defect = "arithmetic rejects its own answers when floats meet integers";
+      examples =
+        (fun () ->
+          [
+            answers [ "X = 1" ] (query "karuta:neg[-1.5, 1.5], karuta:eq[X, 1]");
+            answers
+              [ "X = 1.50000000000000000000e+00" ]
+              (query "karuta:plus[X, 1.5, 3], karuta:plus[X, 1.5, 3]");
+          ]);
+    };
   ]
 
 let stages =
