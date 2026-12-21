@@ -488,7 +488,23 @@ let digits :
 
 (** Grammar rule:
 
-    integer <- '-'? digits *)
+    signed_digits <- '-'? digits *)
+let signed_digits :
+    'e.
+    ( string Location.with_location,
+      ([> `NotADigit of Location.point | `UnexpectedEOF of Location.point ]
+       as
+       'e) )
+    parser =
+ fun ({ loc = startl; _ } as state) ->
+  state
+  |> ifte (literal "-")
+       (snd @> digits startl @> replace @@ Location.fmap (( ^ ) "-"))
+       (digits startl)
+
+(** Grammar rule:
+
+    integer <- signed_digits *)
 let integer :
     'e.
     ( int Location.with_location,
@@ -496,14 +512,7 @@ let integer :
        as
        'e) )
     parser =
- fun ({ loc = startl; _ } as state) ->
-  let positive_integer =
-    digits startl @> replace @@ Location.fmap int_of_string
-  in
-  state
-  |> ifte (literal "-")
-       (snd @> positive_integer @> replace @@ Location.fmap Int.neg)
-       positive_integer
+ fun state -> state |> signed_digits @> replace @@ Location.fmap int_of_string
 
 (** Grammar rule:
 
