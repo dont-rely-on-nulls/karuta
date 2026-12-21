@@ -22,6 +22,7 @@ let tests =
           ("variable", Variable.tests);
           ("quoted_atom", Quoted_atom.tests);
           ("integer", Integer.tests);
+          ("decimal", Decimal.tests);
           ("func_label", Func_label.tests);
           ("expr", Expr.tests);
           ("query", Query.tests);
