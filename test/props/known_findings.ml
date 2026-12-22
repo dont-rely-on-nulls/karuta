@@ -370,6 +370,26 @@ let findings : finding list =
                 (query goals))
             [ "karuta:eq[X, [1 | T]]"; "karuta:eq[X, [1 | 2]]" ]);
     };
+    {
+      stage = Finger_tree;
+      defect = "FT.sort duplicates some elements and drops others";
+      examples =
+        (fun () ->
+          let show l =
+            "[" ^ String.concat "; " (List.map string_of_int l) ^ "]"
+          in
+          let input = [ 2; 1 ] in
+          let expected = List.sort Int.compare input in
+          let received = Lib.FT.(to_list (sort Int.compare (of_list input))) in
+          [
+            {
+              input = "FT.sort " ^ show input;
+              expected = show expected;
+              received = show received;
+              ok = expected = received;
+            };
+          ]);
+    };
   ]
 
 let stages =
