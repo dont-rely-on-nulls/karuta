@@ -358,6 +358,18 @@ let findings : finding list =
               (query "karuta:plus[X, 1.5, 3], karuta:plus[X, 1.5, 3]");
           ]);
     };
+    {
+      stage = Runtime;
+      defect = "printing a list with an unbound or non-list tail crashes";
+      examples =
+        (fun () ->
+          List.map
+            (fun goals ->
+              runs ~expected:"one answer for X"
+                ~ok:(function Program.Answers [ _ ] -> true | _ -> false)
+                (query goals))
+            [ "karuta:eq[X, [1 | T]]"; "karuta:eq[X, [1 | 2]]" ]);
+    };
   ]
 
 let stages =
