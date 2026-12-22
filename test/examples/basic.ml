@@ -35,4 +35,17 @@ let tests : Outcome.t BatMap.String.t =
           limit = None;
           expected = [ [ ("Out", "1.02500000000000000000e+03") ] ];
         } );
+      ( "negative_decimals",
+        {
+          Outcome.filepaths = [ "basic/negative_decimals.krt" ];
+          root_module = "negative_decimals";
+          limit = None;
+          expected =
+            [
+              [
+                ("A", "-1.50000000000000000000e+00");
+                ("B", "-2.50000000000000000000e-01");
+              ];
+            ];
+        } );
     ]
