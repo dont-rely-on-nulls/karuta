@@ -516,6 +516,8 @@ let integer :
 
 (** [decimal whole] parses the fraction of a decimal whose signed integer part
     is [whole]. The sign must come as text, since -0 and 0 are the same int.
+    Values that would round to infinity are rejected: the BEAM has no such
+    float.
 
     Grammar rule:
 
@@ -524,7 +526,8 @@ let decimal :
     'e.
     string Location.with_location ->
     ( float Location.with_location,
-      ([> `NotADigit of Location.point
+      ([> `FloatOutOfRange of Location.region
+       | `NotADigit of Location.point
        | `UnexpectedEOF of Location.point
        | `WrongPrefix of Location.point * string ]
        as
@@ -533,8 +536,11 @@ let decimal :
  fun { loc; content = whole } ->
   literal "."
   @&& digits (Location.start_point loc)
-  @> replace
-  @@ Location.fmap (fun fraction -> float_of_string (whole ^ "." ^ fraction))
+  @>> capture
+  @@ fun { Location.content = fraction; loc } ->
+  let value = float_of_string (whole ^ "." ^ fraction) in
+  if Float.is_finite value then return (Location.add_loc value loc)
+  else fun _ -> Error (`FloatOutOfRange loc)
 
 (** Grammar rule:
 
@@ -599,6 +605,7 @@ let func_label :
 
 type expr_errors =
   [ `ExpectedLowercase of Location.point
+  | `FloatOutOfRange of Location.region
   | `UnexpectedEOF of Location.point
   | `NotADigit of Location.point
   | `WrongPrefix of Location.point * string ]
@@ -907,6 +914,8 @@ let parse (filename : string) (source : string) =
           Logger.error
             (Location.double filename coordinate)
             "Expected a lower case letter, but got something else"
+      | `FloatOutOfRange region ->
+          Logger.error region "This number is too large for a float"
       | `NotADigit { filename; coordinate } ->
           Logger.error
             (Location.double filename coordinate)
