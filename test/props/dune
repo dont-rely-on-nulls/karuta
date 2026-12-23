@@ -2,4 +2,5 @@
 
 (test
  (name property_runner)
- (libraries alcotest batteries eio_main lib qcheck-alcotest qcheck-core))
+ (deps ../../runtime/karuta.beam ../../runtime/kanren.beam)
+ (libraries alcotest batteries eio_main lib qcheck-alcotest qcheck-core unix))
