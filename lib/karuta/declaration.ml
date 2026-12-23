@@ -41,17 +41,12 @@ let compile_single_body ({ env; _ } as compiler : state Shared.Compiler.t)
   let open Location in
   (* TODO: We should use locations when calling Beam helpers. They don't use
            locations yet, hence they are not being sent as arguments *)
-  let make_function { content = { Ast.Expr.name; elements } as call; loc } =
+  let make_function { content = { Ast.Expr.name; elements }; loc } =
     match Shared.Lookup.predicate compiler.env name (FT.size elements) with
     | `Undefined _ -> raise Exit
     | `UnexpectedSignature loc ->
         Logger.error loc "Expected module name but found a signature instead";
         raise Exit
-    | `Ok { original_module; kind = Predicate; _ }
-      when original_module = env.qualifier ->
-        let args = FT.map compile_expr elements in
-        Builder.call (Builder.atom @@ Ast.Expr.extract_func_label call)
-        @@ FT.to_list args
     | `Ok { original_module; kind; _ } -> (
         let args = FT.map compile_expr elements in
         let _, { content = fun_name; _ } = name in
@@ -61,8 +56,10 @@ let compile_single_body ({ env; _ } as compiler : state Shared.Compiler.t)
         in
         match kind with
         | Predicate ->
-            Builder.call_with_module (predicate_module ())
-              (Builder.atom fun_name) (FT.to_list args)
+            (if original_module = env.qualifier then Builder.call
+             else Builder.call_with_module (predicate_module ()))
+              (Builder.atom fun_name)
+            @@ FT.to_list args
         | BEAM_Function -> (
             match FT.rear args with
             | None ->
