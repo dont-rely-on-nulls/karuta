@@ -74,6 +74,7 @@ let suite : (string * unit Alcotest.test_case list) list =
   [
     ("Parser - whole file", [ to_test_case parse_returns_or_rejects ]);
     ("Parser - numbers", List.map to_test_case Number_literals.properties);
+    ("Runtime - arithmetic", List.map to_test_case Arithmetic.properties);
   ]
 
 let () =
