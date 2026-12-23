@@ -47,7 +47,8 @@ let compile_single_body ({ env; _ } as compiler : state Shared.Compiler.t)
     | `UnexpectedSignature loc ->
         Logger.error loc "Expected module name but found a signature instead";
         raise Exit
-    | `Ok { original_module; _ } when original_module = env.qualifier ->
+    | `Ok { original_module; kind = Predicate; _ }
+      when original_module = env.qualifier ->
         let args = FT.map compile_expr elements in
         Builder.call (Builder.atom @@ Ast.Expr.extract_func_label call)
         @@ FT.to_list args
