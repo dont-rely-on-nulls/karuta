@@ -488,7 +488,23 @@ let digits :
 
 (** Grammar rule:
 
-    integer <- '-'? digits *)
+    signed_digits <- '-'? digits *)
+let signed_digits :
+    'e.
+    ( string Location.with_location,
+      ([> `NotADigit of Location.point | `UnexpectedEOF of Location.point ]
+       as
+       'e) )
+    parser =
+ fun ({ loc = startl; _ } as state) ->
+  state
+  |> ifte (literal "-")
+       (snd @> digits startl @> replace @@ Location.fmap (( ^ ) "-"))
+       (digits startl)
+
+(** Grammar rule:
+
+    integer <- signed_digits *)
 let integer :
     'e.
     ( int Location.with_location,
@@ -496,43 +512,35 @@ let integer :
        as
        'e) )
     parser =
- fun ({ loc = startl; _ } as state) ->
-  let positive_integer =
-    digits startl @> replace @@ Location.fmap int_of_string
-  in
-  state
-  |> ifte (literal "-")
-       (snd @> positive_integer @> replace @@ Location.fmap Int.neg)
-       positive_integer
+ fun state -> state |> signed_digits @> replace @@ Location.fmap int_of_string
 
-(** Grammar rule:
+(** [decimal whole] parses the fraction of a decimal whose signed integer part
+    is [whole]. The sign must come as text, since -0 and 0 are the same int.
+    Values that would round to infinity are rejected: the BEAM has no such
+    float.
+
+    Grammar rule:
 
     decimal <- '.' digits *)
 let decimal :
     'e.
-    int Location.with_location ->
+    string Location.with_location ->
     ( float Location.with_location,
-      ([> `NotADigit of Location.point
+      ([> `FloatOutOfRange of Location.region
+       | `NotADigit of Location.point
        | `UnexpectedEOF of Location.point
        | `WrongPrefix of Location.point * string ]
        as
        'e) )
     parser =
- fun { loc; content = i } ->
-  let with_decimal n decimal_part =
-    BatString.backwards decimal_part
-    |> BatEnum.fold
-         (fun n digit ->
-           (digit |> String.make 1 |> float_of_string |> ( +. ) n) /. 10.0)
-         0.0
-    |> ( +. ) (float_of_int n)
-  in
-  let startl = Location.start_point loc in
-  literal "." @&& digits startl @>> capture
-  @@ fun { Location.content = decimal_part; loc = after_digits } ->
-  return
-    (Location.delimit startl (Location.end_point after_digits)
-    @@ with_decimal i decimal_part)
+ fun { loc; content = whole } ->
+  literal "."
+  @&& digits (Location.start_point loc)
+  @>> capture
+  @@ fun { Location.content = fraction; loc } ->
+  let value = float_of_string (whole ^ "." ^ fraction) in
+  if Float.is_finite value then return (Location.add_loc value loc)
+  else fun _ -> Error (`FloatOutOfRange loc)
 
 (** Grammar rule:
 
@@ -597,26 +605,31 @@ let func_label :
 
 type expr_errors =
   [ `ExpectedLowercase of Location.point
+  | `FloatOutOfRange of Location.region
   | `UnexpectedEOF of Location.point
   | `NotADigit of Location.point
   | `WrongPrefix of Location.point * string ]
 
 (** Grammar rule:
 
-    expr <- whitespace_and_comments (integer decimal? / !integer (variable /
-    !variable (func / !func (string / !string (binary / !binary list))))) *)
+    expr <- whitespace_and_comments (signed_digits decimal? / !signed_digits
+    (variable / !variable (func / !func (string / !string (binary / !binary
+    list))))) *)
 let rec expr : 'e. (Ast.Expr.t, ([> expr_errors ] as 'e)) parser =
  fun state ->
   state
   |> whitespace_and_comments
-     @&& ifte integer
-           ( capture @@ fun i ->
+     @&& ifte signed_digits
+           ( capture @@ fun whole ->
              ifte
                (is @@ literal ".")
                ( capture @@ fun () ->
-                 decimal i @> replace @@ Location.fmap Ast.Expr.float )
+                 decimal whole @> replace @@ Location.fmap Ast.Expr.float )
                (fun state ->
-                 state |> return @@ Location.fmap Ast.Expr.integer i) )
+                 state
+                 |> return
+                    @@ Location.fmap (int_of_string @> Ast.Expr.integer) whole)
+           )
      @@ ifte variable (capture @@ Location.fmap Ast.Expr.variable @> return)
      @@ ifte func (capture @@ Location.fmap Ast.Expr.functorr @> return)
      @@ ifte string (capture @@ Location.fmap Ast.Expr.string @> return)
@@ -901,6 +914,8 @@ let parse (filename : string) (source : string) =
           Logger.error
             (Location.double filename coordinate)
             "Expected a lower case letter, but got something else"
+      | `FloatOutOfRange region ->
+          Logger.error region "This number is too large for a float"
       | `NotADigit { filename; coordinate } ->
           Logger.error
             (Location.double filename coordinate)
