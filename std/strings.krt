@@ -1,0 +1,235 @@
+% This file has been partly auto-generated using bind subcommand.
+% This was done on top of the Elixir String standard library.
+% Source: https://github.com/elixir-lang/elixir/blob/v1.20.5/lib/elixir/lib/string.ex
+
+:- beam['Elixir.String', ["runtime"]] {
+  at[_, _, _].
+  bag_distance[_, _, _].
+  byte_slice[_, _, _, _].
+  capitalize[_, _].
+  capitalize[_, _, _].
+  chunk[_, _, _].
+  codepoints[_, _].
+  'contains?'[_, _, _].
+  downcase[_, _].
+  downcase[_, _, _].
+  duplicate[_, _, _].
+  'ends_with?'[_, _, _].
+  'equivalent?'[_, _, _].
+  first[_, _].
+  graphemes[_, _].
+  jaro_distance[_, _, _].
+  last[_, _].
+  length[_, _].
+  ljust[_, _, _].
+  ljust[_, _, _, _].
+  lstrip[_, _].
+  lstrip[_, _, _].
+  'match?'[_, _, _].
+  myers_difference[_, _, _].
+  next_codepoint[_, _].
+  next_grapheme[_, _].
+  next_grapheme_size[_, _].
+  normalize[_, _, _].
+  pad_leading[_, _, _].
+  pad_leading[_, _, _, _].
+  pad_trailing[_, _, _].
+  pad_trailing[_, _, _, _].
+  'printable?'[_, _].
+  'printable?'[_, _, _].
+  replace[_, _, _, _].
+  replace[_, _, _, _, _].
+  replace_invalid[_, _].
+  replace_invalid[_, _, _].
+  replace_leading[_, _, _, _].
+  replace_prefix[_, _, _, _].
+  replace_suffix[_, _, _, _].
+  replace_trailing[_, _, _, _].
+  reverse[_, _].
+  rjust[_, _, _].
+  rjust[_, _, _, _].
+  rstrip[_, _].
+  rstrip[_, _, _].
+  slice[_, _, _].
+  slice[_, _, _, _].
+  split[_, _].
+  split[_, _, _].
+  split[_, _, _, _].
+  split_at[_, _, _].
+  splitter[_, _, _].
+  splitter[_, _, _, _].
+  'starts_with?'[_, _, _].
+  strip[_, _].
+  strip[_, _, _].
+  to_atom[_, _].
+  to_char_list[_, _].
+  to_charlist[_, _].
+  to_existing_atom[_, _].
+  to_float[_, _].
+  to_integer[_, _].
+  to_integer[_, _, _].
+  trim[_, _].
+  trim[_, _, _].
+  trim_leading[_, _].
+  trim_leading[_, _, _].
+  trim_trailing[_, _].
+  trim_trailing[_, _, _].
+  upcase[_, _].
+  upcase[_, _, _].
+  'valid?'[_, _].
+  'valid?'[_, _, _].
+  'valid_character?'[_, _].
+}.
+
+at[Arg0, Arg1, Out] :- 'Elixir.String':at[Arg0, Arg1, Out].
+
+bag_distance[Arg0, Arg1, Out] :- 'Elixir.String':bag_distance[Arg0, Arg1, Out].
+
+byte_slice[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':byte_slice[Arg0, Arg1, Arg2, Out].
+
+capitalize[Arg0, Out] :- 'Elixir.String':capitalize[Arg0, Out].
+
+capitalize[Arg0, Arg1, Out] :- 'Elixir.String':capitalize[Arg0, Arg1, Out].
+
+chunk[Arg0, Arg1, Out] :- 'Elixir.String':chunk[Arg0, Arg1, Out].
+
+codepoints[Arg0, Out] :- 'Elixir.String':codepoints[Arg0, Out].
+
+'contains?'[Arg0, Arg1, Out] :- 'Elixir.String':'contains?'[Arg0, Arg1, Out].
+
+downcase[Arg0, Out] :- 'Elixir.String':downcase[Arg0, Out].
+
+downcase[Arg0, Arg1, Out] :- 'Elixir.String':downcase[Arg0, Arg1, Out].
+
+duplicate[Arg0, Arg1, Out] :- 'Elixir.String':duplicate[Arg0, Arg1, Out].
+
+'ends_with?'[Arg0, Arg1, Out] :- 'Elixir.String':'ends_with?'[Arg0, Arg1, Out].
+
+'equivalent?'[Arg0, Arg1, Out] :- 'Elixir.String':'equivalent?'[Arg0, Arg1, Out].
+
+first[Arg0, Out] :- 'Elixir.String':first[Arg0, Out].
+
+graphemes[Arg0, Out] :- 'Elixir.String':graphemes[Arg0, Out].
+
+jaro_distance[Arg0, Arg1, Out] :- 'Elixir.String':jaro_distance[Arg0, Arg1, Out].
+
+last[Arg0, Out] :- 'Elixir.String':last[Arg0, Out].
+
+length[Arg0, Out] :- 'Elixir.String':length[Arg0, Out].
+
+ljust[Arg0, Arg1, Out] :- 'Elixir.String':ljust[Arg0, Arg1, Out].
+
+ljust[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':ljust[Arg0, Arg1, Arg2, Out].
+
+lstrip[Arg0, Out] :- 'Elixir.String':lstrip[Arg0, Out].
+
+lstrip[Arg0, Arg1, Out] :- 'Elixir.String':lstrip[Arg0, Arg1, Out].
+
+'match?'[Arg0, Arg1, Out] :- 'Elixir.String':'match?'[Arg0, Arg1, Out].
+
+myers_difference[Arg0, Arg1, Out] :- 'Elixir.String':myers_difference[Arg0, Arg1, Out].
+
+next_codepoint[Arg0, Out] :- 'Elixir.String':next_codepoint[Arg0, Out].
+
+next_grapheme[Arg0, Out] :- 'Elixir.String':next_grapheme[Arg0, Out].
+
+next_grapheme_size[Arg0, Out] :- 'Elixir.String':next_grapheme_size[Arg0, Out].
+
+normalize[Arg0, Arg1, Out] :- 'Elixir.String':normalize[Arg0, Arg1, Out].
+
+pad_leading[Arg0, Arg1, Out] :- 'Elixir.String':pad_leading[Arg0, Arg1, Out].
+
+pad_leading[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':pad_leading[Arg0, Arg1, Arg2, Out].
+
+pad_trailing[Arg0, Arg1, Out] :- 'Elixir.String':pad_trailing[Arg0, Arg1, Out].
+
+pad_trailing[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':pad_trailing[Arg0, Arg1, Arg2, Out].
+
+'printable?'[Arg0, Out] :- 'Elixir.String':'printable?'[Arg0, Out].
+
+'printable?'[Arg0, Arg1, Out] :- 'Elixir.String':'printable?'[Arg0, Arg1, Out].
+
+replace[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':replace[Arg0, Arg1, Arg2, Out].
+
+replace[Arg0, Arg1, Arg2, Arg3, Out] :- 'Elixir.String':replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+replace_invalid[Arg0, Out] :- 'Elixir.String':replace_invalid[Arg0, Out].
+
+replace_invalid[Arg0, Arg1, Out] :- 'Elixir.String':replace_invalid[Arg0, Arg1, Out].
+
+replace_leading[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':replace_leading[Arg0, Arg1, Arg2, Out].
+
+replace_prefix[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':replace_prefix[Arg0, Arg1, Arg2, Out].
+
+replace_suffix[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':replace_suffix[Arg0, Arg1, Arg2, Out].
+
+replace_trailing[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':replace_trailing[Arg0, Arg1, Arg2, Out].
+
+reverse[Arg0, Out] :- 'Elixir.String':reverse[Arg0, Out].
+
+rjust[Arg0, Arg1, Out] :- 'Elixir.String':rjust[Arg0, Arg1, Out].
+
+rjust[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':rjust[Arg0, Arg1, Arg2, Out].
+
+rstrip[Arg0, Out] :- 'Elixir.String':rstrip[Arg0, Out].
+
+rstrip[Arg0, Arg1, Out] :- 'Elixir.String':rstrip[Arg0, Arg1, Out].
+
+slice[Arg0, Arg1, Out] :- 'Elixir.String':slice[Arg0, Arg1, Out].
+
+slice[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':slice[Arg0, Arg1, Arg2, Out].
+
+split[Arg0, Out] :- 'Elixir.String':split[Arg0, Out].
+
+split[Arg0, Arg1, Out] :- 'Elixir.String':split[Arg0, Arg1, Out].
+
+split[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':split[Arg0, Arg1, Arg2, Out].
+
+split_at[Arg0, Arg1, Out] :- 'Elixir.String':split_at[Arg0, Arg1, Out].
+
+splitter[Arg0, Arg1, Out] :- 'Elixir.String':splitter[Arg0, Arg1, Out].
+
+splitter[Arg0, Arg1, Arg2, Out] :- 'Elixir.String':splitter[Arg0, Arg1, Arg2, Out].
+
+'starts_with?'[Arg0, Arg1, Out] :- 'Elixir.String':'starts_with?'[Arg0, Arg1, Out].
+
+strip[Arg0, Out] :- 'Elixir.String':strip[Arg0, Out].
+
+strip[Arg0, Arg1, Out] :- 'Elixir.String':strip[Arg0, Arg1, Out].
+
+to_atom[Arg0, Out] :- 'Elixir.String':to_atom[Arg0, Out].
+
+to_char_list[Arg0, Out] :- 'Elixir.String':to_char_list[Arg0, Out].
+
+to_charlist[Arg0, Out] :- 'Elixir.String':to_charlist[Arg0, Out].
+
+to_existing_atom[Arg0, Out] :- 'Elixir.String':to_existing_atom[Arg0, Out].
+
+to_float[Arg0, Out] :- 'Elixir.String':to_float[Arg0, Out].
+
+to_integer[Arg0, Out] :- 'Elixir.String':to_integer[Arg0, Out].
+
+to_integer[Arg0, Arg1, Out] :- 'Elixir.String':to_integer[Arg0, Arg1, Out].
+
+trim[Arg0, Out] :- 'Elixir.String':trim[Arg0, Out].
+
+trim[Arg0, Arg1, Out] :- 'Elixir.String':trim[Arg0, Arg1, Out].
+
+trim_leading[Arg0, Out] :- 'Elixir.String':trim_leading[Arg0, Out].
+
+trim_leading[Arg0, Arg1, Out] :- 'Elixir.String':trim_leading[Arg0, Arg1, Out].
+
+trim_trailing[Arg0, Out] :- 'Elixir.String':trim_trailing[Arg0, Out].
+
+trim_trailing[Arg0, Arg1, Out] :- 'Elixir.String':trim_trailing[Arg0, Arg1, Out].
+
+upcase[Arg0, Out] :- 'Elixir.String':upcase[Arg0, Out].
+
+upcase[Arg0, Arg1, Out] :- 'Elixir.String':upcase[Arg0, Arg1, Out].
+
+'valid?'[Arg0, Out] :- 'Elixir.String':'valid?'[Arg0, Out].
+
+'valid?'[Arg0, Arg1, Out] :- 'Elixir.String':'valid?'[Arg0, Arg1, Out].
+
+'valid_character?'[Arg0, Out] :- 'Elixir.String':'valid_character?'[Arg0, Out].
+
