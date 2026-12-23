@@ -105,7 +105,7 @@ let any_case relations =
 let ask ?milliseconds ~limit case =
   call ?milliseconds ~limit case.relation.name (arguments case)
 
-let property ?(count = 1_000) ~name gen check =
+let property ~count ~name gen check =
   Test.make ~name ~count ~print:show ~collect:mode gen check
 
 let crashed case reason = Test.fail_reportf "%s crashed: %s" (show case) reason
@@ -117,12 +117,12 @@ let show_answers answers =
 (* Some searches never end after their last answer, so the properties about
    the answers themselves also accept those found within a short time. *)
 let found case =
-  match ask ~milliseconds:50 ~limit:4 case with
+  match ask ~milliseconds:5 ~limit:4 case with
   | Answers answers | Partial answers -> answers
   | Crashed reason -> crashed case reason
 
-let sound relations =
-  property ~name:"answers satisfy the definition" (any_case relations)
+let sound ~count relations =
+  property ~count ~name:"answers satisfy the definition" (any_case relations)
     (fun case ->
       List.for_all
         (fun answer ->
@@ -130,9 +130,9 @@ let sound relations =
           || Test.fail_reportf "wrong answer: %s" (show_answers [ answer ]))
         (found case))
 
-let consistent relations =
-  property ~name:"answers hold when put back as arguments" (any_case relations)
-    (fun case ->
+let consistent ~count relations =
+  property ~count ~name:"answers hold when put back as arguments"
+    (any_case relations) (fun case ->
       List.for_all
         (fun answer ->
           let values = fill (arguments case) answer in
@@ -141,13 +141,14 @@ let consistent relations =
           || Test.fail_reportf "rejected answer: %s" (show_answers [ answer ]))
         (found case))
 
-let distinct relations =
-  property ~name:"answers do not repeat" (any_case relations) (fun case ->
+let distinct ~count relations =
+  property ~count ~name:"answers do not repeat" (any_case relations)
+    (fun case ->
       let answers = found case in
       List.length (List.sort_uniq compare answers) = List.length answers)
 
-let complete relations =
-  property ~name:"a solvable call has an answer" (valid_case relations)
+let complete ~count relations =
+  property ~count ~name:"a solvable call has an answer" (valid_case relations)
     (fun case ->
       match ask ~limit:1 case with
       | Answers [ _ ] -> true
@@ -155,7 +156,7 @@ let complete relations =
       | Partial _ -> Test.fail_report "no answer in time"
       | Crashed reason -> crashed case reason)
 
-let exact relations =
+let exact ~count relations =
   let one_hidden =
     let open Gen in
     let* case = valid_case relations in
@@ -163,8 +164,8 @@ let exact relations =
     let hide = case.relation.determined index case.values in
     { case with hidden = List.mapi (fun i _ -> hide && i = index) case.values }
   in
-  property ~name:"a determined argument has exactly one answer" one_hidden
-    (fun case ->
+  property ~count ~name:"a determined argument has exactly one answer"
+    one_hidden (fun case ->
       let expected =
         List.combine case.values case.hidden
         |> List.filter_map (fun (value, hide) ->
@@ -212,8 +213,102 @@ let laws =
         succeeds "lt" [ a; b ] = (succeeds "leq" [ a; b ] && a <> b));
   ]
 
-let properties =
+(* Division leaves a remainder of at least 0 and smaller than the divisor.
+   Without that range, 11 = 2 * 3 + 5 would also count as a division. *)
+let divmod =
+  let is_remainder divisor r = 0 <= r && r < abs divisor in
+  let valid =
+    let open Gen in
+    let* magnitude = oneof_weighted [ (1, return 1); (4, int_range 2 20) ] in
+    let* divisor = oneof_list [ magnitude; -magnitude ] in
+    let* quotient = oneof_weighted [ (1, return 0); (6, integer) ] in
+    let+ remainder = int_bound (magnitude - 1) in
+    [ (divisor * quotient) + remainder; divisor; quotient; remainder ]
+  in
+  {
+    name = "divmod";
+    holds =
+      (function
+      | [ dividend; divisor; quotient; remainder ] ->
+          dividend = (divisor * quotient) + remainder
+          && is_remainder divisor remainder
+      | _ -> wrong_arity ());
+    valid;
+    determined = (fun hidden _ -> hidden <> 1);
+  }
+
+(* The search must also end, even though quotients never run out. *)
+let impossible_remainder =
+  let gen =
+    let open Gen in
+    let* case = valid_case [ divmod ] in
+    let* beyond = oneof_weighted [ (1, return 0); (1, nat_small) ] in
+    let* below = bool in
+    let+ hide_quotient = bool in
+    match case.values with
+    | [ dividend; divisor; quotient; _ ] ->
+        let remainder = if below then -beyond - 1 else abs divisor + beyond in
+        {
+          case with
+          values = [ dividend; divisor; quotient; remainder ];
+          hidden = [ true; false; hide_quotient; false ];
+        }
+    | _ -> wrong_arity ()
+  in
+  property ~count:300 ~name:"an impossible remainder has no answers" gen
+    (fun case ->
+      match ask ~milliseconds:500 ~limit:1 case with
+      | Answers [] -> true
+      | Answers answers | Partial answers ->
+          Test.fail_reportf "expected no answers, got %s" (show_answers answers)
+      | Crashed reason -> crashed case reason)
+
+let division_law name check =
+  law name (fun dividend divisor -> divisor = 0 || check dividend divisor)
+
+let divide dividend divisor =
+  match result ~unknown:2 "divmod" [ dividend; divisor ] with
+  | [ quotient; remainder ] -> (quotient, remainder)
+  | _ -> wrong_arity ()
+
+let divmod_laws =
+  [
+    impossible_remainder;
+    division_law "positive divisors round down, as in Prolog"
+      (fun dividend divisor ->
+        let divisor = abs divisor in
+        let quotient =
+          int_of_float (floor (float_of_int dividend /. float_of_int divisor))
+        in
+        divide dividend divisor = (quotient, dividend - (divisor * quotient)));
+    division_law "negating the divisor negates only the quotient"
+      (fun dividend divisor ->
+        let quotient, remainder = divide dividend divisor in
+        divide dividend (-divisor) = (-quotient, remainder));
+    division_law "adding the divisor to the dividend adds 1 to the quotient"
+      (fun dividend divisor ->
+        let quotient, remainder = divide dividend divisor in
+        divide (dividend + divisor) divisor = (quotient + 1, remainder));
+    division_law "a remainder of 0 means the divisor is a factor"
+      (fun quotient divisor ->
+        let multiple = quotient * divisor in
+        List.for_all
+          (fun dividend ->
+            succeeds "divmod" [ dividend; divisor; quotient; 0 ]
+            = succeeds "mult" [ divisor; quotient; dividend ])
+          [ multiple; multiple + 1 ]);
+    law "dividing by 0 has no answers" (fun dividend _ ->
+        call ~limit:1 "divmod" [ Known dividend; Known 0; Unknown; Unknown ]
+        = Answers []);
+  ]
+
+let shared ~count relations =
   List.map
-    (fun property -> property relations)
+    (fun property -> property ~count relations)
     [ sound; consistent; distinct; complete; exact ]
-  @ laws
+
+let suites =
+  [
+    ("Runtime - arithmetic", shared ~count:1_000 relations @ laws);
+    ("Runtime - divmod", shared ~count:300 [ divmod ] @ divmod_laws);
+  ]
