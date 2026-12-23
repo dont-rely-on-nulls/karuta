@@ -42,4 +42,11 @@ let tests : Outcome.t BatMap.String.t =
           limit = None;
           expected = [ [ ("Out", "15") ] ];
         } );
+      ( "divmod",
+        {
+          Outcome.filepaths = [ "arithmetic/divmod.krt" ];
+          root_module = "divmod";
+          limit = None;
+          expected = [ [ ("Case", "valid"); ("X", "7") ] ];
+        } );
     ]
