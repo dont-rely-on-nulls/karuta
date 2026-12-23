@@ -24,6 +24,18 @@ let fails_without_fraction () =
       check int "reports the position after the dot" 2 coordinate.offset
   | Error _ -> fail "expr returned an unexpected error"
 
+(* The largest double is about 1.8e308. *)
+let largest = "17" ^ String.make 307 '0' ^ ".0"
+let too_large = "18" ^ String.make 307 '0' ^ ".0"
+
+let fails_out_of_range literal () =
+  match parse_expr literal with
+  | Ok _ -> fail "expr should reject a decimal beyond the float range"
+  | Error (`FloatOutOfRange { startl; endl; _ }) ->
+      check int "starts at the sign or first digit" 0 startl.offset;
+      check int "ends after the last digit" (String.length literal) endl.offset
+  | Error _ -> fail "expr returned an unexpected error"
+
 let tests =
   List.map
     (fun (literal, expected) ->
@@ -36,4 +48,12 @@ let tests =
       ("1.38664", Ast.Expr.float 1.38664);
       ("-7", Ast.Expr.integer (-7));
     ]
-  @ [ test_case "fails without fraction digits" `Quick fails_without_fraction ]
+  @ [
+      test_case "fails without fraction digits" `Quick fails_without_fraction;
+      test_case "reads close to the float limit" `Quick
+        (reads largest (Ast.Expr.float 1.7e308));
+      test_case "fails above the float range" `Quick
+        (fails_out_of_range too_large);
+      test_case "fails below the float range" `Quick
+        (fails_out_of_range ("-" ^ too_large));
+    ]
