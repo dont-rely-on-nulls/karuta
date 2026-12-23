@@ -1,5 +1,14 @@
 (include_subdirs no)
 
 (test
+ (deps ../../bin/main.exe)
  (name property_runner)
- (libraries alcotest batteries eio_main lib qcheck-alcotest qcheck-core))
+ (libraries
+  alcotest
+  batteries
+  eio_main
+  lib
+  qcheck-alcotest
+  qcheck-core
+  str
+  unix))

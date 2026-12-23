@@ -451,8 +451,9 @@ end
     messages to be flushed later via stdout. This implementation uses the Dict
     functor. *)
 module Log : WRITE = struct
-  type key = string
-  (** Required for Dict implementation: our key is the filename string *)
+  type key = string option
+  (** Required for Dict implementation: our key is the filename string, or
+      [None] for messages that don't belong to a file. *)
 
   type value = string FT.t
   (** Required for Dict implementation: our value is a collection of messages *)
@@ -480,15 +481,20 @@ module Log : WRITE = struct
         Provides which filepath the current thread will be in scope for.
       @param continuation Function to execute.
       @return run the logger with the new scope set. *)
-  let in_file = Internal.with_key
+  let in_file filepath = Internal.with_key (Some filepath)
 
   (** [export msg] adds the provided message to the current logger context.
       Different contexts only matter for concurrency-safe logging. This
-      implementation appends the provided message to our collection.
+      implementation appends the provided message to our collection. Outside of
+      {!in_file}, the message is kept apart from those of any file.
 
       @param msg Message to be logged, but only when flush happens.
       @return saves the message. *)
-  let export msg = Internal.update @@ Fun.flip FT.snoc msg
+  let export msg =
+    let save () = Internal.update @@ Fun.flip FT.snoc msg in
+    match Eio.Fiber.get Internal.current_key with
+    | Some _ -> save ()
+    | None -> Internal.with_key None save
 
   (** [flush ()] simply flushes all the messages saved in context. We use Dict
       as our concurrency-safe logger pool of messages. This leverages the Dict
@@ -607,15 +613,17 @@ let simply_debug msg =
   let (module L) = get_current_module () in
   L.simply_debug msg
 
-(** [debug loc msg] logs [msg] with location [loc] with log level Debug in the
-    current logger.
+(** [debug ?pos_pair msg] logs [msg] with log level Debug in the current logger,
+    with a location when [pos_pair] is given.
 
-    @param loc Location to be reported alongside message.
+    @param pos_pair Location to be reported alongside message.
     @param msg Message to be logged.
     @return saves message into logger context. *)
 let debug ?pos_pair msg =
   let (module L) = get_current_module () in
-  L.debug (Location.region_of_lexing @@ Option.get pos_pair) msg
+  match pos_pair with
+  | Some pair -> L.debug (Location.region_of_lexing pair) msg
+  | None -> L.simply_debug msg
 
 (** [flush ()] simply flushes all the messages saved in context in the current
     logger.
