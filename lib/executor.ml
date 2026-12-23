@@ -61,8 +61,8 @@ let compile ({ sakura; artifact } : Shared.Compiler.Options.t)
       let module Map = BatMap.String in
       match Map.find_opt root_module compiled_modules with
       | None ->
-          Logger.simply_error
-            "Root module for the executable could not be found";
+          Logger.simply_error @@ "Root module '" ^ root_module
+          ^ "' could not be found";
           exit 1
       | Some { content; loc } -> (
           match

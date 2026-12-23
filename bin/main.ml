@@ -47,6 +47,9 @@ let run : cmd -> unit = function
         files;
       Erlc.Persist.compile output_path
 
+(* [Exit] means the error was already logged. *)
+let run cmd = try run cmd with Exit -> exit 1
+
 let () =
   Eio_main.run @@ fun _ ->
   at_exit Logger.flush;
