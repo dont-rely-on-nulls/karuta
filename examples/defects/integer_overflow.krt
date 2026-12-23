@@ -1,0 +1,5 @@
+% An integer wider than max_int crashes the compiler with
+% Failure("int_of_string") instead of reporting a syntax error.
+main[X] :- karuta:eq[X, 99999999999999999999].
+
+main[X]?
