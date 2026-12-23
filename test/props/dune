@@ -2,7 +2,10 @@
 
 (test
  (name property_runner)
- (deps ../../runtime/karuta.beam ../../runtime/kanren.beam)
+ (deps
+  ../../bin/main.exe
+  ../../runtime/karuta.beam
+  ../../runtime/kanren.beam)
  (libraries
   alcotest
   batteries
@@ -11,4 +14,5 @@
   num
   qcheck-alcotest
   qcheck-core
+  str
   unix))
