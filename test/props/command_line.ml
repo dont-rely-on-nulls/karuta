@@ -129,11 +129,19 @@ let suite =
   ( "Command line",
     [
       Alcotest.test_case "valid program" `Quick compiles_with_erlc;
-      fails "default root not found" ~code:1 ~messages:[ "could not be found" ]
+      fails "default root not found" ~code:1
+        ~messages:[ "[ERROR] Root module 'main' could not be found" ]
         [ ("m0", Valid) ];
       fails "root without a query" ~root:"m0" ~code:1
         ~messages:[ "[ERROR]"; "Module does not have a query" ]
         [ ("m0", No_query) ];
+      fails "wrong extension" ~root:"m0" ~code:1
+        ~messages:[ "[ERROR]"; "m0.txt' has invalid extension"; "'.krt'" ]
+        [ ("m0", Wrong_extension) ];
+      fails "erlc failure, next to messages about a file" ~root:"m0"
+        ~erlc:(Fake 3) ~options:[ "--log-level"; "debug" ] ~code:1
+        ~messages:[ "Exited with status code: 3"; "Persisting m0" ]
+        [ ("m0", Valid) ];
       Alcotest.test_case "debug without a position" `Quick
         debug_without_position;
     ] )
