@@ -60,7 +60,7 @@ let write_predicate mode write module_name name n =
       quoted_name;
     write_args mode write n;
     if mode = Named then (
-      write @@ " :- " ^ Serializer.escape_atom module_name ^ ":" ^ quoted_name;
+      write @@ " :- " ^ module_name ^ ":" ^ quoted_name;
       write_args mode write n);
     write ".\n";
     if mode = Named then write "\n")
@@ -91,7 +91,7 @@ let bind_one output_path out file =
     Logger.simply_error @@ "BEAM file does not exist: " ^ file;
     raise Exit);
   Logger.in_file file @@ fun () ->
-  let module_name = Module_name.of_filepath file in
+  let module_name = Serializer.escape_atom @@ Module_name.of_filepath file in
   let directory = Filename.dirname file in
   Logger.simply_info @@ "Generating bindings for " ^ module_name ^ "...";
   let write = BatIO.nwrite out in
