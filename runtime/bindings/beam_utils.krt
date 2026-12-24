@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_utils] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_utils, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    replace_labels[_, _, _, _, _].
+    split_even[_, _].
+  }.
+
+  replace_labels[Arg0, Arg1, Arg2, Arg3, Out] :- beam_utils:replace_labels[Arg0, Arg1, Arg2, Arg3, Out].
+
+  split_even[Arg0, Out] :- beam_utils:split_even[Arg0, Out].
+
+}.

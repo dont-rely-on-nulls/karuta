@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[reltool_target] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[reltool_target, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/reltool-1.0.1/ebin"]] {
+    eval_spec[_, _, _, _].
+    gen_app[_, _].
+    gen_boot[_, _].
+    gen_config[_, _, _].
+    gen_rel[_, _, _].
+    gen_rel_files[_, _, _].
+    gen_script[_, _, _, _, _].
+    gen_spec[_, _].
+    gen_target[_, _, _].
+    install[_, _, _].
+  }.
+
+  eval_spec[Arg0, Arg1, Arg2, Out] :- reltool_target:eval_spec[Arg0, Arg1, Arg2, Out].
+
+  gen_app[Arg0, Out] :- reltool_target:gen_app[Arg0, Out].
+
+  gen_boot[Arg0, Out] :- reltool_target:gen_boot[Arg0, Out].
+
+  gen_config[Arg0, Arg1, Out] :- reltool_target:gen_config[Arg0, Arg1, Out].
+
+  gen_rel[Arg0, Arg1, Out] :- reltool_target:gen_rel[Arg0, Arg1, Out].
+
+  gen_rel_files[Arg0, Arg1, Out] :- reltool_target:gen_rel_files[Arg0, Arg1, Out].
+
+  gen_script[Arg0, Arg1, Arg2, Arg3, Out] :- reltool_target:gen_script[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gen_spec[Arg0, Out] :- reltool_target:gen_spec[Arg0, Out].
+
+  gen_target[Arg0, Arg1, Out] :- reltool_target:gen_target[Arg0, Arg1, Out].
+
+  install[Arg0, Arg1, Out] :- reltool_target:install[Arg0, Arg1, Out].
+
+}.

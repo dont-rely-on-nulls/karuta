@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_mpd] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_mpd, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    counters[_].
+    discarded_pdu[_, _].
+    empty_msg[_].
+    empty_msg_size[_].
+    generate_discovery_msg[_, _, _, _, _].
+    generate_msg[_, _, _, _, _, _].
+    generate_msg[_, _, _, _, _, _, _].
+    generate_req_id[_].
+    generate_response_msg[_, _, _, _, _, _].
+    generate_response_msg[_, _, _, _, _, _, _].
+    inc[_, _].
+    init[_, _].
+    process_packet[_, _, _, _, _, _].
+    process_packet[_, _, _, _, _, _, _].
+    process_packet[_, _, _, _, _, _, _, _].
+    process_taddrs[_, _].
+    reset[_].
+  }.
+
+  counters[Out] :- snmpa_mpd:counters[Out].
+
+  discarded_pdu[Arg0, Out] :- snmpa_mpd:discarded_pdu[Arg0, Out].
+
+  empty_msg[Out] :- snmpa_mpd:empty_msg[Out].
+
+  empty_msg_size[Out] :- snmpa_mpd:empty_msg_size[Out].
+
+  generate_discovery_msg[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_mpd:generate_discovery_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  generate_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_mpd:generate_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  generate_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_mpd:generate_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  generate_req_id[Out] :- snmpa_mpd:generate_req_id[Out].
+
+  generate_response_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_mpd:generate_response_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  generate_response_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_mpd:generate_response_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  inc[Arg0, Out] :- snmpa_mpd:inc[Arg0, Out].
+
+  init[Arg0, Out] :- snmpa_mpd:init[Arg0, Out].
+
+  process_packet[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_mpd:process_packet[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  process_packet[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_mpd:process_packet[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  process_packet[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa_mpd:process_packet[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  process_taddrs[Arg0, Out] :- snmpa_mpd:process_taddrs[Arg0, Out].
+
+  reset[Out] :- snmpa_mpd:reset[Out].
+
+}.

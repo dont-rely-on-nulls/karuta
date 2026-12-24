@@ -1,0 +1,189 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[prim_inet] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[prim_inet, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    accept[_, _].
+    accept[_, _, _].
+    accept[_, _, _, _].
+    async_accept[_, _, _].
+    async_connect[_, _, _, _, _].
+    async_recv[_, _, _, _].
+    attach[_, _].
+    bind[_, _, _, _].
+    chgopt[_, _, _, _].
+    chgopts[_, _, _].
+    close[_, _].
+    connect[_, _, _, _].
+    connect[_, _, _, _, _].
+    connectx[_, _, _].
+    connectx[_, _, _, _].
+    detach[_, _].
+    fdopen[_, _, _, _, _].
+    fdopen[_, _, _, _, _, _].
+    getfd[_, _].
+    gethostname[_, _].
+    getifaddrs[_, _].
+    getiflist[_, _].
+    getindex[_, _].
+    getopt[_, _, _].
+    getopts[_, _, _].
+    getservbyname[_, _, _, _].
+    getservbyport[_, _, _, _].
+    getstat[_, _, _].
+    getstatus[_, _].
+    gettype[_, _].
+    ifget[_, _, _, _].
+    ifset[_, _, _, _].
+    ignorefd[_, _, _].
+    is_sockopt_val[_, _, _].
+    listen[_, _].
+    listen[_, _, _].
+    open[_, _, _, _].
+    open[_, _, _, _, _].
+    peeloff[_, _, _].
+    peername[_, _].
+    peernames[_, _].
+    peernames[_, _, _].
+    recv[_, _, _].
+    recv[_, _, _, _].
+    recvfrom[_, _, _].
+    recvfrom[_, _, _, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    sendfile[_, _, _, _, _].
+    sendmsg[_, _, _, _].
+    sendto[_, _, _, _, _].
+    setopt[_, _, _, _].
+    setopts[_, _, _].
+    setpeername[_, _, _].
+    setsockname[_, _, _].
+    shutdown[_, _, _].
+    sockname[_, _].
+    socknames[_, _].
+    socknames[_, _, _].
+    unrecv[_, _, _].
+  }.
+
+  accept[Arg0, Out] :- prim_inet:accept[Arg0, Out].
+
+  accept[Arg0, Arg1, Out] :- prim_inet:accept[Arg0, Arg1, Out].
+
+  accept[Arg0, Arg1, Arg2, Out] :- prim_inet:accept[Arg0, Arg1, Arg2, Out].
+
+  async_accept[Arg0, Arg1, Out] :- prim_inet:async_accept[Arg0, Arg1, Out].
+
+  async_connect[Arg0, Arg1, Arg2, Arg3, Out] :- prim_inet:async_connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  async_recv[Arg0, Arg1, Arg2, Out] :- prim_inet:async_recv[Arg0, Arg1, Arg2, Out].
+
+  attach[Arg0, Out] :- prim_inet:attach[Arg0, Out].
+
+  bind[Arg0, Arg1, Arg2, Out] :- prim_inet:bind[Arg0, Arg1, Arg2, Out].
+
+  chgopt[Arg0, Arg1, Arg2, Out] :- prim_inet:chgopt[Arg0, Arg1, Arg2, Out].
+
+  chgopts[Arg0, Arg1, Out] :- prim_inet:chgopts[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- prim_inet:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- prim_inet:connect[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- prim_inet:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connectx[Arg0, Arg1, Out] :- prim_inet:connectx[Arg0, Arg1, Out].
+
+  connectx[Arg0, Arg1, Arg2, Out] :- prim_inet:connectx[Arg0, Arg1, Arg2, Out].
+
+  detach[Arg0, Out] :- prim_inet:detach[Arg0, Out].
+
+  fdopen[Arg0, Arg1, Arg2, Arg3, Out] :- prim_inet:fdopen[Arg0, Arg1, Arg2, Arg3, Out].
+
+  fdopen[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- prim_inet:fdopen[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  getfd[Arg0, Out] :- prim_inet:getfd[Arg0, Out].
+
+  gethostname[Arg0, Out] :- prim_inet:gethostname[Arg0, Out].
+
+  getifaddrs[Arg0, Out] :- prim_inet:getifaddrs[Arg0, Out].
+
+  getiflist[Arg0, Out] :- prim_inet:getiflist[Arg0, Out].
+
+  getindex[Arg0, Out] :- prim_inet:getindex[Arg0, Out].
+
+  getopt[Arg0, Arg1, Out] :- prim_inet:getopt[Arg0, Arg1, Out].
+
+  getopts[Arg0, Arg1, Out] :- prim_inet:getopts[Arg0, Arg1, Out].
+
+  getservbyname[Arg0, Arg1, Arg2, Out] :- prim_inet:getservbyname[Arg0, Arg1, Arg2, Out].
+
+  getservbyport[Arg0, Arg1, Arg2, Out] :- prim_inet:getservbyport[Arg0, Arg1, Arg2, Out].
+
+  getstat[Arg0, Arg1, Out] :- prim_inet:getstat[Arg0, Arg1, Out].
+
+  getstatus[Arg0, Out] :- prim_inet:getstatus[Arg0, Out].
+
+  gettype[Arg0, Out] :- prim_inet:gettype[Arg0, Out].
+
+  ifget[Arg0, Arg1, Arg2, Out] :- prim_inet:ifget[Arg0, Arg1, Arg2, Out].
+
+  ifset[Arg0, Arg1, Arg2, Out] :- prim_inet:ifset[Arg0, Arg1, Arg2, Out].
+
+  ignorefd[Arg0, Arg1, Out] :- prim_inet:ignorefd[Arg0, Arg1, Out].
+
+  is_sockopt_val[Arg0, Arg1, Out] :- prim_inet:is_sockopt_val[Arg0, Arg1, Out].
+
+  listen[Arg0, Out] :- prim_inet:listen[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- prim_inet:listen[Arg0, Arg1, Out].
+
+  open[Arg0, Arg1, Arg2, Out] :- prim_inet:open[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Out] :- prim_inet:open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  peeloff[Arg0, Arg1, Out] :- prim_inet:peeloff[Arg0, Arg1, Out].
+
+  peername[Arg0, Out] :- prim_inet:peername[Arg0, Out].
+
+  peernames[Arg0, Out] :- prim_inet:peernames[Arg0, Out].
+
+  peernames[Arg0, Arg1, Out] :- prim_inet:peernames[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Out] :- prim_inet:recv[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- prim_inet:recv[Arg0, Arg1, Arg2, Out].
+
+  recvfrom[Arg0, Arg1, Out] :- prim_inet:recvfrom[Arg0, Arg1, Out].
+
+  recvfrom[Arg0, Arg1, Arg2, Out] :- prim_inet:recvfrom[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Out] :- prim_inet:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- prim_inet:send[Arg0, Arg1, Arg2, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Out] :- prim_inet:sendfile[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendmsg[Arg0, Arg1, Arg2, Out] :- prim_inet:sendmsg[Arg0, Arg1, Arg2, Out].
+
+  sendto[Arg0, Arg1, Arg2, Arg3, Out] :- prim_inet:sendto[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setopt[Arg0, Arg1, Arg2, Out] :- prim_inet:setopt[Arg0, Arg1, Arg2, Out].
+
+  setopts[Arg0, Arg1, Out] :- prim_inet:setopts[Arg0, Arg1, Out].
+
+  setpeername[Arg0, Arg1, Out] :- prim_inet:setpeername[Arg0, Arg1, Out].
+
+  setsockname[Arg0, Arg1, Out] :- prim_inet:setsockname[Arg0, Arg1, Out].
+
+  shutdown[Arg0, Arg1, Out] :- prim_inet:shutdown[Arg0, Arg1, Out].
+
+  sockname[Arg0, Out] :- prim_inet:sockname[Arg0, Out].
+
+  socknames[Arg0, Out] :- prim_inet:socknames[Arg0, Out].
+
+  socknames[Arg0, Arg1, Out] :- prim_inet:socknames[Arg0, Arg1, Out].
+
+  unrecv[Arg0, Arg1, Out] :- prim_inet:unrecv[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dets_v9] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dets_v9, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    bchunk_init[_, _, _].
+    bulk_input[_, _, _, _].
+    cache_segps[_, _, _, _].
+    check_file_header[_, _, _].
+    compact_init[_, _, _, _].
+    db_hash[_, _, _].
+    do_perform_save[_, _].
+    file_info[_, _].
+    find_object[_, _, _].
+    fsck_input[_, _, _, _, _].
+    init_freelist[_, _].
+    initiate_file[_, _, _, _, _, _, _, _, _, _, _, _].
+    mark_dirty[_, _].
+    may_grow[_, _, _, _].
+    no_slots[_, _].
+    output_objs[_, _, _, _].
+    prep_table_copy[_, _, _, _, _, _, _, _, _, _].
+    read_bchunks[_, _, _].
+    read_file_header[_, _, _].
+    scan_objs[_, _, _, _, _, _, _, _, _].
+    slot_objs[_, _, _].
+    table_parameters[_, _].
+    try_bchunk_header[_, _, _].
+    v_segments[_, _].
+    write_cache[_, _].
+  }.
+
+  bchunk_init[Arg0, Arg1, Out] :- dets_v9:bchunk_init[Arg0, Arg1, Out].
+
+  bulk_input[Arg0, Arg1, Arg2, Out] :- dets_v9:bulk_input[Arg0, Arg1, Arg2, Out].
+
+  cache_segps[Arg0, Arg1, Arg2, Out] :- dets_v9:cache_segps[Arg0, Arg1, Arg2, Out].
+
+  check_file_header[Arg0, Arg1, Out] :- dets_v9:check_file_header[Arg0, Arg1, Out].
+
+  compact_init[Arg0, Arg1, Arg2, Out] :- dets_v9:compact_init[Arg0, Arg1, Arg2, Out].
+
+  db_hash[Arg0, Arg1, Out] :- dets_v9:db_hash[Arg0, Arg1, Out].
+
+  do_perform_save[Arg0, Out] :- dets_v9:do_perform_save[Arg0, Out].
+
+  file_info[Arg0, Out] :- dets_v9:file_info[Arg0, Out].
+
+  find_object[Arg0, Arg1, Out] :- dets_v9:find_object[Arg0, Arg1, Out].
+
+  fsck_input[Arg0, Arg1, Arg2, Arg3, Out] :- dets_v9:fsck_input[Arg0, Arg1, Arg2, Arg3, Out].
+
+  init_freelist[Arg0, Out] :- dets_v9:init_freelist[Arg0, Out].
+
+  initiate_file[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- dets_v9:initiate_file[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  mark_dirty[Arg0, Out] :- dets_v9:mark_dirty[Arg0, Out].
+
+  may_grow[Arg0, Arg1, Arg2, Out] :- dets_v9:may_grow[Arg0, Arg1, Arg2, Out].
+
+  no_slots[Arg0, Out] :- dets_v9:no_slots[Arg0, Out].
+
+  output_objs[Arg0, Arg1, Arg2, Out] :- dets_v9:output_objs[Arg0, Arg1, Arg2, Out].
+
+  prep_table_copy[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- dets_v9:prep_table_copy[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  read_bchunks[Arg0, Arg1, Out] :- dets_v9:read_bchunks[Arg0, Arg1, Out].
+
+  read_file_header[Arg0, Arg1, Out] :- dets_v9:read_file_header[Arg0, Arg1, Out].
+
+  scan_objs[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- dets_v9:scan_objs[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  slot_objs[Arg0, Arg1, Out] :- dets_v9:slot_objs[Arg0, Arg1, Out].
+
+  table_parameters[Arg0, Out] :- dets_v9:table_parameters[Arg0, Out].
+
+  try_bchunk_header[Arg0, Arg1, Out] :- dets_v9:try_bchunk_header[Arg0, Arg1, Out].
+
+  v_segments[Arg0, Out] :- dets_v9:v_segments[Arg0, Out].
+
+  write_cache[Arg0, Out] :- dets_v9:write_cache[Arg0, Out].
+
+}.

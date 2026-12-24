@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_connection_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_connection_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    init[_, _].
+    start_channel[_, _, _, _, _, _, _, _, _].
+    start_link[_, _, _, _, _].
+    tcpip_fwd_supervisor[_, _].
+  }.
+
+  init[Arg0, Out] :- ssh_connection_sup:init[Arg0, Out].
+
+  start_channel[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- ssh_connection_sup:start_channel[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection_sup:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tcpip_fwd_supervisor[Arg0, Out] :- ssh_connection_sup:tcpip_fwd_supervisor[Arg0, Out].
+
+}.

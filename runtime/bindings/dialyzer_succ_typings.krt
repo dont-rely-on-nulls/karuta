@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_succ_typings] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_succ_typings, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    add_to_result[_, _, _, _].
+    analyze_callgraph[_, _, _, _, _, _].
+    collect_warnings[_, _, _].
+    find_depends_on[_, _, _].
+    find_succ_types_for_scc[_, _, _].
+    get_warnings[_, _, _, _, _, _, _].
+    refine_one_module[_, _, _].
+  }.
+
+  add_to_result[Arg0, Arg1, Arg2, Out] :- dialyzer_succ_typings:add_to_result[Arg0, Arg1, Arg2, Out].
+
+  analyze_callgraph[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dialyzer_succ_typings:analyze_callgraph[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  collect_warnings[Arg0, Arg1, Out] :- dialyzer_succ_typings:collect_warnings[Arg0, Arg1, Out].
+
+  find_depends_on[Arg0, Arg1, Out] :- dialyzer_succ_typings:find_depends_on[Arg0, Arg1, Out].
+
+  find_succ_types_for_scc[Arg0, Arg1, Out] :- dialyzer_succ_typings:find_succ_types_for_scc[Arg0, Arg1, Out].
+
+  get_warnings[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- dialyzer_succ_typings:get_warnings[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  refine_one_module[Arg0, Arg1, Out] :- dialyzer_succ_typings:refine_one_module[Arg0, Arg1, Out].
+
+}.

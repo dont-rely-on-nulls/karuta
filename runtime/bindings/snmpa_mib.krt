@@ -1,0 +1,117 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    backup[_, _, _].
+    code_change[_, _, _, _].
+    disable_cache[_, _].
+    disable_cache_autogc[_, _].
+    dump[_, _].
+    dump[_, _, _].
+    enable_cache[_, _].
+    enable_cache_autogc[_, _].
+    gc_cache[_, _].
+    gc_cache[_, _, _].
+    gc_cache[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_, _].
+    info[_, _, _].
+    init[_, _].
+    invalidate_cache[_, _].
+    load_mibs[_, _, _, _].
+    lookup[_, _, _].
+    next[_, _, _, _].
+    register_subagent[_, _, _, _].
+    start_link[_, _, _, _].
+    stop[_, _].
+    subscribe_gc_events[_, _].
+    terminate[_, _, _].
+    unload_mibs[_, _, _, _].
+    unregister_subagent[_, _, _].
+    unsubscribe_gc_events[_, _].
+    update_cache_age[_, _, _].
+    update_cache_gclimit[_, _, _].
+    verbosity[_, _, _].
+    whereis_mib[_, _, _].
+    which_cache_size[_, _].
+    which_mib[_, _, _].
+    which_mibs[_, _].
+  }.
+
+  backup[Arg0, Arg1, Out] :- snmpa_mib:backup[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- snmpa_mib:code_change[Arg0, Arg1, Arg2, Out].
+
+  disable_cache[Arg0, Out] :- snmpa_mib:disable_cache[Arg0, Out].
+
+  disable_cache_autogc[Arg0, Out] :- snmpa_mib:disable_cache_autogc[Arg0, Out].
+
+  dump[Arg0, Out] :- snmpa_mib:dump[Arg0, Out].
+
+  dump[Arg0, Arg1, Out] :- snmpa_mib:dump[Arg0, Arg1, Out].
+
+  enable_cache[Arg0, Out] :- snmpa_mib:enable_cache[Arg0, Out].
+
+  enable_cache_autogc[Arg0, Out] :- snmpa_mib:enable_cache_autogc[Arg0, Out].
+
+  gc_cache[Arg0, Out] :- snmpa_mib:gc_cache[Arg0, Out].
+
+  gc_cache[Arg0, Arg1, Out] :- snmpa_mib:gc_cache[Arg0, Arg1, Out].
+
+  gc_cache[Arg0, Arg1, Arg2, Out] :- snmpa_mib:gc_cache[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmpa_mib:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- snmpa_mib:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- snmpa_mib:handle_info[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- snmpa_mib:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- snmpa_mib:info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- snmpa_mib:init[Arg0, Out].
+
+  invalidate_cache[Arg0, Out] :- snmpa_mib:invalidate_cache[Arg0, Out].
+
+  load_mibs[Arg0, Arg1, Arg2, Out] :- snmpa_mib:load_mibs[Arg0, Arg1, Arg2, Out].
+
+  lookup[Arg0, Arg1, Out] :- snmpa_mib:lookup[Arg0, Arg1, Out].
+
+  next[Arg0, Arg1, Arg2, Out] :- snmpa_mib:next[Arg0, Arg1, Arg2, Out].
+
+  register_subagent[Arg0, Arg1, Arg2, Out] :- snmpa_mib:register_subagent[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- snmpa_mib:start_link[Arg0, Arg1, Arg2, Out].
+
+  stop[Arg0, Out] :- snmpa_mib:stop[Arg0, Out].
+
+  subscribe_gc_events[Arg0, Out] :- snmpa_mib:subscribe_gc_events[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- snmpa_mib:terminate[Arg0, Arg1, Out].
+
+  unload_mibs[Arg0, Arg1, Arg2, Out] :- snmpa_mib:unload_mibs[Arg0, Arg1, Arg2, Out].
+
+  unregister_subagent[Arg0, Arg1, Out] :- snmpa_mib:unregister_subagent[Arg0, Arg1, Out].
+
+  unsubscribe_gc_events[Arg0, Out] :- snmpa_mib:unsubscribe_gc_events[Arg0, Out].
+
+  update_cache_age[Arg0, Arg1, Out] :- snmpa_mib:update_cache_age[Arg0, Arg1, Out].
+
+  update_cache_gclimit[Arg0, Arg1, Out] :- snmpa_mib:update_cache_gclimit[Arg0, Arg1, Out].
+
+  verbosity[Arg0, Arg1, Out] :- snmpa_mib:verbosity[Arg0, Arg1, Out].
+
+  whereis_mib[Arg0, Arg1, Out] :- snmpa_mib:whereis_mib[Arg0, Arg1, Out].
+
+  which_cache_size[Arg0, Out] :- snmpa_mib:which_cache_size[Arg0, Out].
+
+  which_mib[Arg0, Arg1, Out] :- snmpa_mib:which_mib[Arg0, Arg1, Out].
+
+  which_mibs[Arg0, Out] :- snmpa_mib:which_mibs[Arg0, Out].
+
+}.

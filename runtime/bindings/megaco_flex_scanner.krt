@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_flex_scanner] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_flex_scanner, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    is_enabled[_].
+    is_reentrant_enabled[_].
+    is_scanner_port[_, _, _].
+    scan[_, _, _].
+    start[_].
+    start[_, _].
+    stop[_, _].
+  }.
+
+  is_enabled[Out] :- megaco_flex_scanner:is_enabled[Out].
+
+  is_reentrant_enabled[Out] :- megaco_flex_scanner:is_reentrant_enabled[Out].
+
+  is_scanner_port[Arg0, Arg1, Out] :- megaco_flex_scanner:is_scanner_port[Arg0, Arg1, Out].
+
+  scan[Arg0, Arg1, Out] :- megaco_flex_scanner:scan[Arg0, Arg1, Out].
+
+  start[Out] :- megaco_flex_scanner:start[Out].
+
+  start[Arg0, Out] :- megaco_flex_scanner:start[Arg0, Out].
+
+  stop[Arg0, Out] :- megaco_flex_scanner:stop[Arg0, Out].
+
+}.

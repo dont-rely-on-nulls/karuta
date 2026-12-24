@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxHelpEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxHelpEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getId[_, _].
+    getOrigin[_, _].
+    getPosition[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    isCommandEvent[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setOrigin[_, _, _].
+    setPosition[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getId[Arg0, Out] :- wxHelpEvent:getId[Arg0, Out].
+
+  getOrigin[Arg0, Out] :- wxHelpEvent:getOrigin[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxHelpEvent:getPosition[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxHelpEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxHelpEvent:getTimestamp[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxHelpEvent:isCommandEvent[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxHelpEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxHelpEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setOrigin[Arg0, Arg1, Out] :- wxHelpEvent:setOrigin[Arg0, Arg1, Out].
+
+  setPosition[Arg0, Arg1, Out] :- wxHelpEvent:setPosition[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxHelpEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxHelpEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxHelpEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxHelpEvent:stopPropagation[Arg0, Out].
+
+}.

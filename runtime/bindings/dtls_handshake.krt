@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dtls_handshake] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dtls_handshake, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    client_hello[_, _, _, _, _, _, _].
+    client_hello[_, _, _, _, _, _, _, _, _].
+    cookie[_, _, _, _, _].
+    encode_handshake[_, _, _, _].
+    fragment_handshake[_, _, _].
+    get_dtls_handshake[_, _, _, _, _].
+    hello[_, _, _, _, _].
+    hello[_, _, _, _, _, _].
+    hello_verify_request[_, _, _].
+  }.
+
+  client_hello[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- dtls_handshake:client_hello[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  client_hello[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- dtls_handshake:client_hello[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  cookie[Arg0, Arg1, Arg2, Arg3, Out] :- dtls_handshake:cookie[Arg0, Arg1, Arg2, Arg3, Out].
+
+  encode_handshake[Arg0, Arg1, Arg2, Out] :- dtls_handshake:encode_handshake[Arg0, Arg1, Arg2, Out].
+
+  fragment_handshake[Arg0, Arg1, Out] :- dtls_handshake:fragment_handshake[Arg0, Arg1, Out].
+
+  get_dtls_handshake[Arg0, Arg1, Arg2, Arg3, Out] :- dtls_handshake:get_dtls_handshake[Arg0, Arg1, Arg2, Arg3, Out].
+
+  hello[Arg0, Arg1, Arg2, Arg3, Out] :- dtls_handshake:hello[Arg0, Arg1, Arg2, Arg3, Out].
+
+  hello[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dtls_handshake:hello[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  hello_verify_request[Arg0, Arg1, Out] :- dtls_handshake:hello_verify_request[Arg0, Arg1, Out].
+
+}.

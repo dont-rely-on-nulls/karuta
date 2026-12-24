@@ -1,0 +1,120 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxUpdateUIEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxUpdateUIEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    canUpdate[_, _].
+    check[_, _, _].
+    enable[_, _, _].
+    getChecked[_, _].
+    getClientData[_, _].
+    getEnabled[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getMode[_].
+    getSelection[_, _].
+    getSetChecked[_, _].
+    getSetEnabled[_, _].
+    getSetShown[_, _].
+    getSetText[_, _].
+    getShown[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getText[_, _].
+    getTimestamp[_, _].
+    getUpdateInterval[_].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resetUpdateTime[_].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setMode[_, _].
+    setString[_, _, _].
+    setText[_, _, _].
+    setUpdateInterval[_, _].
+    shouldPropagate[_, _].
+    show[_, _, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  canUpdate[Arg0, Out] :- wxUpdateUIEvent:canUpdate[Arg0, Out].
+
+  check[Arg0, Arg1, Out] :- wxUpdateUIEvent:check[Arg0, Arg1, Out].
+
+  enable[Arg0, Arg1, Out] :- wxUpdateUIEvent:enable[Arg0, Arg1, Out].
+
+  getChecked[Arg0, Out] :- wxUpdateUIEvent:getChecked[Arg0, Out].
+
+  getClientData[Arg0, Out] :- wxUpdateUIEvent:getClientData[Arg0, Out].
+
+  getEnabled[Arg0, Out] :- wxUpdateUIEvent:getEnabled[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxUpdateUIEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxUpdateUIEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxUpdateUIEvent:getInt[Arg0, Out].
+
+  getMode[Out] :- wxUpdateUIEvent:getMode[Out].
+
+  getSelection[Arg0, Out] :- wxUpdateUIEvent:getSelection[Arg0, Out].
+
+  getSetChecked[Arg0, Out] :- wxUpdateUIEvent:getSetChecked[Arg0, Out].
+
+  getSetEnabled[Arg0, Out] :- wxUpdateUIEvent:getSetEnabled[Arg0, Out].
+
+  getSetShown[Arg0, Out] :- wxUpdateUIEvent:getSetShown[Arg0, Out].
+
+  getSetText[Arg0, Out] :- wxUpdateUIEvent:getSetText[Arg0, Out].
+
+  getShown[Arg0, Out] :- wxUpdateUIEvent:getShown[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxUpdateUIEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxUpdateUIEvent:getString[Arg0, Out].
+
+  getText[Arg0, Out] :- wxUpdateUIEvent:getText[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxUpdateUIEvent:getTimestamp[Arg0, Out].
+
+  getUpdateInterval[Out] :- wxUpdateUIEvent:getUpdateInterval[Out].
+
+  isChecked[Arg0, Out] :- wxUpdateUIEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxUpdateUIEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxUpdateUIEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxUpdateUIEvent:parent_class[Arg0, Out].
+
+  resetUpdateTime[Out] :- wxUpdateUIEvent:resetUpdateTime[Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxUpdateUIEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxUpdateUIEvent:setInt[Arg0, Arg1, Out].
+
+  setMode[Arg0, Out] :- wxUpdateUIEvent:setMode[Arg0, Out].
+
+  setString[Arg0, Arg1, Out] :- wxUpdateUIEvent:setString[Arg0, Arg1, Out].
+
+  setText[Arg0, Arg1, Out] :- wxUpdateUIEvent:setText[Arg0, Arg1, Out].
+
+  setUpdateInterval[Arg0, Out] :- wxUpdateUIEvent:setUpdateInterval[Arg0, Out].
+
+  shouldPropagate[Arg0, Out] :- wxUpdateUIEvent:shouldPropagate[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxUpdateUIEvent:show[Arg0, Arg1, Out].
+
+  skip[Arg0, Out] :- wxUpdateUIEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxUpdateUIEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxUpdateUIEvent:stopPropagation[Arg0, Out].
+
+}.

@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[release_handler_1] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[release_handler_1, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    check_old_processes[_, _, _].
+    check_script[_, _, _].
+    eval_script[_, _].
+    eval_script[_, _, _, _, _, _].
+    get_current_vsn[_, _].
+    get_supervised_procs[_].
+  }.
+
+  check_old_processes[Arg0, Arg1, Out] :- release_handler_1:check_old_processes[Arg0, Arg1, Out].
+
+  check_script[Arg0, Arg1, Out] :- release_handler_1:check_script[Arg0, Arg1, Out].
+
+  eval_script[Arg0, Out] :- release_handler_1:eval_script[Arg0, Out].
+
+  eval_script[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- release_handler_1:eval_script[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  get_current_vsn[Arg0, Out] :- release_handler_1:get_current_vsn[Arg0, Out].
+
+  get_supervised_procs[Out] :- release_handler_1:get_supervised_procs[Out].
+
+}.

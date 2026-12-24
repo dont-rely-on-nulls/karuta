@@ -1,0 +1,210 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    call[_, _, _, _].
+    cancel[_, _, _].
+    cast[_, _, _, _].
+    conn_info[_, _].
+    conn_info[_, _, _].
+    connect[_, _, _, _, _].
+    connect[_, _, _, _, _, _].
+    decode_binary_term_id[_, _, _].
+    decode_sdp[_, _].
+    disable_trace[_].
+    disconnect[_, _, _].
+    enable_trace[_, _, _].
+    encode_actions[_, _, _, _].
+    encode_binary_term_id[_, _, _].
+    encode_sdp[_, _].
+    eval_digit_map[_, _].
+    eval_digit_map[_, _, _].
+    format_long_timestamp[_, _].
+    format_long_timestamp[_, _, _].
+    format_short_timestamp[_, _].
+    format_short_timestamp[_, _, _].
+    format_timestamp[_, _].
+    format_timestamp[_, _, _].
+    formated_long_timestamp[_].
+    formated_short_timestamp[_].
+    formated_timestamp[_].
+    get_sdp_record_from_PropertyGroup[_, _, _].
+    get_stats[_].
+    get_stats[_, _].
+    get_stats[_, _, _].
+    info[_].
+    ms[_].
+    nc[_].
+    nc[_, _].
+    ni[_].
+    ni[_, _].
+    parse_digit_map[_, _].
+    print_version_info[_].
+    print_version_info[_, _].
+    process_received_message[_, _, _, _, _].
+    process_received_message[_, _, _, _, _, _].
+    receive_message[_, _, _, _, _].
+    receive_message[_, _, _, _, _, _].
+    report_digit_event[_, _, _].
+    report_event[_, _, _, _, _].
+    report_event[_, _, _, _, _, _].
+    reset_stats[_].
+    reset_stats[_, _].
+    set_trace[_, _].
+    start[_].
+    start_user[_, _, _].
+    stop[_].
+    stop_user[_, _].
+    system_info[_].
+    system_info[_, _].
+    test_digit_event[_, _, _].
+    test_reply[_, _, _, _, _, _].
+    test_request[_, _, _, _, _, _].
+    token_tag2string[_, _].
+    token_tag2string[_, _, _].
+    token_tag2string[_, _, _, _].
+    update_conn_info[_, _, _, _].
+    update_user_info[_, _, _, _].
+    user_info[_, _].
+    user_info[_, _, _].
+    versions1[_].
+    versions2[_].
+  }.
+
+  call[Arg0, Arg1, Arg2, Out] :- megaco:call[Arg0, Arg1, Arg2, Out].
+
+  cancel[Arg0, Arg1, Out] :- megaco:cancel[Arg0, Arg1, Out].
+
+  cast[Arg0, Arg1, Arg2, Out] :- megaco:cast[Arg0, Arg1, Arg2, Out].
+
+  conn_info[Arg0, Out] :- megaco:conn_info[Arg0, Out].
+
+  conn_info[Arg0, Arg1, Out] :- megaco:conn_info[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- megaco:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco:connect[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  decode_binary_term_id[Arg0, Arg1, Out] :- megaco:decode_binary_term_id[Arg0, Arg1, Out].
+
+  decode_sdp[Arg0, Out] :- megaco:decode_sdp[Arg0, Out].
+
+  disable_trace[Out] :- megaco:disable_trace[Out].
+
+  disconnect[Arg0, Arg1, Out] :- megaco:disconnect[Arg0, Arg1, Out].
+
+  enable_trace[Arg0, Arg1, Out] :- megaco:enable_trace[Arg0, Arg1, Out].
+
+  encode_actions[Arg0, Arg1, Arg2, Out] :- megaco:encode_actions[Arg0, Arg1, Arg2, Out].
+
+  encode_binary_term_id[Arg0, Arg1, Out] :- megaco:encode_binary_term_id[Arg0, Arg1, Out].
+
+  encode_sdp[Arg0, Out] :- megaco:encode_sdp[Arg0, Out].
+
+  eval_digit_map[Arg0, Out] :- megaco:eval_digit_map[Arg0, Out].
+
+  eval_digit_map[Arg0, Arg1, Out] :- megaco:eval_digit_map[Arg0, Arg1, Out].
+
+  format_long_timestamp[Arg0, Out] :- megaco:format_long_timestamp[Arg0, Out].
+
+  format_long_timestamp[Arg0, Arg1, Out] :- megaco:format_long_timestamp[Arg0, Arg1, Out].
+
+  format_short_timestamp[Arg0, Out] :- megaco:format_short_timestamp[Arg0, Out].
+
+  format_short_timestamp[Arg0, Arg1, Out] :- megaco:format_short_timestamp[Arg0, Arg1, Out].
+
+  format_timestamp[Arg0, Out] :- megaco:format_timestamp[Arg0, Out].
+
+  format_timestamp[Arg0, Arg1, Out] :- megaco:format_timestamp[Arg0, Arg1, Out].
+
+  formated_long_timestamp[Out] :- megaco:formated_long_timestamp[Out].
+
+  formated_short_timestamp[Out] :- megaco:formated_short_timestamp[Out].
+
+  formated_timestamp[Out] :- megaco:formated_timestamp[Out].
+
+  get_sdp_record_from_PropertyGroup[Arg0, Arg1, Out] :- megaco:get_sdp_record_from_PropertyGroup[Arg0, Arg1, Out].
+
+  get_stats[Out] :- megaco:get_stats[Out].
+
+  get_stats[Arg0, Out] :- megaco:get_stats[Arg0, Out].
+
+  get_stats[Arg0, Arg1, Out] :- megaco:get_stats[Arg0, Arg1, Out].
+
+  info[Out] :- megaco:info[Out].
+
+  ms[Out] :- megaco:ms[Out].
+
+  nc[Out] :- megaco:nc[Out].
+
+  nc[Arg0, Out] :- megaco:nc[Arg0, Out].
+
+  ni[Out] :- megaco:ni[Out].
+
+  ni[Arg0, Out] :- megaco:ni[Arg0, Out].
+
+  parse_digit_map[Arg0, Out] :- megaco:parse_digit_map[Arg0, Out].
+
+  print_version_info[Out] :- megaco:print_version_info[Out].
+
+  print_version_info[Arg0, Out] :- megaco:print_version_info[Arg0, Out].
+
+  process_received_message[Arg0, Arg1, Arg2, Arg3, Out] :- megaco:process_received_message[Arg0, Arg1, Arg2, Arg3, Out].
+
+  process_received_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco:process_received_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  receive_message[Arg0, Arg1, Arg2, Arg3, Out] :- megaco:receive_message[Arg0, Arg1, Arg2, Arg3, Out].
+
+  receive_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco:receive_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  report_digit_event[Arg0, Arg1, Out] :- megaco:report_digit_event[Arg0, Arg1, Out].
+
+  report_event[Arg0, Arg1, Arg2, Arg3, Out] :- megaco:report_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  report_event[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco:report_event[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  reset_stats[Out] :- megaco:reset_stats[Out].
+
+  reset_stats[Arg0, Out] :- megaco:reset_stats[Arg0, Out].
+
+  set_trace[Arg0, Out] :- megaco:set_trace[Arg0, Out].
+
+  start[Out] :- megaco:start[Out].
+
+  start_user[Arg0, Arg1, Out] :- megaco:start_user[Arg0, Arg1, Out].
+
+  stop[Out] :- megaco:stop[Out].
+
+  stop_user[Arg0, Out] :- megaco:stop_user[Arg0, Out].
+
+  system_info[Out] :- megaco:system_info[Out].
+
+  system_info[Arg0, Out] :- megaco:system_info[Arg0, Out].
+
+  test_digit_event[Arg0, Arg1, Out] :- megaco:test_digit_event[Arg0, Arg1, Out].
+
+  test_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco:test_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  test_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco:test_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  token_tag2string[Arg0, Out] :- megaco:token_tag2string[Arg0, Out].
+
+  token_tag2string[Arg0, Arg1, Out] :- megaco:token_tag2string[Arg0, Arg1, Out].
+
+  token_tag2string[Arg0, Arg1, Arg2, Out] :- megaco:token_tag2string[Arg0, Arg1, Arg2, Out].
+
+  update_conn_info[Arg0, Arg1, Arg2, Out] :- megaco:update_conn_info[Arg0, Arg1, Arg2, Out].
+
+  update_user_info[Arg0, Arg1, Arg2, Out] :- megaco:update_user_info[Arg0, Arg1, Arg2, Out].
+
+  user_info[Arg0, Out] :- megaco:user_info[Arg0, Out].
+
+  user_info[Arg0, Arg1, Out] :- megaco:user_info[Arg0, Arg1, Out].
+
+  versions1[Out] :- megaco:versions1[Out].
+
+  versions2[Out] :- megaco:versions2[Out].
+
+}.

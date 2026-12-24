@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_dict] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_dict, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    atom[_, _, _].
+    atom_table[_, _].
+    export[_, _, _, _, _].
+    export_table[_, _].
+    fname[_, _, _].
+    highest_opcode[_, _].
+    import[_, _, _, _, _].
+    import_table[_, _].
+    lambda[_, _, _, _].
+    lambda_table[_, _].
+    line[_, _, _, _].
+    line_table[_, _].
+    literal[_, _, _].
+    literal_table[_, _].
+    local[_, _, _, _, _].
+    local_table[_, _].
+    new[_].
+    opcode[_, _, _].
+    string[_, _, _].
+    string_table[_, _].
+    type[_, _, _].
+    type_table[_, _].
+  }.
+
+  atom[Arg0, Arg1, Out] :- beam_dict:atom[Arg0, Arg1, Out].
+
+  atom_table[Arg0, Out] :- beam_dict:atom_table[Arg0, Out].
+
+  export[Arg0, Arg1, Arg2, Arg3, Out] :- beam_dict:export[Arg0, Arg1, Arg2, Arg3, Out].
+
+  export_table[Arg0, Out] :- beam_dict:export_table[Arg0, Out].
+
+  fname[Arg0, Arg1, Out] :- beam_dict:fname[Arg0, Arg1, Out].
+
+  highest_opcode[Arg0, Out] :- beam_dict:highest_opcode[Arg0, Out].
+
+  import[Arg0, Arg1, Arg2, Arg3, Out] :- beam_dict:import[Arg0, Arg1, Arg2, Arg3, Out].
+
+  import_table[Arg0, Out] :- beam_dict:import_table[Arg0, Out].
+
+  lambda[Arg0, Arg1, Arg2, Out] :- beam_dict:lambda[Arg0, Arg1, Arg2, Out].
+
+  lambda_table[Arg0, Out] :- beam_dict:lambda_table[Arg0, Out].
+
+  line[Arg0, Arg1, Arg2, Out] :- beam_dict:line[Arg0, Arg1, Arg2, Out].
+
+  line_table[Arg0, Out] :- beam_dict:line_table[Arg0, Out].
+
+  literal[Arg0, Arg1, Out] :- beam_dict:literal[Arg0, Arg1, Out].
+
+  literal_table[Arg0, Out] :- beam_dict:literal_table[Arg0, Out].
+
+  local[Arg0, Arg1, Arg2, Arg3, Out] :- beam_dict:local[Arg0, Arg1, Arg2, Arg3, Out].
+
+  local_table[Arg0, Out] :- beam_dict:local_table[Arg0, Out].
+
+  new[Out] :- beam_dict:new[Out].
+
+  opcode[Arg0, Arg1, Out] :- beam_dict:opcode[Arg0, Arg1, Out].
+
+  string[Arg0, Arg1, Out] :- beam_dict:string[Arg0, Arg1, Out].
+
+  string_table[Arg0, Out] :- beam_dict:string_table[Arg0, Out].
+
+  type[Arg0, Arg1, Out] :- beam_dict:type[Arg0, Arg1, Out].
+
+  type_table[Arg0, Out] :- beam_dict:type_table[Arg0, Out].
+
+}.

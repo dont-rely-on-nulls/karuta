@@ -1,0 +1,120 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[sys] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[sys, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    behaviour_info[_, _].
+    change_code[_, _, _, _, _].
+    change_code[_, _, _, _, _, _].
+    debug_options[_, _].
+    get_debug[_, _, _, _].
+    get_log[_, _].
+    get_state[_, _].
+    get_state[_, _, _].
+    get_status[_, _].
+    get_status[_, _, _].
+    handle_debug[_, _, _, _, _].
+    handle_system_msg[_, _, _, _, _, _, _].
+    handle_system_msg[_, _, _, _, _, _, _, _].
+    install[_, _, _].
+    install[_, _, _, _].
+    log[_, _, _].
+    log[_, _, _, _].
+    log_to_file[_, _, _].
+    log_to_file[_, _, _, _].
+    no_debug[_, _].
+    no_debug[_, _, _].
+    print_log[_, _].
+    remove[_, _, _].
+    remove[_, _, _, _].
+    replace_state[_, _, _].
+    replace_state[_, _, _, _].
+    resume[_, _].
+    resume[_, _, _].
+    statistics[_, _, _].
+    statistics[_, _, _, _].
+    suspend[_, _].
+    suspend[_, _, _].
+    suspend_loop_hib[_, _, _, _, _, _, _].
+    terminate[_, _, _].
+    terminate[_, _, _, _].
+    trace[_, _, _].
+    trace[_, _, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- sys:behaviour_info[Arg0, Out].
+
+  change_code[Arg0, Arg1, Arg2, Arg3, Out] :- sys:change_code[Arg0, Arg1, Arg2, Arg3, Out].
+
+  change_code[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- sys:change_code[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  debug_options[Arg0, Out] :- sys:debug_options[Arg0, Out].
+
+  get_debug[Arg0, Arg1, Arg2, Out] :- sys:get_debug[Arg0, Arg1, Arg2, Out].
+
+  get_log[Arg0, Out] :- sys:get_log[Arg0, Out].
+
+  get_state[Arg0, Out] :- sys:get_state[Arg0, Out].
+
+  get_state[Arg0, Arg1, Out] :- sys:get_state[Arg0, Arg1, Out].
+
+  get_status[Arg0, Out] :- sys:get_status[Arg0, Out].
+
+  get_status[Arg0, Arg1, Out] :- sys:get_status[Arg0, Arg1, Out].
+
+  handle_debug[Arg0, Arg1, Arg2, Arg3, Out] :- sys:handle_debug[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_system_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- sys:handle_system_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  handle_system_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- sys:handle_system_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  install[Arg0, Arg1, Out] :- sys:install[Arg0, Arg1, Out].
+
+  install[Arg0, Arg1, Arg2, Out] :- sys:install[Arg0, Arg1, Arg2, Out].
+
+  log[Arg0, Arg1, Out] :- sys:log[Arg0, Arg1, Out].
+
+  log[Arg0, Arg1, Arg2, Out] :- sys:log[Arg0, Arg1, Arg2, Out].
+
+  log_to_file[Arg0, Arg1, Out] :- sys:log_to_file[Arg0, Arg1, Out].
+
+  log_to_file[Arg0, Arg1, Arg2, Out] :- sys:log_to_file[Arg0, Arg1, Arg2, Out].
+
+  no_debug[Arg0, Out] :- sys:no_debug[Arg0, Out].
+
+  no_debug[Arg0, Arg1, Out] :- sys:no_debug[Arg0, Arg1, Out].
+
+  print_log[Arg0, Out] :- sys:print_log[Arg0, Out].
+
+  remove[Arg0, Arg1, Out] :- sys:remove[Arg0, Arg1, Out].
+
+  remove[Arg0, Arg1, Arg2, Out] :- sys:remove[Arg0, Arg1, Arg2, Out].
+
+  replace_state[Arg0, Arg1, Out] :- sys:replace_state[Arg0, Arg1, Out].
+
+  replace_state[Arg0, Arg1, Arg2, Out] :- sys:replace_state[Arg0, Arg1, Arg2, Out].
+
+  resume[Arg0, Out] :- sys:resume[Arg0, Out].
+
+  resume[Arg0, Arg1, Out] :- sys:resume[Arg0, Arg1, Out].
+
+  statistics[Arg0, Arg1, Out] :- sys:statistics[Arg0, Arg1, Out].
+
+  statistics[Arg0, Arg1, Arg2, Out] :- sys:statistics[Arg0, Arg1, Arg2, Out].
+
+  suspend[Arg0, Out] :- sys:suspend[Arg0, Out].
+
+  suspend[Arg0, Arg1, Out] :- sys:suspend[Arg0, Arg1, Out].
+
+  suspend_loop_hib[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- sys:suspend_loop_hib[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  terminate[Arg0, Arg1, Out] :- sys:terminate[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- sys:terminate[Arg0, Arg1, Arg2, Out].
+
+  trace[Arg0, Arg1, Out] :- sys:trace[Arg0, Arg1, Out].
+
+  trace[Arg0, Arg1, Arg2, Out] :- sys:trace[Arg0, Arg1, Arg2, Out].
+
+}.

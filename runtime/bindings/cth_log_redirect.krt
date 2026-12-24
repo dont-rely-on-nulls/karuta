@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cth_log_redirect] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cth_log_redirect, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_remote_events[_, _].
+    id[_, _].
+    init[_, _].
+    init[_, _, _].
+    log[_, _, _].
+    post_end_per_group[_, _, _, _, _, _].
+    post_end_per_suite[_, _, _, _, _].
+    post_end_per_testcase[_, _, _, _, _, _].
+    post_init_per_group[_, _, _, _, _, _].
+    post_init_per_testcase[_, _, _, _, _, _].
+    pre_end_per_group[_, _, _, _, _].
+    pre_end_per_suite[_, _, _, _].
+    pre_end_per_testcase[_, _, _, _, _].
+    pre_init_per_group[_, _, _, _, _].
+    pre_init_per_suite[_, _, _, _].
+    pre_init_per_testcase[_, _, _, _, _].
+    terminate[_, _].
+    terminate[_, _, _].
+  }.
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- cth_log_redirect:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- cth_log_redirect:handle_cast[Arg0, Arg1, Out].
+
+  handle_remote_events[Arg0, Out] :- cth_log_redirect:handle_remote_events[Arg0, Out].
+
+  id[Arg0, Out] :- cth_log_redirect:id[Arg0, Out].
+
+  init[Arg0, Out] :- cth_log_redirect:init[Arg0, Out].
+
+  init[Arg0, Arg1, Out] :- cth_log_redirect:init[Arg0, Arg1, Out].
+
+  log[Arg0, Arg1, Out] :- cth_log_redirect:log[Arg0, Arg1, Out].
+
+  post_end_per_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cth_log_redirect:post_end_per_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  post_end_per_suite[Arg0, Arg1, Arg2, Arg3, Out] :- cth_log_redirect:post_end_per_suite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  post_end_per_testcase[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cth_log_redirect:post_end_per_testcase[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  post_init_per_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cth_log_redirect:post_init_per_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  post_init_per_testcase[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cth_log_redirect:post_init_per_testcase[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  pre_end_per_group[Arg0, Arg1, Arg2, Arg3, Out] :- cth_log_redirect:pre_end_per_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pre_end_per_suite[Arg0, Arg1, Arg2, Out] :- cth_log_redirect:pre_end_per_suite[Arg0, Arg1, Arg2, Out].
+
+  pre_end_per_testcase[Arg0, Arg1, Arg2, Arg3, Out] :- cth_log_redirect:pre_end_per_testcase[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pre_init_per_group[Arg0, Arg1, Arg2, Arg3, Out] :- cth_log_redirect:pre_init_per_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pre_init_per_suite[Arg0, Arg1, Arg2, Out] :- cth_log_redirect:pre_init_per_suite[Arg0, Arg1, Arg2, Out].
+
+  pre_init_per_testcase[Arg0, Arg1, Arg2, Arg3, Out] :- cth_log_redirect:pre_init_per_testcase[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Out] :- cth_log_redirect:terminate[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- cth_log_redirect:terminate[Arg0, Arg1, Out].
+
+}.

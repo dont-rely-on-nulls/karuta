@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPageSetupDialogData] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPageSetupDialogData, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    enableHelp[_, _, _].
+    enableMargins[_, _, _].
+    enableOrientation[_, _, _].
+    enablePaper[_, _, _].
+    enablePrinter[_, _, _].
+    getDefaultInfo[_, _].
+    getDefaultMinMargins[_, _].
+    getEnableHelp[_, _].
+    getEnableMargins[_, _].
+    getEnableOrientation[_, _].
+    getEnablePaper[_, _].
+    getEnablePrinter[_, _].
+    getMarginBottomRight[_, _].
+    getMarginTopLeft[_, _].
+    getMinMarginBottomRight[_, _].
+    getMinMarginTopLeft[_, _].
+    getPaperId[_, _].
+    getPaperSize[_, _].
+    getPrintData[_, _].
+    isOk[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setDefaultInfo[_, _, _].
+    setDefaultMinMargins[_, _, _].
+    setMarginBottomRight[_, _, _].
+    setMarginTopLeft[_, _, _].
+    setMinMarginBottomRight[_, _, _].
+    setMinMarginTopLeft[_, _, _].
+    setPaperId[_, _, _].
+    setPaperSize[_, _, _].
+    setPrintData[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxPageSetupDialogData:destroy[Arg0, Out].
+
+  enableHelp[Arg0, Arg1, Out] :- wxPageSetupDialogData:enableHelp[Arg0, Arg1, Out].
+
+  enableMargins[Arg0, Arg1, Out] :- wxPageSetupDialogData:enableMargins[Arg0, Arg1, Out].
+
+  enableOrientation[Arg0, Arg1, Out] :- wxPageSetupDialogData:enableOrientation[Arg0, Arg1, Out].
+
+  enablePaper[Arg0, Arg1, Out] :- wxPageSetupDialogData:enablePaper[Arg0, Arg1, Out].
+
+  enablePrinter[Arg0, Arg1, Out] :- wxPageSetupDialogData:enablePrinter[Arg0, Arg1, Out].
+
+  getDefaultInfo[Arg0, Out] :- wxPageSetupDialogData:getDefaultInfo[Arg0, Out].
+
+  getDefaultMinMargins[Arg0, Out] :- wxPageSetupDialogData:getDefaultMinMargins[Arg0, Out].
+
+  getEnableHelp[Arg0, Out] :- wxPageSetupDialogData:getEnableHelp[Arg0, Out].
+
+  getEnableMargins[Arg0, Out] :- wxPageSetupDialogData:getEnableMargins[Arg0, Out].
+
+  getEnableOrientation[Arg0, Out] :- wxPageSetupDialogData:getEnableOrientation[Arg0, Out].
+
+  getEnablePaper[Arg0, Out] :- wxPageSetupDialogData:getEnablePaper[Arg0, Out].
+
+  getEnablePrinter[Arg0, Out] :- wxPageSetupDialogData:getEnablePrinter[Arg0, Out].
+
+  getMarginBottomRight[Arg0, Out] :- wxPageSetupDialogData:getMarginBottomRight[Arg0, Out].
+
+  getMarginTopLeft[Arg0, Out] :- wxPageSetupDialogData:getMarginTopLeft[Arg0, Out].
+
+  getMinMarginBottomRight[Arg0, Out] :- wxPageSetupDialogData:getMinMarginBottomRight[Arg0, Out].
+
+  getMinMarginTopLeft[Arg0, Out] :- wxPageSetupDialogData:getMinMarginTopLeft[Arg0, Out].
+
+  getPaperId[Arg0, Out] :- wxPageSetupDialogData:getPaperId[Arg0, Out].
+
+  getPaperSize[Arg0, Out] :- wxPageSetupDialogData:getPaperSize[Arg0, Out].
+
+  getPrintData[Arg0, Out] :- wxPageSetupDialogData:getPrintData[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxPageSetupDialogData:isOk[Arg0, Out].
+
+  new[Out] :- wxPageSetupDialogData:new[Out].
+
+  new[Arg0, Out] :- wxPageSetupDialogData:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxPageSetupDialogData:parent_class[Arg0, Out].
+
+  setDefaultInfo[Arg0, Arg1, Out] :- wxPageSetupDialogData:setDefaultInfo[Arg0, Arg1, Out].
+
+  setDefaultMinMargins[Arg0, Arg1, Out] :- wxPageSetupDialogData:setDefaultMinMargins[Arg0, Arg1, Out].
+
+  setMarginBottomRight[Arg0, Arg1, Out] :- wxPageSetupDialogData:setMarginBottomRight[Arg0, Arg1, Out].
+
+  setMarginTopLeft[Arg0, Arg1, Out] :- wxPageSetupDialogData:setMarginTopLeft[Arg0, Arg1, Out].
+
+  setMinMarginBottomRight[Arg0, Arg1, Out] :- wxPageSetupDialogData:setMinMarginBottomRight[Arg0, Arg1, Out].
+
+  setMinMarginTopLeft[Arg0, Arg1, Out] :- wxPageSetupDialogData:setMinMarginTopLeft[Arg0, Arg1, Out].
+
+  setPaperId[Arg0, Arg1, Out] :- wxPageSetupDialogData:setPaperId[Arg0, Arg1, Out].
+
+  setPaperSize[Arg0, Arg1, Out] :- wxPageSetupDialogData:setPaperSize[Arg0, Arg1, Out].
+
+  setPrintData[Arg0, Arg1, Out] :- wxPageSetupDialogData:setPrintData[Arg0, Arg1, Out].
+
+}.

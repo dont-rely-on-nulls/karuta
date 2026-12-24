@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_udp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_udp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    block[_, _].
+    close[_, _].
+    create_send_handle[_, _, _, _].
+    get_stats[_].
+    get_stats[_, _].
+    get_stats[_, _, _].
+    open[_, _, _].
+    reset_stats[_].
+    reset_stats[_, _].
+    send_message[_, _, _].
+    socket[_, _].
+    start_transport[_].
+    stop_transport[_, _].
+    unblock[_, _].
+    upgrade_receive_handle[_, _, _].
+  }.
+
+  block[Arg0, Out] :- megaco_udp:block[Arg0, Out].
+
+  close[Arg0, Out] :- megaco_udp:close[Arg0, Out].
+
+  create_send_handle[Arg0, Arg1, Arg2, Out] :- megaco_udp:create_send_handle[Arg0, Arg1, Arg2, Out].
+
+  get_stats[Out] :- megaco_udp:get_stats[Out].
+
+  get_stats[Arg0, Out] :- megaco_udp:get_stats[Arg0, Out].
+
+  get_stats[Arg0, Arg1, Out] :- megaco_udp:get_stats[Arg0, Arg1, Out].
+
+  open[Arg0, Arg1, Out] :- megaco_udp:open[Arg0, Arg1, Out].
+
+  reset_stats[Out] :- megaco_udp:reset_stats[Out].
+
+  reset_stats[Arg0, Out] :- megaco_udp:reset_stats[Arg0, Out].
+
+  send_message[Arg0, Arg1, Out] :- megaco_udp:send_message[Arg0, Arg1, Out].
+
+  socket[Arg0, Out] :- megaco_udp:socket[Arg0, Out].
+
+  start_transport[Out] :- megaco_udp:start_transport[Out].
+
+  stop_transport[Arg0, Out] :- megaco_udp:stop_transport[Arg0, Out].
+
+  unblock[Arg0, Out] :- megaco_udp:unblock[Arg0, Out].
+
+  upgrade_receive_handle[Arg0, Arg1, Out] :- megaco_udp:upgrade_receive_handle[Arg0, Arg1, Out].
+
+}.

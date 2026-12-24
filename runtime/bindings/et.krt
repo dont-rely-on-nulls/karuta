@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[et] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[et, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/et-1.7.1/ebin"]] {
+    phone_home[_, _, _, _, _].
+    phone_home[_, _, _, _, _, _].
+    report_event[_, _, _, _, _].
+    report_event[_, _, _, _, _, _].
+    trace_me[_, _, _, _, _].
+    trace_me[_, _, _, _, _, _].
+  }.
+
+  phone_home[Arg0, Arg1, Arg2, Arg3, Out] :- et:phone_home[Arg0, Arg1, Arg2, Arg3, Out].
+
+  phone_home[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- et:phone_home[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  report_event[Arg0, Arg1, Arg2, Arg3, Out] :- et:report_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  report_event[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- et:report_event[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_me[Arg0, Arg1, Arg2, Arg3, Out] :- et:trace_me[Arg0, Arg1, Arg2, Arg3, Out].
+
+  trace_me[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- et:trace_me[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

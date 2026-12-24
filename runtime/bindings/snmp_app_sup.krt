@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_app_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_app_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    init[_, _].
+    start_agent[_, _, _].
+    start_link[_].
+    start_manager[_, _, _].
+    stop[_].
+  }.
+
+  init[Arg0, Out] :- snmp_app_sup:init[Arg0, Out].
+
+  start_agent[Arg0, Arg1, Out] :- snmp_app_sup:start_agent[Arg0, Arg1, Out].
+
+  start_link[Out] :- snmp_app_sup:start_link[Out].
+
+  start_manager[Arg0, Arg1, Out] :- snmp_app_sup:start_manager[Arg0, Arg1, Out].
+
+  stop[Out] :- snmp_app_sup:stop[Out].
+
+}.

@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inets_trace] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inets_trace, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    disable[_].
+    enable[_, _, _].
+    enable[_, _, _, _].
+    report_event[_, _, _, _, _].
+    set_level[_, _].
+    set_level[_, _, _].
+  }.
+
+  disable[Out] :- inets_trace:disable[Out].
+
+  enable[Arg0, Arg1, Out] :- inets_trace:enable[Arg0, Arg1, Out].
+
+  enable[Arg0, Arg1, Arg2, Out] :- inets_trace:enable[Arg0, Arg1, Arg2, Out].
+
+  report_event[Arg0, Arg1, Arg2, Arg3, Out] :- inets_trace:report_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  set_level[Arg0, Out] :- inets_trace:set_level[Arg0, Out].
+
+  set_level[Arg0, Arg1, Out] :- inets_trace:set_level[Arg0, Arg1, Out].
+
+}.

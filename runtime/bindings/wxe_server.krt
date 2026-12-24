@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxe_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxe_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    register_me[_, _].
+    set_debug[_, _, _].
+    start[_, _].
+    stop[_].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- wxe_server:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- wxe_server:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- wxe_server:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- wxe_server:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- wxe_server:init[Arg0, Out].
+
+  register_me[Arg0, Out] :- wxe_server:register_me[Arg0, Out].
+
+  set_debug[Arg0, Arg1, Out] :- wxe_server:set_debug[Arg0, Arg1, Out].
+
+  start[Arg0, Out] :- wxe_server:start[Arg0, Out].
+
+  stop[Out] :- wxe_server:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- wxe_server:terminate[Arg0, Arg1, Out].
+
+}.

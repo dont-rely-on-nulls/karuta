@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[disk_log_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[disk_log_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    all[_].
+    close[_, _].
+    code_change[_, _, _, _].
+    get_log_pid[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    open[_, _].
+    start[_].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  all[Out] :- disk_log_server:all[Out].
+
+  close[Arg0, Out] :- disk_log_server:close[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- disk_log_server:code_change[Arg0, Arg1, Arg2, Out].
+
+  get_log_pid[Arg0, Out] :- disk_log_server:get_log_pid[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- disk_log_server:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- disk_log_server:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- disk_log_server:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- disk_log_server:init[Arg0, Out].
+
+  open[Arg0, Out] :- disk_log_server:open[Arg0, Out].
+
+  start[Out] :- disk_log_server:start[Out].
+
+  start_link[Out] :- disk_log_server:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- disk_log_server:terminate[Arg0, Arg1, Out].
+
+}.

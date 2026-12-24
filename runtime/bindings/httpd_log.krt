@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_log] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_log, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    access_entry[_, _, _, _, _, _, _, _, _].
+    error_entry[_, _, _, _, _, _].
+    error_report_entry[_, _, _, _, _, _].
+    security_entry[_, _, _, _, _, _].
+  }.
+
+  access_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- httpd_log:access_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  error_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- httpd_log:error_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  error_report_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- httpd_log:error_report_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  security_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- httpd_log:security_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

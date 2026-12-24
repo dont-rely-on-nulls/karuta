@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_agent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_agent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    add_host_key[_, _, _, _].
+    add_host_key[_, _, _, _, _].
+    is_host_key[_, _, _, _, _].
+    is_host_key[_, _, _, _, _, _].
+    send[_, _, _].
+    sign[_, _, _, _].
+    user_key[_, _, _].
+  }.
+
+  add_host_key[Arg0, Arg1, Arg2, Out] :- ssh_agent:add_host_key[Arg0, Arg1, Arg2, Out].
+
+  add_host_key[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_agent:add_host_key[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_host_key[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_agent:is_host_key[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_host_key[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_agent:is_host_key[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  send[Arg0, Arg1, Out] :- ssh_agent:send[Arg0, Arg1, Out].
+
+  sign[Arg0, Arg1, Arg2, Out] :- ssh_agent:sign[Arg0, Arg1, Arg2, Out].
+
+  user_key[Arg0, Arg1, Out] :- ssh_agent:user_key[Arg0, Arg1, Out].
+
+}.

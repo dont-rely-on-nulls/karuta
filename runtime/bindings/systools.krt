@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[systools] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[systools, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    compile_rel[_, _, _, _].
+    make_relup[_, _, _, _].
+    make_relup[_, _, _, _, _].
+    make_script[_, _].
+    make_script[_, _, _].
+    make_tar[_, _].
+    make_tar[_, _, _].
+    script2boot[_, _].
+    script2boot[_, _, _, _].
+  }.
+
+  compile_rel[Arg0, Arg1, Arg2, Out] :- systools:compile_rel[Arg0, Arg1, Arg2, Out].
+
+  make_relup[Arg0, Arg1, Arg2, Out] :- systools:make_relup[Arg0, Arg1, Arg2, Out].
+
+  make_relup[Arg0, Arg1, Arg2, Arg3, Out] :- systools:make_relup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  make_script[Arg0, Out] :- systools:make_script[Arg0, Out].
+
+  make_script[Arg0, Arg1, Out] :- systools:make_script[Arg0, Arg1, Out].
+
+  make_tar[Arg0, Out] :- systools:make_tar[Arg0, Out].
+
+  make_tar[Arg0, Arg1, Out] :- systools:make_tar[Arg0, Arg1, Out].
+
+  script2boot[Arg0, Out] :- systools:script2boot[Arg0, Out].
+
+  script2boot[Arg0, Arg1, Arg2, Out] :- systools:script2boot[Arg0, Arg1, Arg2, Out].
+
+}.

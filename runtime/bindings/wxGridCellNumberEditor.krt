@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGridCellNumberEditor] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGridCellNumberEditor, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getValue[_, _].
+    handleReturn[_, _, _].
+    isCreated[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    reset[_, _].
+    setParameters[_, _, _].
+    setSize[_, _, _].
+    show[_, _, _].
+    show[_, _, _, _].
+    startingClick[_, _].
+    startingKey[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxGridCellNumberEditor:destroy[Arg0, Out].
+
+  getValue[Arg0, Out] :- wxGridCellNumberEditor:getValue[Arg0, Out].
+
+  handleReturn[Arg0, Arg1, Out] :- wxGridCellNumberEditor:handleReturn[Arg0, Arg1, Out].
+
+  isCreated[Arg0, Out] :- wxGridCellNumberEditor:isCreated[Arg0, Out].
+
+  new[Out] :- wxGridCellNumberEditor:new[Out].
+
+  new[Arg0, Out] :- wxGridCellNumberEditor:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGridCellNumberEditor:parent_class[Arg0, Out].
+
+  reset[Arg0, Out] :- wxGridCellNumberEditor:reset[Arg0, Out].
+
+  setParameters[Arg0, Arg1, Out] :- wxGridCellNumberEditor:setParameters[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxGridCellNumberEditor:setSize[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Out] :- wxGridCellNumberEditor:show[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Arg2, Out] :- wxGridCellNumberEditor:show[Arg0, Arg1, Arg2, Out].
+
+  startingClick[Arg0, Out] :- wxGridCellNumberEditor:startingClick[Arg0, Out].
+
+  startingKey[Arg0, Arg1, Out] :- wxGridCellNumberEditor:startingKey[Arg0, Arg1, Out].
+
+}.

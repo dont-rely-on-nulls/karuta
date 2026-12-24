@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxKeyEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxKeyEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    altDown[_, _].
+    cmdDown[_, _].
+    controlDown[_, _].
+    getId[_, _].
+    getKeyCode[_, _].
+    getModifiers[_, _].
+    getPosition[_, _].
+    getRawKeyCode[_, _].
+    getRawKeyFlags[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    getUnicodeKey[_, _].
+    getX[_, _].
+    getY[_, _].
+    hasModifiers[_, _].
+    isCommandEvent[_, _].
+    metaDown[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    shiftDown[_, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  altDown[Arg0, Out] :- wxKeyEvent:altDown[Arg0, Out].
+
+  cmdDown[Arg0, Out] :- wxKeyEvent:cmdDown[Arg0, Out].
+
+  controlDown[Arg0, Out] :- wxKeyEvent:controlDown[Arg0, Out].
+
+  getId[Arg0, Out] :- wxKeyEvent:getId[Arg0, Out].
+
+  getKeyCode[Arg0, Out] :- wxKeyEvent:getKeyCode[Arg0, Out].
+
+  getModifiers[Arg0, Out] :- wxKeyEvent:getModifiers[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxKeyEvent:getPosition[Arg0, Out].
+
+  getRawKeyCode[Arg0, Out] :- wxKeyEvent:getRawKeyCode[Arg0, Out].
+
+  getRawKeyFlags[Arg0, Out] :- wxKeyEvent:getRawKeyFlags[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxKeyEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxKeyEvent:getTimestamp[Arg0, Out].
+
+  getUnicodeKey[Arg0, Out] :- wxKeyEvent:getUnicodeKey[Arg0, Out].
+
+  getX[Arg0, Out] :- wxKeyEvent:getX[Arg0, Out].
+
+  getY[Arg0, Out] :- wxKeyEvent:getY[Arg0, Out].
+
+  hasModifiers[Arg0, Out] :- wxKeyEvent:hasModifiers[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxKeyEvent:isCommandEvent[Arg0, Out].
+
+  metaDown[Arg0, Out] :- wxKeyEvent:metaDown[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxKeyEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxKeyEvent:resumePropagation[Arg0, Arg1, Out].
+
+  shiftDown[Arg0, Out] :- wxKeyEvent:shiftDown[Arg0, Out].
+
+  shouldPropagate[Arg0, Out] :- wxKeyEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxKeyEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxKeyEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxKeyEvent:stopPropagation[Arg0, Out].
+
+}.

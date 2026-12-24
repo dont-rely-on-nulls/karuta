@@ -1,0 +1,96 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxLocale] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxLocale, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    addCatalog[_, _, _].
+    addCatalog[_, _, _, _].
+    addCatalog[_, _, _, _, _].
+    addCatalogLookupPathPrefix[_, _].
+    destroy[_, _].
+    getCanonicalName[_, _].
+    getHeaderValue[_, _, _].
+    getHeaderValue[_, _, _, _].
+    getLanguage[_, _].
+    getLanguageName[_, _].
+    getLocale[_, _].
+    getName[_, _].
+    getString[_, _, _].
+    getString[_, _, _, _].
+    getString[_, _, _, _, _].
+    getString[_, _, _, _, _, _].
+    getSysName[_, _].
+    getSystemEncoding[_].
+    getSystemEncodingName[_].
+    getSystemLanguage[_].
+    init[_, _].
+    init[_, _, _].
+    init[_, _, _, _].
+    isLoaded[_, _, _].
+    isOk[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    parent_class[_, _].
+  }.
+
+  addCatalog[Arg0, Arg1, Out] :- wxLocale:addCatalog[Arg0, Arg1, Out].
+
+  addCatalog[Arg0, Arg1, Arg2, Out] :- wxLocale:addCatalog[Arg0, Arg1, Arg2, Out].
+
+  addCatalog[Arg0, Arg1, Arg2, Arg3, Out] :- wxLocale:addCatalog[Arg0, Arg1, Arg2, Arg3, Out].
+
+  addCatalogLookupPathPrefix[Arg0, Out] :- wxLocale:addCatalogLookupPathPrefix[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxLocale:destroy[Arg0, Out].
+
+  getCanonicalName[Arg0, Out] :- wxLocale:getCanonicalName[Arg0, Out].
+
+  getHeaderValue[Arg0, Arg1, Out] :- wxLocale:getHeaderValue[Arg0, Arg1, Out].
+
+  getHeaderValue[Arg0, Arg1, Arg2, Out] :- wxLocale:getHeaderValue[Arg0, Arg1, Arg2, Out].
+
+  getLanguage[Arg0, Out] :- wxLocale:getLanguage[Arg0, Out].
+
+  getLanguageName[Arg0, Out] :- wxLocale:getLanguageName[Arg0, Out].
+
+  getLocale[Arg0, Out] :- wxLocale:getLocale[Arg0, Out].
+
+  getName[Arg0, Out] :- wxLocale:getName[Arg0, Out].
+
+  getString[Arg0, Arg1, Out] :- wxLocale:getString[Arg0, Arg1, Out].
+
+  getString[Arg0, Arg1, Arg2, Out] :- wxLocale:getString[Arg0, Arg1, Arg2, Out].
+
+  getString[Arg0, Arg1, Arg2, Arg3, Out] :- wxLocale:getString[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getString[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxLocale:getString[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  getSysName[Arg0, Out] :- wxLocale:getSysName[Arg0, Out].
+
+  getSystemEncoding[Out] :- wxLocale:getSystemEncoding[Out].
+
+  getSystemEncodingName[Out] :- wxLocale:getSystemEncodingName[Out].
+
+  getSystemLanguage[Out] :- wxLocale:getSystemLanguage[Out].
+
+  init[Arg0, Out] :- wxLocale:init[Arg0, Out].
+
+  init[Arg0, Arg1, Out] :- wxLocale:init[Arg0, Arg1, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- wxLocale:init[Arg0, Arg1, Arg2, Out].
+
+  isLoaded[Arg0, Arg1, Out] :- wxLocale:isLoaded[Arg0, Arg1, Out].
+
+  isOk[Arg0, Out] :- wxLocale:isOk[Arg0, Out].
+
+  new[Out] :- wxLocale:new[Out].
+
+  new[Arg0, Out] :- wxLocale:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxLocale:new[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxLocale:parent_class[Arg0, Out].
+
+}.

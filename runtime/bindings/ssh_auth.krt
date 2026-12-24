@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_auth] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_auth, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    get_public_key[_, _, _].
+    handle_userauth_info_request[_, _, _].
+    handle_userauth_info_response[_, _, _].
+    handle_userauth_request[_, _, _, _].
+    init_userauth_request_msg[_, _].
+    keyboard_interactive_msg[_, _].
+    password_msg[_, _].
+    publickey_msg[_, _].
+    service_request_msg[_, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+    ssh_msg_userauth_result[_, _].
+    userauth_request_msg[_, _].
+  }.
+
+  get_public_key[Arg0, Arg1, Out] :- ssh_auth:get_public_key[Arg0, Arg1, Out].
+
+  handle_userauth_info_request[Arg0, Arg1, Out] :- ssh_auth:handle_userauth_info_request[Arg0, Arg1, Out].
+
+  handle_userauth_info_response[Arg0, Arg1, Out] :- ssh_auth:handle_userauth_info_response[Arg0, Arg1, Out].
+
+  handle_userauth_request[Arg0, Arg1, Arg2, Out] :- ssh_auth:handle_userauth_request[Arg0, Arg1, Arg2, Out].
+
+  init_userauth_request_msg[Arg0, Out] :- ssh_auth:init_userauth_request_msg[Arg0, Out].
+
+  keyboard_interactive_msg[Arg0, Out] :- ssh_auth:keyboard_interactive_msg[Arg0, Out].
+
+  password_msg[Arg0, Out] :- ssh_auth:password_msg[Arg0, Out].
+
+  publickey_msg[Arg0, Out] :- ssh_auth:publickey_msg[Arg0, Out].
+
+  service_request_msg[Arg0, Out] :- ssh_auth:service_request_msg[Arg0, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh_auth:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Arg2, Out] :- ssh_auth:ssh_dbg_format[Arg0, Arg1, Arg2, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh_auth:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh_auth:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh_auth:ssh_dbg_trace_points[Out].
+
+  ssh_msg_userauth_result[Arg0, Out] :- ssh_auth:ssh_msg_userauth_result[Arg0, Out].
+
+  userauth_request_msg[Arg0, Out] :- ssh_auth:userauth_request_msg[Arg0, Out].
+
+}.

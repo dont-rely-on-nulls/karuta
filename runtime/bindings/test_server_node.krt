@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[test_server_node] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[test_server_node, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    find_release[_, _].
+    is_release_available[_, _].
+    kill_nodes[_].
+    node_started[_, _].
+    nodedown[_, _].
+    start_node[_, _, _, _, _, _].
+    stop_node[_, _].
+  }.
+
+  find_release[Arg0, Out] :- test_server_node:find_release[Arg0, Out].
+
+  is_release_available[Arg0, Out] :- test_server_node:is_release_available[Arg0, Out].
+
+  kill_nodes[Out] :- test_server_node:kill_nodes[Out].
+
+  node_started[Arg0, Out] :- test_server_node:node_started[Arg0, Out].
+
+  nodedown[Arg0, Out] :- test_server_node:nodedown[Arg0, Out].
+
+  start_node[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- test_server_node:start_node[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  stop_node[Arg0, Out] :- test_server_node:stop_node[Arg0, Out].
+
+}.

@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_pdus] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_pdus, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    bits_to_str[_, _].
+    dec_message[_, _].
+    dec_message_only[_, _].
+    dec_pdu[_, _].
+    dec_scoped_pdu[_, _].
+    dec_scoped_pdu_data[_, _].
+    dec_usm_security_parameters[_, _].
+    dec_value[_, _].
+    enc_message[_, _].
+    enc_message_only[_, _].
+    enc_oct_str_tag[_, _].
+    enc_pdu[_, _].
+    enc_scoped_pdu[_, _].
+    enc_usm_security_parameters[_, _].
+    enc_value[_, _, _].
+    enc_varbind[_, _].
+    get_encoded_length[_, _].
+    octet_str_to_bits[_, _].
+    strip_encrypted_scoped_pdu_data[_, _].
+  }.
+
+  bits_to_str[Arg0, Out] :- snmp_pdus:bits_to_str[Arg0, Out].
+
+  dec_message[Arg0, Out] :- snmp_pdus:dec_message[Arg0, Out].
+
+  dec_message_only[Arg0, Out] :- snmp_pdus:dec_message_only[Arg0, Out].
+
+  dec_pdu[Arg0, Out] :- snmp_pdus:dec_pdu[Arg0, Out].
+
+  dec_scoped_pdu[Arg0, Out] :- snmp_pdus:dec_scoped_pdu[Arg0, Out].
+
+  dec_scoped_pdu_data[Arg0, Out] :- snmp_pdus:dec_scoped_pdu_data[Arg0, Out].
+
+  dec_usm_security_parameters[Arg0, Out] :- snmp_pdus:dec_usm_security_parameters[Arg0, Out].
+
+  dec_value[Arg0, Out] :- snmp_pdus:dec_value[Arg0, Out].
+
+  enc_message[Arg0, Out] :- snmp_pdus:enc_message[Arg0, Out].
+
+  enc_message_only[Arg0, Out] :- snmp_pdus:enc_message_only[Arg0, Out].
+
+  enc_oct_str_tag[Arg0, Out] :- snmp_pdus:enc_oct_str_tag[Arg0, Out].
+
+  enc_pdu[Arg0, Out] :- snmp_pdus:enc_pdu[Arg0, Out].
+
+  enc_scoped_pdu[Arg0, Out] :- snmp_pdus:enc_scoped_pdu[Arg0, Out].
+
+  enc_usm_security_parameters[Arg0, Out] :- snmp_pdus:enc_usm_security_parameters[Arg0, Out].
+
+  enc_value[Arg0, Arg1, Out] :- snmp_pdus:enc_value[Arg0, Arg1, Out].
+
+  enc_varbind[Arg0, Out] :- snmp_pdus:enc_varbind[Arg0, Out].
+
+  get_encoded_length[Arg0, Out] :- snmp_pdus:get_encoded_length[Arg0, Out].
+
+  octet_str_to_bits[Arg0, Out] :- snmp_pdus:octet_str_to_bits[Arg0, Out].
+
+  strip_encrypted_scoped_pdu_data[Arg0, Out] :- snmp_pdus:strip_encrypted_scoped_pdu_data[Arg0, Out].
+
+}.

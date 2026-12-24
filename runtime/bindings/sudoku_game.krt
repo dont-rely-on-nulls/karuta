@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[sudoku_game] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[sudoku_game, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/examples/sudoku"]] {
+    indx[_, _].
+    init[_, _].
+    level[_, _].
+    rcm[_, _].
+  }.
+
+  indx[Arg0, Out] :- sudoku_game:indx[Arg0, Out].
+
+  init[Arg0, Out] :- sudoku_game:init[Arg0, Out].
+
+  level[Arg0, Out] :- sudoku_game:level[Arg0, Out].
+
+  rcm[Arg0, Out] :- sudoku_game:rcm[Arg0, Out].
+
+}.

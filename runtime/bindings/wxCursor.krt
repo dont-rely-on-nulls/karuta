@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxCursor] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxCursor, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    convertToImage[_, _].
+    copyFromIcon[_, _, _].
+    destroy[_, _].
+    getDepth[_, _].
+    getHeight[_, _].
+    getMask[_, _].
+    getPalette[_, _].
+    getSubBitmap[_, _, _].
+    getWidth[_, _].
+    isOk[_, _].
+    loadFile[_, _, _].
+    loadFile[_, _, _, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    ok[_, _].
+    parent_class[_, _].
+    saveFile[_, _, _, _].
+    saveFile[_, _, _, _, _].
+    setDepth[_, _, _].
+    setHeight[_, _, _].
+    setMask[_, _, _].
+    setPalette[_, _, _].
+    setWidth[_, _, _].
+  }.
+
+  convertToImage[Arg0, Out] :- wxCursor:convertToImage[Arg0, Out].
+
+  copyFromIcon[Arg0, Arg1, Out] :- wxCursor:copyFromIcon[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxCursor:destroy[Arg0, Out].
+
+  getDepth[Arg0, Out] :- wxCursor:getDepth[Arg0, Out].
+
+  getHeight[Arg0, Out] :- wxCursor:getHeight[Arg0, Out].
+
+  getMask[Arg0, Out] :- wxCursor:getMask[Arg0, Out].
+
+  getPalette[Arg0, Out] :- wxCursor:getPalette[Arg0, Out].
+
+  getSubBitmap[Arg0, Arg1, Out] :- wxCursor:getSubBitmap[Arg0, Arg1, Out].
+
+  getWidth[Arg0, Out] :- wxCursor:getWidth[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxCursor:isOk[Arg0, Out].
+
+  loadFile[Arg0, Arg1, Out] :- wxCursor:loadFile[Arg0, Arg1, Out].
+
+  loadFile[Arg0, Arg1, Arg2, Out] :- wxCursor:loadFile[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- wxCursor:new[Out].
+
+  new[Arg0, Out] :- wxCursor:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxCursor:new[Arg0, Arg1, Out].
+
+  ok[Arg0, Out] :- wxCursor:ok[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxCursor:parent_class[Arg0, Out].
+
+  saveFile[Arg0, Arg1, Arg2, Out] :- wxCursor:saveFile[Arg0, Arg1, Arg2, Out].
+
+  saveFile[Arg0, Arg1, Arg2, Arg3, Out] :- wxCursor:saveFile[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setDepth[Arg0, Arg1, Out] :- wxCursor:setDepth[Arg0, Arg1, Out].
+
+  setHeight[Arg0, Arg1, Out] :- wxCursor:setHeight[Arg0, Arg1, Out].
+
+  setMask[Arg0, Arg1, Out] :- wxCursor:setMask[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxCursor:setPalette[Arg0, Arg1, Out].
+
+  setWidth[Arg0, Arg1, Out] :- wxCursor:setWidth[Arg0, Arg1, Out].
+
+}.

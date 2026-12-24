@@ -1,0 +1,111 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[maps] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[maps, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    filter[_, _, _].
+    filtermap[_, _, _].
+    find[_, _, _].
+    fold[_, _, _, _].
+    foreach[_, _, _].
+    from_keys[_, _, _].
+    from_list[_, _].
+    get[_, _, _].
+    get[_, _, _, _].
+    groups_from_list[_, _, _].
+    groups_from_list[_, _, _, _].
+    intersect[_, _, _].
+    intersect_with[_, _, _, _].
+    is_iterator_valid[_, _].
+    is_key[_, _, _].
+    iterator[_, _].
+    iterator[_, _, _].
+    keys[_, _].
+    map[_, _, _].
+    merge[_, _, _].
+    merge_with[_, _, _, _].
+    new[_].
+    next[_, _].
+    put[_, _, _, _].
+    remove[_, _, _].
+    size[_, _].
+    take[_, _, _].
+    to_list[_, _].
+    update[_, _, _, _].
+    update_with[_, _, _, _].
+    update_with[_, _, _, _, _].
+    values[_, _].
+    with[_, _, _].
+    without[_, _, _].
+  }.
+
+  filter[Arg0, Arg1, Out] :- maps:filter[Arg0, Arg1, Out].
+
+  filtermap[Arg0, Arg1, Out] :- maps:filtermap[Arg0, Arg1, Out].
+
+  find[Arg0, Arg1, Out] :- maps:find[Arg0, Arg1, Out].
+
+  fold[Arg0, Arg1, Arg2, Out] :- maps:fold[Arg0, Arg1, Arg2, Out].
+
+  foreach[Arg0, Arg1, Out] :- maps:foreach[Arg0, Arg1, Out].
+
+  from_keys[Arg0, Arg1, Out] :- maps:from_keys[Arg0, Arg1, Out].
+
+  from_list[Arg0, Out] :- maps:from_list[Arg0, Out].
+
+  get[Arg0, Arg1, Out] :- maps:get[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- maps:get[Arg0, Arg1, Arg2, Out].
+
+  groups_from_list[Arg0, Arg1, Out] :- maps:groups_from_list[Arg0, Arg1, Out].
+
+  groups_from_list[Arg0, Arg1, Arg2, Out] :- maps:groups_from_list[Arg0, Arg1, Arg2, Out].
+
+  intersect[Arg0, Arg1, Out] :- maps:intersect[Arg0, Arg1, Out].
+
+  intersect_with[Arg0, Arg1, Arg2, Out] :- maps:intersect_with[Arg0, Arg1, Arg2, Out].
+
+  is_iterator_valid[Arg0, Out] :- maps:is_iterator_valid[Arg0, Out].
+
+  is_key[Arg0, Arg1, Out] :- maps:is_key[Arg0, Arg1, Out].
+
+  iterator[Arg0, Out] :- maps:iterator[Arg0, Out].
+
+  iterator[Arg0, Arg1, Out] :- maps:iterator[Arg0, Arg1, Out].
+
+  keys[Arg0, Out] :- maps:keys[Arg0, Out].
+
+  map[Arg0, Arg1, Out] :- maps:map[Arg0, Arg1, Out].
+
+  merge[Arg0, Arg1, Out] :- maps:merge[Arg0, Arg1, Out].
+
+  merge_with[Arg0, Arg1, Arg2, Out] :- maps:merge_with[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- maps:new[Out].
+
+  next[Arg0, Out] :- maps:next[Arg0, Out].
+
+  put[Arg0, Arg1, Arg2, Out] :- maps:put[Arg0, Arg1, Arg2, Out].
+
+  remove[Arg0, Arg1, Out] :- maps:remove[Arg0, Arg1, Out].
+
+  size[Arg0, Out] :- maps:size[Arg0, Out].
+
+  take[Arg0, Arg1, Out] :- maps:take[Arg0, Arg1, Out].
+
+  to_list[Arg0, Out] :- maps:to_list[Arg0, Out].
+
+  update[Arg0, Arg1, Arg2, Out] :- maps:update[Arg0, Arg1, Arg2, Out].
+
+  update_with[Arg0, Arg1, Arg2, Out] :- maps:update_with[Arg0, Arg1, Arg2, Out].
+
+  update_with[Arg0, Arg1, Arg2, Arg3, Out] :- maps:update_with[Arg0, Arg1, Arg2, Arg3, Out].
+
+  values[Arg0, Out] :- maps:values[Arg0, Out].
+
+  with[Arg0, Arg1, Out] :- maps:with[Arg0, Arg1, Out].
+
+  without[Arg0, Arg1, Out] :- maps:without[Arg0, Arg1, Out].
+
+}.

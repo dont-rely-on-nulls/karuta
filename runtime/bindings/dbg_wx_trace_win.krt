@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_wx_trace_win] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_wx_trace_win, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    add_break[_, _, _, _].
+    clear_breaks[_, _].
+    clear_breaks[_, _, _].
+    configure[_, _, _].
+    create_win[_, _, _, _, _].
+    delete_break[_, _, _].
+    display[_, _, _].
+    enable[_, _, _].
+    eval_output[_, _, _, _].
+    eval_output[_, _, _, _, _].
+    eval_output[_, _, _, _, _, _].
+    get_window[_, _].
+    handle_event[_, _, _].
+    helpwin[_, _, _].
+    init[_].
+    is_enabled[_, _].
+    is_shown[_, _, _].
+    mark_line[_, _, _, _].
+    remove_code[_, _, _].
+    select[_, _, _].
+    select_line[_, _, _].
+    selected_line[_, _].
+    show_code[_, _, _, _].
+    show_no_code[_, _].
+    stop[_, _].
+    trace_output[_, _, _].
+    unmark_line[_, _].
+    update_bindings[_, _, _, _].
+    update_break[_, _, _].
+    update_strings[_, _].
+  }.
+
+  add_break[Arg0, Arg1, Arg2, Out] :- dbg_wx_trace_win:add_break[Arg0, Arg1, Arg2, Out].
+
+  clear_breaks[Arg0, Out] :- dbg_wx_trace_win:clear_breaks[Arg0, Out].
+
+  clear_breaks[Arg0, Arg1, Out] :- dbg_wx_trace_win:clear_breaks[Arg0, Arg1, Out].
+
+  configure[Arg0, Arg1, Out] :- dbg_wx_trace_win:configure[Arg0, Arg1, Out].
+
+  create_win[Arg0, Arg1, Arg2, Arg3, Out] :- dbg_wx_trace_win:create_win[Arg0, Arg1, Arg2, Arg3, Out].
+
+  delete_break[Arg0, Arg1, Out] :- dbg_wx_trace_win:delete_break[Arg0, Arg1, Out].
+
+  display[Arg0, Arg1, Out] :- dbg_wx_trace_win:display[Arg0, Arg1, Out].
+
+  enable[Arg0, Arg1, Out] :- dbg_wx_trace_win:enable[Arg0, Arg1, Out].
+
+  eval_output[Arg0, Arg1, Arg2, Out] :- dbg_wx_trace_win:eval_output[Arg0, Arg1, Arg2, Out].
+
+  eval_output[Arg0, Arg1, Arg2, Arg3, Out] :- dbg_wx_trace_win:eval_output[Arg0, Arg1, Arg2, Arg3, Out].
+
+  eval_output[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dbg_wx_trace_win:eval_output[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  get_window[Arg0, Out] :- dbg_wx_trace_win:get_window[Arg0, Out].
+
+  handle_event[Arg0, Arg1, Out] :- dbg_wx_trace_win:handle_event[Arg0, Arg1, Out].
+
+  helpwin[Arg0, Arg1, Out] :- dbg_wx_trace_win:helpwin[Arg0, Arg1, Out].
+
+  init[Out] :- dbg_wx_trace_win:init[Out].
+
+  is_enabled[Arg0, Out] :- dbg_wx_trace_win:is_enabled[Arg0, Out].
+
+  is_shown[Arg0, Arg1, Out] :- dbg_wx_trace_win:is_shown[Arg0, Arg1, Out].
+
+  mark_line[Arg0, Arg1, Arg2, Out] :- dbg_wx_trace_win:mark_line[Arg0, Arg1, Arg2, Out].
+
+  remove_code[Arg0, Arg1, Out] :- dbg_wx_trace_win:remove_code[Arg0, Arg1, Out].
+
+  select[Arg0, Arg1, Out] :- dbg_wx_trace_win:select[Arg0, Arg1, Out].
+
+  select_line[Arg0, Arg1, Out] :- dbg_wx_trace_win:select_line[Arg0, Arg1, Out].
+
+  selected_line[Arg0, Out] :- dbg_wx_trace_win:selected_line[Arg0, Out].
+
+  show_code[Arg0, Arg1, Arg2, Out] :- dbg_wx_trace_win:show_code[Arg0, Arg1, Arg2, Out].
+
+  show_no_code[Arg0, Out] :- dbg_wx_trace_win:show_no_code[Arg0, Out].
+
+  stop[Arg0, Out] :- dbg_wx_trace_win:stop[Arg0, Out].
+
+  trace_output[Arg0, Arg1, Out] :- dbg_wx_trace_win:trace_output[Arg0, Arg1, Out].
+
+  unmark_line[Arg0, Out] :- dbg_wx_trace_win:unmark_line[Arg0, Out].
+
+  update_bindings[Arg0, Arg1, Arg2, Out] :- dbg_wx_trace_win:update_bindings[Arg0, Arg1, Arg2, Out].
+
+  update_break[Arg0, Arg1, Out] :- dbg_wx_trace_win:update_break[Arg0, Arg1, Out].
+
+  update_strings[Arg0, Out] :- dbg_wx_trace_win:update_strings[Arg0, Out].
+
+}.

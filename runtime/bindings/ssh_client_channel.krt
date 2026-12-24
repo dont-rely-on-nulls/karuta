@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_client_channel] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_client_channel, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    behaviour_info[_, _].
+    cache_create[_].
+    cache_delete[_, _].
+    cache_delete[_, _, _].
+    cache_foldl[_, _, _, _].
+    cache_info[_, _, _].
+    cache_lookup[_, _, _].
+    cache_update[_, _, _].
+    call[_, _, _].
+    call[_, _, _, _].
+    cast[_, _, _].
+    code_change[_, _, _, _].
+    enter_loop[_, _].
+    get_print_info[_, _].
+    get_print_info[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    reply[_, _, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+    start[_, _, _, _, _].
+    start[_, _, _, _, _, _].
+    start_link[_, _, _, _, _].
+    start_link[_, _, _, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- ssh_client_channel:behaviour_info[Arg0, Out].
+
+  cache_create[Out] :- ssh_client_channel:cache_create[Out].
+
+  cache_delete[Arg0, Out] :- ssh_client_channel:cache_delete[Arg0, Out].
+
+  cache_delete[Arg0, Arg1, Out] :- ssh_client_channel:cache_delete[Arg0, Arg1, Out].
+
+  cache_foldl[Arg0, Arg1, Arg2, Out] :- ssh_client_channel:cache_foldl[Arg0, Arg1, Arg2, Out].
+
+  cache_info[Arg0, Arg1, Out] :- ssh_client_channel:cache_info[Arg0, Arg1, Out].
+
+  cache_lookup[Arg0, Arg1, Out] :- ssh_client_channel:cache_lookup[Arg0, Arg1, Out].
+
+  cache_update[Arg0, Arg1, Out] :- ssh_client_channel:cache_update[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Out] :- ssh_client_channel:call[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- ssh_client_channel:call[Arg0, Arg1, Arg2, Out].
+
+  cast[Arg0, Arg1, Out] :- ssh_client_channel:cast[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- ssh_client_channel:code_change[Arg0, Arg1, Arg2, Out].
+
+  enter_loop[Arg0, Out] :- ssh_client_channel:enter_loop[Arg0, Out].
+
+  get_print_info[Arg0, Out] :- ssh_client_channel:get_print_info[Arg0, Out].
+
+  get_print_info[Arg0, Arg1, Out] :- ssh_client_channel:get_print_info[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ssh_client_channel:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ssh_client_channel:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ssh_client_channel:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ssh_client_channel:init[Arg0, Out].
+
+  reply[Arg0, Arg1, Out] :- ssh_client_channel:reply[Arg0, Arg1, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh_client_channel:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Out] :- ssh_client_channel:ssh_dbg_format[Arg0, Arg1, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh_client_channel:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh_client_channel:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh_client_channel:ssh_dbg_trace_points[Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_client_channel:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_client_channel:start[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_client_channel:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_client_channel:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  terminate[Arg0, Arg1, Out] :- ssh_client_channel:terminate[Arg0, Arg1, Out].
+
+}.

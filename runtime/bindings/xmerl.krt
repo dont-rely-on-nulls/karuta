@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    callbacks[_, _].
+    export[_, _, _].
+    export[_, _, _, _].
+    export_content[_, _, _].
+    export_element[_, _, _].
+    export_element[_, _, _, _].
+    export_simple[_, _, _].
+    export_simple[_, _, _, _].
+    export_simple_content[_, _, _].
+    export_simple_element[_, _, _].
+  }.
+
+  callbacks[Arg0, Out] :- xmerl:callbacks[Arg0, Out].
+
+  export[Arg0, Arg1, Out] :- xmerl:export[Arg0, Arg1, Out].
+
+  export[Arg0, Arg1, Arg2, Out] :- xmerl:export[Arg0, Arg1, Arg2, Out].
+
+  export_content[Arg0, Arg1, Out] :- xmerl:export_content[Arg0, Arg1, Out].
+
+  export_element[Arg0, Arg1, Out] :- xmerl:export_element[Arg0, Arg1, Out].
+
+  export_element[Arg0, Arg1, Arg2, Out] :- xmerl:export_element[Arg0, Arg1, Arg2, Out].
+
+  export_simple[Arg0, Arg1, Out] :- xmerl:export_simple[Arg0, Arg1, Out].
+
+  export_simple[Arg0, Arg1, Arg2, Out] :- xmerl:export_simple[Arg0, Arg1, Arg2, Out].
+
+  export_simple_content[Arg0, Arg1, Out] :- xmerl:export_simple_content[Arg0, Arg1, Out].
+
+  export_simple_element[Arg0, Arg1, Out] :- xmerl:export_simple_element[Arg0, Arg1, Out].
+
+}.

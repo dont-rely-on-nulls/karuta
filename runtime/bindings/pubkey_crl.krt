@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pubkey_crl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pubkey_crl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    combines[_, _, _].
+    fresh_crl[_, _, _, _].
+    init_revokation_state[_].
+    is_delta_crl[_, _].
+    match_one[_, _, _].
+    validate[_, _, _, _, _, _, _, _].
+    verify_crl_signature[_, _, _, _, _].
+  }.
+
+  combines[Arg0, Arg1, Out] :- pubkey_crl:combines[Arg0, Arg1, Out].
+
+  fresh_crl[Arg0, Arg1, Arg2, Out] :- pubkey_crl:fresh_crl[Arg0, Arg1, Arg2, Out].
+
+  init_revokation_state[Out] :- pubkey_crl:init_revokation_state[Out].
+
+  is_delta_crl[Arg0, Out] :- pubkey_crl:is_delta_crl[Arg0, Out].
+
+  match_one[Arg0, Arg1, Out] :- pubkey_crl:match_one[Arg0, Arg1, Out].
+
+  validate[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- pubkey_crl:validate[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  verify_crl_signature[Arg0, Arg1, Arg2, Arg3, Out] :- pubkey_crl:verify_crl_signature[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

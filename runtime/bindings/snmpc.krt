@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    compile[_, _].
+    compile[_, _, _].
+    compile[_, _, _, _].
+    init[_, _, _, _].
+    is_consistent[_, _].
+    look_at[_, _].
+    mib_to_hrl[_, _].
+    mib_to_hrl[_, _, _, _].
+  }.
+
+  compile[Arg0, Out] :- snmpc:compile[Arg0, Out].
+
+  compile[Arg0, Arg1, Out] :- snmpc:compile[Arg0, Arg1, Out].
+
+  compile[Arg0, Arg1, Arg2, Out] :- snmpc:compile[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- snmpc:init[Arg0, Arg1, Arg2, Out].
+
+  is_consistent[Arg0, Out] :- snmpc:is_consistent[Arg0, Out].
+
+  look_at[Arg0, Out] :- snmpc:look_at[Arg0, Out].
+
+  mib_to_hrl[Arg0, Out] :- snmpc:mib_to_hrl[Arg0, Out].
+
+  mib_to_hrl[Arg0, Arg1, Arg2, Out] :- snmpc:mib_to_hrl[Arg0, Arg1, Arg2, Out].
+
+}.

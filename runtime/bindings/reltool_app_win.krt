@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[reltool_app_win] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[reltool_app_win, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/reltool-1.0.1/ebin"]] {
+    init[_, _, _, _, _, _].
+    loop[_, _].
+    open_mod[_, _, _].
+    raise[_, _].
+    refresh[_, _].
+    start_link[_, _, _, _, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+  }.
+
+  init[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- reltool_app_win:init[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  loop[Arg0, Out] :- reltool_app_win:loop[Arg0, Out].
+
+  open_mod[Arg0, Arg1, Out] :- reltool_app_win:open_mod[Arg0, Arg1, Out].
+
+  raise[Arg0, Out] :- reltool_app_win:raise[Arg0, Out].
+
+  refresh[Arg0, Out] :- reltool_app_win:refresh[Arg0, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- reltool_app_win:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- reltool_app_win:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- reltool_app_win:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- reltool_app_win:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[global_search] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[global_search, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    init_names[_, _].
+    init_send[_, _].
+    init_whereis[_, _].
+    names_test[_, _].
+    send_test[_, _].
+    start[_, _, _].
+    whereis_test[_, _].
+  }.
+
+  init_names[Arg0, Out] :- global_search:init_names[Arg0, Out].
+
+  init_send[Arg0, Out] :- global_search:init_send[Arg0, Out].
+
+  init_whereis[Arg0, Out] :- global_search:init_whereis[Arg0, Out].
+
+  names_test[Arg0, Out] :- global_search:names_test[Arg0, Out].
+
+  send_test[Arg0, Out] :- global_search:send_test[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- global_search:start[Arg0, Arg1, Out].
+
+  whereis_test[Arg0, Out] :- global_search:whereis_test[Arg0, Out].
+
+}.

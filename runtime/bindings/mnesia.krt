@@ -1,0 +1,531 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    abort[_, _].
+    activate_checkpoint[_, _].
+    activity[_, _, _].
+    activity[_, _, _, _].
+    activity[_, _, _, _, _].
+    add_backend_type[_, _, _].
+    add_table_copy[_, _, _, _].
+    add_table_index[_, _, _].
+    all_keys[_, _].
+    all_keys[_, _, _, _, _].
+    async_dirty[_, _].
+    async_dirty[_, _, _].
+    backup[_, _].
+    backup[_, _, _].
+    backup_checkpoint[_, _, _].
+    backup_checkpoint[_, _, _, _].
+    change_config[_, _, _].
+    change_table_access_mode[_, _, _].
+    change_table_copy_type[_, _, _, _].
+    change_table_frag[_, _, _].
+    change_table_load_order[_, _, _].
+    change_table_majority[_, _, _].
+    clear_table[_, _].
+    clear_table[_, _, _, _, _].
+    create_schema[_, _].
+    create_schema[_, _, _].
+    create_table[_, _].
+    create_table[_, _, _].
+    deactivate_checkpoint[_, _].
+    del_table_copy[_, _, _].
+    del_table_index[_, _, _].
+    delete[_, _].
+    delete[_, _, _, _].
+    delete[_, _, _, _, _, _].
+    delete_object[_, _].
+    delete_object[_, _, _, _].
+    delete_object[_, _, _, _, _, _].
+    delete_schema[_, _].
+    delete_table[_, _].
+    delete_table_property[_, _, _].
+    dirty_all_keys[_, _].
+    dirty_delete[_, _].
+    dirty_delete[_, _, _].
+    dirty_delete_object[_, _].
+    dirty_delete_object[_, _, _].
+    dirty_first[_, _].
+    dirty_index_match_object[_, _, _].
+    dirty_index_match_object[_, _, _, _].
+    dirty_index_read[_, _, _, _].
+    dirty_last[_, _].
+    dirty_match_object[_, _].
+    dirty_match_object[_, _, _].
+    dirty_next[_, _, _].
+    dirty_prev[_, _, _].
+    dirty_read[_, _].
+    dirty_read[_, _, _].
+    dirty_rpc[_, _, _, _, _].
+    dirty_sel_init[_, _, _, _, _, _].
+    dirty_select[_, _, _].
+    dirty_slot[_, _, _].
+    dirty_update_counter[_, _, _].
+    dirty_update_counter[_, _, _, _].
+    dirty_write[_, _].
+    dirty_write[_, _, _].
+    dump_log[_].
+    dump_tables[_, _].
+    dump_to_textfile[_, _].
+    error_description[_, _].
+    ets[_, _].
+    ets[_, _, _].
+    first[_, _].
+    first[_, _, _, _].
+    foldl[_, _, _, _].
+    foldl[_, _, _, _, _].
+    foldl[_, _, _, _, _, _, _].
+    foldr[_, _, _, _].
+    foldr[_, _, _, _, _].
+    foldr[_, _, _, _, _, _, _].
+    force_load_table[_, _].
+    fun_select[_, _, _, _, _, _, _, _].
+    fun_select[_, _, _, _, _, _, _, _, _, _, _].
+    get_activity_id[_].
+    has_var[_, _].
+    index_match_object[_, _, _].
+    index_match_object[_, _, _, _, _].
+    index_match_object[_, _, _, _, _, _, _].
+    index_read[_, _, _, _].
+    index_read[_, _, _, _, _, _, _].
+    info[_].
+    install_fallback[_, _].
+    install_fallback[_, _, _].
+    is_transaction[_].
+    kill[_].
+    last[_, _].
+    last[_, _, _, _].
+    lkill[_].
+    load_textfile[_, _].
+    lock[_, _, _].
+    lock[_, _, _, _, _].
+    lock_table[_, _, _].
+    match_object[_, _].
+    match_object[_, _, _, _].
+    match_object[_, _, _, _, _, _].
+    move_table_copy[_, _, _, _].
+    ms[_].
+    next[_, _, _].
+    next[_, _, _, _, _].
+    prev[_, _, _].
+    prev[_, _, _, _, _].
+    put_activity_id[_, _].
+    raw_table_info[_, _, _].
+    read[_, _].
+    read[_, _, _].
+    read[_, _, _, _].
+    read[_, _, _, _, _, _].
+    read_lock_table[_, _].
+    read_table_property[_, _, _].
+    remote_dirty_match_object[_, _, _].
+    remote_dirty_select[_, _, _].
+    report_event[_, _].
+    restore[_, _, _].
+    s_delete[_, _].
+    s_delete_object[_, _].
+    s_write[_, _].
+    schema[_].
+    schema[_, _].
+    select[_, _].
+    select[_, _, _].
+    select[_, _, _, _].
+    select[_, _, _, _, _].
+    select[_, _, _, _, _, _].
+    select[_, _, _, _, _, _, _].
+    select_cont[_, _, _, _].
+    set_debug_level[_, _].
+    set_master_nodes[_, _].
+    set_master_nodes[_, _, _].
+    snmp_close_table[_, _].
+    snmp_get_mnesia_key[_, _, _].
+    snmp_get_next_index[_, _, _].
+    snmp_get_row[_, _, _].
+    snmp_open_table[_, _, _].
+    start[_].
+    start[_, _].
+    stop[_].
+    subscribe[_, _].
+    sync_dirty[_, _].
+    sync_dirty[_, _, _].
+    sync_log[_].
+    sync_transaction[_, _].
+    sync_transaction[_, _, _].
+    sync_transaction[_, _, _, _].
+    system_info[_].
+    system_info[_, _].
+    table[_, _].
+    table[_, _, _].
+    table_info[_, _, _].
+    table_info[_, _, _, _, _].
+    transaction[_, _].
+    transaction[_, _, _].
+    transaction[_, _, _, _].
+    transform_table[_, _, _, _].
+    transform_table[_, _, _, _, _].
+    traverse_backup[_, _, _, _, _].
+    traverse_backup[_, _, _, _, _, _, _].
+    uninstall_fallback[_].
+    uninstall_fallback[_, _].
+    unsubscribe[_, _].
+    wait_for_tables[_, _, _].
+    wread[_, _].
+    write[_, _].
+    write[_, _, _, _].
+    write[_, _, _, _, _, _].
+    write_lock_table[_, _].
+    write_table_property[_, _, _].
+  }.
+
+  abort[Arg0, Out] :- mnesia:abort[Arg0, Out].
+
+  activate_checkpoint[Arg0, Out] :- mnesia:activate_checkpoint[Arg0, Out].
+
+  activity[Arg0, Arg1, Out] :- mnesia:activity[Arg0, Arg1, Out].
+
+  activity[Arg0, Arg1, Arg2, Out] :- mnesia:activity[Arg0, Arg1, Arg2, Out].
+
+  activity[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:activity[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add_backend_type[Arg0, Arg1, Out] :- mnesia:add_backend_type[Arg0, Arg1, Out].
+
+  add_table_copy[Arg0, Arg1, Arg2, Out] :- mnesia:add_table_copy[Arg0, Arg1, Arg2, Out].
+
+  add_table_index[Arg0, Arg1, Out] :- mnesia:add_table_index[Arg0, Arg1, Out].
+
+  all_keys[Arg0, Out] :- mnesia:all_keys[Arg0, Out].
+
+  all_keys[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:all_keys[Arg0, Arg1, Arg2, Arg3, Out].
+
+  async_dirty[Arg0, Out] :- mnesia:async_dirty[Arg0, Out].
+
+  async_dirty[Arg0, Arg1, Out] :- mnesia:async_dirty[Arg0, Arg1, Out].
+
+  backup[Arg0, Out] :- mnesia:backup[Arg0, Out].
+
+  backup[Arg0, Arg1, Out] :- mnesia:backup[Arg0, Arg1, Out].
+
+  backup_checkpoint[Arg0, Arg1, Out] :- mnesia:backup_checkpoint[Arg0, Arg1, Out].
+
+  backup_checkpoint[Arg0, Arg1, Arg2, Out] :- mnesia:backup_checkpoint[Arg0, Arg1, Arg2, Out].
+
+  change_config[Arg0, Arg1, Out] :- mnesia:change_config[Arg0, Arg1, Out].
+
+  change_table_access_mode[Arg0, Arg1, Out] :- mnesia:change_table_access_mode[Arg0, Arg1, Out].
+
+  change_table_copy_type[Arg0, Arg1, Arg2, Out] :- mnesia:change_table_copy_type[Arg0, Arg1, Arg2, Out].
+
+  change_table_frag[Arg0, Arg1, Out] :- mnesia:change_table_frag[Arg0, Arg1, Out].
+
+  change_table_load_order[Arg0, Arg1, Out] :- mnesia:change_table_load_order[Arg0, Arg1, Out].
+
+  change_table_majority[Arg0, Arg1, Out] :- mnesia:change_table_majority[Arg0, Arg1, Out].
+
+  clear_table[Arg0, Out] :- mnesia:clear_table[Arg0, Out].
+
+  clear_table[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:clear_table[Arg0, Arg1, Arg2, Arg3, Out].
+
+  create_schema[Arg0, Out] :- mnesia:create_schema[Arg0, Out].
+
+  create_schema[Arg0, Arg1, Out] :- mnesia:create_schema[Arg0, Arg1, Out].
+
+  create_table[Arg0, Out] :- mnesia:create_table[Arg0, Out].
+
+  create_table[Arg0, Arg1, Out] :- mnesia:create_table[Arg0, Arg1, Out].
+
+  deactivate_checkpoint[Arg0, Out] :- mnesia:deactivate_checkpoint[Arg0, Out].
+
+  del_table_copy[Arg0, Arg1, Out] :- mnesia:del_table_copy[Arg0, Arg1, Out].
+
+  del_table_index[Arg0, Arg1, Out] :- mnesia:del_table_index[Arg0, Arg1, Out].
+
+  delete[Arg0, Out] :- mnesia:delete[Arg0, Out].
+
+  delete[Arg0, Arg1, Arg2, Out] :- mnesia:delete[Arg0, Arg1, Arg2, Out].
+
+  delete[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia:delete[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  delete_object[Arg0, Out] :- mnesia:delete_object[Arg0, Out].
+
+  delete_object[Arg0, Arg1, Arg2, Out] :- mnesia:delete_object[Arg0, Arg1, Arg2, Out].
+
+  delete_object[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia:delete_object[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  delete_schema[Arg0, Out] :- mnesia:delete_schema[Arg0, Out].
+
+  delete_table[Arg0, Out] :- mnesia:delete_table[Arg0, Out].
+
+  delete_table_property[Arg0, Arg1, Out] :- mnesia:delete_table_property[Arg0, Arg1, Out].
+
+  dirty_all_keys[Arg0, Out] :- mnesia:dirty_all_keys[Arg0, Out].
+
+  dirty_delete[Arg0, Out] :- mnesia:dirty_delete[Arg0, Out].
+
+  dirty_delete[Arg0, Arg1, Out] :- mnesia:dirty_delete[Arg0, Arg1, Out].
+
+  dirty_delete_object[Arg0, Out] :- mnesia:dirty_delete_object[Arg0, Out].
+
+  dirty_delete_object[Arg0, Arg1, Out] :- mnesia:dirty_delete_object[Arg0, Arg1, Out].
+
+  dirty_first[Arg0, Out] :- mnesia:dirty_first[Arg0, Out].
+
+  dirty_index_match_object[Arg0, Arg1, Out] :- mnesia:dirty_index_match_object[Arg0, Arg1, Out].
+
+  dirty_index_match_object[Arg0, Arg1, Arg2, Out] :- mnesia:dirty_index_match_object[Arg0, Arg1, Arg2, Out].
+
+  dirty_index_read[Arg0, Arg1, Arg2, Out] :- mnesia:dirty_index_read[Arg0, Arg1, Arg2, Out].
+
+  dirty_last[Arg0, Out] :- mnesia:dirty_last[Arg0, Out].
+
+  dirty_match_object[Arg0, Out] :- mnesia:dirty_match_object[Arg0, Out].
+
+  dirty_match_object[Arg0, Arg1, Out] :- mnesia:dirty_match_object[Arg0, Arg1, Out].
+
+  dirty_next[Arg0, Arg1, Out] :- mnesia:dirty_next[Arg0, Arg1, Out].
+
+  dirty_prev[Arg0, Arg1, Out] :- mnesia:dirty_prev[Arg0, Arg1, Out].
+
+  dirty_read[Arg0, Out] :- mnesia:dirty_read[Arg0, Out].
+
+  dirty_read[Arg0, Arg1, Out] :- mnesia:dirty_read[Arg0, Arg1, Out].
+
+  dirty_rpc[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:dirty_rpc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  dirty_sel_init[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia:dirty_sel_init[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  dirty_select[Arg0, Arg1, Out] :- mnesia:dirty_select[Arg0, Arg1, Out].
+
+  dirty_slot[Arg0, Arg1, Out] :- mnesia:dirty_slot[Arg0, Arg1, Out].
+
+  dirty_update_counter[Arg0, Arg1, Out] :- mnesia:dirty_update_counter[Arg0, Arg1, Out].
+
+  dirty_update_counter[Arg0, Arg1, Arg2, Out] :- mnesia:dirty_update_counter[Arg0, Arg1, Arg2, Out].
+
+  dirty_write[Arg0, Out] :- mnesia:dirty_write[Arg0, Out].
+
+  dirty_write[Arg0, Arg1, Out] :- mnesia:dirty_write[Arg0, Arg1, Out].
+
+  dump_log[Out] :- mnesia:dump_log[Out].
+
+  dump_tables[Arg0, Out] :- mnesia:dump_tables[Arg0, Out].
+
+  dump_to_textfile[Arg0, Out] :- mnesia:dump_to_textfile[Arg0, Out].
+
+  error_description[Arg0, Out] :- mnesia:error_description[Arg0, Out].
+
+  ets[Arg0, Out] :- mnesia:ets[Arg0, Out].
+
+  ets[Arg0, Arg1, Out] :- mnesia:ets[Arg0, Arg1, Out].
+
+  first[Arg0, Out] :- mnesia:first[Arg0, Out].
+
+  first[Arg0, Arg1, Arg2, Out] :- mnesia:first[Arg0, Arg1, Arg2, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- mnesia:foldl[Arg0, Arg1, Arg2, Out].
+
+  foldl[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:foldl[Arg0, Arg1, Arg2, Arg3, Out].
+
+  foldl[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia:foldl[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  foldr[Arg0, Arg1, Arg2, Out] :- mnesia:foldr[Arg0, Arg1, Arg2, Out].
+
+  foldr[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:foldr[Arg0, Arg1, Arg2, Arg3, Out].
+
+  foldr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia:foldr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  force_load_table[Arg0, Out] :- mnesia:force_load_table[Arg0, Out].
+
+  fun_select[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- mnesia:fun_select[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  fun_select[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- mnesia:fun_select[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  get_activity_id[Out] :- mnesia:get_activity_id[Out].
+
+  has_var[Arg0, Out] :- mnesia:has_var[Arg0, Out].
+
+  index_match_object[Arg0, Arg1, Out] :- mnesia:index_match_object[Arg0, Arg1, Out].
+
+  index_match_object[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:index_match_object[Arg0, Arg1, Arg2, Arg3, Out].
+
+  index_match_object[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia:index_match_object[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  index_read[Arg0, Arg1, Arg2, Out] :- mnesia:index_read[Arg0, Arg1, Arg2, Out].
+
+  index_read[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia:index_read[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  info[Out] :- mnesia:info[Out].
+
+  install_fallback[Arg0, Out] :- mnesia:install_fallback[Arg0, Out].
+
+  install_fallback[Arg0, Arg1, Out] :- mnesia:install_fallback[Arg0, Arg1, Out].
+
+  is_transaction[Out] :- mnesia:is_transaction[Out].
+
+  kill[Out] :- mnesia:kill[Out].
+
+  last[Arg0, Out] :- mnesia:last[Arg0, Out].
+
+  last[Arg0, Arg1, Arg2, Out] :- mnesia:last[Arg0, Arg1, Arg2, Out].
+
+  lkill[Out] :- mnesia:lkill[Out].
+
+  load_textfile[Arg0, Out] :- mnesia:load_textfile[Arg0, Out].
+
+  lock[Arg0, Arg1, Out] :- mnesia:lock[Arg0, Arg1, Out].
+
+  lock[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:lock[Arg0, Arg1, Arg2, Arg3, Out].
+
+  lock_table[Arg0, Arg1, Out] :- mnesia:lock_table[Arg0, Arg1, Out].
+
+  match_object[Arg0, Out] :- mnesia:match_object[Arg0, Out].
+
+  match_object[Arg0, Arg1, Arg2, Out] :- mnesia:match_object[Arg0, Arg1, Arg2, Out].
+
+  match_object[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia:match_object[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  move_table_copy[Arg0, Arg1, Arg2, Out] :- mnesia:move_table_copy[Arg0, Arg1, Arg2, Out].
+
+  ms[Out] :- mnesia:ms[Out].
+
+  next[Arg0, Arg1, Out] :- mnesia:next[Arg0, Arg1, Out].
+
+  next[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:next[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prev[Arg0, Arg1, Out] :- mnesia:prev[Arg0, Arg1, Out].
+
+  prev[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:prev[Arg0, Arg1, Arg2, Arg3, Out].
+
+  put_activity_id[Arg0, Out] :- mnesia:put_activity_id[Arg0, Out].
+
+  raw_table_info[Arg0, Arg1, Out] :- mnesia:raw_table_info[Arg0, Arg1, Out].
+
+  read[Arg0, Out] :- mnesia:read[Arg0, Out].
+
+  read[Arg0, Arg1, Out] :- mnesia:read[Arg0, Arg1, Out].
+
+  read[Arg0, Arg1, Arg2, Out] :- mnesia:read[Arg0, Arg1, Arg2, Out].
+
+  read[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia:read[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  read_lock_table[Arg0, Out] :- mnesia:read_lock_table[Arg0, Out].
+
+  read_table_property[Arg0, Arg1, Out] :- mnesia:read_table_property[Arg0, Arg1, Out].
+
+  remote_dirty_match_object[Arg0, Arg1, Out] :- mnesia:remote_dirty_match_object[Arg0, Arg1, Out].
+
+  remote_dirty_select[Arg0, Arg1, Out] :- mnesia:remote_dirty_select[Arg0, Arg1, Out].
+
+  report_event[Arg0, Out] :- mnesia:report_event[Arg0, Out].
+
+  restore[Arg0, Arg1, Out] :- mnesia:restore[Arg0, Arg1, Out].
+
+  s_delete[Arg0, Out] :- mnesia:s_delete[Arg0, Out].
+
+  s_delete_object[Arg0, Out] :- mnesia:s_delete_object[Arg0, Out].
+
+  s_write[Arg0, Out] :- mnesia:s_write[Arg0, Out].
+
+  schema[Out] :- mnesia:schema[Out].
+
+  schema[Arg0, Out] :- mnesia:schema[Arg0, Out].
+
+  select[Arg0, Out] :- mnesia:select[Arg0, Out].
+
+  select[Arg0, Arg1, Out] :- mnesia:select[Arg0, Arg1, Out].
+
+  select[Arg0, Arg1, Arg2, Out] :- mnesia:select[Arg0, Arg1, Arg2, Out].
+
+  select[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:select[Arg0, Arg1, Arg2, Arg3, Out].
+
+  select[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia:select[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  select[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia:select[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  select_cont[Arg0, Arg1, Arg2, Out] :- mnesia:select_cont[Arg0, Arg1, Arg2, Out].
+
+  set_debug_level[Arg0, Out] :- mnesia:set_debug_level[Arg0, Out].
+
+  set_master_nodes[Arg0, Out] :- mnesia:set_master_nodes[Arg0, Out].
+
+  set_master_nodes[Arg0, Arg1, Out] :- mnesia:set_master_nodes[Arg0, Arg1, Out].
+
+  snmp_close_table[Arg0, Out] :- mnesia:snmp_close_table[Arg0, Out].
+
+  snmp_get_mnesia_key[Arg0, Arg1, Out] :- mnesia:snmp_get_mnesia_key[Arg0, Arg1, Out].
+
+  snmp_get_next_index[Arg0, Arg1, Out] :- mnesia:snmp_get_next_index[Arg0, Arg1, Out].
+
+  snmp_get_row[Arg0, Arg1, Out] :- mnesia:snmp_get_row[Arg0, Arg1, Out].
+
+  snmp_open_table[Arg0, Arg1, Out] :- mnesia:snmp_open_table[Arg0, Arg1, Out].
+
+  start[Out] :- mnesia:start[Out].
+
+  start[Arg0, Out] :- mnesia:start[Arg0, Out].
+
+  stop[Out] :- mnesia:stop[Out].
+
+  subscribe[Arg0, Out] :- mnesia:subscribe[Arg0, Out].
+
+  sync_dirty[Arg0, Out] :- mnesia:sync_dirty[Arg0, Out].
+
+  sync_dirty[Arg0, Arg1, Out] :- mnesia:sync_dirty[Arg0, Arg1, Out].
+
+  sync_log[Out] :- mnesia:sync_log[Out].
+
+  sync_transaction[Arg0, Out] :- mnesia:sync_transaction[Arg0, Out].
+
+  sync_transaction[Arg0, Arg1, Out] :- mnesia:sync_transaction[Arg0, Arg1, Out].
+
+  sync_transaction[Arg0, Arg1, Arg2, Out] :- mnesia:sync_transaction[Arg0, Arg1, Arg2, Out].
+
+  system_info[Out] :- mnesia:system_info[Out].
+
+  system_info[Arg0, Out] :- mnesia:system_info[Arg0, Out].
+
+  table[Arg0, Out] :- mnesia:table[Arg0, Out].
+
+  table[Arg0, Arg1, Out] :- mnesia:table[Arg0, Arg1, Out].
+
+  table_info[Arg0, Arg1, Out] :- mnesia:table_info[Arg0, Arg1, Out].
+
+  table_info[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:table_info[Arg0, Arg1, Arg2, Arg3, Out].
+
+  transaction[Arg0, Out] :- mnesia:transaction[Arg0, Out].
+
+  transaction[Arg0, Arg1, Out] :- mnesia:transaction[Arg0, Arg1, Out].
+
+  transaction[Arg0, Arg1, Arg2, Out] :- mnesia:transaction[Arg0, Arg1, Arg2, Out].
+
+  transform_table[Arg0, Arg1, Arg2, Out] :- mnesia:transform_table[Arg0, Arg1, Arg2, Out].
+
+  transform_table[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:transform_table[Arg0, Arg1, Arg2, Arg3, Out].
+
+  traverse_backup[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia:traverse_backup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  traverse_backup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia:traverse_backup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  uninstall_fallback[Out] :- mnesia:uninstall_fallback[Out].
+
+  uninstall_fallback[Arg0, Out] :- mnesia:uninstall_fallback[Arg0, Out].
+
+  unsubscribe[Arg0, Out] :- mnesia:unsubscribe[Arg0, Out].
+
+  wait_for_tables[Arg0, Arg1, Out] :- mnesia:wait_for_tables[Arg0, Arg1, Out].
+
+  wread[Arg0, Out] :- mnesia:wread[Arg0, Out].
+
+  write[Arg0, Out] :- mnesia:write[Arg0, Out].
+
+  write[Arg0, Arg1, Arg2, Out] :- mnesia:write[Arg0, Arg1, Arg2, Out].
+
+  write[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia:write[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  write_lock_table[Arg0, Out] :- mnesia:write_lock_table[Arg0, Out].
+
+  write_table_property[Arg0, Arg1, Out] :- mnesia:write_table_property[Arg0, Arg1, Out].
+
+}.

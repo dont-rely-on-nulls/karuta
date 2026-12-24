@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    application[_, _].
+    application[_, _, _].
+    application[_, _, _, _].
+    file[_, _].
+    file[_, _, _].
+    files[_, _].
+    files[_, _, _].
+    get_doc[_, _].
+    get_doc[_, _, _].
+    get_doc[_, _, _, _].
+    layout[_, _].
+    layout[_, _, _].
+    read[_, _].
+    read[_, _, _].
+    read_comments[_, _].
+    read_comments[_, _, _].
+    read_source[_, _].
+    read_source[_, _, _].
+    run[_, _, _].
+    toc[_, _].
+    toc[_, _, _].
+    toc[_, _, _, _].
+  }.
+
+  application[Arg0, Out] :- edoc:application[Arg0, Out].
+
+  application[Arg0, Arg1, Out] :- edoc:application[Arg0, Arg1, Out].
+
+  application[Arg0, Arg1, Arg2, Out] :- edoc:application[Arg0, Arg1, Arg2, Out].
+
+  file[Arg0, Out] :- edoc:file[Arg0, Out].
+
+  file[Arg0, Arg1, Out] :- edoc:file[Arg0, Arg1, Out].
+
+  files[Arg0, Out] :- edoc:files[Arg0, Out].
+
+  files[Arg0, Arg1, Out] :- edoc:files[Arg0, Arg1, Out].
+
+  get_doc[Arg0, Out] :- edoc:get_doc[Arg0, Out].
+
+  get_doc[Arg0, Arg1, Out] :- edoc:get_doc[Arg0, Arg1, Out].
+
+  get_doc[Arg0, Arg1, Arg2, Out] :- edoc:get_doc[Arg0, Arg1, Arg2, Out].
+
+  layout[Arg0, Out] :- edoc:layout[Arg0, Out].
+
+  layout[Arg0, Arg1, Out] :- edoc:layout[Arg0, Arg1, Out].
+
+  read[Arg0, Out] :- edoc:read[Arg0, Out].
+
+  read[Arg0, Arg1, Out] :- edoc:read[Arg0, Arg1, Out].
+
+  read_comments[Arg0, Out] :- edoc:read_comments[Arg0, Out].
+
+  read_comments[Arg0, Arg1, Out] :- edoc:read_comments[Arg0, Arg1, Out].
+
+  read_source[Arg0, Out] :- edoc:read_source[Arg0, Out].
+
+  read_source[Arg0, Arg1, Out] :- edoc:read_source[Arg0, Arg1, Out].
+
+  run[Arg0, Arg1, Out] :- edoc:run[Arg0, Arg1, Out].
+
+  toc[Arg0, Out] :- edoc:toc[Arg0, Out].
+
+  toc[Arg0, Arg1, Out] :- edoc:toc[Arg0, Arg1, Out].
+
+  toc[Arg0, Arg1, Arg2, Out] :- edoc:toc[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,87 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_tls_dist] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_tls_dist, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    accept[_, _].
+    accept_connection[_, _, _, _, _, _].
+    address[_].
+    cert_nodes[_, _].
+    childspecs[_].
+    close[_, _].
+    dbg[_].
+    fam_accept[_, _, _].
+    fam_accept_connection[_, _, _, _, _, _, _].
+    fam_address[_, _].
+    fam_listen[_, _, _, _].
+    fam_select[_, _, _].
+    fam_setup[_, _, _, _, _, _, _].
+    inet_ktls_getopt[_, _, _, _].
+    inet_ktls_setopt[_, _, _, _].
+    is_node_name[_, _].
+    ktls_opt_cipher[_, _, _, _, _, _, _].
+    ktls_opt_ulp[_, _].
+    ktls_os[_].
+    listen[_, _, _].
+    select[_, _].
+    set_ktls[_, _].
+    set_ktls_cipher[_, _, _, _, _, _].
+    set_ktls_ulp[_, _, _].
+    setup[_, _, _, _, _, _].
+    verify_client[_, _, _, _].
+  }.
+
+  accept[Arg0, Out] :- inet_tls_dist:accept[Arg0, Out].
+
+  accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_tls_dist:accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  address[Out] :- inet_tls_dist:address[Out].
+
+  cert_nodes[Arg0, Out] :- inet_tls_dist:cert_nodes[Arg0, Out].
+
+  childspecs[Out] :- inet_tls_dist:childspecs[Out].
+
+  close[Arg0, Out] :- inet_tls_dist:close[Arg0, Out].
+
+  dbg[Out] :- inet_tls_dist:dbg[Out].
+
+  fam_accept[Arg0, Arg1, Out] :- inet_tls_dist:fam_accept[Arg0, Arg1, Out].
+
+  fam_accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- inet_tls_dist:fam_accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  fam_address[Arg0, Out] :- inet_tls_dist:fam_address[Arg0, Out].
+
+  fam_listen[Arg0, Arg1, Arg2, Out] :- inet_tls_dist:fam_listen[Arg0, Arg1, Arg2, Out].
+
+  fam_select[Arg0, Arg1, Out] :- inet_tls_dist:fam_select[Arg0, Arg1, Out].
+
+  fam_setup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- inet_tls_dist:fam_setup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  inet_ktls_getopt[Arg0, Arg1, Arg2, Out] :- inet_tls_dist:inet_ktls_getopt[Arg0, Arg1, Arg2, Out].
+
+  inet_ktls_setopt[Arg0, Arg1, Arg2, Out] :- inet_tls_dist:inet_ktls_setopt[Arg0, Arg1, Arg2, Out].
+
+  is_node_name[Arg0, Out] :- inet_tls_dist:is_node_name[Arg0, Out].
+
+  ktls_opt_cipher[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- inet_tls_dist:ktls_opt_cipher[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  ktls_opt_ulp[Arg0, Out] :- inet_tls_dist:ktls_opt_ulp[Arg0, Out].
+
+  ktls_os[Out] :- inet_tls_dist:ktls_os[Out].
+
+  listen[Arg0, Arg1, Out] :- inet_tls_dist:listen[Arg0, Arg1, Out].
+
+  select[Arg0, Out] :- inet_tls_dist:select[Arg0, Out].
+
+  set_ktls[Arg0, Out] :- inet_tls_dist:set_ktls[Arg0, Out].
+
+  set_ktls_cipher[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_tls_dist:set_ktls_cipher[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  set_ktls_ulp[Arg0, Arg1, Out] :- inet_tls_dist:set_ktls_ulp[Arg0, Arg1, Out].
+
+  setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_tls_dist:setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  verify_client[Arg0, Arg1, Arg2, Out] :- inet_tls_dist:verify_client[Arg0, Arg1, Arg2, Out].
+
+}.

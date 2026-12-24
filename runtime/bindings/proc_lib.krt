@@ -1,0 +1,126 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[proc_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[proc_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    format[_, _].
+    format[_, _, _].
+    format[_, _, _, _].
+    get_label[_, _].
+    hibernate[_, _, _, _].
+    init_ack[_, _].
+    init_ack[_, _, _].
+    init_fail[_, _, _].
+    init_fail[_, _, _, _].
+    init_p[_, _, _, _].
+    init_p[_, _, _, _, _, _].
+    initial_call[_, _].
+    report_cb[_, _, _].
+    set_label[_, _].
+    spawn[_, _].
+    spawn[_, _, _].
+    spawn[_, _, _, _].
+    spawn[_, _, _, _, _].
+    spawn_link[_, _].
+    spawn_link[_, _, _].
+    spawn_link[_, _, _, _].
+    spawn_link[_, _, _, _, _].
+    spawn_opt[_, _, _].
+    spawn_opt[_, _, _, _].
+    spawn_opt[_, _, _, _, _].
+    spawn_opt[_, _, _, _, _, _].
+    start[_, _, _, _].
+    start[_, _, _, _, _].
+    start[_, _, _, _, _, _].
+    start_link[_, _, _, _].
+    start_link[_, _, _, _, _].
+    start_link[_, _, _, _, _, _].
+    start_monitor[_, _, _, _].
+    start_monitor[_, _, _, _, _].
+    start_monitor[_, _, _, _, _, _].
+    stop[_, _].
+    stop[_, _, _, _].
+    translate_initial_call[_, _].
+    wake_up[_, _, _, _].
+  }.
+
+  format[Arg0, Out] :- proc_lib:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- proc_lib:format[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- proc_lib:format[Arg0, Arg1, Arg2, Out].
+
+  get_label[Arg0, Out] :- proc_lib:get_label[Arg0, Out].
+
+  hibernate[Arg0, Arg1, Arg2, Out] :- proc_lib:hibernate[Arg0, Arg1, Arg2, Out].
+
+  init_ack[Arg0, Out] :- proc_lib:init_ack[Arg0, Out].
+
+  init_ack[Arg0, Arg1, Out] :- proc_lib:init_ack[Arg0, Arg1, Out].
+
+  init_fail[Arg0, Arg1, Out] :- proc_lib:init_fail[Arg0, Arg1, Out].
+
+  init_fail[Arg0, Arg1, Arg2, Out] :- proc_lib:init_fail[Arg0, Arg1, Arg2, Out].
+
+  init_p[Arg0, Arg1, Arg2, Out] :- proc_lib:init_p[Arg0, Arg1, Arg2, Out].
+
+  init_p[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- proc_lib:init_p[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  initial_call[Arg0, Out] :- proc_lib:initial_call[Arg0, Out].
+
+  report_cb[Arg0, Arg1, Out] :- proc_lib:report_cb[Arg0, Arg1, Out].
+
+  set_label[Arg0, Out] :- proc_lib:set_label[Arg0, Out].
+
+  spawn[Arg0, Out] :- proc_lib:spawn[Arg0, Out].
+
+  spawn[Arg0, Arg1, Out] :- proc_lib:spawn[Arg0, Arg1, Out].
+
+  spawn[Arg0, Arg1, Arg2, Out] :- proc_lib:spawn[Arg0, Arg1, Arg2, Out].
+
+  spawn[Arg0, Arg1, Arg2, Arg3, Out] :- proc_lib:spawn[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_link[Arg0, Out] :- proc_lib:spawn_link[Arg0, Out].
+
+  spawn_link[Arg0, Arg1, Out] :- proc_lib:spawn_link[Arg0, Arg1, Out].
+
+  spawn_link[Arg0, Arg1, Arg2, Out] :- proc_lib:spawn_link[Arg0, Arg1, Arg2, Out].
+
+  spawn_link[Arg0, Arg1, Arg2, Arg3, Out] :- proc_lib:spawn_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_opt[Arg0, Arg1, Out] :- proc_lib:spawn_opt[Arg0, Arg1, Out].
+
+  spawn_opt[Arg0, Arg1, Arg2, Out] :- proc_lib:spawn_opt[Arg0, Arg1, Arg2, Out].
+
+  spawn_opt[Arg0, Arg1, Arg2, Arg3, Out] :- proc_lib:spawn_opt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_opt[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- proc_lib:spawn_opt[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- proc_lib:start[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- proc_lib:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- proc_lib:start[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- proc_lib:start_link[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- proc_lib:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- proc_lib:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start_monitor[Arg0, Arg1, Arg2, Out] :- proc_lib:start_monitor[Arg0, Arg1, Arg2, Out].
+
+  start_monitor[Arg0, Arg1, Arg2, Arg3, Out] :- proc_lib:start_monitor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_monitor[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- proc_lib:start_monitor[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  stop[Arg0, Out] :- proc_lib:stop[Arg0, Out].
+
+  stop[Arg0, Arg1, Arg2, Out] :- proc_lib:stop[Arg0, Arg1, Arg2, Out].
+
+  translate_initial_call[Arg0, Out] :- proc_lib:translate_initial_call[Arg0, Out].
+
+  wake_up[Arg0, Arg1, Arg2, Out] :- proc_lib:wake_up[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    init[_, _].
+    start[_].
+    start[_, _, _].
+    start_sup_child[_, _].
+    stop[_, _].
+    stop_sup_child[_, _].
+    supervisor_timeout[_, _].
+  }.
+
+  init[Arg0, Out] :- megaco_sup:init[Arg0, Out].
+
+  start[Out] :- megaco_sup:start[Out].
+
+  start[Arg0, Arg1, Out] :- megaco_sup:start[Arg0, Arg1, Out].
+
+  start_sup_child[Arg0, Out] :- megaco_sup:start_sup_child[Arg0, Out].
+
+  stop[Arg0, Out] :- megaco_sup:stop[Arg0, Out].
+
+  stop_sup_child[Arg0, Out] :- megaco_sup:stop_sup_child[Arg0, Out].
+
+  supervisor_timeout[Arg0, Out] :- megaco_sup:supervisor_timeout[Arg0, Out].
+
+}.

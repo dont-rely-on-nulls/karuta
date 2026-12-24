@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[log_mf_h] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[log_mf_h, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    init[_, _, _, _].
+    init[_, _, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- log_mf_h:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Out] :- log_mf_h:handle_call[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- log_mf_h:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- log_mf_h:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- log_mf_h:init[Arg0, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- log_mf_h:init[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Arg1, Arg2, Arg3, Out] :- log_mf_h:init[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Arg1, Out] :- log_mf_h:terminate[Arg0, Arg1, Out].
+
+}.

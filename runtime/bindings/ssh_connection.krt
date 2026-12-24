@@ -1,0 +1,135 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_connection] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_connection, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    adjust_window[_, _, _, _].
+    channel_adjust_window_msg[_, _, _].
+    channel_close_msg[_, _].
+    channel_data[_, _, _, _, _, _].
+    channel_data_msg[_, _, _, _].
+    channel_eof_msg[_, _].
+    channel_failure_msg[_, _].
+    channel_open_confirmation_msg[_, _, _, _, _].
+    channel_open_failure_msg[_, _, _, _, _].
+    channel_open_msg[_, _, _, _, _, _].
+    channel_request_msg[_, _, _, _, _].
+    channel_status_msg[_, _].
+    channel_success_msg[_, _].
+    close[_, _, _].
+    decode_pty_opts[_, _].
+    dummy[_, _].
+    encode_ip[_, _].
+    encode_pty_opts[_, _].
+    exec[_, _, _, _, _].
+    exit_status[_, _, _, _].
+    handle_msg[_, _, _, _, _].
+    handle_stop[_, _].
+    open_channel[_, _, _, _, _].
+    ptty_alloc[_, _, _, _].
+    ptty_alloc[_, _, _, _, _].
+    reply_request[_, _, _, _, _].
+    request_failure_msg[_].
+    request_global_msg[_, _, _, _].
+    request_success_msg[_, _].
+    send[_, _, _, _].
+    send[_, _, _, _, _].
+    send[_, _, _, _, _, _].
+    send_environment_vars[_, _, _, _].
+    send_eof[_, _, _].
+    session_channel[_, _, _].
+    session_channel[_, _, _, _, _].
+    setenv[_, _, _, _, _, _].
+    shell[_, _, _].
+    signal[_, _, _, _].
+    subsystem[_, _, _, _, _].
+    window_change[_, _, _, _, _].
+    window_change[_, _, _, _, _, _, _].
+  }.
+
+  adjust_window[Arg0, Arg1, Arg2, Out] :- ssh_connection:adjust_window[Arg0, Arg1, Arg2, Out].
+
+  channel_adjust_window_msg[Arg0, Arg1, Out] :- ssh_connection:channel_adjust_window_msg[Arg0, Arg1, Out].
+
+  channel_close_msg[Arg0, Out] :- ssh_connection:channel_close_msg[Arg0, Out].
+
+  channel_data[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_connection:channel_data[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  channel_data_msg[Arg0, Arg1, Arg2, Out] :- ssh_connection:channel_data_msg[Arg0, Arg1, Arg2, Out].
+
+  channel_eof_msg[Arg0, Out] :- ssh_connection:channel_eof_msg[Arg0, Out].
+
+  channel_failure_msg[Arg0, Out] :- ssh_connection:channel_failure_msg[Arg0, Out].
+
+  channel_open_confirmation_msg[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:channel_open_confirmation_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  channel_open_failure_msg[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:channel_open_failure_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  channel_open_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_connection:channel_open_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  channel_request_msg[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:channel_request_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  channel_status_msg[Arg0, Out] :- ssh_connection:channel_status_msg[Arg0, Out].
+
+  channel_success_msg[Arg0, Out] :- ssh_connection:channel_success_msg[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- ssh_connection:close[Arg0, Arg1, Out].
+
+  decode_pty_opts[Arg0, Out] :- ssh_connection:decode_pty_opts[Arg0, Out].
+
+  dummy[Arg0, Out] :- ssh_connection:dummy[Arg0, Out].
+
+  encode_ip[Arg0, Out] :- ssh_connection:encode_ip[Arg0, Out].
+
+  encode_pty_opts[Arg0, Out] :- ssh_connection:encode_pty_opts[Arg0, Out].
+
+  exec[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:exec[Arg0, Arg1, Arg2, Arg3, Out].
+
+  exit_status[Arg0, Arg1, Arg2, Out] :- ssh_connection:exit_status[Arg0, Arg1, Arg2, Out].
+
+  handle_msg[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:handle_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_stop[Arg0, Out] :- ssh_connection:handle_stop[Arg0, Out].
+
+  open_channel[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:open_channel[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ptty_alloc[Arg0, Arg1, Arg2, Out] :- ssh_connection:ptty_alloc[Arg0, Arg1, Arg2, Out].
+
+  ptty_alloc[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:ptty_alloc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  reply_request[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:reply_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  request_failure_msg[Out] :- ssh_connection:request_failure_msg[Out].
+
+  request_global_msg[Arg0, Arg1, Arg2, Out] :- ssh_connection:request_global_msg[Arg0, Arg1, Arg2, Out].
+
+  request_success_msg[Arg0, Out] :- ssh_connection:request_success_msg[Arg0, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- ssh_connection:send[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:send[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_connection:send[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  send_environment_vars[Arg0, Arg1, Arg2, Out] :- ssh_connection:send_environment_vars[Arg0, Arg1, Arg2, Out].
+
+  send_eof[Arg0, Arg1, Out] :- ssh_connection:send_eof[Arg0, Arg1, Out].
+
+  session_channel[Arg0, Arg1, Out] :- ssh_connection:session_channel[Arg0, Arg1, Out].
+
+  session_channel[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:session_channel[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setenv[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_connection:setenv[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  shell[Arg0, Arg1, Out] :- ssh_connection:shell[Arg0, Arg1, Out].
+
+  signal[Arg0, Arg1, Arg2, Out] :- ssh_connection:signal[Arg0, Arg1, Arg2, Out].
+
+  subsystem[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:subsystem[Arg0, Arg1, Arg2, Arg3, Out].
+
+  window_change[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_connection:window_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  window_change[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssh_connection:window_change[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+}.

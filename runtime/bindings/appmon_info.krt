@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[appmon_info] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[appmon_info, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    app[_, _, _, _, _].
+    app_ctrl[_, _, _, _, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    load[_, _, _, _, _].
+    pinfo[_, _, _, _, _].
+    start_link[_, _, _, _].
+    start_link2[_, _, _, _].
+    status[_].
+    terminate[_, _, _].
+  }.
+
+  app[Arg0, Arg1, Arg2, Arg3, Out] :- appmon_info:app[Arg0, Arg1, Arg2, Arg3, Out].
+
+  app_ctrl[Arg0, Arg1, Arg2, Arg3, Out] :- appmon_info:app_ctrl[Arg0, Arg1, Arg2, Arg3, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- appmon_info:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- appmon_info:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- appmon_info:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- appmon_info:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- appmon_info:init[Arg0, Out].
+
+  load[Arg0, Arg1, Arg2, Arg3, Out] :- appmon_info:load[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pinfo[Arg0, Arg1, Arg2, Arg3, Out] :- appmon_info:pinfo[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- appmon_info:start_link[Arg0, Arg1, Arg2, Out].
+
+  start_link2[Arg0, Arg1, Arg2, Out] :- appmon_info:start_link2[Arg0, Arg1, Arg2, Out].
+
+  status[Out] :- appmon_info:status[Out].
+
+  terminate[Arg0, Arg1, Out] :- appmon_info:terminate[Arg0, Arg1, Out].
+
+}.

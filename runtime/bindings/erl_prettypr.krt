@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_prettypr] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_prettypr, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/syntax_tools-3.2.2.2/ebin"]] {
+    best[_, _].
+    best[_, _, _].
+    format[_, _].
+    format[_, _, _].
+    get_ctxt_hook[_, _].
+    get_ctxt_linewidth[_, _].
+    get_ctxt_paperwidth[_, _].
+    get_ctxt_precedence[_, _].
+    get_ctxt_user[_, _].
+    layout[_, _].
+    layout[_, _, _].
+    set_ctxt_hook[_, _, _].
+    set_ctxt_linewidth[_, _, _].
+    set_ctxt_paperwidth[_, _, _].
+    set_ctxt_precedence[_, _, _].
+    set_ctxt_user[_, _, _].
+  }.
+
+  best[Arg0, Out] :- erl_prettypr:best[Arg0, Out].
+
+  best[Arg0, Arg1, Out] :- erl_prettypr:best[Arg0, Arg1, Out].
+
+  format[Arg0, Out] :- erl_prettypr:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- erl_prettypr:format[Arg0, Arg1, Out].
+
+  get_ctxt_hook[Arg0, Out] :- erl_prettypr:get_ctxt_hook[Arg0, Out].
+
+  get_ctxt_linewidth[Arg0, Out] :- erl_prettypr:get_ctxt_linewidth[Arg0, Out].
+
+  get_ctxt_paperwidth[Arg0, Out] :- erl_prettypr:get_ctxt_paperwidth[Arg0, Out].
+
+  get_ctxt_precedence[Arg0, Out] :- erl_prettypr:get_ctxt_precedence[Arg0, Out].
+
+  get_ctxt_user[Arg0, Out] :- erl_prettypr:get_ctxt_user[Arg0, Out].
+
+  layout[Arg0, Out] :- erl_prettypr:layout[Arg0, Out].
+
+  layout[Arg0, Arg1, Out] :- erl_prettypr:layout[Arg0, Arg1, Out].
+
+  set_ctxt_hook[Arg0, Arg1, Out] :- erl_prettypr:set_ctxt_hook[Arg0, Arg1, Out].
+
+  set_ctxt_linewidth[Arg0, Arg1, Out] :- erl_prettypr:set_ctxt_linewidth[Arg0, Arg1, Out].
+
+  set_ctxt_paperwidth[Arg0, Arg1, Out] :- erl_prettypr:set_ctxt_paperwidth[Arg0, Arg1, Out].
+
+  set_ctxt_precedence[Arg0, Arg1, Out] :- erl_prettypr:set_ctxt_precedence[Arg0, Arg1, Out].
+
+  set_ctxt_user[Arg0, Arg1, Out] :- erl_prettypr:set_ctxt_user[Arg0, Arg1, Out].
+
+}.

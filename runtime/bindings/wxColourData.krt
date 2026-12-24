@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxColourData] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxColourData, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getChooseFull[_, _].
+    getColour[_, _].
+    getCustomColour[_, _, _].
+    new[_].
+    parent_class[_, _].
+    setChooseFull[_, _, _].
+    setColour[_, _, _].
+    setCustomColour[_, _, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxColourData:destroy[Arg0, Out].
+
+  getChooseFull[Arg0, Out] :- wxColourData:getChooseFull[Arg0, Out].
+
+  getColour[Arg0, Out] :- wxColourData:getColour[Arg0, Out].
+
+  getCustomColour[Arg0, Arg1, Out] :- wxColourData:getCustomColour[Arg0, Arg1, Out].
+
+  new[Out] :- wxColourData:new[Out].
+
+  parent_class[Arg0, Out] :- wxColourData:parent_class[Arg0, Out].
+
+  setChooseFull[Arg0, Arg1, Out] :- wxColourData:setChooseFull[Arg0, Arg1, Out].
+
+  setColour[Arg0, Arg1, Out] :- wxColourData:setColour[Arg0, Arg1, Out].
+
+  setCustomColour[Arg0, Arg1, Arg2, Out] :- wxColourData:setCustomColour[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[trace] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[trace, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    delivered[_, _, _].
+    function[_, _, _, _, _].
+    info[_, _, _, _].
+    port[_, _, _, _, _].
+    process[_, _, _, _, _].
+    recv[_, _, _, _].
+    send[_, _, _, _].
+    session_create[_, _, _, _].
+    session_destroy[_, _].
+    session_info[_, _].
+  }.
+
+  delivered[Arg0, Arg1, Out] :- trace:delivered[Arg0, Arg1, Out].
+
+  function[Arg0, Arg1, Arg2, Arg3, Out] :- trace:function[Arg0, Arg1, Arg2, Arg3, Out].
+
+  info[Arg0, Arg1, Arg2, Out] :- trace:info[Arg0, Arg1, Arg2, Out].
+
+  port[Arg0, Arg1, Arg2, Arg3, Out] :- trace:port[Arg0, Arg1, Arg2, Arg3, Out].
+
+  process[Arg0, Arg1, Arg2, Arg3, Out] :- trace:process[Arg0, Arg1, Arg2, Arg3, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- trace:recv[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- trace:send[Arg0, Arg1, Arg2, Out].
+
+  session_create[Arg0, Arg1, Arg2, Out] :- trace:session_create[Arg0, Arg1, Arg2, Out].
+
+  session_destroy[Arg0, Out] :- trace:session_destroy[Arg0, Out].
+
+  session_info[Arg0, Out] :- trace:session_info[Arg0, Out].
+
+}.

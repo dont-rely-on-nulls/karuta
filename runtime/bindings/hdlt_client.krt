@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[hdlt_client] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[hdlt_client, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/examples/httpd_load_test"]] {
+    node_info[_].
+    proxy[_, _].
+    release[_].
+    start[_, _].
+    start_inets[_].
+    start_service[_, _].
+    stop[_].
+  }.
+
+  node_info[Out] :- hdlt_client:node_info[Out].
+
+  proxy[Arg0, Out] :- hdlt_client:proxy[Arg0, Out].
+
+  release[Out] :- hdlt_client:release[Out].
+
+  start[Arg0, Out] :- hdlt_client:start[Arg0, Out].
+
+  start_inets[Out] :- hdlt_client:start_inets[Out].
+
+  start_service[Arg0, Out] :- hdlt_client:start_service[Arg0, Out].
+
+  stop[Out] :- hdlt_client:stop[Out].
+
+}.

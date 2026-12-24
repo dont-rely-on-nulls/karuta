@@ -1,0 +1,258 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[sofs] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[sofs, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    a_function[_, _].
+    a_function[_, _, _].
+    canonical_relation[_, _].
+    composite[_, _, _].
+    constant_function[_, _, _].
+    converse[_, _].
+    difference[_, _, _].
+    digraph_to_family[_, _].
+    digraph_to_family[_, _, _].
+    domain[_, _].
+    drestriction[_, _, _].
+    drestriction[_, _, _, _].
+    empty_set[_].
+    extension[_, _, _, _].
+    fam2rel[_, _].
+    family[_, _].
+    family[_, _, _].
+    family_difference[_, _, _].
+    family_domain[_, _].
+    family_field[_, _].
+    family_intersection[_, _].
+    family_intersection[_, _, _].
+    family_projection[_, _, _].
+    family_range[_, _].
+    family_specification[_, _, _].
+    family_to_digraph[_, _].
+    family_to_digraph[_, _, _].
+    family_to_relation[_, _].
+    family_union[_, _].
+    family_union[_, _, _].
+    field[_, _].
+    from_external[_, _, _].
+    from_sets[_, _].
+    from_term[_, _].
+    from_term[_, _, _].
+    image[_, _, _].
+    intersection[_, _].
+    intersection[_, _, _].
+    intersection_of_family[_, _].
+    inverse[_, _].
+    inverse_image[_, _, _].
+    is_a_function[_, _].
+    is_disjoint[_, _, _].
+    is_empty_set[_, _].
+    is_equal[_, _, _].
+    is_set[_, _].
+    is_sofs_set[_, _].
+    is_subset[_, _, _].
+    is_type[_, _].
+    join[_, _, _, _, _].
+    multiple_relative_product[_, _, _].
+    no_elements[_, _].
+    partition[_, _].
+    partition[_, _, _].
+    partition[_, _, _, _].
+    partition_family[_, _, _].
+    product[_, _].
+    product[_, _, _].
+    projection[_, _, _].
+    range[_, _].
+    rel2fam[_, _].
+    relation[_, _].
+    relation[_, _, _].
+    relation_to_family[_, _].
+    relative_product[_, _].
+    relative_product[_, _, _].
+    relative_product1[_, _, _].
+    restriction[_, _, _].
+    restriction[_, _, _, _].
+    set[_, _].
+    set[_, _, _].
+    specification[_, _, _].
+    strict_relation[_, _].
+    substitution[_, _, _].
+    symdiff[_, _, _].
+    symmetric_partition[_, _, _].
+    to_external[_, _].
+    to_sets[_, _].
+    type[_, _].
+    union[_, _].
+    union[_, _, _].
+    union_of_family[_, _].
+    weak_relation[_, _].
+  }.
+
+  a_function[Arg0, Out] :- sofs:a_function[Arg0, Out].
+
+  a_function[Arg0, Arg1, Out] :- sofs:a_function[Arg0, Arg1, Out].
+
+  canonical_relation[Arg0, Out] :- sofs:canonical_relation[Arg0, Out].
+
+  composite[Arg0, Arg1, Out] :- sofs:composite[Arg0, Arg1, Out].
+
+  constant_function[Arg0, Arg1, Out] :- sofs:constant_function[Arg0, Arg1, Out].
+
+  converse[Arg0, Out] :- sofs:converse[Arg0, Out].
+
+  difference[Arg0, Arg1, Out] :- sofs:difference[Arg0, Arg1, Out].
+
+  digraph_to_family[Arg0, Out] :- sofs:digraph_to_family[Arg0, Out].
+
+  digraph_to_family[Arg0, Arg1, Out] :- sofs:digraph_to_family[Arg0, Arg1, Out].
+
+  domain[Arg0, Out] :- sofs:domain[Arg0, Out].
+
+  drestriction[Arg0, Arg1, Out] :- sofs:drestriction[Arg0, Arg1, Out].
+
+  drestriction[Arg0, Arg1, Arg2, Out] :- sofs:drestriction[Arg0, Arg1, Arg2, Out].
+
+  empty_set[Out] :- sofs:empty_set[Out].
+
+  extension[Arg0, Arg1, Arg2, Out] :- sofs:extension[Arg0, Arg1, Arg2, Out].
+
+  fam2rel[Arg0, Out] :- sofs:fam2rel[Arg0, Out].
+
+  family[Arg0, Out] :- sofs:family[Arg0, Out].
+
+  family[Arg0, Arg1, Out] :- sofs:family[Arg0, Arg1, Out].
+
+  family_difference[Arg0, Arg1, Out] :- sofs:family_difference[Arg0, Arg1, Out].
+
+  family_domain[Arg0, Out] :- sofs:family_domain[Arg0, Out].
+
+  family_field[Arg0, Out] :- sofs:family_field[Arg0, Out].
+
+  family_intersection[Arg0, Out] :- sofs:family_intersection[Arg0, Out].
+
+  family_intersection[Arg0, Arg1, Out] :- sofs:family_intersection[Arg0, Arg1, Out].
+
+  family_projection[Arg0, Arg1, Out] :- sofs:family_projection[Arg0, Arg1, Out].
+
+  family_range[Arg0, Out] :- sofs:family_range[Arg0, Out].
+
+  family_specification[Arg0, Arg1, Out] :- sofs:family_specification[Arg0, Arg1, Out].
+
+  family_to_digraph[Arg0, Out] :- sofs:family_to_digraph[Arg0, Out].
+
+  family_to_digraph[Arg0, Arg1, Out] :- sofs:family_to_digraph[Arg0, Arg1, Out].
+
+  family_to_relation[Arg0, Out] :- sofs:family_to_relation[Arg0, Out].
+
+  family_union[Arg0, Out] :- sofs:family_union[Arg0, Out].
+
+  family_union[Arg0, Arg1, Out] :- sofs:family_union[Arg0, Arg1, Out].
+
+  field[Arg0, Out] :- sofs:field[Arg0, Out].
+
+  from_external[Arg0, Arg1, Out] :- sofs:from_external[Arg0, Arg1, Out].
+
+  from_sets[Arg0, Out] :- sofs:from_sets[Arg0, Out].
+
+  from_term[Arg0, Out] :- sofs:from_term[Arg0, Out].
+
+  from_term[Arg0, Arg1, Out] :- sofs:from_term[Arg0, Arg1, Out].
+
+  image[Arg0, Arg1, Out] :- sofs:image[Arg0, Arg1, Out].
+
+  intersection[Arg0, Out] :- sofs:intersection[Arg0, Out].
+
+  intersection[Arg0, Arg1, Out] :- sofs:intersection[Arg0, Arg1, Out].
+
+  intersection_of_family[Arg0, Out] :- sofs:intersection_of_family[Arg0, Out].
+
+  inverse[Arg0, Out] :- sofs:inverse[Arg0, Out].
+
+  inverse_image[Arg0, Arg1, Out] :- sofs:inverse_image[Arg0, Arg1, Out].
+
+  is_a_function[Arg0, Out] :- sofs:is_a_function[Arg0, Out].
+
+  is_disjoint[Arg0, Arg1, Out] :- sofs:is_disjoint[Arg0, Arg1, Out].
+
+  is_empty_set[Arg0, Out] :- sofs:is_empty_set[Arg0, Out].
+
+  is_equal[Arg0, Arg1, Out] :- sofs:is_equal[Arg0, Arg1, Out].
+
+  is_set[Arg0, Out] :- sofs:is_set[Arg0, Out].
+
+  is_sofs_set[Arg0, Out] :- sofs:is_sofs_set[Arg0, Out].
+
+  is_subset[Arg0, Arg1, Out] :- sofs:is_subset[Arg0, Arg1, Out].
+
+  is_type[Arg0, Out] :- sofs:is_type[Arg0, Out].
+
+  join[Arg0, Arg1, Arg2, Arg3, Out] :- sofs:join[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multiple_relative_product[Arg0, Arg1, Out] :- sofs:multiple_relative_product[Arg0, Arg1, Out].
+
+  no_elements[Arg0, Out] :- sofs:no_elements[Arg0, Out].
+
+  partition[Arg0, Out] :- sofs:partition[Arg0, Out].
+
+  partition[Arg0, Arg1, Out] :- sofs:partition[Arg0, Arg1, Out].
+
+  partition[Arg0, Arg1, Arg2, Out] :- sofs:partition[Arg0, Arg1, Arg2, Out].
+
+  partition_family[Arg0, Arg1, Out] :- sofs:partition_family[Arg0, Arg1, Out].
+
+  product[Arg0, Out] :- sofs:product[Arg0, Out].
+
+  product[Arg0, Arg1, Out] :- sofs:product[Arg0, Arg1, Out].
+
+  projection[Arg0, Arg1, Out] :- sofs:projection[Arg0, Arg1, Out].
+
+  range[Arg0, Out] :- sofs:range[Arg0, Out].
+
+  rel2fam[Arg0, Out] :- sofs:rel2fam[Arg0, Out].
+
+  relation[Arg0, Out] :- sofs:relation[Arg0, Out].
+
+  relation[Arg0, Arg1, Out] :- sofs:relation[Arg0, Arg1, Out].
+
+  relation_to_family[Arg0, Out] :- sofs:relation_to_family[Arg0, Out].
+
+  relative_product[Arg0, Out] :- sofs:relative_product[Arg0, Out].
+
+  relative_product[Arg0, Arg1, Out] :- sofs:relative_product[Arg0, Arg1, Out].
+
+  relative_product1[Arg0, Arg1, Out] :- sofs:relative_product1[Arg0, Arg1, Out].
+
+  restriction[Arg0, Arg1, Out] :- sofs:restriction[Arg0, Arg1, Out].
+
+  restriction[Arg0, Arg1, Arg2, Out] :- sofs:restriction[Arg0, Arg1, Arg2, Out].
+
+  set[Arg0, Out] :- sofs:set[Arg0, Out].
+
+  set[Arg0, Arg1, Out] :- sofs:set[Arg0, Arg1, Out].
+
+  specification[Arg0, Arg1, Out] :- sofs:specification[Arg0, Arg1, Out].
+
+  strict_relation[Arg0, Out] :- sofs:strict_relation[Arg0, Out].
+
+  substitution[Arg0, Arg1, Out] :- sofs:substitution[Arg0, Arg1, Out].
+
+  symdiff[Arg0, Arg1, Out] :- sofs:symdiff[Arg0, Arg1, Out].
+
+  symmetric_partition[Arg0, Arg1, Out] :- sofs:symmetric_partition[Arg0, Arg1, Out].
+
+  to_external[Arg0, Out] :- sofs:to_external[Arg0, Out].
+
+  to_sets[Arg0, Out] :- sofs:to_sets[Arg0, Out].
+
+  type[Arg0, Out] :- sofs:type[Arg0, Out].
+
+  union[Arg0, Out] :- sofs:union[Arg0, Out].
+
+  union[Arg0, Arg1, Out] :- sofs:union[Arg0, Arg1, Out].
+
+  union_of_family[Arg0, Out] :- sofs:union_of_family[Arg0, Out].
+
+  weak_relation[Arg0, Out] :- sofs:weak_relation[Arg0, Out].
+
+}.

@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_cplt] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_cplt, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    check_plt[_, _, _, _].
+    compute_md5_from_files[_, _].
+    from_file[_, _].
+    get_default_cplt_filename[_].
+    included_files[_, _].
+    is_cplt[_, _].
+    merge_plts_or_report_conflicts[_, _, _].
+    plt_and_info_from_file[_, _].
+    pp_mod[_, _].
+    pp_non_returning[_].
+    to_file[_, _, _, _, _].
+  }.
+
+  check_plt[Arg0, Arg1, Arg2, Out] :- dialyzer_cplt:check_plt[Arg0, Arg1, Arg2, Out].
+
+  compute_md5_from_files[Arg0, Out] :- dialyzer_cplt:compute_md5_from_files[Arg0, Out].
+
+  from_file[Arg0, Out] :- dialyzer_cplt:from_file[Arg0, Out].
+
+  get_default_cplt_filename[Out] :- dialyzer_cplt:get_default_cplt_filename[Out].
+
+  included_files[Arg0, Out] :- dialyzer_cplt:included_files[Arg0, Out].
+
+  is_cplt[Arg0, Out] :- dialyzer_cplt:is_cplt[Arg0, Out].
+
+  merge_plts_or_report_conflicts[Arg0, Arg1, Out] :- dialyzer_cplt:merge_plts_or_report_conflicts[Arg0, Arg1, Out].
+
+  plt_and_info_from_file[Arg0, Out] :- dialyzer_cplt:plt_and_info_from_file[Arg0, Out].
+
+  pp_mod[Arg0, Out] :- dialyzer_cplt:pp_mod[Arg0, Out].
+
+  pp_non_returning[Out] :- dialyzer_cplt:pp_non_returning[Out].
+
+  to_file[Arg0, Arg1, Arg2, Arg3, Out] :- dialyzer_cplt:to_file[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pubkey_pbe] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pubkey_pbe, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    decode[_, _, _, _, _].
+    decrypt_parameters[_, _].
+    encode[_, _, _, _, _].
+    encrypt_parameters[_, _].
+    pbdkdf1[_, _, _, _, _].
+    pbdkdf2[_, _, _, _, _, _, _, _].
+  }.
+
+  decode[Arg0, Arg1, Arg2, Arg3, Out] :- pubkey_pbe:decode[Arg0, Arg1, Arg2, Arg3, Out].
+
+  decrypt_parameters[Arg0, Out] :- pubkey_pbe:decrypt_parameters[Arg0, Out].
+
+  encode[Arg0, Arg1, Arg2, Arg3, Out] :- pubkey_pbe:encode[Arg0, Arg1, Arg2, Arg3, Out].
+
+  encrypt_parameters[Arg0, Out] :- pubkey_pbe:encrypt_parameters[Arg0, Out].
+
+  pbdkdf1[Arg0, Arg1, Arg2, Arg3, Out] :- pubkey_pbe:pbdkdf1[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pbdkdf2[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- pubkey_pbe:pbdkdf2[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+}.

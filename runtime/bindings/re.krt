@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[re] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[re, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    compile[_, _].
+    compile[_, _, _].
+    grun[_, _, _, _].
+    inspect[_, _, _].
+    internal_run[_, _, _, _, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    run[_, _, _].
+    run[_, _, _, _].
+    split[_, _, _].
+    split[_, _, _, _].
+    ucompile[_, _, _].
+    urun[_, _, _, _].
+    version[_].
+  }.
+
+  compile[Arg0, Out] :- re:compile[Arg0, Out].
+
+  compile[Arg0, Arg1, Out] :- re:compile[Arg0, Arg1, Out].
+
+  grun[Arg0, Arg1, Arg2, Out] :- re:grun[Arg0, Arg1, Arg2, Out].
+
+  inspect[Arg0, Arg1, Out] :- re:inspect[Arg0, Arg1, Out].
+
+  internal_run[Arg0, Arg1, Arg2, Arg3, Out] :- re:internal_run[Arg0, Arg1, Arg2, Arg3, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- re:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- re:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  run[Arg0, Arg1, Out] :- re:run[Arg0, Arg1, Out].
+
+  run[Arg0, Arg1, Arg2, Out] :- re:run[Arg0, Arg1, Arg2, Out].
+
+  split[Arg0, Arg1, Out] :- re:split[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Arg2, Out] :- re:split[Arg0, Arg1, Arg2, Out].
+
+  ucompile[Arg0, Arg1, Out] :- re:ucompile[Arg0, Arg1, Out].
+
+  urun[Arg0, Arg1, Arg2, Out] :- re:urun[Arg0, Arg1, Arg2, Out].
+
+  version[Out] :- re:version[Out].
+
+}.

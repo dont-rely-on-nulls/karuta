@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[leex] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[leex, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/parsetools-2.6/ebin"]] {
+    compile[_, _, _, _].
+    file[_, _].
+    file[_, _, _].
+    format_error[_, _].
+    string[_, _].
+    string[_, _, _].
+    token[_, _, _].
+    token[_, _, _, _].
+    tokens[_, _, _].
+    tokens[_, _, _, _].
+  }.
+
+  compile[Arg0, Arg1, Arg2, Out] :- leex:compile[Arg0, Arg1, Arg2, Out].
+
+  file[Arg0, Out] :- leex:file[Arg0, Out].
+
+  file[Arg0, Arg1, Out] :- leex:file[Arg0, Arg1, Out].
+
+  format_error[Arg0, Out] :- leex:format_error[Arg0, Out].
+
+  string[Arg0, Out] :- leex:string[Arg0, Out].
+
+  string[Arg0, Arg1, Out] :- leex:string[Arg0, Arg1, Out].
+
+  token[Arg0, Arg1, Out] :- leex:token[Arg0, Arg1, Out].
+
+  token[Arg0, Arg1, Arg2, Out] :- leex:token[Arg0, Arg1, Arg2, Out].
+
+  tokens[Arg0, Arg1, Out] :- leex:tokens[Arg0, Arg1, Out].
+
+  tokens[Arg0, Arg1, Arg2, Out] :- leex:tokens[Arg0, Arg1, Arg2, Out].
+
+}.

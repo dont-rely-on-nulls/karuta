@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ram_file] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ram_file, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    advise[_, _, _, _, _].
+    allocate[_, _, _, _].
+    close[_, _].
+    copy[_, _, _, _].
+    datasync[_, _].
+    get_file[_, _].
+    get_size[_, _].
+    ipread_s32bu_p32bu[_, _, _, _].
+    open[_, _, _].
+    position[_, _, _].
+    pread[_, _, _].
+    pread[_, _, _, _].
+    pwrite[_, _, _].
+    pwrite[_, _, _, _].
+    read[_, _, _].
+    sync[_, _].
+    truncate[_, _].
+    write[_, _, _].
+  }.
+
+  advise[Arg0, Arg1, Arg2, Arg3, Out] :- ram_file:advise[Arg0, Arg1, Arg2, Arg3, Out].
+
+  allocate[Arg0, Arg1, Arg2, Out] :- ram_file:allocate[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- ram_file:close[Arg0, Out].
+
+  copy[Arg0, Arg1, Arg2, Out] :- ram_file:copy[Arg0, Arg1, Arg2, Out].
+
+  datasync[Arg0, Out] :- ram_file:datasync[Arg0, Out].
+
+  get_file[Arg0, Out] :- ram_file:get_file[Arg0, Out].
+
+  get_size[Arg0, Out] :- ram_file:get_size[Arg0, Out].
+
+  ipread_s32bu_p32bu[Arg0, Arg1, Arg2, Out] :- ram_file:ipread_s32bu_p32bu[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Out] :- ram_file:open[Arg0, Arg1, Out].
+
+  position[Arg0, Arg1, Out] :- ram_file:position[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Out] :- ram_file:pread[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Arg2, Out] :- ram_file:pread[Arg0, Arg1, Arg2, Out].
+
+  pwrite[Arg0, Arg1, Out] :- ram_file:pwrite[Arg0, Arg1, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Out] :- ram_file:pwrite[Arg0, Arg1, Arg2, Out].
+
+  read[Arg0, Arg1, Out] :- ram_file:read[Arg0, Arg1, Out].
+
+  sync[Arg0, Out] :- ram_file:sync[Arg0, Out].
+
+  truncate[Arg0, Out] :- ram_file:truncate[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- ram_file:write[Arg0, Arg1, Out].
+
+}.

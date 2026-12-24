@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_message] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_message, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    decode[_, _].
+    decode_keyboard_interactive_prompts[_, _, _].
+    encode[_, _].
+    oid2ssh_curvename[_, _].
+    ssh2_privkey_decode2[_, _].
+    ssh2_privkey_encode[_, _].
+    ssh2_pubkey_decode[_, _].
+    ssh2_pubkey_encode[_, _].
+    ssh_curvename2oid[_, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+  }.
+
+  decode[Arg0, Out] :- ssh_message:decode[Arg0, Out].
+
+  decode_keyboard_interactive_prompts[Arg0, Arg1, Out] :- ssh_message:decode_keyboard_interactive_prompts[Arg0, Arg1, Out].
+
+  encode[Arg0, Out] :- ssh_message:encode[Arg0, Out].
+
+  oid2ssh_curvename[Arg0, Out] :- ssh_message:oid2ssh_curvename[Arg0, Out].
+
+  ssh2_privkey_decode2[Arg0, Out] :- ssh_message:ssh2_privkey_decode2[Arg0, Out].
+
+  ssh2_privkey_encode[Arg0, Out] :- ssh_message:ssh2_privkey_encode[Arg0, Out].
+
+  ssh2_pubkey_decode[Arg0, Out] :- ssh_message:ssh2_pubkey_decode[Arg0, Out].
+
+  ssh2_pubkey_encode[Arg0, Out] :- ssh_message:ssh2_pubkey_encode[Arg0, Out].
+
+  ssh_curvename2oid[Arg0, Out] :- ssh_message:ssh_curvename2oid[Arg0, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh_message:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Out] :- ssh_message:ssh_dbg_format[Arg0, Arg1, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh_message:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh_message:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh_message:ssh_dbg_trace_points[Out].
+
+}.

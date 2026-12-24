@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_socket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_socket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    accept[_, _, _, _].
+    close[_, _, _].
+    code_change[_, _, _, _].
+    connect[_, _, _, _, _].
+    default_inet_values[_].
+    emulated_options[_].
+    emulated_options[_, _].
+    emulated_socket_options[_, _, _].
+    get_all_opts[_, _].
+    get_emulated_opts[_, _].
+    get_socket_opts[_, _, _, _].
+    getopts[_, _, _, _].
+    getstat[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    inherit_tracker[_, _, _, _].
+    init[_, _].
+    internal_inet_values[_].
+    listen[_, _, _, _].
+    peername[_, _, _].
+    port[_, _, _].
+    send[_, _, _, _].
+    session_id_tracker[_, _, _].
+    set_emulated_opts[_, _, _].
+    setopts[_, _, _, _].
+    socket[_, _, _, _, _, _].
+    sockname[_, _, _].
+    split_options[_, _].
+    start_link[_, _, _, _].
+    terminate[_, _, _].
+    update_active_n[_, _, _].
+    upgrade[_, _, _, _].
+  }.
+
+  accept[Arg0, Arg1, Arg2, Out] :- tls_socket:accept[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Arg1, Out] :- tls_socket:close[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- tls_socket:code_change[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- tls_socket:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  default_inet_values[Out] :- tls_socket:default_inet_values[Out].
+
+  emulated_options[Out] :- tls_socket:emulated_options[Out].
+
+  emulated_options[Arg0, Out] :- tls_socket:emulated_options[Arg0, Out].
+
+  emulated_socket_options[Arg0, Arg1, Out] :- tls_socket:emulated_socket_options[Arg0, Arg1, Out].
+
+  get_all_opts[Arg0, Out] :- tls_socket:get_all_opts[Arg0, Out].
+
+  get_emulated_opts[Arg0, Out] :- tls_socket:get_emulated_opts[Arg0, Out].
+
+  get_socket_opts[Arg0, Arg1, Arg2, Out] :- tls_socket:get_socket_opts[Arg0, Arg1, Arg2, Out].
+
+  getopts[Arg0, Arg1, Arg2, Out] :- tls_socket:getopts[Arg0, Arg1, Arg2, Out].
+
+  getstat[Arg0, Arg1, Arg2, Out] :- tls_socket:getstat[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- tls_socket:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- tls_socket:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- tls_socket:handle_info[Arg0, Arg1, Out].
+
+  inherit_tracker[Arg0, Arg1, Arg2, Out] :- tls_socket:inherit_tracker[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- tls_socket:init[Arg0, Out].
+
+  internal_inet_values[Out] :- tls_socket:internal_inet_values[Out].
+
+  listen[Arg0, Arg1, Arg2, Out] :- tls_socket:listen[Arg0, Arg1, Arg2, Out].
+
+  peername[Arg0, Arg1, Out] :- tls_socket:peername[Arg0, Arg1, Out].
+
+  port[Arg0, Arg1, Out] :- tls_socket:port[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- tls_socket:send[Arg0, Arg1, Arg2, Out].
+
+  session_id_tracker[Arg0, Arg1, Out] :- tls_socket:session_id_tracker[Arg0, Arg1, Out].
+
+  set_emulated_opts[Arg0, Arg1, Out] :- tls_socket:set_emulated_opts[Arg0, Arg1, Out].
+
+  setopts[Arg0, Arg1, Arg2, Out] :- tls_socket:setopts[Arg0, Arg1, Arg2, Out].
+
+  socket[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_socket:socket[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  sockname[Arg0, Arg1, Out] :- tls_socket:sockname[Arg0, Arg1, Out].
+
+  split_options[Arg0, Out] :- tls_socket:split_options[Arg0, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- tls_socket:start_link[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Out] :- tls_socket:terminate[Arg0, Arg1, Out].
+
+  update_active_n[Arg0, Arg1, Out] :- tls_socket:update_active_n[Arg0, Arg1, Out].
+
+  upgrade[Arg0, Arg1, Arg2, Out] :- tls_socket:upgrade[Arg0, Arg1, Arg2, Out].
+
+}.

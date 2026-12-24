@@ -1,0 +1,150 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_conf] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_conf, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    all_domains[_].
+    all_integer[_, _].
+    all_tdomains[_].
+    check_address[_, _, _].
+    check_address[_, _, _, _].
+    check_atom[_, _, _].
+    check_domain[_, _].
+    check_emask[_, _].
+    check_imask[_, _].
+    check_integer[_, _].
+    check_integer[_, _, _].
+    check_ip[_, _].
+    check_ip[_, _, _].
+    check_mandatory[_, _, _].
+    check_mp_model[_, _].
+    check_oid[_, _].
+    check_packet_size[_, _].
+    check_port[_, _].
+    check_sec_level[_, _].
+    check_sec_model[_, _].
+    check_sec_model[_, _, _].
+    check_sec_model[_, _, _, _].
+    check_string[_, _].
+    check_string[_, _, _].
+    check_taddress[_, _, _].
+    check_tdomain[_, _].
+    check_timer[_, _].
+    check_transport_address[_, _, _].
+    check_transport_kind[_, _].
+    check_transport_opts[_, _].
+    check_transport_port_ranges[_, _].
+    domain_to_name[_, _].
+    keyorder[_, _, _, _, _].
+    mk_addr_string[_, _].
+    mk_taddress[_, _].
+    mk_taddress[_, _, _].
+    mk_tdomain[_].
+    mk_tdomain[_, _].
+    no_filter[_, _].
+    no_gen[_, _, _].
+    no_order[_, _, _].
+    read[_, _, _].
+    read[_, _, _, _].
+    read_files[_, _, _].
+    tdomain_to_domain[_, _].
+    tdomain_to_family[_, _].
+    which_domain[_, _].
+  }.
+
+  all_domains[Out] :- snmp_conf:all_domains[Out].
+
+  all_integer[Arg0, Out] :- snmp_conf:all_integer[Arg0, Out].
+
+  all_tdomains[Out] :- snmp_conf:all_tdomains[Out].
+
+  check_address[Arg0, Arg1, Out] :- snmp_conf:check_address[Arg0, Arg1, Out].
+
+  check_address[Arg0, Arg1, Arg2, Out] :- snmp_conf:check_address[Arg0, Arg1, Arg2, Out].
+
+  check_atom[Arg0, Arg1, Out] :- snmp_conf:check_atom[Arg0, Arg1, Out].
+
+  check_domain[Arg0, Out] :- snmp_conf:check_domain[Arg0, Out].
+
+  check_emask[Arg0, Out] :- snmp_conf:check_emask[Arg0, Out].
+
+  check_imask[Arg0, Out] :- snmp_conf:check_imask[Arg0, Out].
+
+  check_integer[Arg0, Out] :- snmp_conf:check_integer[Arg0, Out].
+
+  check_integer[Arg0, Arg1, Out] :- snmp_conf:check_integer[Arg0, Arg1, Out].
+
+  check_ip[Arg0, Out] :- snmp_conf:check_ip[Arg0, Out].
+
+  check_ip[Arg0, Arg1, Out] :- snmp_conf:check_ip[Arg0, Arg1, Out].
+
+  check_mandatory[Arg0, Arg1, Out] :- snmp_conf:check_mandatory[Arg0, Arg1, Out].
+
+  check_mp_model[Arg0, Out] :- snmp_conf:check_mp_model[Arg0, Out].
+
+  check_oid[Arg0, Out] :- snmp_conf:check_oid[Arg0, Out].
+
+  check_packet_size[Arg0, Out] :- snmp_conf:check_packet_size[Arg0, Out].
+
+  check_port[Arg0, Out] :- snmp_conf:check_port[Arg0, Out].
+
+  check_sec_level[Arg0, Out] :- snmp_conf:check_sec_level[Arg0, Out].
+
+  check_sec_model[Arg0, Out] :- snmp_conf:check_sec_model[Arg0, Out].
+
+  check_sec_model[Arg0, Arg1, Out] :- snmp_conf:check_sec_model[Arg0, Arg1, Out].
+
+  check_sec_model[Arg0, Arg1, Arg2, Out] :- snmp_conf:check_sec_model[Arg0, Arg1, Arg2, Out].
+
+  check_string[Arg0, Out] :- snmp_conf:check_string[Arg0, Out].
+
+  check_string[Arg0, Arg1, Out] :- snmp_conf:check_string[Arg0, Arg1, Out].
+
+  check_taddress[Arg0, Arg1, Out] :- snmp_conf:check_taddress[Arg0, Arg1, Out].
+
+  check_tdomain[Arg0, Out] :- snmp_conf:check_tdomain[Arg0, Out].
+
+  check_timer[Arg0, Out] :- snmp_conf:check_timer[Arg0, Out].
+
+  check_transport_address[Arg0, Arg1, Out] :- snmp_conf:check_transport_address[Arg0, Arg1, Out].
+
+  check_transport_kind[Arg0, Out] :- snmp_conf:check_transport_kind[Arg0, Out].
+
+  check_transport_opts[Arg0, Out] :- snmp_conf:check_transport_opts[Arg0, Out].
+
+  check_transport_port_ranges[Arg0, Out] :- snmp_conf:check_transport_port_ranges[Arg0, Out].
+
+  domain_to_name[Arg0, Out] :- snmp_conf:domain_to_name[Arg0, Out].
+
+  keyorder[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_conf:keyorder[Arg0, Arg1, Arg2, Arg3, Out].
+
+  mk_addr_string[Arg0, Out] :- snmp_conf:mk_addr_string[Arg0, Out].
+
+  mk_taddress[Arg0, Out] :- snmp_conf:mk_taddress[Arg0, Out].
+
+  mk_taddress[Arg0, Arg1, Out] :- snmp_conf:mk_taddress[Arg0, Arg1, Out].
+
+  mk_tdomain[Out] :- snmp_conf:mk_tdomain[Out].
+
+  mk_tdomain[Arg0, Out] :- snmp_conf:mk_tdomain[Arg0, Out].
+
+  no_filter[Arg0, Out] :- snmp_conf:no_filter[Arg0, Out].
+
+  no_gen[Arg0, Arg1, Out] :- snmp_conf:no_gen[Arg0, Arg1, Out].
+
+  no_order[Arg0, Arg1, Out] :- snmp_conf:no_order[Arg0, Arg1, Out].
+
+  read[Arg0, Arg1, Out] :- snmp_conf:read[Arg0, Arg1, Out].
+
+  read[Arg0, Arg1, Arg2, Out] :- snmp_conf:read[Arg0, Arg1, Arg2, Out].
+
+  read_files[Arg0, Arg1, Out] :- snmp_conf:read_files[Arg0, Arg1, Out].
+
+  tdomain_to_domain[Arg0, Out] :- snmp_conf:tdomain_to_domain[Arg0, Out].
+
+  tdomain_to_family[Arg0, Out] :- snmp_conf:tdomain_to_family[Arg0, Out].
+
+  which_domain[Arg0, Out] :- snmp_conf:which_domain[Arg0, Out].
+
+}.

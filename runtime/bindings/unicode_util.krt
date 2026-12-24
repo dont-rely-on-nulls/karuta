@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[unicode_util] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[unicode_util, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    casefold[_, _].
+    cp[_, _].
+    gc[_, _].
+    get_case[_, _].
+    is_whitespace[_, _].
+    is_wide[_, _].
+    lookup[_, _].
+    lowercase[_, _].
+    nfc[_, _].
+    nfd[_, _].
+    nfkc[_, _].
+    nfkd[_, _].
+    spec_version[_].
+    titlecase[_, _].
+    uppercase[_, _].
+    whitespace[_].
+  }.
+
+  casefold[Arg0, Out] :- unicode_util:casefold[Arg0, Out].
+
+  cp[Arg0, Out] :- unicode_util:cp[Arg0, Out].
+
+  gc[Arg0, Out] :- unicode_util:gc[Arg0, Out].
+
+  get_case[Arg0, Out] :- unicode_util:get_case[Arg0, Out].
+
+  is_whitespace[Arg0, Out] :- unicode_util:is_whitespace[Arg0, Out].
+
+  is_wide[Arg0, Out] :- unicode_util:is_wide[Arg0, Out].
+
+  lookup[Arg0, Out] :- unicode_util:lookup[Arg0, Out].
+
+  lowercase[Arg0, Out] :- unicode_util:lowercase[Arg0, Out].
+
+  nfc[Arg0, Out] :- unicode_util:nfc[Arg0, Out].
+
+  nfd[Arg0, Out] :- unicode_util:nfd[Arg0, Out].
+
+  nfkc[Arg0, Out] :- unicode_util:nfkc[Arg0, Out].
+
+  nfkd[Arg0, Out] :- unicode_util:nfkd[Arg0, Out].
+
+  spec_version[Out] :- unicode_util:spec_version[Out].
+
+  titlecase[Arg0, Out] :- unicode_util:titlecase[Arg0, Out].
+
+  uppercase[Arg0, Out] :- unicode_util:uppercase[Arg0, Out].
+
+  whitespace[Out] :- unicode_util:whitespace[Out].
+
+}.

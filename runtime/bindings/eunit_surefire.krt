@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit_surefire] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit_surefire, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    handle_begin[_, _, _, _].
+    handle_cancel[_, _, _, _].
+    handle_end[_, _, _, _].
+    init[_, _].
+    start[_].
+    start[_, _].
+    terminate[_, _, _].
+    test[_].
+  }.
+
+  handle_begin[Arg0, Arg1, Arg2, Out] :- eunit_surefire:handle_begin[Arg0, Arg1, Arg2, Out].
+
+  handle_cancel[Arg0, Arg1, Arg2, Out] :- eunit_surefire:handle_cancel[Arg0, Arg1, Arg2, Out].
+
+  handle_end[Arg0, Arg1, Arg2, Out] :- eunit_surefire:handle_end[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- eunit_surefire:init[Arg0, Out].
+
+  start[Out] :- eunit_surefire:start[Out].
+
+  start[Arg0, Out] :- eunit_surefire:start[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- eunit_surefire:terminate[Arg0, Arg1, Out].
+
+  test[Out] :- eunit_surefire:test[Out].
+
+}.

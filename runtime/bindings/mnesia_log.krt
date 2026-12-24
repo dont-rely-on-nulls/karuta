@@ -1,0 +1,171 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_log] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_log, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    append[_, _, _].
+    backup[_, _].
+    backup[_, _, _].
+    backup_checkpoint[_, _, _].
+    backup_checkpoint[_, _, _, _].
+    backup_log_header[_].
+    backup_master[_, _, _].
+    chunk_decision_log[_, _].
+    chunk_decision_tab[_, _].
+    chunk_log[_, _].
+    chunk_log[_, _, _].
+    close_decision_log[_].
+    close_decision_tab[_].
+    close_log[_, _].
+    confirm_decision_log_dump[_].
+    confirm_log_dump[_, _].
+    dcd2ets[_, _].
+    dcd2ets[_, _, _].
+    dcd_log_header[_].
+    dcd_version[_].
+    dcl_log_header[_].
+    dcl_version[_].
+    decision_log_file[_].
+    decision_log_version[_].
+    decision_tab_file[_].
+    decision_tab_version[_].
+    ets2dcd[_, _].
+    ets2dcd[_, _, _].
+    init[_].
+    init_log_dump[_].
+    latest_log_file[_].
+    log[_, _].
+    log_decision[_, _].
+    log_files[_].
+    open_decision_log[_].
+    open_decision_tab[_].
+    open_log[_, _, _, _, _].
+    open_log[_, _, _, _, _, _, _].
+    prepare_decision_log_dump[_].
+    prepare_log_dump[_, _].
+    previous_decision_log_file[_].
+    previous_log_file[_].
+    purge_all_logs[_].
+    purge_some_logs[_].
+    save_decision_tab[_, _].
+    slog[_, _].
+    stop[_].
+    tab_copier[_, _, _, _].
+    trans_log_header[_].
+    unsafe_close_log[_, _].
+    version[_].
+    view[_].
+    view[_, _].
+    write_trans_log_header[_].
+  }.
+
+  append[Arg0, Arg1, Out] :- mnesia_log:append[Arg0, Arg1, Out].
+
+  backup[Arg0, Out] :- mnesia_log:backup[Arg0, Out].
+
+  backup[Arg0, Arg1, Out] :- mnesia_log:backup[Arg0, Arg1, Out].
+
+  backup_checkpoint[Arg0, Arg1, Out] :- mnesia_log:backup_checkpoint[Arg0, Arg1, Out].
+
+  backup_checkpoint[Arg0, Arg1, Arg2, Out] :- mnesia_log:backup_checkpoint[Arg0, Arg1, Arg2, Out].
+
+  backup_log_header[Out] :- mnesia_log:backup_log_header[Out].
+
+  backup_master[Arg0, Arg1, Out] :- mnesia_log:backup_master[Arg0, Arg1, Out].
+
+  chunk_decision_log[Arg0, Out] :- mnesia_log:chunk_decision_log[Arg0, Out].
+
+  chunk_decision_tab[Arg0, Out] :- mnesia_log:chunk_decision_tab[Arg0, Out].
+
+  chunk_log[Arg0, Out] :- mnesia_log:chunk_log[Arg0, Out].
+
+  chunk_log[Arg0, Arg1, Out] :- mnesia_log:chunk_log[Arg0, Arg1, Out].
+
+  close_decision_log[Out] :- mnesia_log:close_decision_log[Out].
+
+  close_decision_tab[Out] :- mnesia_log:close_decision_tab[Out].
+
+  close_log[Arg0, Out] :- mnesia_log:close_log[Arg0, Out].
+
+  confirm_decision_log_dump[Out] :- mnesia_log:confirm_decision_log_dump[Out].
+
+  confirm_log_dump[Arg0, Out] :- mnesia_log:confirm_log_dump[Arg0, Out].
+
+  dcd2ets[Arg0, Out] :- mnesia_log:dcd2ets[Arg0, Out].
+
+  dcd2ets[Arg0, Arg1, Out] :- mnesia_log:dcd2ets[Arg0, Arg1, Out].
+
+  dcd_log_header[Out] :- mnesia_log:dcd_log_header[Out].
+
+  dcd_version[Out] :- mnesia_log:dcd_version[Out].
+
+  dcl_log_header[Out] :- mnesia_log:dcl_log_header[Out].
+
+  dcl_version[Out] :- mnesia_log:dcl_version[Out].
+
+  decision_log_file[Out] :- mnesia_log:decision_log_file[Out].
+
+  decision_log_version[Out] :- mnesia_log:decision_log_version[Out].
+
+  decision_tab_file[Out] :- mnesia_log:decision_tab_file[Out].
+
+  decision_tab_version[Out] :- mnesia_log:decision_tab_version[Out].
+
+  ets2dcd[Arg0, Out] :- mnesia_log:ets2dcd[Arg0, Out].
+
+  ets2dcd[Arg0, Arg1, Out] :- mnesia_log:ets2dcd[Arg0, Arg1, Out].
+
+  init[Out] :- mnesia_log:init[Out].
+
+  init_log_dump[Out] :- mnesia_log:init_log_dump[Out].
+
+  latest_log_file[Out] :- mnesia_log:latest_log_file[Out].
+
+  log[Arg0, Out] :- mnesia_log:log[Arg0, Out].
+
+  log_decision[Arg0, Out] :- mnesia_log:log_decision[Arg0, Out].
+
+  log_files[Out] :- mnesia_log:log_files[Out].
+
+  open_decision_log[Out] :- mnesia_log:open_decision_log[Out].
+
+  open_decision_tab[Out] :- mnesia_log:open_decision_tab[Out].
+
+  open_log[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_log:open_log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  open_log[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_log:open_log[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  prepare_decision_log_dump[Out] :- mnesia_log:prepare_decision_log_dump[Out].
+
+  prepare_log_dump[Arg0, Out] :- mnesia_log:prepare_log_dump[Arg0, Out].
+
+  previous_decision_log_file[Out] :- mnesia_log:previous_decision_log_file[Out].
+
+  previous_log_file[Out] :- mnesia_log:previous_log_file[Out].
+
+  purge_all_logs[Out] :- mnesia_log:purge_all_logs[Out].
+
+  purge_some_logs[Out] :- mnesia_log:purge_some_logs[Out].
+
+  save_decision_tab[Arg0, Out] :- mnesia_log:save_decision_tab[Arg0, Out].
+
+  slog[Arg0, Out] :- mnesia_log:slog[Arg0, Out].
+
+  stop[Out] :- mnesia_log:stop[Out].
+
+  tab_copier[Arg0, Arg1, Arg2, Out] :- mnesia_log:tab_copier[Arg0, Arg1, Arg2, Out].
+
+  trans_log_header[Out] :- mnesia_log:trans_log_header[Out].
+
+  unsafe_close_log[Arg0, Out] :- mnesia_log:unsafe_close_log[Arg0, Out].
+
+  version[Out] :- mnesia_log:version[Out].
+
+  view[Out] :- mnesia_log:view[Out].
+
+  view[Arg0, Out] :- mnesia_log:view[Arg0, Out].
+
+  write_trans_log_header[Out] :- mnesia_log:write_trans_log_header[Out].
+
+}.

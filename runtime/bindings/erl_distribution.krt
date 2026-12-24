@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_distribution] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_distribution, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    init[_, _].
+    start[_, _].
+    start_link[_].
+    start_link[_, _].
+    stop[_].
+  }.
+
+  init[Arg0, Out] :- erl_distribution:init[Arg0, Out].
+
+  start[Arg0, Out] :- erl_distribution:start[Arg0, Out].
+
+  start_link[Out] :- erl_distribution:start_link[Out].
+
+  start_link[Arg0, Out] :- erl_distribution:start_link[Arg0, Out].
+
+  stop[Out] :- erl_distribution:stop[Out].
+
+}.

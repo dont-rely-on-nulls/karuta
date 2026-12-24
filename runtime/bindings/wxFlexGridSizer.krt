@@ -1,0 +1,228 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxFlexGridSizer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxFlexGridSizer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    add[_, _, _].
+    add[_, _, _, _].
+    add[_, _, _, _, _].
+    addGrowableCol[_, _, _].
+    addGrowableCol[_, _, _, _].
+    addGrowableRow[_, _, _].
+    addGrowableRow[_, _, _, _].
+    addSpacer[_, _, _].
+    addStretchSpacer[_, _].
+    addStretchSpacer[_, _, _].
+    calcMin[_, _].
+    clear[_, _].
+    clear[_, _, _].
+    destroy[_, _].
+    detach[_, _, _].
+    fit[_, _, _].
+    fitInside[_, _, _].
+    getChildren[_, _].
+    getCols[_, _].
+    getFlexibleDirection[_, _].
+    getHGap[_, _].
+    getItem[_, _, _].
+    getItem[_, _, _, _].
+    getMinSize[_, _].
+    getNonFlexibleGrowMode[_, _].
+    getPosition[_, _].
+    getRows[_, _].
+    getSize[_, _].
+    getVGap[_, _].
+    hide[_, _, _].
+    hide[_, _, _, _].
+    insert[_, _, _, _].
+    insert[_, _, _, _, _].
+    insert[_, _, _, _, _, _].
+    insertSpacer[_, _, _, _].
+    insertStretchSpacer[_, _, _].
+    insertStretchSpacer[_, _, _, _].
+    isShown[_, _, _].
+    layout[_, _].
+    new[_, _].
+    new[_, _, _].
+    new[_, _, _, _].
+    new[_, _, _, _, _].
+    parent_class[_, _].
+    prepend[_, _, _].
+    prepend[_, _, _, _].
+    prepend[_, _, _, _, _].
+    prependSpacer[_, _, _].
+    prependStretchSpacer[_, _].
+    prependStretchSpacer[_, _, _].
+    recalcSizes[_, _].
+    remove[_, _, _].
+    removeGrowableCol[_, _, _].
+    removeGrowableRow[_, _, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    setCols[_, _, _].
+    setDimension[_, _, _, _].
+    setDimension[_, _, _, _, _, _].
+    setFlexibleDirection[_, _, _].
+    setHGap[_, _, _].
+    setItemMinSize[_, _, _, _].
+    setItemMinSize[_, _, _, _, _].
+    setMinSize[_, _, _].
+    setMinSize[_, _, _, _].
+    setNonFlexibleGrowMode[_, _, _].
+    setRows[_, _, _].
+    setSizeHints[_, _, _].
+    setVGap[_, _, _].
+    setVirtualSizeHints[_, _, _].
+    show[_, _, _].
+    show[_, _, _, _].
+    showItems[_, _, _].
+  }.
+
+  add[Arg0, Arg1, Out] :- wxFlexGridSizer:add[Arg0, Arg1, Out].
+
+  add[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:add[Arg0, Arg1, Arg2, Out].
+
+  add[Arg0, Arg1, Arg2, Arg3, Out] :- wxFlexGridSizer:add[Arg0, Arg1, Arg2, Arg3, Out].
+
+  addGrowableCol[Arg0, Arg1, Out] :- wxFlexGridSizer:addGrowableCol[Arg0, Arg1, Out].
+
+  addGrowableCol[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:addGrowableCol[Arg0, Arg1, Arg2, Out].
+
+  addGrowableRow[Arg0, Arg1, Out] :- wxFlexGridSizer:addGrowableRow[Arg0, Arg1, Out].
+
+  addGrowableRow[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:addGrowableRow[Arg0, Arg1, Arg2, Out].
+
+  addSpacer[Arg0, Arg1, Out] :- wxFlexGridSizer:addSpacer[Arg0, Arg1, Out].
+
+  addStretchSpacer[Arg0, Out] :- wxFlexGridSizer:addStretchSpacer[Arg0, Out].
+
+  addStretchSpacer[Arg0, Arg1, Out] :- wxFlexGridSizer:addStretchSpacer[Arg0, Arg1, Out].
+
+  calcMin[Arg0, Out] :- wxFlexGridSizer:calcMin[Arg0, Out].
+
+  clear[Arg0, Out] :- wxFlexGridSizer:clear[Arg0, Out].
+
+  clear[Arg0, Arg1, Out] :- wxFlexGridSizer:clear[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxFlexGridSizer:destroy[Arg0, Out].
+
+  detach[Arg0, Arg1, Out] :- wxFlexGridSizer:detach[Arg0, Arg1, Out].
+
+  fit[Arg0, Arg1, Out] :- wxFlexGridSizer:fit[Arg0, Arg1, Out].
+
+  fitInside[Arg0, Arg1, Out] :- wxFlexGridSizer:fitInside[Arg0, Arg1, Out].
+
+  getChildren[Arg0, Out] :- wxFlexGridSizer:getChildren[Arg0, Out].
+
+  getCols[Arg0, Out] :- wxFlexGridSizer:getCols[Arg0, Out].
+
+  getFlexibleDirection[Arg0, Out] :- wxFlexGridSizer:getFlexibleDirection[Arg0, Out].
+
+  getHGap[Arg0, Out] :- wxFlexGridSizer:getHGap[Arg0, Out].
+
+  getItem[Arg0, Arg1, Out] :- wxFlexGridSizer:getItem[Arg0, Arg1, Out].
+
+  getItem[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:getItem[Arg0, Arg1, Arg2, Out].
+
+  getMinSize[Arg0, Out] :- wxFlexGridSizer:getMinSize[Arg0, Out].
+
+  getNonFlexibleGrowMode[Arg0, Out] :- wxFlexGridSizer:getNonFlexibleGrowMode[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxFlexGridSizer:getPosition[Arg0, Out].
+
+  getRows[Arg0, Out] :- wxFlexGridSizer:getRows[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxFlexGridSizer:getSize[Arg0, Out].
+
+  getVGap[Arg0, Out] :- wxFlexGridSizer:getVGap[Arg0, Out].
+
+  hide[Arg0, Arg1, Out] :- wxFlexGridSizer:hide[Arg0, Arg1, Out].
+
+  hide[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:hide[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:insert[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Out] :- wxFlexGridSizer:insert[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxFlexGridSizer:insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  insertSpacer[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:insertSpacer[Arg0, Arg1, Arg2, Out].
+
+  insertStretchSpacer[Arg0, Arg1, Out] :- wxFlexGridSizer:insertStretchSpacer[Arg0, Arg1, Out].
+
+  insertStretchSpacer[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:insertStretchSpacer[Arg0, Arg1, Arg2, Out].
+
+  isShown[Arg0, Arg1, Out] :- wxFlexGridSizer:isShown[Arg0, Arg1, Out].
+
+  layout[Arg0, Out] :- wxFlexGridSizer:layout[Arg0, Out].
+
+  new[Arg0, Out] :- wxFlexGridSizer:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxFlexGridSizer:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:new[Arg0, Arg1, Arg2, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Out] :- wxFlexGridSizer:new[Arg0, Arg1, Arg2, Arg3, Out].
+
+  parent_class[Arg0, Out] :- wxFlexGridSizer:parent_class[Arg0, Out].
+
+  prepend[Arg0, Arg1, Out] :- wxFlexGridSizer:prepend[Arg0, Arg1, Out].
+
+  prepend[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:prepend[Arg0, Arg1, Arg2, Out].
+
+  prepend[Arg0, Arg1, Arg2, Arg3, Out] :- wxFlexGridSizer:prepend[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prependSpacer[Arg0, Arg1, Out] :- wxFlexGridSizer:prependSpacer[Arg0, Arg1, Out].
+
+  prependStretchSpacer[Arg0, Out] :- wxFlexGridSizer:prependStretchSpacer[Arg0, Out].
+
+  prependStretchSpacer[Arg0, Arg1, Out] :- wxFlexGridSizer:prependStretchSpacer[Arg0, Arg1, Out].
+
+  recalcSizes[Arg0, Out] :- wxFlexGridSizer:recalcSizes[Arg0, Out].
+
+  remove[Arg0, Arg1, Out] :- wxFlexGridSizer:remove[Arg0, Arg1, Out].
+
+  removeGrowableCol[Arg0, Arg1, Out] :- wxFlexGridSizer:removeGrowableCol[Arg0, Arg1, Out].
+
+  removeGrowableRow[Arg0, Arg1, Out] :- wxFlexGridSizer:removeGrowableRow[Arg0, Arg1, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- wxFlexGridSizer:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setCols[Arg0, Arg1, Out] :- wxFlexGridSizer:setCols[Arg0, Arg1, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:setDimension[Arg0, Arg1, Arg2, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxFlexGridSizer:setDimension[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setFlexibleDirection[Arg0, Arg1, Out] :- wxFlexGridSizer:setFlexibleDirection[Arg0, Arg1, Out].
+
+  setHGap[Arg0, Arg1, Out] :- wxFlexGridSizer:setHGap[Arg0, Arg1, Out].
+
+  setItemMinSize[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:setItemMinSize[Arg0, Arg1, Arg2, Out].
+
+  setItemMinSize[Arg0, Arg1, Arg2, Arg3, Out] :- wxFlexGridSizer:setItemMinSize[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxFlexGridSizer:setMinSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:setMinSize[Arg0, Arg1, Arg2, Out].
+
+  setNonFlexibleGrowMode[Arg0, Arg1, Out] :- wxFlexGridSizer:setNonFlexibleGrowMode[Arg0, Arg1, Out].
+
+  setRows[Arg0, Arg1, Out] :- wxFlexGridSizer:setRows[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxFlexGridSizer:setSizeHints[Arg0, Arg1, Out].
+
+  setVGap[Arg0, Arg1, Out] :- wxFlexGridSizer:setVGap[Arg0, Arg1, Out].
+
+  setVirtualSizeHints[Arg0, Arg1, Out] :- wxFlexGridSizer:setVirtualSizeHints[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Out] :- wxFlexGridSizer:show[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Arg2, Out] :- wxFlexGridSizer:show[Arg0, Arg1, Arg2, Out].
+
+  showItems[Arg0, Arg1, Out] :- wxFlexGridSizer:showItems[Arg0, Arg1, Out].
+
+}.

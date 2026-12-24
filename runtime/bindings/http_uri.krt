@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[http_uri] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[http_uri, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    decode[_, _].
+    encode[_, _].
+  }.
+
+  decode[Arg0, Out] :- http_uri:decode[Arg0, Out].
+
+  encode[Arg0, Out] :- http_uri:encode[Arg0, Out].
+
+}.

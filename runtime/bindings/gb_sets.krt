@@ -1,0 +1,135 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gb_sets] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gb_sets, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    add[_, _, _].
+    add_element[_, _, _].
+    balance[_, _].
+    del_element[_, _, _].
+    delete[_, _, _].
+    delete_any[_, _, _].
+    difference[_, _, _].
+    empty[_].
+    filter[_, _, _].
+    filtermap[_, _, _].
+    fold[_, _, _, _].
+    from_list[_, _].
+    from_ordset[_, _].
+    insert[_, _, _].
+    intersection[_, _].
+    intersection[_, _, _].
+    is_disjoint[_, _, _].
+    is_element[_, _, _].
+    is_empty[_, _].
+    is_equal[_, _, _].
+    is_member[_, _, _].
+    is_set[_, _].
+    is_subset[_, _, _].
+    iterator[_, _].
+    iterator[_, _, _].
+    iterator_from[_, _, _].
+    iterator_from[_, _, _, _].
+    larger[_, _, _].
+    largest[_, _].
+    map[_, _, _].
+    new[_].
+    next[_, _].
+    singleton[_, _].
+    size[_, _].
+    smaller[_, _, _].
+    smallest[_, _].
+    subtract[_, _, _].
+    take_largest[_, _].
+    take_smallest[_, _].
+    to_list[_, _].
+    union[_, _].
+    union[_, _, _].
+  }.
+
+  add[Arg0, Arg1, Out] :- gb_sets:add[Arg0, Arg1, Out].
+
+  add_element[Arg0, Arg1, Out] :- gb_sets:add_element[Arg0, Arg1, Out].
+
+  balance[Arg0, Out] :- gb_sets:balance[Arg0, Out].
+
+  del_element[Arg0, Arg1, Out] :- gb_sets:del_element[Arg0, Arg1, Out].
+
+  delete[Arg0, Arg1, Out] :- gb_sets:delete[Arg0, Arg1, Out].
+
+  delete_any[Arg0, Arg1, Out] :- gb_sets:delete_any[Arg0, Arg1, Out].
+
+  difference[Arg0, Arg1, Out] :- gb_sets:difference[Arg0, Arg1, Out].
+
+  empty[Out] :- gb_sets:empty[Out].
+
+  filter[Arg0, Arg1, Out] :- gb_sets:filter[Arg0, Arg1, Out].
+
+  filtermap[Arg0, Arg1, Out] :- gb_sets:filtermap[Arg0, Arg1, Out].
+
+  fold[Arg0, Arg1, Arg2, Out] :- gb_sets:fold[Arg0, Arg1, Arg2, Out].
+
+  from_list[Arg0, Out] :- gb_sets:from_list[Arg0, Out].
+
+  from_ordset[Arg0, Out] :- gb_sets:from_ordset[Arg0, Out].
+
+  insert[Arg0, Arg1, Out] :- gb_sets:insert[Arg0, Arg1, Out].
+
+  intersection[Arg0, Out] :- gb_sets:intersection[Arg0, Out].
+
+  intersection[Arg0, Arg1, Out] :- gb_sets:intersection[Arg0, Arg1, Out].
+
+  is_disjoint[Arg0, Arg1, Out] :- gb_sets:is_disjoint[Arg0, Arg1, Out].
+
+  is_element[Arg0, Arg1, Out] :- gb_sets:is_element[Arg0, Arg1, Out].
+
+  is_empty[Arg0, Out] :- gb_sets:is_empty[Arg0, Out].
+
+  is_equal[Arg0, Arg1, Out] :- gb_sets:is_equal[Arg0, Arg1, Out].
+
+  is_member[Arg0, Arg1, Out] :- gb_sets:is_member[Arg0, Arg1, Out].
+
+  is_set[Arg0, Out] :- gb_sets:is_set[Arg0, Out].
+
+  is_subset[Arg0, Arg1, Out] :- gb_sets:is_subset[Arg0, Arg1, Out].
+
+  iterator[Arg0, Out] :- gb_sets:iterator[Arg0, Out].
+
+  iterator[Arg0, Arg1, Out] :- gb_sets:iterator[Arg0, Arg1, Out].
+
+  iterator_from[Arg0, Arg1, Out] :- gb_sets:iterator_from[Arg0, Arg1, Out].
+
+  iterator_from[Arg0, Arg1, Arg2, Out] :- gb_sets:iterator_from[Arg0, Arg1, Arg2, Out].
+
+  larger[Arg0, Arg1, Out] :- gb_sets:larger[Arg0, Arg1, Out].
+
+  largest[Arg0, Out] :- gb_sets:largest[Arg0, Out].
+
+  map[Arg0, Arg1, Out] :- gb_sets:map[Arg0, Arg1, Out].
+
+  new[Out] :- gb_sets:new[Out].
+
+  next[Arg0, Out] :- gb_sets:next[Arg0, Out].
+
+  singleton[Arg0, Out] :- gb_sets:singleton[Arg0, Out].
+
+  size[Arg0, Out] :- gb_sets:size[Arg0, Out].
+
+  smaller[Arg0, Arg1, Out] :- gb_sets:smaller[Arg0, Arg1, Out].
+
+  smallest[Arg0, Out] :- gb_sets:smallest[Arg0, Out].
+
+  subtract[Arg0, Arg1, Out] :- gb_sets:subtract[Arg0, Arg1, Out].
+
+  take_largest[Arg0, Out] :- gb_sets:take_largest[Arg0, Out].
+
+  take_smallest[Arg0, Out] :- gb_sets:take_smallest[Arg0, Out].
+
+  to_list[Arg0, Out] :- gb_sets:to_list[Arg0, Out].
+
+  union[Arg0, Out] :- gb_sets:union[Arg0, Out].
+
+  union[Arg0, Arg1, Out] :- gb_sets:union[Arg0, Arg1, Out].
+
+}.

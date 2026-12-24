@@ -1,0 +1,105 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_dbg] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_dbg, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    behaviour_info[_, _].
+    cbuf_in[_, _].
+    cbuf_list[_].
+    cbuf_start[_].
+    cbuf_start[_, _].
+    cbuf_stop_clear[_].
+    ets_delete[_, _, _].
+    fmt_cbuf_item[_, _].
+    fmt_cbuf_items[_].
+    go_on[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    hex_dump[_, _].
+    hex_dump[_, _, _].
+    init[_, _].
+    is_off[_].
+    is_on[_].
+    off[_].
+    off[_, _].
+    on[_].
+    on[_, _].
+    reduce_state[_, _, _].
+    reduce_state[_, _, _, _].
+    shrink_bin[_, _].
+    start[_].
+    start[_, _].
+    start_server[_].
+    start_tracer[_].
+    start_tracer[_, _].
+    stop[_].
+    wr_record[_, _, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- ssh_dbg:behaviour_info[Arg0, Out].
+
+  cbuf_in[Arg0, Out] :- ssh_dbg:cbuf_in[Arg0, Out].
+
+  cbuf_list[Out] :- ssh_dbg:cbuf_list[Out].
+
+  cbuf_start[Out] :- ssh_dbg:cbuf_start[Out].
+
+  cbuf_start[Arg0, Out] :- ssh_dbg:cbuf_start[Arg0, Out].
+
+  cbuf_stop_clear[Out] :- ssh_dbg:cbuf_stop_clear[Out].
+
+  ets_delete[Arg0, Arg1, Out] :- ssh_dbg:ets_delete[Arg0, Arg1, Out].
+
+  fmt_cbuf_item[Arg0, Out] :- ssh_dbg:fmt_cbuf_item[Arg0, Out].
+
+  fmt_cbuf_items[Out] :- ssh_dbg:fmt_cbuf_items[Out].
+
+  go_on[Out] :- ssh_dbg:go_on[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ssh_dbg:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ssh_dbg:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ssh_dbg:handle_info[Arg0, Arg1, Out].
+
+  hex_dump[Arg0, Out] :- ssh_dbg:hex_dump[Arg0, Out].
+
+  hex_dump[Arg0, Arg1, Out] :- ssh_dbg:hex_dump[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ssh_dbg:init[Arg0, Out].
+
+  is_off[Out] :- ssh_dbg:is_off[Out].
+
+  is_on[Out] :- ssh_dbg:is_on[Out].
+
+  off[Out] :- ssh_dbg:off[Out].
+
+  off[Arg0, Out] :- ssh_dbg:off[Arg0, Out].
+
+  on[Out] :- ssh_dbg:on[Out].
+
+  on[Arg0, Out] :- ssh_dbg:on[Arg0, Out].
+
+  reduce_state[Arg0, Arg1, Out] :- ssh_dbg:reduce_state[Arg0, Arg1, Out].
+
+  reduce_state[Arg0, Arg1, Arg2, Out] :- ssh_dbg:reduce_state[Arg0, Arg1, Arg2, Out].
+
+  shrink_bin[Arg0, Out] :- ssh_dbg:shrink_bin[Arg0, Out].
+
+  start[Out] :- ssh_dbg:start[Out].
+
+  start[Arg0, Out] :- ssh_dbg:start[Arg0, Out].
+
+  start_server[Out] :- ssh_dbg:start_server[Out].
+
+  start_tracer[Out] :- ssh_dbg:start_tracer[Out].
+
+  start_tracer[Arg0, Out] :- ssh_dbg:start_tracer[Arg0, Out].
+
+  stop[Out] :- ssh_dbg:stop[Out].
+
+  wr_record[Arg0, Arg1, Arg2, Out] :- ssh_dbg:wr_record[Arg0, Arg1, Arg2, Out].
+
+}.

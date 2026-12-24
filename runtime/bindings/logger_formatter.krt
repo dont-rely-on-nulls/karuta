@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_formatter] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_formatter, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    behaviour_info[_, _].
+    check_config[_, _].
+    format[_, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- logger_formatter:behaviour_info[Arg0, Out].
+
+  check_config[Arg0, Out] :- logger_formatter:check_config[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- logger_formatter:format[Arg0, Arg1, Out].
+
+}.

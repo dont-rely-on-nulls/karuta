@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxCalendarEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxCalendarEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getClientData[_, _].
+    getDate[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    getWeekDay[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getClientData[Arg0, Out] :- wxCalendarEvent:getClientData[Arg0, Out].
+
+  getDate[Arg0, Out] :- wxCalendarEvent:getDate[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxCalendarEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxCalendarEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxCalendarEvent:getInt[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxCalendarEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxCalendarEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxCalendarEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxCalendarEvent:getTimestamp[Arg0, Out].
+
+  getWeekDay[Arg0, Out] :- wxCalendarEvent:getWeekDay[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxCalendarEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxCalendarEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxCalendarEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxCalendarEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxCalendarEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxCalendarEvent:setInt[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxCalendarEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxCalendarEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxCalendarEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxCalendarEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxCalendarEvent:stopPropagation[Arg0, Out].
+
+}.

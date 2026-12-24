@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_late_loader] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_late_loader, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    async_late_disc_load[_, _, _, _].
+    init[_, _].
+    maybe_async_late_disc_load[_, _, _, _].
+    start[_].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+  }.
+
+  async_late_disc_load[Arg0, Arg1, Arg2, Out] :- mnesia_late_loader:async_late_disc_load[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- mnesia_late_loader:init[Arg0, Out].
+
+  maybe_async_late_disc_load[Arg0, Arg1, Arg2, Out] :- mnesia_late_loader:maybe_async_late_disc_load[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- mnesia_late_loader:start[Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_late_loader:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- mnesia_late_loader:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_late_loader:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

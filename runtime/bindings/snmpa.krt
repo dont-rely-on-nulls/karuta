@@ -1,0 +1,408 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    add_agent_caps[_, _, _].
+    backup[_, _].
+    backup[_, _, _].
+    change_log_size[_, _].
+    change_log_type[_, _].
+    change_log_type[_, _, _].
+    convert_config[_, _].
+    current_address[_].
+    current_community[_].
+    current_context[_].
+    current_net_if_data[_].
+    current_request_id[_].
+    del_agent_caps[_, _].
+    disable_mibs_cache[_].
+    disable_mibs_cache[_, _].
+    disable_mibs_cache_autogc[_].
+    disable_mibs_cache_autogc[_, _].
+    discovery[_, _, _].
+    discovery[_, _, _, _].
+    discovery[_, _, _, _, _].
+    discovery[_, _, _, _, _, _].
+    discovery[_, _, _, _, _, _, _].
+    dump_mibs[_].
+    dump_mibs[_, _].
+    enable_mibs_cache[_].
+    enable_mibs_cache[_, _].
+    enable_mibs_cache_autogc[_].
+    enable_mibs_cache_autogc[_, _].
+    enum_to_int[_, _, _].
+    enum_to_int[_, _, _, _].
+    gc_mibs_cache[_].
+    gc_mibs_cache[_, _].
+    gc_mibs_cache[_, _, _].
+    gc_mibs_cache[_, _, _, _].
+    get[_, _, _].
+    get[_, _, _, _].
+    get_agent_caps[_].
+    get_log_type[_].
+    get_log_type[_, _].
+    get_next[_, _, _].
+    get_next[_, _, _, _].
+    get_request_limit[_].
+    get_request_limit[_, _].
+    get_symbolic_store_db[_].
+    info[_].
+    info[_, _].
+    int_to_enum[_, _, _].
+    int_to_enum[_, _, _, _].
+    invalidate_mibs_cache[_].
+    invalidate_mibs_cache[_, _].
+    load_mib[_, _].
+    load_mib[_, _, _].
+    load_mibs[_, _].
+    load_mibs[_, _, _].
+    load_mibs[_, _, _, _].
+    localize_key[_, _, _, _].
+    log_info[_].
+    log_to_io[_, _].
+    log_to_io[_, _, _].
+    log_to_io[_, _, _, _].
+    log_to_io[_, _, _, _, _].
+    log_to_io[_, _, _, _, _, _].
+    log_to_io[_, _, _, _, _, _, _].
+    log_to_io[_, _, _, _, _, _, _, _].
+    log_to_txt[_, _].
+    log_to_txt[_, _, _].
+    log_to_txt[_, _, _, _].
+    log_to_txt[_, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _, _, _].
+    me_of[_, _].
+    me_of[_, _, _].
+    mib_of[_, _].
+    mib_of[_, _, _].
+    name_db[_, _].
+    name_to_oid[_, _].
+    name_to_oid[_, _, _].
+    oid_to_name[_, _].
+    oid_to_name[_, _, _].
+    passwd2localized_key[_, _, _, _].
+    print_mib_info[_].
+    print_mib_tables[_].
+    print_mib_variables[_].
+    register_notification_filter[_, _, _, _].
+    register_notification_filter[_, _, _, _, _].
+    register_notification_filter[_, _, _, _, _, _].
+    register_subagent[_, _, _, _].
+    restart_set_worker[_].
+    restart_set_worker[_, _].
+    restart_worker[_].
+    restart_worker[_, _].
+    send_notification[_, _, _, _].
+    send_notification[_, _, _, _, _].
+    send_notification[_, _, _, _, _, _].
+    send_notification[_, _, _, _, _, _, _].
+    send_notification[_, _, _, _, _, _, _, _].
+    send_notification2[_, _, _, _].
+    send_trap[_, _, _, _].
+    send_trap[_, _, _, _, _].
+    set_log_type[_, _].
+    set_log_type[_, _, _].
+    set_request_limit[_, _].
+    set_request_limit[_, _, _].
+    sys_up_time[_].
+    system_start_time[_].
+    unload_mib[_, _].
+    unload_mib[_, _, _].
+    unload_mibs[_, _].
+    unload_mibs[_, _, _].
+    unload_mibs[_, _, _, _].
+    unregister_notification_filter[_, _].
+    unregister_notification_filter[_, _, _].
+    unregister_subagent[_, _, _].
+    update_mibs_cache_age[_, _].
+    update_mibs_cache_age[_, _, _].
+    update_mibs_cache_gclimit[_, _].
+    update_mibs_cache_gclimit[_, _, _].
+    verbosity[_, _, _].
+    whereis_mib[_, _].
+    whereis_mib[_, _, _].
+    which_aliasnames[_].
+    which_mibs[_].
+    which_mibs[_, _].
+    which_mibs_cache_size[_].
+    which_mibs_cache_size[_, _].
+    which_notification_filter[_].
+    which_notification_filter[_, _].
+    which_notifications[_].
+    which_tables[_].
+    which_transports[_].
+    which_variables[_].
+  }.
+
+  add_agent_caps[Arg0, Arg1, Out] :- snmpa:add_agent_caps[Arg0, Arg1, Out].
+
+  backup[Arg0, Out] :- snmpa:backup[Arg0, Out].
+
+  backup[Arg0, Arg1, Out] :- snmpa:backup[Arg0, Arg1, Out].
+
+  change_log_size[Arg0, Out] :- snmpa:change_log_size[Arg0, Out].
+
+  change_log_type[Arg0, Out] :- snmpa:change_log_type[Arg0, Out].
+
+  change_log_type[Arg0, Arg1, Out] :- snmpa:change_log_type[Arg0, Arg1, Out].
+
+  convert_config[Arg0, Out] :- snmpa:convert_config[Arg0, Out].
+
+  current_address[Out] :- snmpa:current_address[Out].
+
+  current_community[Out] :- snmpa:current_community[Out].
+
+  current_context[Out] :- snmpa:current_context[Out].
+
+  current_net_if_data[Out] :- snmpa:current_net_if_data[Out].
+
+  current_request_id[Out] :- snmpa:current_request_id[Out].
+
+  del_agent_caps[Arg0, Out] :- snmpa:del_agent_caps[Arg0, Out].
+
+  disable_mibs_cache[Out] :- snmpa:disable_mibs_cache[Out].
+
+  disable_mibs_cache[Arg0, Out] :- snmpa:disable_mibs_cache[Arg0, Out].
+
+  disable_mibs_cache_autogc[Out] :- snmpa:disable_mibs_cache_autogc[Out].
+
+  disable_mibs_cache_autogc[Arg0, Out] :- snmpa:disable_mibs_cache_autogc[Arg0, Out].
+
+  discovery[Arg0, Arg1, Out] :- snmpa:discovery[Arg0, Arg1, Out].
+
+  discovery[Arg0, Arg1, Arg2, Out] :- snmpa:discovery[Arg0, Arg1, Arg2, Out].
+
+  discovery[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa:discovery[Arg0, Arg1, Arg2, Arg3, Out].
+
+  discovery[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa:discovery[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  discovery[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa:discovery[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  dump_mibs[Out] :- snmpa:dump_mibs[Out].
+
+  dump_mibs[Arg0, Out] :- snmpa:dump_mibs[Arg0, Out].
+
+  enable_mibs_cache[Out] :- snmpa:enable_mibs_cache[Out].
+
+  enable_mibs_cache[Arg0, Out] :- snmpa:enable_mibs_cache[Arg0, Out].
+
+  enable_mibs_cache_autogc[Out] :- snmpa:enable_mibs_cache_autogc[Out].
+
+  enable_mibs_cache_autogc[Arg0, Out] :- snmpa:enable_mibs_cache_autogc[Arg0, Out].
+
+  enum_to_int[Arg0, Arg1, Out] :- snmpa:enum_to_int[Arg0, Arg1, Out].
+
+  enum_to_int[Arg0, Arg1, Arg2, Out] :- snmpa:enum_to_int[Arg0, Arg1, Arg2, Out].
+
+  gc_mibs_cache[Out] :- snmpa:gc_mibs_cache[Out].
+
+  gc_mibs_cache[Arg0, Out] :- snmpa:gc_mibs_cache[Arg0, Out].
+
+  gc_mibs_cache[Arg0, Arg1, Out] :- snmpa:gc_mibs_cache[Arg0, Arg1, Out].
+
+  gc_mibs_cache[Arg0, Arg1, Arg2, Out] :- snmpa:gc_mibs_cache[Arg0, Arg1, Arg2, Out].
+
+  get[Arg0, Arg1, Out] :- snmpa:get[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- snmpa:get[Arg0, Arg1, Arg2, Out].
+
+  get_agent_caps[Out] :- snmpa:get_agent_caps[Out].
+
+  get_log_type[Out] :- snmpa:get_log_type[Out].
+
+  get_log_type[Arg0, Out] :- snmpa:get_log_type[Arg0, Out].
+
+  get_next[Arg0, Arg1, Out] :- snmpa:get_next[Arg0, Arg1, Out].
+
+  get_next[Arg0, Arg1, Arg2, Out] :- snmpa:get_next[Arg0, Arg1, Arg2, Out].
+
+  get_request_limit[Out] :- snmpa:get_request_limit[Out].
+
+  get_request_limit[Arg0, Out] :- snmpa:get_request_limit[Arg0, Out].
+
+  get_symbolic_store_db[Out] :- snmpa:get_symbolic_store_db[Out].
+
+  info[Out] :- snmpa:info[Out].
+
+  info[Arg0, Out] :- snmpa:info[Arg0, Out].
+
+  int_to_enum[Arg0, Arg1, Out] :- snmpa:int_to_enum[Arg0, Arg1, Out].
+
+  int_to_enum[Arg0, Arg1, Arg2, Out] :- snmpa:int_to_enum[Arg0, Arg1, Arg2, Out].
+
+  invalidate_mibs_cache[Out] :- snmpa:invalidate_mibs_cache[Out].
+
+  invalidate_mibs_cache[Arg0, Out] :- snmpa:invalidate_mibs_cache[Arg0, Out].
+
+  load_mib[Arg0, Out] :- snmpa:load_mib[Arg0, Out].
+
+  load_mib[Arg0, Arg1, Out] :- snmpa:load_mib[Arg0, Arg1, Out].
+
+  load_mibs[Arg0, Out] :- snmpa:load_mibs[Arg0, Out].
+
+  load_mibs[Arg0, Arg1, Out] :- snmpa:load_mibs[Arg0, Arg1, Out].
+
+  load_mibs[Arg0, Arg1, Arg2, Out] :- snmpa:load_mibs[Arg0, Arg1, Arg2, Out].
+
+  localize_key[Arg0, Arg1, Arg2, Out] :- snmpa:localize_key[Arg0, Arg1, Arg2, Out].
+
+  log_info[Out] :- snmpa:log_info[Out].
+
+  log_to_io[Arg0, Out] :- snmpa:log_to_io[Arg0, Out].
+
+  log_to_io[Arg0, Arg1, Out] :- snmpa:log_to_io[Arg0, Arg1, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Out] :- snmpa:log_to_io[Arg0, Arg1, Arg2, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa:log_to_io[Arg0, Arg1, Arg2, Arg3, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  log_to_txt[Arg0, Out] :- snmpa:log_to_txt[Arg0, Out].
+
+  log_to_txt[Arg0, Arg1, Out] :- snmpa:log_to_txt[Arg0, Arg1, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Out] :- snmpa:log_to_txt[Arg0, Arg1, Arg2, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa:log_to_txt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmpa:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  me_of[Arg0, Out] :- snmpa:me_of[Arg0, Out].
+
+  me_of[Arg0, Arg1, Out] :- snmpa:me_of[Arg0, Arg1, Out].
+
+  mib_of[Arg0, Out] :- snmpa:mib_of[Arg0, Out].
+
+  mib_of[Arg0, Arg1, Out] :- snmpa:mib_of[Arg0, Arg1, Out].
+
+  name_db[Arg0, Out] :- snmpa:name_db[Arg0, Out].
+
+  name_to_oid[Arg0, Out] :- snmpa:name_to_oid[Arg0, Out].
+
+  name_to_oid[Arg0, Arg1, Out] :- snmpa:name_to_oid[Arg0, Arg1, Out].
+
+  oid_to_name[Arg0, Out] :- snmpa:oid_to_name[Arg0, Out].
+
+  oid_to_name[Arg0, Arg1, Out] :- snmpa:oid_to_name[Arg0, Arg1, Out].
+
+  passwd2localized_key[Arg0, Arg1, Arg2, Out] :- snmpa:passwd2localized_key[Arg0, Arg1, Arg2, Out].
+
+  print_mib_info[Out] :- snmpa:print_mib_info[Out].
+
+  print_mib_tables[Out] :- snmpa:print_mib_tables[Out].
+
+  print_mib_variables[Out] :- snmpa:print_mib_variables[Out].
+
+  register_notification_filter[Arg0, Arg1, Arg2, Out] :- snmpa:register_notification_filter[Arg0, Arg1, Arg2, Out].
+
+  register_notification_filter[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa:register_notification_filter[Arg0, Arg1, Arg2, Arg3, Out].
+
+  register_notification_filter[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa:register_notification_filter[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  register_subagent[Arg0, Arg1, Arg2, Out] :- snmpa:register_subagent[Arg0, Arg1, Arg2, Out].
+
+  restart_set_worker[Out] :- snmpa:restart_set_worker[Out].
+
+  restart_set_worker[Arg0, Out] :- snmpa:restart_set_worker[Arg0, Out].
+
+  restart_worker[Out] :- snmpa:restart_worker[Out].
+
+  restart_worker[Arg0, Out] :- snmpa:restart_worker[Arg0, Out].
+
+  send_notification[Arg0, Arg1, Arg2, Out] :- snmpa:send_notification[Arg0, Arg1, Arg2, Out].
+
+  send_notification[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa:send_notification[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send_notification[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa:send_notification[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  send_notification[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa:send_notification[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  send_notification[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa:send_notification[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  send_notification2[Arg0, Arg1, Arg2, Out] :- snmpa:send_notification2[Arg0, Arg1, Arg2, Out].
+
+  send_trap[Arg0, Arg1, Arg2, Out] :- snmpa:send_trap[Arg0, Arg1, Arg2, Out].
+
+  send_trap[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa:send_trap[Arg0, Arg1, Arg2, Arg3, Out].
+
+  set_log_type[Arg0, Out] :- snmpa:set_log_type[Arg0, Out].
+
+  set_log_type[Arg0, Arg1, Out] :- snmpa:set_log_type[Arg0, Arg1, Out].
+
+  set_request_limit[Arg0, Out] :- snmpa:set_request_limit[Arg0, Out].
+
+  set_request_limit[Arg0, Arg1, Out] :- snmpa:set_request_limit[Arg0, Arg1, Out].
+
+  sys_up_time[Out] :- snmpa:sys_up_time[Out].
+
+  system_start_time[Out] :- snmpa:system_start_time[Out].
+
+  unload_mib[Arg0, Out] :- snmpa:unload_mib[Arg0, Out].
+
+  unload_mib[Arg0, Arg1, Out] :- snmpa:unload_mib[Arg0, Arg1, Out].
+
+  unload_mibs[Arg0, Out] :- snmpa:unload_mibs[Arg0, Out].
+
+  unload_mibs[Arg0, Arg1, Out] :- snmpa:unload_mibs[Arg0, Arg1, Out].
+
+  unload_mibs[Arg0, Arg1, Arg2, Out] :- snmpa:unload_mibs[Arg0, Arg1, Arg2, Out].
+
+  unregister_notification_filter[Arg0, Out] :- snmpa:unregister_notification_filter[Arg0, Out].
+
+  unregister_notification_filter[Arg0, Arg1, Out] :- snmpa:unregister_notification_filter[Arg0, Arg1, Out].
+
+  unregister_subagent[Arg0, Arg1, Out] :- snmpa:unregister_subagent[Arg0, Arg1, Out].
+
+  update_mibs_cache_age[Arg0, Out] :- snmpa:update_mibs_cache_age[Arg0, Out].
+
+  update_mibs_cache_age[Arg0, Arg1, Out] :- snmpa:update_mibs_cache_age[Arg0, Arg1, Out].
+
+  update_mibs_cache_gclimit[Arg0, Out] :- snmpa:update_mibs_cache_gclimit[Arg0, Out].
+
+  update_mibs_cache_gclimit[Arg0, Arg1, Out] :- snmpa:update_mibs_cache_gclimit[Arg0, Arg1, Out].
+
+  verbosity[Arg0, Arg1, Out] :- snmpa:verbosity[Arg0, Arg1, Out].
+
+  whereis_mib[Arg0, Out] :- snmpa:whereis_mib[Arg0, Out].
+
+  whereis_mib[Arg0, Arg1, Out] :- snmpa:whereis_mib[Arg0, Arg1, Out].
+
+  which_aliasnames[Out] :- snmpa:which_aliasnames[Out].
+
+  which_mibs[Out] :- snmpa:which_mibs[Out].
+
+  which_mibs[Arg0, Out] :- snmpa:which_mibs[Arg0, Out].
+
+  which_mibs_cache_size[Out] :- snmpa:which_mibs_cache_size[Out].
+
+  which_mibs_cache_size[Arg0, Out] :- snmpa:which_mibs_cache_size[Arg0, Out].
+
+  which_notification_filter[Out] :- snmpa:which_notification_filter[Out].
+
+  which_notification_filter[Arg0, Out] :- snmpa:which_notification_filter[Arg0, Out].
+
+  which_notifications[Out] :- snmpa:which_notifications[Out].
+
+  which_tables[Out] :- snmpa:which_tables[Out].
+
+  which_transports[Out] :- snmpa:which_transports[Out].
+
+  which_variables[Out] :- snmpa:which_variables[Out].
+
+}.

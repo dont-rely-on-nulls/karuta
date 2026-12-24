@@ -1,0 +1,168 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[io] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[io, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    columns[_].
+    columns[_, _].
+    format[_, _].
+    format[_, _, _].
+    format[_, _, _, _].
+    fread[_, _, _].
+    fread[_, _, _, _].
+    fwrite[_, _].
+    fwrite[_, _, _].
+    fwrite[_, _, _, _].
+    get_chars[_, _, _].
+    get_chars[_, _, _, _].
+    get_line[_, _].
+    get_line[_, _, _].
+    get_password[_].
+    get_password[_, _].
+    getopts[_].
+    getopts[_, _].
+    nl[_].
+    nl[_, _].
+    parse_erl_exprs[_, _].
+    parse_erl_exprs[_, _, _].
+    parse_erl_exprs[_, _, _, _].
+    parse_erl_exprs[_, _, _, _, _].
+    parse_erl_form[_, _].
+    parse_erl_form[_, _, _].
+    parse_erl_form[_, _, _, _].
+    parse_erl_form[_, _, _, _, _].
+    printable_range[_].
+    put_chars[_, _].
+    put_chars[_, _, _].
+    read[_, _].
+    read[_, _, _].
+    read[_, _, _, _].
+    read[_, _, _, _, _].
+    request[_, _].
+    request[_, _, _].
+    requests[_, _].
+    requests[_, _, _].
+    rows[_].
+    rows[_, _].
+    scan_erl_exprs[_, _].
+    scan_erl_exprs[_, _, _].
+    scan_erl_exprs[_, _, _, _].
+    scan_erl_exprs[_, _, _, _, _].
+    scan_erl_form[_, _].
+    scan_erl_form[_, _, _].
+    scan_erl_form[_, _, _, _].
+    scan_erl_form[_, _, _, _, _].
+    setopts[_, _].
+    setopts[_, _, _].
+    write[_, _].
+    write[_, _, _].
+  }.
+
+  columns[Out] :- io:columns[Out].
+
+  columns[Arg0, Out] :- io:columns[Arg0, Out].
+
+  format[Arg0, Out] :- io:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- io:format[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- io:format[Arg0, Arg1, Arg2, Out].
+
+  fread[Arg0, Arg1, Out] :- io:fread[Arg0, Arg1, Out].
+
+  fread[Arg0, Arg1, Arg2, Out] :- io:fread[Arg0, Arg1, Arg2, Out].
+
+  fwrite[Arg0, Out] :- io:fwrite[Arg0, Out].
+
+  fwrite[Arg0, Arg1, Out] :- io:fwrite[Arg0, Arg1, Out].
+
+  fwrite[Arg0, Arg1, Arg2, Out] :- io:fwrite[Arg0, Arg1, Arg2, Out].
+
+  get_chars[Arg0, Arg1, Out] :- io:get_chars[Arg0, Arg1, Out].
+
+  get_chars[Arg0, Arg1, Arg2, Out] :- io:get_chars[Arg0, Arg1, Arg2, Out].
+
+  get_line[Arg0, Out] :- io:get_line[Arg0, Out].
+
+  get_line[Arg0, Arg1, Out] :- io:get_line[Arg0, Arg1, Out].
+
+  get_password[Out] :- io:get_password[Out].
+
+  get_password[Arg0, Out] :- io:get_password[Arg0, Out].
+
+  getopts[Out] :- io:getopts[Out].
+
+  getopts[Arg0, Out] :- io:getopts[Arg0, Out].
+
+  nl[Out] :- io:nl[Out].
+
+  nl[Arg0, Out] :- io:nl[Arg0, Out].
+
+  parse_erl_exprs[Arg0, Out] :- io:parse_erl_exprs[Arg0, Out].
+
+  parse_erl_exprs[Arg0, Arg1, Out] :- io:parse_erl_exprs[Arg0, Arg1, Out].
+
+  parse_erl_exprs[Arg0, Arg1, Arg2, Out] :- io:parse_erl_exprs[Arg0, Arg1, Arg2, Out].
+
+  parse_erl_exprs[Arg0, Arg1, Arg2, Arg3, Out] :- io:parse_erl_exprs[Arg0, Arg1, Arg2, Arg3, Out].
+
+  parse_erl_form[Arg0, Out] :- io:parse_erl_form[Arg0, Out].
+
+  parse_erl_form[Arg0, Arg1, Out] :- io:parse_erl_form[Arg0, Arg1, Out].
+
+  parse_erl_form[Arg0, Arg1, Arg2, Out] :- io:parse_erl_form[Arg0, Arg1, Arg2, Out].
+
+  parse_erl_form[Arg0, Arg1, Arg2, Arg3, Out] :- io:parse_erl_form[Arg0, Arg1, Arg2, Arg3, Out].
+
+  printable_range[Out] :- io:printable_range[Out].
+
+  put_chars[Arg0, Out] :- io:put_chars[Arg0, Out].
+
+  put_chars[Arg0, Arg1, Out] :- io:put_chars[Arg0, Arg1, Out].
+
+  read[Arg0, Out] :- io:read[Arg0, Out].
+
+  read[Arg0, Arg1, Out] :- io:read[Arg0, Arg1, Out].
+
+  read[Arg0, Arg1, Arg2, Out] :- io:read[Arg0, Arg1, Arg2, Out].
+
+  read[Arg0, Arg1, Arg2, Arg3, Out] :- io:read[Arg0, Arg1, Arg2, Arg3, Out].
+
+  request[Arg0, Out] :- io:request[Arg0, Out].
+
+  request[Arg0, Arg1, Out] :- io:request[Arg0, Arg1, Out].
+
+  requests[Arg0, Out] :- io:requests[Arg0, Out].
+
+  requests[Arg0, Arg1, Out] :- io:requests[Arg0, Arg1, Out].
+
+  rows[Out] :- io:rows[Out].
+
+  rows[Arg0, Out] :- io:rows[Arg0, Out].
+
+  scan_erl_exprs[Arg0, Out] :- io:scan_erl_exprs[Arg0, Out].
+
+  scan_erl_exprs[Arg0, Arg1, Out] :- io:scan_erl_exprs[Arg0, Arg1, Out].
+
+  scan_erl_exprs[Arg0, Arg1, Arg2, Out] :- io:scan_erl_exprs[Arg0, Arg1, Arg2, Out].
+
+  scan_erl_exprs[Arg0, Arg1, Arg2, Arg3, Out] :- io:scan_erl_exprs[Arg0, Arg1, Arg2, Arg3, Out].
+
+  scan_erl_form[Arg0, Out] :- io:scan_erl_form[Arg0, Out].
+
+  scan_erl_form[Arg0, Arg1, Out] :- io:scan_erl_form[Arg0, Arg1, Out].
+
+  scan_erl_form[Arg0, Arg1, Arg2, Out] :- io:scan_erl_form[Arg0, Arg1, Arg2, Out].
+
+  scan_erl_form[Arg0, Arg1, Arg2, Arg3, Out] :- io:scan_erl_form[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setopts[Arg0, Out] :- io:setopts[Arg0, Out].
+
+  setopts[Arg0, Arg1, Out] :- io:setopts[Arg0, Arg1, Out].
+
+  write[Arg0, Out] :- io:write[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- io:write[Arg0, Arg1, Out].
+
+}.

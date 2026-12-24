@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpc_cookie] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpc_cookie, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    close_db[_, _].
+    cookies[_, _, _, _].
+    header[_, _, _, _, _].
+    image_of[_, _, _].
+    insert[_, _, _].
+    open_db[_, _, _, _].
+    print[_, _, _].
+    reset_db[_, _].
+    which_cookies[_, _].
+  }.
+
+  close_db[Arg0, Out] :- httpc_cookie:close_db[Arg0, Out].
+
+  cookies[Arg0, Arg1, Arg2, Out] :- httpc_cookie:cookies[Arg0, Arg1, Arg2, Out].
+
+  header[Arg0, Arg1, Arg2, Arg3, Out] :- httpc_cookie:header[Arg0, Arg1, Arg2, Arg3, Out].
+
+  image_of[Arg0, Arg1, Out] :- httpc_cookie:image_of[Arg0, Arg1, Out].
+
+  insert[Arg0, Arg1, Out] :- httpc_cookie:insert[Arg0, Arg1, Out].
+
+  open_db[Arg0, Arg1, Arg2, Out] :- httpc_cookie:open_db[Arg0, Arg1, Arg2, Out].
+
+  print[Arg0, Arg1, Out] :- httpc_cookie:print[Arg0, Arg1, Out].
+
+  reset_db[Arg0, Out] :- httpc_cookie:reset_db[Arg0, Out].
+
+  which_cookies[Arg0, Out] :- httpc_cookie:which_cookies[Arg0, Out].
+
+}.

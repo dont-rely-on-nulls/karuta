@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_dtls_server_connection] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_dtls_server_connection, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    abbreviated[_, _, _, _].
+    certify[_, _, _, _].
+    cipher[_, _, _, _].
+    connection[_, _, _, _].
+    downgrade[_, _, _, _].
+    handle_sni_extension[_, _, _].
+    hello[_, _, _, _].
+    initial_hello[_, _, _, _].
+    user_hello[_, _, _, _].
+    wait_cert_verify[_, _, _, _].
+  }.
+
+  abbreviated[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:abbreviated[Arg0, Arg1, Arg2, Out].
+
+  certify[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:certify[Arg0, Arg1, Arg2, Out].
+
+  cipher[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:cipher[Arg0, Arg1, Arg2, Out].
+
+  connection[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:connection[Arg0, Arg1, Arg2, Out].
+
+  downgrade[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:downgrade[Arg0, Arg1, Arg2, Out].
+
+  handle_sni_extension[Arg0, Arg1, Out] :- tls_dtls_server_connection:handle_sni_extension[Arg0, Arg1, Out].
+
+  hello[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:hello[Arg0, Arg1, Arg2, Out].
+
+  initial_hello[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:initial_hello[Arg0, Arg1, Arg2, Out].
+
+  user_hello[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:user_hello[Arg0, Arg1, Arg2, Out].
+
+  wait_cert_verify[Arg0, Arg1, Arg2, Out] :- tls_dtls_server_connection:wait_cert_verify[Arg0, Arg1, Arg2, Out].
+
+}.

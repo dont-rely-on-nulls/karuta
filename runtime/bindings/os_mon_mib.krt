@@ -1,0 +1,9 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[os_mon_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[os_mon_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/os_mon-2.10.1/ebin"]] {
+  }.
+
+}.

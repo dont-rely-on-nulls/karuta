@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_bloom_filter] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_bloom_filter, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    add_elem[_, _, _].
+    contains[_, _, _].
+    new[_, _, _].
+    rotate[_, _].
+  }.
+
+  add_elem[Arg0, Arg1, Out] :- tls_bloom_filter:add_elem[Arg0, Arg1, Out].
+
+  contains[Arg0, Arg1, Out] :- tls_bloom_filter:contains[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Out] :- tls_bloom_filter:new[Arg0, Arg1, Out].
+
+  rotate[Arg0, Out] :- tls_bloom_filter:rotate[Arg0, Out].
+
+}.

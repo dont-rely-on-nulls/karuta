@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[test_server_gl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[test_server_gl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    capture_start[_, _, _].
+    capture_stop[_, _].
+    get_tc_supervisor[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    print[_, _, _, _, _].
+    set_minor_fd[_, _, _, _].
+    set_props[_, _, _].
+    start_link[_, _].
+    stop[_, _].
+    terminate[_, _, _].
+    unset_minor_fd[_, _].
+  }.
+
+  capture_start[Arg0, Arg1, Out] :- test_server_gl:capture_start[Arg0, Arg1, Out].
+
+  capture_stop[Arg0, Out] :- test_server_gl:capture_stop[Arg0, Out].
+
+  get_tc_supervisor[Arg0, Out] :- test_server_gl:get_tc_supervisor[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- test_server_gl:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- test_server_gl:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- test_server_gl:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- test_server_gl:init[Arg0, Out].
+
+  print[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_gl:print[Arg0, Arg1, Arg2, Arg3, Out].
+
+  set_minor_fd[Arg0, Arg1, Arg2, Out] :- test_server_gl:set_minor_fd[Arg0, Arg1, Arg2, Out].
+
+  set_props[Arg0, Arg1, Out] :- test_server_gl:set_props[Arg0, Arg1, Out].
+
+  start_link[Arg0, Out] :- test_server_gl:start_link[Arg0, Out].
+
+  stop[Arg0, Out] :- test_server_gl:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- test_server_gl:terminate[Arg0, Arg1, Out].
+
+  unset_minor_fd[Arg0, Out] :- test_server_gl:unset_minor_fd[Arg0, Out].
+
+}.

@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_framework] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_framework, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    end_per_group[_, _, _].
+    end_per_suite[_, _].
+    end_tc[_, _, _, _].
+    end_tc[_, _, _, _, _].
+    error_in_suite[_, _].
+    error_notification[_, _, _, _, _].
+    format_comment[_, _].
+    get_all_cases[_, _].
+    get_html_wrapper[_, _, _, _, _].
+    get_log_dir[_].
+    get_logopts[_].
+    get_suite[_, _, _].
+    init_per_group[_, _, _].
+    init_per_suite[_, _].
+    init_tc[_, _, _, _].
+    report[_, _, _].
+    warn[_, _].
+  }.
+
+  end_per_group[Arg0, Arg1, Out] :- ct_framework:end_per_group[Arg0, Arg1, Out].
+
+  end_per_suite[Arg0, Out] :- ct_framework:end_per_suite[Arg0, Out].
+
+  end_tc[Arg0, Arg1, Arg2, Out] :- ct_framework:end_tc[Arg0, Arg1, Arg2, Out].
+
+  end_tc[Arg0, Arg1, Arg2, Arg3, Out] :- ct_framework:end_tc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  error_in_suite[Arg0, Out] :- ct_framework:error_in_suite[Arg0, Out].
+
+  error_notification[Arg0, Arg1, Arg2, Arg3, Out] :- ct_framework:error_notification[Arg0, Arg1, Arg2, Arg3, Out].
+
+  format_comment[Arg0, Out] :- ct_framework:format_comment[Arg0, Out].
+
+  get_all_cases[Arg0, Out] :- ct_framework:get_all_cases[Arg0, Out].
+
+  get_html_wrapper[Arg0, Arg1, Arg2, Arg3, Out] :- ct_framework:get_html_wrapper[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_log_dir[Out] :- ct_framework:get_log_dir[Out].
+
+  get_logopts[Out] :- ct_framework:get_logopts[Out].
+
+  get_suite[Arg0, Arg1, Out] :- ct_framework:get_suite[Arg0, Arg1, Out].
+
+  init_per_group[Arg0, Arg1, Out] :- ct_framework:init_per_group[Arg0, Arg1, Out].
+
+  init_per_suite[Arg0, Out] :- ct_framework:init_per_suite[Arg0, Out].
+
+  init_tc[Arg0, Arg1, Arg2, Out] :- ct_framework:init_tc[Arg0, Arg1, Arg2, Out].
+
+  report[Arg0, Arg1, Out] :- ct_framework:report[Arg0, Arg1, Out].
+
+  warn[Arg0, Out] :- ct_framework:warn[Arg0, Out].
+
+}.

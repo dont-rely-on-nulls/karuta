@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[epp_dodger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[epp_dodger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/syntax_tools-3.2.2.2/ebin"]] {
+    format_error[_, _].
+    parse[_, _].
+    parse[_, _, _].
+    parse[_, _, _, _].
+    parse_file[_, _].
+    parse_file[_, _, _].
+    parse_form[_, _, _].
+    parse_form[_, _, _, _].
+    quick_parse[_, _].
+    quick_parse[_, _, _].
+    quick_parse[_, _, _, _].
+    quick_parse_file[_, _].
+    quick_parse_file[_, _, _].
+    quick_parse_form[_, _, _].
+    quick_parse_form[_, _, _, _].
+    tokens_to_string[_, _].
+  }.
+
+  format_error[Arg0, Out] :- epp_dodger:format_error[Arg0, Out].
+
+  parse[Arg0, Out] :- epp_dodger:parse[Arg0, Out].
+
+  parse[Arg0, Arg1, Out] :- epp_dodger:parse[Arg0, Arg1, Out].
+
+  parse[Arg0, Arg1, Arg2, Out] :- epp_dodger:parse[Arg0, Arg1, Arg2, Out].
+
+  parse_file[Arg0, Out] :- epp_dodger:parse_file[Arg0, Out].
+
+  parse_file[Arg0, Arg1, Out] :- epp_dodger:parse_file[Arg0, Arg1, Out].
+
+  parse_form[Arg0, Arg1, Out] :- epp_dodger:parse_form[Arg0, Arg1, Out].
+
+  parse_form[Arg0, Arg1, Arg2, Out] :- epp_dodger:parse_form[Arg0, Arg1, Arg2, Out].
+
+  quick_parse[Arg0, Out] :- epp_dodger:quick_parse[Arg0, Out].
+
+  quick_parse[Arg0, Arg1, Out] :- epp_dodger:quick_parse[Arg0, Arg1, Out].
+
+  quick_parse[Arg0, Arg1, Arg2, Out] :- epp_dodger:quick_parse[Arg0, Arg1, Arg2, Out].
+
+  quick_parse_file[Arg0, Out] :- epp_dodger:quick_parse_file[Arg0, Out].
+
+  quick_parse_file[Arg0, Arg1, Out] :- epp_dodger:quick_parse_file[Arg0, Arg1, Out].
+
+  quick_parse_form[Arg0, Arg1, Out] :- epp_dodger:quick_parse_form[Arg0, Arg1, Out].
+
+  quick_parse_form[Arg0, Arg1, Arg2, Out] :- epp_dodger:quick_parse_form[Arg0, Arg1, Arg2, Out].
+
+  tokens_to_string[Arg0, Out] :- epp_dodger:tokens_to_string[Arg0, Out].
+
+}.

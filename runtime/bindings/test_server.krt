@@ -1,0 +1,192 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[test_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[test_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    adjusted_sleep[_, _].
+    app_test[_, _].
+    app_test[_, _, _].
+    appup_test[_, _].
+    break[_, _].
+    break[_, _, _].
+    break[_, _, _, _].
+    call_crash[_, _, _, _].
+    call_crash[_, _, _, _, _].
+    call_crash[_, _, _, _, _, _].
+    capture_get[_].
+    capture_start[_].
+    capture_stop[_].
+    comment[_, _].
+    continue[_].
+    continue[_, _].
+    cover_analyse[_, _, _].
+    cover_compile[_, _].
+    do_times[_, _, _].
+    do_times[_, _, _, _, _].
+    fail[_].
+    fail[_, _].
+    find_release[_, _].
+    format[_, _].
+    format[_, _, _].
+    format[_, _, _, _].
+    get_loc[_, _].
+    get_timetrap_info[_].
+    hours[_, _].
+    init_memory_checker[_].
+    init_target_info[_].
+    is_asan[_].
+    is_commercial[_].
+    is_cover[_].
+    is_debug[_].
+    is_release_available[_, _].
+    is_valgrind[_].
+    lookup_config[_, _, _].
+    m_out_of_n[_, _, _, _].
+    make_priv_dir[_].
+    memory_checker[_].
+    messages_get[_].
+    minutes[_, _].
+    peer_name[_, _, _].
+    permit_io[_, _, _].
+    run_on_shielded_node[_, _, _].
+    run_test_case_apply[_, _].
+    seconds[_, _].
+    set_tc_state[_, _].
+    sleep[_, _].
+    start_node[_, _, _, _].
+    start_peer[_, _, _, _].
+    start_peer[_, _, _, _, _, _].
+    stop_node[_, _].
+    temp_name[_, _].
+    timecall[_, _, _, _].
+    timetrap[_, _].
+    timetrap_cancel[_].
+    timetrap_cancel[_, _].
+    timetrap_scale_factor[_].
+    wait_for_node[_, _].
+  }.
+
+  adjusted_sleep[Arg0, Out] :- test_server:adjusted_sleep[Arg0, Out].
+
+  app_test[Arg0, Out] :- test_server:app_test[Arg0, Out].
+
+  app_test[Arg0, Arg1, Out] :- test_server:app_test[Arg0, Arg1, Out].
+
+  appup_test[Arg0, Out] :- test_server:appup_test[Arg0, Out].
+
+  break[Arg0, Out] :- test_server:break[Arg0, Out].
+
+  break[Arg0, Arg1, Out] :- test_server:break[Arg0, Arg1, Out].
+
+  break[Arg0, Arg1, Arg2, Out] :- test_server:break[Arg0, Arg1, Arg2, Out].
+
+  call_crash[Arg0, Arg1, Arg2, Out] :- test_server:call_crash[Arg0, Arg1, Arg2, Out].
+
+  call_crash[Arg0, Arg1, Arg2, Arg3, Out] :- test_server:call_crash[Arg0, Arg1, Arg2, Arg3, Out].
+
+  call_crash[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- test_server:call_crash[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  capture_get[Out] :- test_server:capture_get[Out].
+
+  capture_start[Out] :- test_server:capture_start[Out].
+
+  capture_stop[Out] :- test_server:capture_stop[Out].
+
+  comment[Arg0, Out] :- test_server:comment[Arg0, Out].
+
+  continue[Out] :- test_server:continue[Out].
+
+  continue[Arg0, Out] :- test_server:continue[Arg0, Out].
+
+  cover_analyse[Arg0, Arg1, Out] :- test_server:cover_analyse[Arg0, Arg1, Out].
+
+  cover_compile[Arg0, Out] :- test_server:cover_compile[Arg0, Out].
+
+  do_times[Arg0, Arg1, Out] :- test_server:do_times[Arg0, Arg1, Out].
+
+  do_times[Arg0, Arg1, Arg2, Arg3, Out] :- test_server:do_times[Arg0, Arg1, Arg2, Arg3, Out].
+
+  fail[Out] :- test_server:fail[Out].
+
+  fail[Arg0, Out] :- test_server:fail[Arg0, Out].
+
+  find_release[Arg0, Out] :- test_server:find_release[Arg0, Out].
+
+  format[Arg0, Out] :- test_server:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- test_server:format[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- test_server:format[Arg0, Arg1, Arg2, Out].
+
+  get_loc[Arg0, Out] :- test_server:get_loc[Arg0, Out].
+
+  get_timetrap_info[Out] :- test_server:get_timetrap_info[Out].
+
+  hours[Arg0, Out] :- test_server:hours[Arg0, Out].
+
+  init_memory_checker[Out] :- test_server:init_memory_checker[Out].
+
+  init_target_info[Out] :- test_server:init_target_info[Out].
+
+  is_asan[Out] :- test_server:is_asan[Out].
+
+  is_commercial[Out] :- test_server:is_commercial[Out].
+
+  is_cover[Out] :- test_server:is_cover[Out].
+
+  is_debug[Out] :- test_server:is_debug[Out].
+
+  is_release_available[Arg0, Out] :- test_server:is_release_available[Arg0, Out].
+
+  is_valgrind[Out] :- test_server:is_valgrind[Out].
+
+  lookup_config[Arg0, Arg1, Out] :- test_server:lookup_config[Arg0, Arg1, Out].
+
+  m_out_of_n[Arg0, Arg1, Arg2, Out] :- test_server:m_out_of_n[Arg0, Arg1, Arg2, Out].
+
+  make_priv_dir[Out] :- test_server:make_priv_dir[Out].
+
+  memory_checker[Out] :- test_server:memory_checker[Out].
+
+  messages_get[Out] :- test_server:messages_get[Out].
+
+  minutes[Arg0, Out] :- test_server:minutes[Arg0, Out].
+
+  peer_name[Arg0, Arg1, Out] :- test_server:peer_name[Arg0, Arg1, Out].
+
+  permit_io[Arg0, Arg1, Out] :- test_server:permit_io[Arg0, Arg1, Out].
+
+  run_on_shielded_node[Arg0, Arg1, Out] :- test_server:run_on_shielded_node[Arg0, Arg1, Out].
+
+  run_test_case_apply[Arg0, Out] :- test_server:run_test_case_apply[Arg0, Out].
+
+  seconds[Arg0, Out] :- test_server:seconds[Arg0, Out].
+
+  set_tc_state[Arg0, Out] :- test_server:set_tc_state[Arg0, Out].
+
+  sleep[Arg0, Out] :- test_server:sleep[Arg0, Out].
+
+  start_node[Arg0, Arg1, Arg2, Out] :- test_server:start_node[Arg0, Arg1, Arg2, Out].
+
+  start_peer[Arg0, Arg1, Arg2, Out] :- test_server:start_peer[Arg0, Arg1, Arg2, Out].
+
+  start_peer[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- test_server:start_peer[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  stop_node[Arg0, Out] :- test_server:stop_node[Arg0, Out].
+
+  temp_name[Arg0, Out] :- test_server:temp_name[Arg0, Out].
+
+  timecall[Arg0, Arg1, Arg2, Out] :- test_server:timecall[Arg0, Arg1, Arg2, Out].
+
+  timetrap[Arg0, Out] :- test_server:timetrap[Arg0, Out].
+
+  timetrap_cancel[Out] :- test_server:timetrap_cancel[Out].
+
+  timetrap_cancel[Arg0, Out] :- test_server:timetrap_cancel[Arg0, Out].
+
+  timetrap_scale_factor[Out] :- test_server:timetrap_scale_factor[Out].
+
+  wait_for_node[Arg0, Out] :- test_server:wait_for_node[Arg0, Out].
+
+}.

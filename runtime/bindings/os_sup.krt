@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[os_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[os_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/os_mon-2.10.1/ebin"]] {
+    disable[_].
+    disable[_, _, _].
+    enable[_].
+    enable[_, _, _].
+    error_report[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    param_default[_, _].
+    param_type[_, _, _].
+    start[_].
+    start_link[_, _].
+    stop[_].
+    terminate[_, _, _].
+  }.
+
+  disable[Out] :- os_sup:disable[Out].
+
+  disable[Arg0, Arg1, Out] :- os_sup:disable[Arg0, Arg1, Out].
+
+  enable[Out] :- os_sup:enable[Out].
+
+  enable[Arg0, Arg1, Out] :- os_sup:enable[Arg0, Arg1, Out].
+
+  error_report[Arg0, Arg1, Out] :- os_sup:error_report[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- os_sup:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- os_sup:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- os_sup:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- os_sup:init[Arg0, Out].
+
+  param_default[Arg0, Out] :- os_sup:param_default[Arg0, Out].
+
+  param_type[Arg0, Arg1, Out] :- os_sup:param_type[Arg0, Arg1, Out].
+
+  start[Out] :- os_sup:start[Out].
+
+  start_link[Arg0, Out] :- os_sup:start_link[Arg0, Out].
+
+  stop[Out] :- os_sup:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- os_sup:terminate[Arg0, Arg1, Out].
+
+}.

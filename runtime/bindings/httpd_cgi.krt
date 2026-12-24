@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_cgi] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_cgi, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    handle_headers[_, _].
+    parse_headers[_, _].
+  }.
+
+  handle_headers[Arg0, Out] :- httpd_cgi:handle_headers[Arg0, Out].
+
+  parse_headers[Arg0, Out] :- httpd_cgi:parse_headers[Arg0, Out].
+
+}.

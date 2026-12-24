@@ -1,0 +1,147 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_transport] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_transport, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    adjust_algs_for_peer_version[_, _, _].
+    algo_class[_, _].
+    algo_classes[_].
+    algo_two_spec_class[_, _].
+    algo_two_spec_classes[_].
+    call_KeyCb[_, _, _, _].
+    clear_default_algorithms_env[_].
+    default_algorithms[_].
+    default_algorithms[_, _].
+    ext_info_message[_, _].
+    get_host_key[_, _, _].
+    handle_hello_version[_, _].
+    handle_kex_dh_gex_group[_, _, _].
+    handle_kex_dh_gex_init[_, _, _].
+    handle_kex_dh_gex_reply[_, _, _].
+    handle_kex_dh_gex_request[_, _, _].
+    handle_kex_ecdh_init[_, _, _].
+    handle_kex_ecdh_reply[_, _, _].
+    handle_kexdh_init[_, _, _].
+    handle_kexdh_reply[_, _, _].
+    handle_kexinit_msg[_, _, _, _, _].
+    handle_new_keys[_, _, _].
+    handle_packet_part[_, _, _, _, _, _].
+    hello_version_msg[_, _].
+    key_exchange_init_msg[_, _].
+    key_init[_, _, _, _].
+    new_keys_message[_, _].
+    next_seqnum[_, _, _, _].
+    pack[_, _, _].
+    pack[_, _, _, _].
+    parallell_gen_key[_, _].
+    public_algo[_, _].
+    sha[_, _].
+    sign[_, _, _, _].
+    sign[_, _, _, _, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+    ssh_packet[_, _, _].
+    supported_algorithms[_].
+    supported_algorithms[_, _].
+    valid_key_sha_alg[_, _, _, _].
+    verify[_, _, _, _, _, _].
+    versions[_, _, _].
+  }.
+
+  adjust_algs_for_peer_version[Arg0, Arg1, Out] :- ssh_transport:adjust_algs_for_peer_version[Arg0, Arg1, Out].
+
+  algo_class[Arg0, Out] :- ssh_transport:algo_class[Arg0, Out].
+
+  algo_classes[Out] :- ssh_transport:algo_classes[Out].
+
+  algo_two_spec_class[Arg0, Out] :- ssh_transport:algo_two_spec_class[Arg0, Out].
+
+  algo_two_spec_classes[Out] :- ssh_transport:algo_two_spec_classes[Out].
+
+  call_KeyCb[Arg0, Arg1, Arg2, Out] :- ssh_transport:call_KeyCb[Arg0, Arg1, Arg2, Out].
+
+  clear_default_algorithms_env[Out] :- ssh_transport:clear_default_algorithms_env[Out].
+
+  default_algorithms[Out] :- ssh_transport:default_algorithms[Out].
+
+  default_algorithms[Arg0, Out] :- ssh_transport:default_algorithms[Arg0, Out].
+
+  ext_info_message[Arg0, Out] :- ssh_transport:ext_info_message[Arg0, Out].
+
+  get_host_key[Arg0, Arg1, Out] :- ssh_transport:get_host_key[Arg0, Arg1, Out].
+
+  handle_hello_version[Arg0, Out] :- ssh_transport:handle_hello_version[Arg0, Out].
+
+  handle_kex_dh_gex_group[Arg0, Arg1, Out] :- ssh_transport:handle_kex_dh_gex_group[Arg0, Arg1, Out].
+
+  handle_kex_dh_gex_init[Arg0, Arg1, Out] :- ssh_transport:handle_kex_dh_gex_init[Arg0, Arg1, Out].
+
+  handle_kex_dh_gex_reply[Arg0, Arg1, Out] :- ssh_transport:handle_kex_dh_gex_reply[Arg0, Arg1, Out].
+
+  handle_kex_dh_gex_request[Arg0, Arg1, Out] :- ssh_transport:handle_kex_dh_gex_request[Arg0, Arg1, Out].
+
+  handle_kex_ecdh_init[Arg0, Arg1, Out] :- ssh_transport:handle_kex_ecdh_init[Arg0, Arg1, Out].
+
+  handle_kex_ecdh_reply[Arg0, Arg1, Out] :- ssh_transport:handle_kex_ecdh_reply[Arg0, Arg1, Out].
+
+  handle_kexdh_init[Arg0, Arg1, Out] :- ssh_transport:handle_kexdh_init[Arg0, Arg1, Out].
+
+  handle_kexdh_reply[Arg0, Arg1, Out] :- ssh_transport:handle_kexdh_reply[Arg0, Arg1, Out].
+
+  handle_kexinit_msg[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_transport:handle_kexinit_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_new_keys[Arg0, Arg1, Out] :- ssh_transport:handle_new_keys[Arg0, Arg1, Out].
+
+  handle_packet_part[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_transport:handle_packet_part[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  hello_version_msg[Arg0, Out] :- ssh_transport:hello_version_msg[Arg0, Out].
+
+  key_exchange_init_msg[Arg0, Out] :- ssh_transport:key_exchange_init_msg[Arg0, Out].
+
+  key_init[Arg0, Arg1, Arg2, Out] :- ssh_transport:key_init[Arg0, Arg1, Arg2, Out].
+
+  new_keys_message[Arg0, Out] :- ssh_transport:new_keys_message[Arg0, Out].
+
+  next_seqnum[Arg0, Arg1, Arg2, Out] :- ssh_transport:next_seqnum[Arg0, Arg1, Arg2, Out].
+
+  pack[Arg0, Arg1, Out] :- ssh_transport:pack[Arg0, Arg1, Out].
+
+  pack[Arg0, Arg1, Arg2, Out] :- ssh_transport:pack[Arg0, Arg1, Arg2, Out].
+
+  parallell_gen_key[Arg0, Out] :- ssh_transport:parallell_gen_key[Arg0, Out].
+
+  public_algo[Arg0, Out] :- ssh_transport:public_algo[Arg0, Out].
+
+  sha[Arg0, Out] :- ssh_transport:sha[Arg0, Out].
+
+  sign[Arg0, Arg1, Arg2, Out] :- ssh_transport:sign[Arg0, Arg1, Arg2, Out].
+
+  sign[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_transport:sign[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh_transport:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Out] :- ssh_transport:ssh_dbg_format[Arg0, Arg1, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh_transport:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh_transport:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh_transport:ssh_dbg_trace_points[Out].
+
+  ssh_packet[Arg0, Arg1, Out] :- ssh_transport:ssh_packet[Arg0, Arg1, Out].
+
+  supported_algorithms[Out] :- ssh_transport:supported_algorithms[Out].
+
+  supported_algorithms[Arg0, Out] :- ssh_transport:supported_algorithms[Arg0, Out].
+
+  valid_key_sha_alg[Arg0, Arg1, Arg2, Out] :- ssh_transport:valid_key_sha_alg[Arg0, Arg1, Arg2, Out].
+
+  verify[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_transport:verify[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  versions[Arg0, Arg1, Out] :- ssh_transport:versions[Arg0, Arg1, Out].
+
+}.

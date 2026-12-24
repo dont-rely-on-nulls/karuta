@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxTaskBarIcon] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxTaskBarIcon, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    connect[_, _, _].
+    connect[_, _, _, _].
+    destroy[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    popupMenu[_, _, _].
+    removeIcon[_, _].
+    setIcon[_, _, _].
+    setIcon[_, _, _, _].
+  }.
+
+  connect[Arg0, Arg1, Out] :- wxTaskBarIcon:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxTaskBarIcon:connect[Arg0, Arg1, Arg2, Out].
+
+  destroy[Arg0, Out] :- wxTaskBarIcon:destroy[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxTaskBarIcon:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxTaskBarIcon:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxTaskBarIcon:disconnect[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- wxTaskBarIcon:new[Out].
+
+  new[Arg0, Out] :- wxTaskBarIcon:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxTaskBarIcon:parent_class[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxTaskBarIcon:popupMenu[Arg0, Arg1, Out].
+
+  removeIcon[Arg0, Out] :- wxTaskBarIcon:removeIcon[Arg0, Out].
+
+  setIcon[Arg0, Arg1, Out] :- wxTaskBarIcon:setIcon[Arg0, Arg1, Out].
+
+  setIcon[Arg0, Arg1, Arg2, Out] :- wxTaskBarIcon:setIcon[Arg0, Arg1, Arg2, Out].
+
+}.

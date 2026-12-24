@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_udp_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_udp_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    init[_, _].
+    start_child[_, _, _].
+    start_link[_].
+    start_server[_, _].
+    terminate[_, _, _].
+  }.
+
+  init[Arg0, Out] :- megaco_udp_sup:init[Arg0, Out].
+
+  start_child[Arg0, Arg1, Out] :- megaco_udp_sup:start_child[Arg0, Arg1, Out].
+
+  start_link[Out] :- megaco_udp_sup:start_link[Out].
+
+  start_server[Arg0, Out] :- megaco_udp_sup:start_server[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- megaco_udp_sup:terminate[Arg0, Arg1, Out].
+
+}.

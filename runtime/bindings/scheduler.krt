@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[scheduler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[scheduler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    get_sample[_].
+    get_sample_all[_].
+    sample[_].
+    sample_all[_].
+    utilization[_, _].
+    utilization[_, _, _].
+  }.
+
+  get_sample[Out] :- scheduler:get_sample[Out].
+
+  get_sample_all[Out] :- scheduler:get_sample_all[Out].
+
+  sample[Out] :- scheduler:sample[Out].
+
+  sample_all[Out] :- scheduler:sample_all[Out].
+
+  utilization[Arg0, Out] :- scheduler:utilization[Arg0, Out].
+
+  utilization[Arg0, Arg1, Out] :- scheduler:utilization[Arg0, Arg1, Out].
+
+}.

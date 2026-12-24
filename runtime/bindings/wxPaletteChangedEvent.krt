@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPaletteChangedEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPaletteChangedEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getChangedWindow[_, _].
+    getId[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    isCommandEvent[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setChangedWindow[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getChangedWindow[Arg0, Out] :- wxPaletteChangedEvent:getChangedWindow[Arg0, Out].
+
+  getId[Arg0, Out] :- wxPaletteChangedEvent:getId[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxPaletteChangedEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxPaletteChangedEvent:getTimestamp[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxPaletteChangedEvent:isCommandEvent[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxPaletteChangedEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxPaletteChangedEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setChangedWindow[Arg0, Arg1, Out] :- wxPaletteChangedEvent:setChangedWindow[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxPaletteChangedEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxPaletteChangedEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxPaletteChangedEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxPaletteChangedEvent:stopPropagation[Arg0, Out].
+
+}.

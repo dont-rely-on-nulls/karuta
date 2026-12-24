@@ -1,0 +1,117 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[qlc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[qlc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    all_selections[_, _].
+    append[_, _].
+    append[_, _, _].
+    aux_name[_, _, _, _].
+    cursor[_, _].
+    cursor[_, _, _].
+    delete_cursor[_, _].
+    e[_, _].
+    e[_, _, _].
+    eval[_, _].
+    eval[_, _, _].
+    fold[_, _, _, _].
+    fold[_, _, _, _, _].
+    format_error[_, _].
+    info[_, _].
+    info[_, _, _].
+    keysort[_, _, _].
+    keysort[_, _, _, _].
+    name_suffix[_, _, _].
+    next_answers[_, _].
+    next_answers[_, _, _].
+    parse_transform[_, _, _].
+    parse_transform_info[_].
+    q[_, _].
+    q[_, _, _].
+    sort[_, _].
+    sort[_, _, _].
+    string_to_handle[_, _].
+    string_to_handle[_, _, _].
+    string_to_handle[_, _, _, _].
+    table[_, _, _].
+    template_state[_].
+    transform_from_evaluator[_, _, _].
+    var_fold[_, _, _, _].
+    var_ufold[_, _, _].
+    vars[_, _].
+  }.
+
+  all_selections[Arg0, Out] :- qlc:all_selections[Arg0, Out].
+
+  append[Arg0, Out] :- qlc:append[Arg0, Out].
+
+  append[Arg0, Arg1, Out] :- qlc:append[Arg0, Arg1, Out].
+
+  aux_name[Arg0, Arg1, Arg2, Out] :- qlc:aux_name[Arg0, Arg1, Arg2, Out].
+
+  cursor[Arg0, Out] :- qlc:cursor[Arg0, Out].
+
+  cursor[Arg0, Arg1, Out] :- qlc:cursor[Arg0, Arg1, Out].
+
+  delete_cursor[Arg0, Out] :- qlc:delete_cursor[Arg0, Out].
+
+  e[Arg0, Out] :- qlc:e[Arg0, Out].
+
+  e[Arg0, Arg1, Out] :- qlc:e[Arg0, Arg1, Out].
+
+  eval[Arg0, Out] :- qlc:eval[Arg0, Out].
+
+  eval[Arg0, Arg1, Out] :- qlc:eval[Arg0, Arg1, Out].
+
+  fold[Arg0, Arg1, Arg2, Out] :- qlc:fold[Arg0, Arg1, Arg2, Out].
+
+  fold[Arg0, Arg1, Arg2, Arg3, Out] :- qlc:fold[Arg0, Arg1, Arg2, Arg3, Out].
+
+  format_error[Arg0, Out] :- qlc:format_error[Arg0, Out].
+
+  info[Arg0, Out] :- qlc:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- qlc:info[Arg0, Arg1, Out].
+
+  keysort[Arg0, Arg1, Out] :- qlc:keysort[Arg0, Arg1, Out].
+
+  keysort[Arg0, Arg1, Arg2, Out] :- qlc:keysort[Arg0, Arg1, Arg2, Out].
+
+  name_suffix[Arg0, Arg1, Out] :- qlc:name_suffix[Arg0, Arg1, Out].
+
+  next_answers[Arg0, Out] :- qlc:next_answers[Arg0, Out].
+
+  next_answers[Arg0, Arg1, Out] :- qlc:next_answers[Arg0, Arg1, Out].
+
+  parse_transform[Arg0, Arg1, Out] :- qlc:parse_transform[Arg0, Arg1, Out].
+
+  parse_transform_info[Out] :- qlc:parse_transform_info[Out].
+
+  q[Arg0, Out] :- qlc:q[Arg0, Out].
+
+  q[Arg0, Arg1, Out] :- qlc:q[Arg0, Arg1, Out].
+
+  sort[Arg0, Out] :- qlc:sort[Arg0, Out].
+
+  sort[Arg0, Arg1, Out] :- qlc:sort[Arg0, Arg1, Out].
+
+  string_to_handle[Arg0, Out] :- qlc:string_to_handle[Arg0, Out].
+
+  string_to_handle[Arg0, Arg1, Out] :- qlc:string_to_handle[Arg0, Arg1, Out].
+
+  string_to_handle[Arg0, Arg1, Arg2, Out] :- qlc:string_to_handle[Arg0, Arg1, Arg2, Out].
+
+  table[Arg0, Arg1, Out] :- qlc:table[Arg0, Arg1, Out].
+
+  template_state[Out] :- qlc:template_state[Out].
+
+  transform_from_evaluator[Arg0, Arg1, Out] :- qlc:transform_from_evaluator[Arg0, Arg1, Out].
+
+  var_fold[Arg0, Arg1, Arg2, Out] :- qlc:var_fold[Arg0, Arg1, Arg2, Out].
+
+  var_ufold[Arg0, Arg1, Out] :- qlc:var_ufold[Arg0, Arg1, Out].
+
+  vars[Arg0, Out] :- qlc:vars[Arg0, Out].
+
+}.

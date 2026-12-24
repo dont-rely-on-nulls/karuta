@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_get_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_get_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    agent_sort_vbs[_, _].
+    dbg_apply[_, _, _, _].
+    delete_prefixes[_, _, _].
+    oid_sort_vbs[_, _].
+    org_index_sort_vbs[_, _].
+    sa_split[_, _].
+    split_vbs[_, _].
+    split_vbs[_, _, _, _].
+    split_vbs_gb[_, _, _].
+    split_vbs_view[_, _, _].
+    user_err[_, _, _].
+  }.
+
+  agent_sort_vbs[Arg0, Out] :- snmpa_get_lib:agent_sort_vbs[Arg0, Out].
+
+  dbg_apply[Arg0, Arg1, Arg2, Out] :- snmpa_get_lib:dbg_apply[Arg0, Arg1, Arg2, Out].
+
+  delete_prefixes[Arg0, Arg1, Out] :- snmpa_get_lib:delete_prefixes[Arg0, Arg1, Out].
+
+  oid_sort_vbs[Arg0, Out] :- snmpa_get_lib:oid_sort_vbs[Arg0, Out].
+
+  org_index_sort_vbs[Arg0, Out] :- snmpa_get_lib:org_index_sort_vbs[Arg0, Out].
+
+  sa_split[Arg0, Out] :- snmpa_get_lib:sa_split[Arg0, Out].
+
+  split_vbs[Arg0, Out] :- snmpa_get_lib:split_vbs[Arg0, Out].
+
+  split_vbs[Arg0, Arg1, Arg2, Out] :- snmpa_get_lib:split_vbs[Arg0, Arg1, Arg2, Out].
+
+  split_vbs_gb[Arg0, Arg1, Out] :- snmpa_get_lib:split_vbs_gb[Arg0, Arg1, Out].
+
+  split_vbs_view[Arg0, Arg1, Out] :- snmpa_get_lib:split_vbs_view[Arg0, Arg1, Out].
+
+  user_err[Arg0, Arg1, Out] :- snmpa_get_lib:user_err[Arg0, Arg1, Out].
+
+}.

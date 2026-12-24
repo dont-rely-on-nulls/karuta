@@ -1,0 +1,126 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_cipher] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_cipher, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    add_zero_padding[_, _, _].
+    aead_decrypt[_, _, _, _, _, _, _].
+    aead_encrypt[_, _, _, _, _, _, _].
+    all_suites[_, _].
+    anonymous_suites[_, _].
+    bulk_cipher_algorithm[_, _].
+    calc_mac_hash[_, _, _, _, _].
+    calc_mac_hash[_, _, _, _, _, _, _].
+    cipher[_, _, _, _, _, _].
+    cipher_init[_, _, _, _].
+    crypto_support_filters[_].
+    decipher[_, _, _, _, _, _, _].
+    decrypt_data[_, _, _, _, _].
+    decrypt_ticket[_, _, _, _].
+    encrypt_data[_, _, _, _, _].
+    encrypt_ticket[_, _, _, _].
+    filter[_, _, _, _].
+    filter_suites[_, _].
+    filter_suites[_, _, _].
+    generate_client_shares[_, _].
+    generate_server_share[_, _].
+    hash_algorithm[_, _].
+    hash_size[_, _].
+    is_acceptable_hash[_, _, _].
+    is_fallback[_, _].
+    is_stream_ciphersuite[_, _].
+    is_supported_sign[_, _, _].
+    key_material[_, _].
+    nonce_seed[_, _, _].
+    random_bytes[_, _].
+    scheme_to_components[_, _].
+    security_parameters[_, _, _].
+    security_parameters[_, _, _, _].
+    security_parameters_1_3[_, _, _].
+    sign_algorithm[_, _].
+    signature_algorithm_to_scheme[_, _].
+    signature_scheme[_, _].
+    signature_schemes_1_2[_, _].
+    suites[_, _].
+  }.
+
+  add_zero_padding[Arg0, Arg1, Out] :- ssl_cipher:add_zero_padding[Arg0, Arg1, Out].
+
+  aead_decrypt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssl_cipher:aead_decrypt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  aead_encrypt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssl_cipher:aead_encrypt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  all_suites[Arg0, Out] :- ssl_cipher:all_suites[Arg0, Out].
+
+  anonymous_suites[Arg0, Out] :- ssl_cipher:anonymous_suites[Arg0, Out].
+
+  bulk_cipher_algorithm[Arg0, Out] :- ssl_cipher:bulk_cipher_algorithm[Arg0, Out].
+
+  calc_mac_hash[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_cipher:calc_mac_hash[Arg0, Arg1, Arg2, Arg3, Out].
+
+  calc_mac_hash[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssl_cipher:calc_mac_hash[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  cipher[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_cipher:cipher[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  cipher_init[Arg0, Arg1, Arg2, Out] :- ssl_cipher:cipher_init[Arg0, Arg1, Arg2, Out].
+
+  crypto_support_filters[Out] :- ssl_cipher:crypto_support_filters[Out].
+
+  decipher[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssl_cipher:decipher[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  decrypt_data[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_cipher:decrypt_data[Arg0, Arg1, Arg2, Arg3, Out].
+
+  decrypt_ticket[Arg0, Arg1, Arg2, Out] :- ssl_cipher:decrypt_ticket[Arg0, Arg1, Arg2, Out].
+
+  encrypt_data[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_cipher:encrypt_data[Arg0, Arg1, Arg2, Arg3, Out].
+
+  encrypt_ticket[Arg0, Arg1, Arg2, Out] :- ssl_cipher:encrypt_ticket[Arg0, Arg1, Arg2, Out].
+
+  filter[Arg0, Arg1, Arg2, Out] :- ssl_cipher:filter[Arg0, Arg1, Arg2, Out].
+
+  filter_suites[Arg0, Out] :- ssl_cipher:filter_suites[Arg0, Out].
+
+  filter_suites[Arg0, Arg1, Out] :- ssl_cipher:filter_suites[Arg0, Arg1, Out].
+
+  generate_client_shares[Arg0, Out] :- ssl_cipher:generate_client_shares[Arg0, Out].
+
+  generate_server_share[Arg0, Out] :- ssl_cipher:generate_server_share[Arg0, Out].
+
+  hash_algorithm[Arg0, Out] :- ssl_cipher:hash_algorithm[Arg0, Out].
+
+  hash_size[Arg0, Out] :- ssl_cipher:hash_size[Arg0, Out].
+
+  is_acceptable_hash[Arg0, Arg1, Out] :- ssl_cipher:is_acceptable_hash[Arg0, Arg1, Out].
+
+  is_fallback[Arg0, Out] :- ssl_cipher:is_fallback[Arg0, Out].
+
+  is_stream_ciphersuite[Arg0, Out] :- ssl_cipher:is_stream_ciphersuite[Arg0, Out].
+
+  is_supported_sign[Arg0, Arg1, Out] :- ssl_cipher:is_supported_sign[Arg0, Arg1, Out].
+
+  key_material[Arg0, Out] :- ssl_cipher:key_material[Arg0, Out].
+
+  nonce_seed[Arg0, Arg1, Out] :- ssl_cipher:nonce_seed[Arg0, Arg1, Out].
+
+  random_bytes[Arg0, Out] :- ssl_cipher:random_bytes[Arg0, Out].
+
+  scheme_to_components[Arg0, Out] :- ssl_cipher:scheme_to_components[Arg0, Out].
+
+  security_parameters[Arg0, Arg1, Out] :- ssl_cipher:security_parameters[Arg0, Arg1, Out].
+
+  security_parameters[Arg0, Arg1, Arg2, Out] :- ssl_cipher:security_parameters[Arg0, Arg1, Arg2, Out].
+
+  security_parameters_1_3[Arg0, Arg1, Out] :- ssl_cipher:security_parameters_1_3[Arg0, Arg1, Out].
+
+  sign_algorithm[Arg0, Out] :- ssl_cipher:sign_algorithm[Arg0, Out].
+
+  signature_algorithm_to_scheme[Arg0, Out] :- ssl_cipher:signature_algorithm_to_scheme[Arg0, Out].
+
+  signature_scheme[Arg0, Out] :- ssl_cipher:signature_scheme[Arg0, Out].
+
+  signature_schemes_1_2[Arg0, Out] :- ssl_cipher:signature_schemes_1_2[Arg0, Out].
+
+  suites[Arg0, Out] :- ssl_cipher:suites[Arg0, Out].
+
+}.

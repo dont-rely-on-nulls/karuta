@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_tcpip_forward_acceptor_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_tcpip_forward_acceptor_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    init[_, _].
+    start_child[_, _, _, _, _, _, _, _].
+    start_link[_].
+  }.
+
+  init[Arg0, Out] :- ssh_tcpip_forward_acceptor_sup:init[Arg0, Out].
+
+  start_child[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- ssh_tcpip_forward_acceptor_sup:start_child[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  start_link[Out] :- ssh_tcpip_forward_acceptor_sup:start_link[Out].
+
+}.

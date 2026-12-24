@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[code_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[code_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    absname[_, _].
+    call[_, _].
+    error_msg[_, _, _].
+    get_mode[_].
+    info_msg[_, _, _].
+    is_loaded[_, _].
+    is_sticky[_, _].
+    start_link[_, _].
+    system_code_change[_, _, _, _, _].
+  }.
+
+  absname[Arg0, Out] :- code_server:absname[Arg0, Out].
+
+  call[Arg0, Out] :- code_server:call[Arg0, Out].
+
+  error_msg[Arg0, Arg1, Out] :- code_server:error_msg[Arg0, Arg1, Out].
+
+  get_mode[Out] :- code_server:get_mode[Out].
+
+  info_msg[Arg0, Arg1, Out] :- code_server:info_msg[Arg0, Arg1, Out].
+
+  is_loaded[Arg0, Out] :- code_server:is_loaded[Arg0, Out].
+
+  is_sticky[Arg0, Out] :- code_server:is_sticky[Arg0, Out].
+
+  start_link[Arg0, Out] :- code_server:start_link[Arg0, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- code_server:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

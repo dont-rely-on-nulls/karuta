@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_dot] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_dot, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    translate_digraph[_, _, _, _].
+    translate_digraph[_, _, _, _, _, _].
+    translate_list[_, _, _, _].
+    translate_list[_, _, _, _, _].
+    translate_list[_, _, _, _, _, _].
+  }.
+
+  translate_digraph[Arg0, Arg1, Arg2, Out] :- dialyzer_dot:translate_digraph[Arg0, Arg1, Arg2, Out].
+
+  translate_digraph[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dialyzer_dot:translate_digraph[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  translate_list[Arg0, Arg1, Arg2, Out] :- dialyzer_dot:translate_list[Arg0, Arg1, Arg2, Out].
+
+  translate_list[Arg0, Arg1, Arg2, Arg3, Out] :- dialyzer_dot:translate_list[Arg0, Arg1, Arg2, Arg3, Out].
+
+  translate_list[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dialyzer_dot:translate_list[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

@@ -1,0 +1,138 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1ct] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1ct, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    add_generated_refed_func[_, _].
+    add_tobe_refed_func[_, _].
+    compile[_, _].
+    compile[_, _, _].
+    compile[_, _, _, _].
+    compile_asn[_, _, _, _].
+    compile_asn1[_, _, _, _].
+    compile_py[_, _, _, _].
+    current_sindex[_].
+    error[_, _, _, _].
+    format_error[_, _].
+    generated_refed_func[_, _].
+    get_bit_string_format[_].
+    get_gen_state_field[_, _].
+    get_name_of_def[_, _].
+    get_pos_of_def[_, _].
+    get_tobe_refed_func[_, _].
+    is_function_generated[_, _].
+    maybe_rename_function[_, _, _, _].
+    maybe_saved_sindex[_, _, _].
+    next_refed_func[_].
+    parse_and_save[_, _, _].
+    partial_inc_dec_toptype[_, _].
+    read_config_data[_, _].
+    reset_gen_state[_].
+    save_config[_, _, _].
+    save_gen_state[_, _, _].
+    save_gen_state[_, _, _, _].
+    set_current_sindex[_, _].
+    step_in_constructed[_].
+    test[_, _].
+    test[_, _, _].
+    test[_, _, _, _].
+    unset_pos_mod[_, _].
+    update_gen_state[_, _, _].
+    update_namelist[_, _].
+    use_legacy_types[_].
+    value[_, _, _].
+    value[_, _, _, _].
+    verbose[_, _, _, _].
+    vsn[_].
+    warning[_, _, _, _].
+    warning[_, _, _, _, _].
+  }.
+
+  add_generated_refed_func[Arg0, Out] :- asn1ct:add_generated_refed_func[Arg0, Out].
+
+  add_tobe_refed_func[Arg0, Out] :- asn1ct:add_tobe_refed_func[Arg0, Out].
+
+  compile[Arg0, Out] :- asn1ct:compile[Arg0, Out].
+
+  compile[Arg0, Arg1, Out] :- asn1ct:compile[Arg0, Arg1, Out].
+
+  compile[Arg0, Arg1, Arg2, Out] :- asn1ct:compile[Arg0, Arg1, Arg2, Out].
+
+  compile_asn[Arg0, Arg1, Arg2, Out] :- asn1ct:compile_asn[Arg0, Arg1, Arg2, Out].
+
+  compile_asn1[Arg0, Arg1, Arg2, Out] :- asn1ct:compile_asn1[Arg0, Arg1, Arg2, Out].
+
+  compile_py[Arg0, Arg1, Arg2, Out] :- asn1ct:compile_py[Arg0, Arg1, Arg2, Out].
+
+  current_sindex[Out] :- asn1ct:current_sindex[Out].
+
+  error[Arg0, Arg1, Arg2, Out] :- asn1ct:error[Arg0, Arg1, Arg2, Out].
+
+  format_error[Arg0, Out] :- asn1ct:format_error[Arg0, Out].
+
+  generated_refed_func[Arg0, Out] :- asn1ct:generated_refed_func[Arg0, Out].
+
+  get_bit_string_format[Out] :- asn1ct:get_bit_string_format[Out].
+
+  get_gen_state_field[Arg0, Out] :- asn1ct:get_gen_state_field[Arg0, Out].
+
+  get_name_of_def[Arg0, Out] :- asn1ct:get_name_of_def[Arg0, Out].
+
+  get_pos_of_def[Arg0, Out] :- asn1ct:get_pos_of_def[Arg0, Out].
+
+  get_tobe_refed_func[Arg0, Out] :- asn1ct:get_tobe_refed_func[Arg0, Out].
+
+  is_function_generated[Arg0, Out] :- asn1ct:is_function_generated[Arg0, Out].
+
+  maybe_rename_function[Arg0, Arg1, Arg2, Out] :- asn1ct:maybe_rename_function[Arg0, Arg1, Arg2, Out].
+
+  maybe_saved_sindex[Arg0, Arg1, Out] :- asn1ct:maybe_saved_sindex[Arg0, Arg1, Out].
+
+  next_refed_func[Out] :- asn1ct:next_refed_func[Out].
+
+  parse_and_save[Arg0, Arg1, Out] :- asn1ct:parse_and_save[Arg0, Arg1, Out].
+
+  partial_inc_dec_toptype[Arg0, Out] :- asn1ct:partial_inc_dec_toptype[Arg0, Out].
+
+  read_config_data[Arg0, Out] :- asn1ct:read_config_data[Arg0, Out].
+
+  reset_gen_state[Out] :- asn1ct:reset_gen_state[Out].
+
+  save_config[Arg0, Arg1, Out] :- asn1ct:save_config[Arg0, Arg1, Out].
+
+  save_gen_state[Arg0, Arg1, Out] :- asn1ct:save_gen_state[Arg0, Arg1, Out].
+
+  save_gen_state[Arg0, Arg1, Arg2, Out] :- asn1ct:save_gen_state[Arg0, Arg1, Arg2, Out].
+
+  set_current_sindex[Arg0, Out] :- asn1ct:set_current_sindex[Arg0, Out].
+
+  step_in_constructed[Out] :- asn1ct:step_in_constructed[Out].
+
+  test[Arg0, Out] :- asn1ct:test[Arg0, Out].
+
+  test[Arg0, Arg1, Out] :- asn1ct:test[Arg0, Arg1, Out].
+
+  test[Arg0, Arg1, Arg2, Out] :- asn1ct:test[Arg0, Arg1, Arg2, Out].
+
+  unset_pos_mod[Arg0, Out] :- asn1ct:unset_pos_mod[Arg0, Out].
+
+  update_gen_state[Arg0, Arg1, Out] :- asn1ct:update_gen_state[Arg0, Arg1, Out].
+
+  update_namelist[Arg0, Out] :- asn1ct:update_namelist[Arg0, Out].
+
+  use_legacy_types[Out] :- asn1ct:use_legacy_types[Out].
+
+  value[Arg0, Arg1, Out] :- asn1ct:value[Arg0, Arg1, Out].
+
+  value[Arg0, Arg1, Arg2, Out] :- asn1ct:value[Arg0, Arg1, Arg2, Out].
+
+  verbose[Arg0, Arg1, Arg2, Out] :- asn1ct:verbose[Arg0, Arg1, Arg2, Out].
+
+  vsn[Out] :- asn1ct:vsn[Out].
+
+  warning[Arg0, Arg1, Arg2, Out] :- asn1ct:warning[Arg0, Arg1, Arg2, Out].
+
+  warning[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct:warning[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

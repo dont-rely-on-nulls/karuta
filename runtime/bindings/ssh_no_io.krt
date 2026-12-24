@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_no_io] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_no_io, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    format[_, _, _].
+    read_line[_, _, _].
+    read_password[_, _, _].
+    yes_no[_, _, _].
+  }.
+
+  format[Arg0, Arg1, Out] :- ssh_no_io:format[Arg0, Arg1, Out].
+
+  read_line[Arg0, Arg1, Out] :- ssh_no_io:read_line[Arg0, Arg1, Out].
+
+  read_password[Arg0, Arg1, Out] :- ssh_no_io:read_password[Arg0, Arg1, Out].
+
+  yes_no[Arg0, Arg1, Out] :- ssh_no_io:yes_no[Arg0, Arg1, Out].
+
+}.

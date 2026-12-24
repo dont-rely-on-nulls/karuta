@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_snmp_hook] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_snmp_hook, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    check_ustruct[_, _].
+    create_table[_, _, _, _].
+    delete_table[_, _, _].
+    get_mnesia_key[_, _, _].
+    get_next_index[_, _, _].
+    get_row[_, _, _].
+    key_to_oid[_, _, _].
+    key_to_oid[_, _, _, _].
+    key_to_oid_i[_, _, _].
+    oid_to_key[_, _, _].
+    oid_to_key_1[_, _, _].
+    update[_, _].
+  }.
+
+  check_ustruct[Arg0, Out] :- mnesia_snmp_hook:check_ustruct[Arg0, Out].
+
+  create_table[Arg0, Arg1, Arg2, Out] :- mnesia_snmp_hook:create_table[Arg0, Arg1, Arg2, Out].
+
+  delete_table[Arg0, Arg1, Out] :- mnesia_snmp_hook:delete_table[Arg0, Arg1, Out].
+
+  get_mnesia_key[Arg0, Arg1, Out] :- mnesia_snmp_hook:get_mnesia_key[Arg0, Arg1, Out].
+
+  get_next_index[Arg0, Arg1, Out] :- mnesia_snmp_hook:get_next_index[Arg0, Arg1, Out].
+
+  get_row[Arg0, Arg1, Out] :- mnesia_snmp_hook:get_row[Arg0, Arg1, Out].
+
+  key_to_oid[Arg0, Arg1, Out] :- mnesia_snmp_hook:key_to_oid[Arg0, Arg1, Out].
+
+  key_to_oid[Arg0, Arg1, Arg2, Out] :- mnesia_snmp_hook:key_to_oid[Arg0, Arg1, Arg2, Out].
+
+  key_to_oid_i[Arg0, Arg1, Out] :- mnesia_snmp_hook:key_to_oid_i[Arg0, Arg1, Out].
+
+  oid_to_key[Arg0, Arg1, Out] :- mnesia_snmp_hook:oid_to_key[Arg0, Arg1, Out].
+
+  oid_to_key_1[Arg0, Arg1, Out] :- mnesia_snmp_hook:oid_to_key_1[Arg0, Arg1, Out].
+
+  update[Arg0, Out] :- mnesia_snmp_hook:update[Arg0, Out].
+
+}.

@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_bup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_bup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    create_schema[_, _].
+    create_schema[_, _, _].
+    do_traverse_backup[_, _, _, _, _, _, _, _].
+    fallback_bup[_].
+    fallback_exists[_].
+    fallback_receiver[_, _, _].
+    fallback_to_schema[_].
+    install_fallback[_, _].
+    install_fallback[_, _, _].
+    install_fallback_master[_, _, _].
+    iterate[_, _, _, _, _].
+    local_uninstall_fallback[_, _, _].
+    lookup_schema[_, _, _].
+    make_initial_backup[_, _, _, _].
+    read_schema[_, _, _].
+    refresh_cookie[_, _, _].
+    schema2bup[_, _].
+    tm_fallback_start[_, _].
+    trav_apply[_, _, _, _, _, _].
+    traverse_backup[_, _, _, _, _].
+    traverse_backup[_, _, _, _, _, _, _].
+    uninstall_fallback[_].
+    uninstall_fallback[_, _].
+    uninstall_fallback_master[_, _, _].
+  }.
+
+  create_schema[Arg0, Out] :- mnesia_bup:create_schema[Arg0, Out].
+
+  create_schema[Arg0, Arg1, Out] :- mnesia_bup:create_schema[Arg0, Arg1, Out].
+
+  do_traverse_backup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- mnesia_bup:do_traverse_backup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  fallback_bup[Out] :- mnesia_bup:fallback_bup[Out].
+
+  fallback_exists[Out] :- mnesia_bup:fallback_exists[Out].
+
+  fallback_receiver[Arg0, Arg1, Out] :- mnesia_bup:fallback_receiver[Arg0, Arg1, Out].
+
+  fallback_to_schema[Out] :- mnesia_bup:fallback_to_schema[Out].
+
+  install_fallback[Arg0, Out] :- mnesia_bup:install_fallback[Arg0, Out].
+
+  install_fallback[Arg0, Arg1, Out] :- mnesia_bup:install_fallback[Arg0, Arg1, Out].
+
+  install_fallback_master[Arg0, Arg1, Out] :- mnesia_bup:install_fallback_master[Arg0, Arg1, Out].
+
+  iterate[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_bup:iterate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  local_uninstall_fallback[Arg0, Arg1, Out] :- mnesia_bup:local_uninstall_fallback[Arg0, Arg1, Out].
+
+  lookup_schema[Arg0, Arg1, Out] :- mnesia_bup:lookup_schema[Arg0, Arg1, Out].
+
+  make_initial_backup[Arg0, Arg1, Arg2, Out] :- mnesia_bup:make_initial_backup[Arg0, Arg1, Arg2, Out].
+
+  read_schema[Arg0, Arg1, Out] :- mnesia_bup:read_schema[Arg0, Arg1, Out].
+
+  refresh_cookie[Arg0, Arg1, Out] :- mnesia_bup:refresh_cookie[Arg0, Arg1, Out].
+
+  schema2bup[Arg0, Out] :- mnesia_bup:schema2bup[Arg0, Out].
+
+  tm_fallback_start[Arg0, Out] :- mnesia_bup:tm_fallback_start[Arg0, Out].
+
+  trav_apply[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_bup:trav_apply[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  traverse_backup[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_bup:traverse_backup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  traverse_backup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_bup:traverse_backup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  uninstall_fallback[Out] :- mnesia_bup:uninstall_fallback[Out].
+
+  uninstall_fallback[Arg0, Out] :- mnesia_bup:uninstall_fallback[Arg0, Out].
+
+  uninstall_fallback_master[Arg0, Arg1, Out] :- mnesia_bup:uninstall_fallback_master[Arg0, Arg1, Out].
+
+}.

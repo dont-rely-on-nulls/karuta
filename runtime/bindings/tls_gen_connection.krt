@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_gen_connection] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_gen_connection, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    close[_, _, _, _, _].
+    empty_connection_state[_, _].
+    encode_handshake[_, _, _, _, _].
+    gen_info[_, _, _, _].
+    getopts[_, _, _, _].
+    handle_info[_, _, _, _].
+    handle_protocol_record[_, _, _, _].
+    initialize_tls_sender[_, _].
+    next_event[_, _, _, _].
+    next_event[_, _, _, _, _].
+    pids[_, _].
+    protocol_name[_].
+    queue_change_cipher[_, _, _].
+    queue_handshake[_, _, _].
+    reinit[_, _].
+    reinit_handshake_data[_, _].
+    select_sni_extension[_, _].
+    send_alert[_, _, _].
+    send_alert_in_connection[_, _, _].
+    send_handshake[_, _, _].
+    send_handshake_flight[_, _].
+    send_sync_alert[_, _, _].
+    setopts[_, _, _, _].
+    socket[_, _, _, _, _].
+    start_fsm[_, _, _, _, _, _, _, _, _].
+  }.
+
+  close[Arg0, Arg1, Arg2, Arg3, Out] :- tls_gen_connection:close[Arg0, Arg1, Arg2, Arg3, Out].
+
+  empty_connection_state[Arg0, Out] :- tls_gen_connection:empty_connection_state[Arg0, Out].
+
+  encode_handshake[Arg0, Arg1, Arg2, Arg3, Out] :- tls_gen_connection:encode_handshake[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gen_info[Arg0, Arg1, Arg2, Out] :- tls_gen_connection:gen_info[Arg0, Arg1, Arg2, Out].
+
+  getopts[Arg0, Arg1, Arg2, Out] :- tls_gen_connection:getopts[Arg0, Arg1, Arg2, Out].
+
+  handle_info[Arg0, Arg1, Arg2, Out] :- tls_gen_connection:handle_info[Arg0, Arg1, Arg2, Out].
+
+  handle_protocol_record[Arg0, Arg1, Arg2, Out] :- tls_gen_connection:handle_protocol_record[Arg0, Arg1, Arg2, Out].
+
+  initialize_tls_sender[Arg0, Out] :- tls_gen_connection:initialize_tls_sender[Arg0, Out].
+
+  next_event[Arg0, Arg1, Arg2, Out] :- tls_gen_connection:next_event[Arg0, Arg1, Arg2, Out].
+
+  next_event[Arg0, Arg1, Arg2, Arg3, Out] :- tls_gen_connection:next_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pids[Arg0, Out] :- tls_gen_connection:pids[Arg0, Out].
+
+  protocol_name[Out] :- tls_gen_connection:protocol_name[Out].
+
+  queue_change_cipher[Arg0, Arg1, Out] :- tls_gen_connection:queue_change_cipher[Arg0, Arg1, Out].
+
+  queue_handshake[Arg0, Arg1, Out] :- tls_gen_connection:queue_handshake[Arg0, Arg1, Out].
+
+  reinit[Arg0, Out] :- tls_gen_connection:reinit[Arg0, Out].
+
+  reinit_handshake_data[Arg0, Out] :- tls_gen_connection:reinit_handshake_data[Arg0, Out].
+
+  select_sni_extension[Arg0, Out] :- tls_gen_connection:select_sni_extension[Arg0, Out].
+
+  send_alert[Arg0, Arg1, Out] :- tls_gen_connection:send_alert[Arg0, Arg1, Out].
+
+  send_alert_in_connection[Arg0, Arg1, Out] :- tls_gen_connection:send_alert_in_connection[Arg0, Arg1, Out].
+
+  send_handshake[Arg0, Arg1, Out] :- tls_gen_connection:send_handshake[Arg0, Arg1, Out].
+
+  send_handshake_flight[Arg0, Out] :- tls_gen_connection:send_handshake_flight[Arg0, Out].
+
+  send_sync_alert[Arg0, Arg1, Out] :- tls_gen_connection:send_sync_alert[Arg0, Arg1, Out].
+
+  setopts[Arg0, Arg1, Arg2, Out] :- tls_gen_connection:setopts[Arg0, Arg1, Arg2, Out].
+
+  socket[Arg0, Arg1, Arg2, Arg3, Out] :- tls_gen_connection:socket[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_fsm[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- tls_gen_connection:start_fsm[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+}.

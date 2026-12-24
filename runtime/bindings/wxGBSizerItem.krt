@@ -1,0 +1,111 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGBSizerItem] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGBSizerItem, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    assignSizer[_, _, _].
+    assignSpacer[_, _, _].
+    assignSpacer[_, _, _, _].
+    assignWindow[_, _, _].
+    calcMin[_, _].
+    deleteWindows[_, _].
+    detachSizer[_, _].
+    getBorder[_, _].
+    getFlag[_, _].
+    getMinSize[_, _].
+    getPosition[_, _].
+    getProportion[_, _].
+    getRatio[_, _].
+    getRect[_, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getSpacer[_, _].
+    getUserData[_, _].
+    getWindow[_, _].
+    isShown[_, _].
+    isSizer[_, _].
+    isSpacer[_, _].
+    isWindow[_, _].
+    parent_class[_, _].
+    setBorder[_, _, _].
+    setDimension[_, _, _, _].
+    setFlag[_, _, _].
+    setInitSize[_, _, _, _].
+    setMinSize[_, _, _].
+    setMinSize[_, _, _, _].
+    setProportion[_, _, _].
+    setRatio[_, _, _].
+    setRatio[_, _, _, _].
+    show[_, _, _].
+  }.
+
+  assignSizer[Arg0, Arg1, Out] :- wxGBSizerItem:assignSizer[Arg0, Arg1, Out].
+
+  assignSpacer[Arg0, Arg1, Out] :- wxGBSizerItem:assignSpacer[Arg0, Arg1, Out].
+
+  assignSpacer[Arg0, Arg1, Arg2, Out] :- wxGBSizerItem:assignSpacer[Arg0, Arg1, Arg2, Out].
+
+  assignWindow[Arg0, Arg1, Out] :- wxGBSizerItem:assignWindow[Arg0, Arg1, Out].
+
+  calcMin[Arg0, Out] :- wxGBSizerItem:calcMin[Arg0, Out].
+
+  deleteWindows[Arg0, Out] :- wxGBSizerItem:deleteWindows[Arg0, Out].
+
+  detachSizer[Arg0, Out] :- wxGBSizerItem:detachSizer[Arg0, Out].
+
+  getBorder[Arg0, Out] :- wxGBSizerItem:getBorder[Arg0, Out].
+
+  getFlag[Arg0, Out] :- wxGBSizerItem:getFlag[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxGBSizerItem:getMinSize[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxGBSizerItem:getPosition[Arg0, Out].
+
+  getProportion[Arg0, Out] :- wxGBSizerItem:getProportion[Arg0, Out].
+
+  getRatio[Arg0, Out] :- wxGBSizerItem:getRatio[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxGBSizerItem:getRect[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxGBSizerItem:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxGBSizerItem:getSizer[Arg0, Out].
+
+  getSpacer[Arg0, Out] :- wxGBSizerItem:getSpacer[Arg0, Out].
+
+  getUserData[Arg0, Out] :- wxGBSizerItem:getUserData[Arg0, Out].
+
+  getWindow[Arg0, Out] :- wxGBSizerItem:getWindow[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxGBSizerItem:isShown[Arg0, Out].
+
+  isSizer[Arg0, Out] :- wxGBSizerItem:isSizer[Arg0, Out].
+
+  isSpacer[Arg0, Out] :- wxGBSizerItem:isSpacer[Arg0, Out].
+
+  isWindow[Arg0, Out] :- wxGBSizerItem:isWindow[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGBSizerItem:parent_class[Arg0, Out].
+
+  setBorder[Arg0, Arg1, Out] :- wxGBSizerItem:setBorder[Arg0, Arg1, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Out] :- wxGBSizerItem:setDimension[Arg0, Arg1, Arg2, Out].
+
+  setFlag[Arg0, Arg1, Out] :- wxGBSizerItem:setFlag[Arg0, Arg1, Out].
+
+  setInitSize[Arg0, Arg1, Arg2, Out] :- wxGBSizerItem:setInitSize[Arg0, Arg1, Arg2, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxGBSizerItem:setMinSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Arg2, Out] :- wxGBSizerItem:setMinSize[Arg0, Arg1, Arg2, Out].
+
+  setProportion[Arg0, Arg1, Out] :- wxGBSizerItem:setProportion[Arg0, Arg1, Out].
+
+  setRatio[Arg0, Arg1, Out] :- wxGBSizerItem:setRatio[Arg0, Arg1, Out].
+
+  setRatio[Arg0, Arg1, Arg2, Out] :- wxGBSizerItem:setRatio[Arg0, Arg1, Arg2, Out].
+
+  show[Arg0, Arg1, Out] :- wxGBSizerItem:show[Arg0, Arg1, Out].
+
+}.

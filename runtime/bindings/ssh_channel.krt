@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_channel] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_channel, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    behaviour_info[_, _].
+    call[_, _, _].
+    call[_, _, _, _].
+    cast[_, _, _].
+    enter_loop[_, _].
+    init[_, _].
+    reply[_, _, _].
+    start[_, _, _, _, _].
+    start[_, _, _, _, _, _].
+    start_link[_, _, _, _, _].
+    start_link[_, _, _, _, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- ssh_channel:behaviour_info[Arg0, Out].
+
+  call[Arg0, Arg1, Out] :- ssh_channel:call[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- ssh_channel:call[Arg0, Arg1, Arg2, Out].
+
+  cast[Arg0, Arg1, Out] :- ssh_channel:cast[Arg0, Arg1, Out].
+
+  enter_loop[Arg0, Out] :- ssh_channel:enter_loop[Arg0, Out].
+
+  init[Arg0, Out] :- ssh_channel:init[Arg0, Out].
+
+  reply[Arg0, Arg1, Out] :- ssh_channel:reply[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_channel:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_channel:start[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_channel:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_channel:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

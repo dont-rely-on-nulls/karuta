@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_cover] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_cover, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    add_nodes[_, _].
+    cross_cover_analyse[_, _, _].
+    get_spec[_, _].
+    remove_nodes[_, _].
+  }.
+
+  add_nodes[Arg0, Out] :- ct_cover:add_nodes[Arg0, Out].
+
+  cross_cover_analyse[Arg0, Arg1, Out] :- ct_cover:cross_cover_analyse[Arg0, Arg1, Out].
+
+  get_spec[Arg0, Out] :- ct_cover:get_spec[Arg0, Out].
+
+  remove_nodes[Arg0, Out] :- ct_cover:remove_nodes[Arg0, Out].
+
+}.

@@ -1,0 +1,12 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ttb_et] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ttb_et, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    handler[_, _, _, _, _].
+  }.
+
+  handler[Arg0, Arg1, Arg2, Arg3, Out] :- ttb_et:handler[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

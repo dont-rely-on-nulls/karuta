@@ -1,0 +1,180 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_conf] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_conf, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    agent_entry[_, _, _].
+    append_agent_config[_, _, _].
+    append_community_config[_, _, _].
+    append_context_config[_, _, _].
+    append_notify_config[_, _, _].
+    append_standard_config[_, _, _].
+    append_target_addr_config[_, _, _].
+    append_target_params_config[_, _, _].
+    append_usm_config[_, _, _].
+    append_vacm_config[_, _, _].
+    community_entry[_, _].
+    community_entry[_, _, _, _, _, _].
+    context_entry[_, _].
+    notify_entry[_, _, _, _].
+    read_agent_config[_, _].
+    read_community_config[_, _].
+    read_context_config[_, _].
+    read_notify_config[_, _].
+    read_standard_config[_, _].
+    read_target_addr_config[_, _].
+    read_target_params_config[_, _].
+    read_usm_config[_, _].
+    read_vacm_config[_, _].
+    standard_entry[_, _, _].
+    target_addr_entry[_, _, _, _, _, _].
+    target_addr_entry[_, _, _, _, _, _, _].
+    target_addr_entry[_, _, _, _, _, _, _, _].
+    target_addr_entry[_, _, _, _, _, _, _, _, _].
+    target_addr_entry[_, _, _, _, _, _, _, _, _, _, _].
+    target_addr_entry[_, _, _, _, _, _, _, _, _, _, _, _].
+    target_params_entry[_, _, _].
+    target_params_entry[_, _, _, _, _].
+    target_params_entry[_, _, _, _, _, _].
+    usm_entry[_, _].
+    usm_entry[_, _, _, _, _, _, _, _, _, _, _, _, _, _].
+    vacm_acc_entry[_, _, _, _, _, _, _, _, _].
+    vacm_s2g_entry[_, _, _, _].
+    vacm_vtf_entry[_, _, _].
+    vacm_vtf_entry[_, _, _, _, _].
+    write_agent_config[_, _, _].
+    write_agent_config[_, _, _, _].
+    write_community_config[_, _, _].
+    write_community_config[_, _, _, _].
+    write_context_config[_, _, _].
+    write_context_config[_, _, _, _].
+    write_notify_config[_, _, _].
+    write_notify_config[_, _, _, _].
+    write_standard_config[_, _, _].
+    write_standard_config[_, _, _, _].
+    write_target_addr_config[_, _, _].
+    write_target_addr_config[_, _, _, _].
+    write_target_params_config[_, _, _].
+    write_target_params_config[_, _, _, _].
+    write_usm_config[_, _, _].
+    write_usm_config[_, _, _, _].
+    write_vacm_config[_, _, _].
+    write_vacm_config[_, _, _, _].
+  }.
+
+  agent_entry[Arg0, Arg1, Out] :- snmpa_conf:agent_entry[Arg0, Arg1, Out].
+
+  append_agent_config[Arg0, Arg1, Out] :- snmpa_conf:append_agent_config[Arg0, Arg1, Out].
+
+  append_community_config[Arg0, Arg1, Out] :- snmpa_conf:append_community_config[Arg0, Arg1, Out].
+
+  append_context_config[Arg0, Arg1, Out] :- snmpa_conf:append_context_config[Arg0, Arg1, Out].
+
+  append_notify_config[Arg0, Arg1, Out] :- snmpa_conf:append_notify_config[Arg0, Arg1, Out].
+
+  append_standard_config[Arg0, Arg1, Out] :- snmpa_conf:append_standard_config[Arg0, Arg1, Out].
+
+  append_target_addr_config[Arg0, Arg1, Out] :- snmpa_conf:append_target_addr_config[Arg0, Arg1, Out].
+
+  append_target_params_config[Arg0, Arg1, Out] :- snmpa_conf:append_target_params_config[Arg0, Arg1, Out].
+
+  append_usm_config[Arg0, Arg1, Out] :- snmpa_conf:append_usm_config[Arg0, Arg1, Out].
+
+  append_vacm_config[Arg0, Arg1, Out] :- snmpa_conf:append_vacm_config[Arg0, Arg1, Out].
+
+  community_entry[Arg0, Out] :- snmpa_conf:community_entry[Arg0, Out].
+
+  community_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_conf:community_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  context_entry[Arg0, Out] :- snmpa_conf:context_entry[Arg0, Out].
+
+  notify_entry[Arg0, Arg1, Arg2, Out] :- snmpa_conf:notify_entry[Arg0, Arg1, Arg2, Out].
+
+  read_agent_config[Arg0, Out] :- snmpa_conf:read_agent_config[Arg0, Out].
+
+  read_community_config[Arg0, Out] :- snmpa_conf:read_community_config[Arg0, Out].
+
+  read_context_config[Arg0, Out] :- snmpa_conf:read_context_config[Arg0, Out].
+
+  read_notify_config[Arg0, Out] :- snmpa_conf:read_notify_config[Arg0, Out].
+
+  read_standard_config[Arg0, Out] :- snmpa_conf:read_standard_config[Arg0, Out].
+
+  read_target_addr_config[Arg0, Out] :- snmpa_conf:read_target_addr_config[Arg0, Out].
+
+  read_target_params_config[Arg0, Out] :- snmpa_conf:read_target_params_config[Arg0, Out].
+
+  read_usm_config[Arg0, Out] :- snmpa_conf:read_usm_config[Arg0, Out].
+
+  read_vacm_config[Arg0, Out] :- snmpa_conf:read_vacm_config[Arg0, Out].
+
+  standard_entry[Arg0, Arg1, Out] :- snmpa_conf:standard_entry[Arg0, Arg1, Out].
+
+  target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_conf:target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_conf:target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa_conf:target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmpa_conf:target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- snmpa_conf:target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- snmpa_conf:target_addr_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  target_params_entry[Arg0, Arg1, Out] :- snmpa_conf:target_params_entry[Arg0, Arg1, Out].
+
+  target_params_entry[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_conf:target_params_entry[Arg0, Arg1, Arg2, Arg3, Out].
+
+  target_params_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_conf:target_params_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  usm_entry[Arg0, Out] :- snmpa_conf:usm_entry[Arg0, Out].
+
+  usm_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Out] :- snmpa_conf:usm_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Out].
+
+  vacm_acc_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmpa_conf:vacm_acc_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  vacm_s2g_entry[Arg0, Arg1, Arg2, Out] :- snmpa_conf:vacm_s2g_entry[Arg0, Arg1, Arg2, Out].
+
+  vacm_vtf_entry[Arg0, Arg1, Out] :- snmpa_conf:vacm_vtf_entry[Arg0, Arg1, Out].
+
+  vacm_vtf_entry[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_conf:vacm_vtf_entry[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_agent_config[Arg0, Arg1, Out] :- snmpa_conf:write_agent_config[Arg0, Arg1, Out].
+
+  write_agent_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_agent_config[Arg0, Arg1, Arg2, Out].
+
+  write_community_config[Arg0, Arg1, Out] :- snmpa_conf:write_community_config[Arg0, Arg1, Out].
+
+  write_community_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_community_config[Arg0, Arg1, Arg2, Out].
+
+  write_context_config[Arg0, Arg1, Out] :- snmpa_conf:write_context_config[Arg0, Arg1, Out].
+
+  write_context_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_context_config[Arg0, Arg1, Arg2, Out].
+
+  write_notify_config[Arg0, Arg1, Out] :- snmpa_conf:write_notify_config[Arg0, Arg1, Out].
+
+  write_notify_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_notify_config[Arg0, Arg1, Arg2, Out].
+
+  write_standard_config[Arg0, Arg1, Out] :- snmpa_conf:write_standard_config[Arg0, Arg1, Out].
+
+  write_standard_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_standard_config[Arg0, Arg1, Arg2, Out].
+
+  write_target_addr_config[Arg0, Arg1, Out] :- snmpa_conf:write_target_addr_config[Arg0, Arg1, Out].
+
+  write_target_addr_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_target_addr_config[Arg0, Arg1, Arg2, Out].
+
+  write_target_params_config[Arg0, Arg1, Out] :- snmpa_conf:write_target_params_config[Arg0, Arg1, Out].
+
+  write_target_params_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_target_params_config[Arg0, Arg1, Arg2, Out].
+
+  write_usm_config[Arg0, Arg1, Out] :- snmpa_conf:write_usm_config[Arg0, Arg1, Out].
+
+  write_usm_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_usm_config[Arg0, Arg1, Arg2, Out].
+
+  write_vacm_config[Arg0, Arg1, Out] :- snmpa_conf:write_vacm_config[Arg0, Arg1, Out].
+
+  write_vacm_config[Arg0, Arg1, Arg2, Out] :- snmpa_conf:write_vacm_config[Arg0, Arg1, Arg2, Out].
+
+}.

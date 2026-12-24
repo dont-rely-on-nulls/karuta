@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tftp_engine] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tftp_engine, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tftp-1.2.2.1/ebin"]] {
+    callback[_, _, _, _, _].
+    change_config[_, _, _].
+    client_init[_, _, _].
+    client_start[_, _, _, _, _].
+    common_loop[_, _, _, _, _, _, _].
+    daemon_init[_, _].
+    daemon_loop[_, _].
+    daemon_loop[_, _, _, _].
+    daemon_start[_, _].
+    info[_, _].
+    server_init[_, _, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    wait_for_msg[_, _, _, _].
+  }.
+
+  callback[Arg0, Arg1, Arg2, Arg3, Out] :- tftp_engine:callback[Arg0, Arg1, Arg2, Arg3, Out].
+
+  change_config[Arg0, Arg1, Out] :- tftp_engine:change_config[Arg0, Arg1, Out].
+
+  client_init[Arg0, Arg1, Out] :- tftp_engine:client_init[Arg0, Arg1, Out].
+
+  client_start[Arg0, Arg1, Arg2, Arg3, Out] :- tftp_engine:client_start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  common_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- tftp_engine:common_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  daemon_init[Arg0, Out] :- tftp_engine:daemon_init[Arg0, Out].
+
+  daemon_loop[Arg0, Out] :- tftp_engine:daemon_loop[Arg0, Out].
+
+  daemon_loop[Arg0, Arg1, Arg2, Out] :- tftp_engine:daemon_loop[Arg0, Arg1, Arg2, Out].
+
+  daemon_start[Arg0, Out] :- tftp_engine:daemon_start[Arg0, Out].
+
+  info[Arg0, Out] :- tftp_engine:info[Arg0, Out].
+
+  server_init[Arg0, Arg1, Out] :- tftp_engine:server_init[Arg0, Arg1, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- tftp_engine:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- tftp_engine:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- tftp_engine:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  wait_for_msg[Arg0, Arg1, Arg2, Out] :- tftp_engine:wait_for_msg[Arg0, Arg1, Arg2, Out].
+
+}.

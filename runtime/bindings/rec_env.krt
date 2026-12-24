@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[rec_env] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[rec_env, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    bind[_, _, _, _].
+    bind_list[_, _, _, _].
+    bind_recursive[_, _, _, _, _].
+    delete[_, _, _].
+    empty[_].
+    get[_, _, _].
+    is_defined[_, _, _].
+    is_empty[_, _].
+    keys[_, _].
+    lookup[_, _, _].
+    new_key[_, _].
+    new_key[_, _, _].
+    new_keys[_, _, _].
+    new_keys[_, _, _, _].
+    size[_, _].
+    to_list[_, _].
+  }.
+
+  bind[Arg0, Arg1, Arg2, Out] :- rec_env:bind[Arg0, Arg1, Arg2, Out].
+
+  bind_list[Arg0, Arg1, Arg2, Out] :- rec_env:bind_list[Arg0, Arg1, Arg2, Out].
+
+  bind_recursive[Arg0, Arg1, Arg2, Arg3, Out] :- rec_env:bind_recursive[Arg0, Arg1, Arg2, Arg3, Out].
+
+  delete[Arg0, Arg1, Out] :- rec_env:delete[Arg0, Arg1, Out].
+
+  empty[Out] :- rec_env:empty[Out].
+
+  get[Arg0, Arg1, Out] :- rec_env:get[Arg0, Arg1, Out].
+
+  is_defined[Arg0, Arg1, Out] :- rec_env:is_defined[Arg0, Arg1, Out].
+
+  is_empty[Arg0, Out] :- rec_env:is_empty[Arg0, Out].
+
+  keys[Arg0, Out] :- rec_env:keys[Arg0, Out].
+
+  lookup[Arg0, Arg1, Out] :- rec_env:lookup[Arg0, Arg1, Out].
+
+  new_key[Arg0, Out] :- rec_env:new_key[Arg0, Out].
+
+  new_key[Arg0, Arg1, Out] :- rec_env:new_key[Arg0, Arg1, Out].
+
+  new_keys[Arg0, Arg1, Out] :- rec_env:new_keys[Arg0, Arg1, Out].
+
+  new_keys[Arg0, Arg1, Arg2, Out] :- rec_env:new_keys[Arg0, Arg1, Arg2, Out].
+
+  size[Arg0, Out] :- rec_env:size[Arg0, Out].
+
+  to_list[Arg0, Out] :- rec_env:to_list[Arg0, Out].
+
+}.

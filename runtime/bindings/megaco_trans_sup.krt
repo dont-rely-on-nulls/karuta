@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_trans_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_trans_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    init[_, _].
+    start[_].
+    start_trans_sender[_, _, _, _, _, _].
+    stop[_, _].
+  }.
+
+  init[Arg0, Out] :- megaco_trans_sup:init[Arg0, Out].
+
+  start[Out] :- megaco_trans_sup:start[Out].
+
+  start_trans_sender[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_trans_sup:start_trans_sender[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  stop[Arg0, Out] :- megaco_trans_sup:stop[Arg0, Out].
+
+}.

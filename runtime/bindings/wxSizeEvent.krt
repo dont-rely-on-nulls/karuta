@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxSizeEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxSizeEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getId[_, _].
+    getRect[_, _].
+    getSize[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    isCommandEvent[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getId[Arg0, Out] :- wxSizeEvent:getId[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxSizeEvent:getRect[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxSizeEvent:getSize[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxSizeEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxSizeEvent:getTimestamp[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxSizeEvent:isCommandEvent[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxSizeEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxSizeEvent:resumePropagation[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxSizeEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxSizeEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxSizeEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxSizeEvent:stopPropagation[Arg0, Out].
+
+}.

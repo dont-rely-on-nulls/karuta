@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inets] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inets, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    disable_trace[_].
+    enable_trace[_, _, _].
+    enable_trace[_, _, _, _].
+    print_version_info[_].
+    print_version_info[_, _].
+    report_event[_, _, _, _, _].
+    service_names[_].
+    services[_].
+    services_info[_].
+    set_trace[_, _].
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    start[_, _, _, _].
+    stop[_].
+    stop[_, _, _].
+    versions[_].
+  }.
+
+  disable_trace[Out] :- inets:disable_trace[Out].
+
+  enable_trace[Arg0, Arg1, Out] :- inets:enable_trace[Arg0, Arg1, Out].
+
+  enable_trace[Arg0, Arg1, Arg2, Out] :- inets:enable_trace[Arg0, Arg1, Arg2, Out].
+
+  print_version_info[Out] :- inets:print_version_info[Out].
+
+  print_version_info[Arg0, Out] :- inets:print_version_info[Arg0, Out].
+
+  report_event[Arg0, Arg1, Arg2, Arg3, Out] :- inets:report_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  service_names[Out] :- inets:service_names[Out].
+
+  services[Out] :- inets:services[Out].
+
+  services_info[Out] :- inets:services_info[Out].
+
+  set_trace[Arg0, Out] :- inets:set_trace[Arg0, Out].
+
+  start[Out] :- inets:start[Out].
+
+  start[Arg0, Out] :- inets:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- inets:start[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- inets:start[Arg0, Arg1, Arg2, Out].
+
+  stop[Out] :- inets:stop[Out].
+
+  stop[Arg0, Arg1, Out] :- inets:stop[Arg0, Arg1, Out].
+
+  versions[Out] :- inets:versions[Out].
+
+}.

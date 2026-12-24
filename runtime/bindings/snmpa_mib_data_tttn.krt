@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_mib_data_tttn] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_mib_data_tttn, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    backup[_, _, _].
+    close[_, _].
+    code_change[_, _, _, _, _].
+    dump[_, _, _].
+    info[_, _].
+    info[_, _, _].
+    load_mib[_, _, _, _, _].
+    lookup[_, _, _].
+    new[_, _].
+    next[_, _, _, _].
+    register_subagent[_, _, _, _].
+    sync[_, _].
+    unload_mib[_, _, _, _, _].
+    unregister_subagent[_, _, _].
+    whereis_mib[_, _, _].
+    which_mib[_, _, _].
+    which_mibs[_, _].
+  }.
+
+  backup[Arg0, Arg1, Out] :- snmpa_mib_data_tttn:backup[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- snmpa_mib_data_tttn:close[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_mib_data_tttn:code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  dump[Arg0, Arg1, Out] :- snmpa_mib_data_tttn:dump[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- snmpa_mib_data_tttn:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- snmpa_mib_data_tttn:info[Arg0, Arg1, Out].
+
+  load_mib[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_mib_data_tttn:load_mib[Arg0, Arg1, Arg2, Arg3, Out].
+
+  lookup[Arg0, Arg1, Out] :- snmpa_mib_data_tttn:lookup[Arg0, Arg1, Out].
+
+  new[Arg0, Out] :- snmpa_mib_data_tttn:new[Arg0, Out].
+
+  next[Arg0, Arg1, Arg2, Out] :- snmpa_mib_data_tttn:next[Arg0, Arg1, Arg2, Out].
+
+  register_subagent[Arg0, Arg1, Arg2, Out] :- snmpa_mib_data_tttn:register_subagent[Arg0, Arg1, Arg2, Out].
+
+  sync[Arg0, Out] :- snmpa_mib_data_tttn:sync[Arg0, Out].
+
+  unload_mib[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_mib_data_tttn:unload_mib[Arg0, Arg1, Arg2, Arg3, Out].
+
+  unregister_subagent[Arg0, Arg1, Out] :- snmpa_mib_data_tttn:unregister_subagent[Arg0, Arg1, Out].
+
+  whereis_mib[Arg0, Arg1, Out] :- snmpa_mib_data_tttn:whereis_mib[Arg0, Arg1, Out].
+
+  which_mib[Arg0, Arg1, Out] :- snmpa_mib_data_tttn:which_mib[Arg0, Arg1, Out].
+
+  which_mibs[Arg0, Out] :- snmpa_mib_data_tttn:which_mibs[Arg0, Out].
+
+}.

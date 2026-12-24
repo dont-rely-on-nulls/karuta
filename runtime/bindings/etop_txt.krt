@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[etop_txt] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[etop_txt, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    do_update[_, _, _, _, _].
+    init[_, _].
+    stop[_, _].
+  }.
+
+  do_update[Arg0, Arg1, Arg2, Arg3, Out] :- etop_txt:do_update[Arg0, Arg1, Arg2, Arg3, Out].
+
+  init[Arg0, Out] :- etop_txt:init[Arg0, Out].
+
+  stop[Arg0, Out] :- etop_txt:stop[Arg0, Out].
+
+}.

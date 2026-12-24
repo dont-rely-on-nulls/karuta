@@ -1,0 +1,141 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[int] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[int, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    action_at_break[_, _, _, _].
+    all_breaks[_].
+    all_breaks[_, _].
+    attach[_, _, _].
+    attached[_, _].
+    auto_attach[_].
+    auto_attach[_, _].
+    auto_attach[_, _, _].
+    break[_, _, _].
+    break_in[_, _, _, _].
+    clear[_].
+    contents[_, _, _].
+    continue[_, _].
+    continue[_, _, _, _].
+    del_break_in[_, _, _, _].
+    delete_break[_, _, _].
+    disable_break[_, _, _].
+    enable_break[_, _, _].
+    eval[_, _, _, _].
+    file[_, _].
+    finish[_, _].
+    functions[_, _].
+    get_binding[_, _, _].
+    i[_, _].
+    i[_, _, _].
+    interpretable[_, _].
+    interpreted[_].
+    meta[_, _, _].
+    meta[_, _, _, _].
+    n[_, _].
+    next[_, _].
+    ni[_, _].
+    ni[_, _, _].
+    nn[_, _].
+    no_break[_].
+    no_break[_, _].
+    snapshot[_].
+    stack_trace[_].
+    stack_trace[_, _].
+    start[_].
+    step[_, _].
+    stop[_].
+    subscribe[_].
+    test_at_break[_, _, _, _].
+  }.
+
+  action_at_break[Arg0, Arg1, Arg2, Out] :- int:action_at_break[Arg0, Arg1, Arg2, Out].
+
+  all_breaks[Out] :- int:all_breaks[Out].
+
+  all_breaks[Arg0, Out] :- int:all_breaks[Arg0, Out].
+
+  attach[Arg0, Arg1, Out] :- int:attach[Arg0, Arg1, Out].
+
+  attached[Arg0, Out] :- int:attached[Arg0, Out].
+
+  auto_attach[Out] :- int:auto_attach[Out].
+
+  auto_attach[Arg0, Out] :- int:auto_attach[Arg0, Out].
+
+  auto_attach[Arg0, Arg1, Out] :- int:auto_attach[Arg0, Arg1, Out].
+
+  break[Arg0, Arg1, Out] :- int:break[Arg0, Arg1, Out].
+
+  break_in[Arg0, Arg1, Arg2, Out] :- int:break_in[Arg0, Arg1, Arg2, Out].
+
+  clear[Out] :- int:clear[Out].
+
+  contents[Arg0, Arg1, Out] :- int:contents[Arg0, Arg1, Out].
+
+  continue[Arg0, Out] :- int:continue[Arg0, Out].
+
+  continue[Arg0, Arg1, Arg2, Out] :- int:continue[Arg0, Arg1, Arg2, Out].
+
+  del_break_in[Arg0, Arg1, Arg2, Out] :- int:del_break_in[Arg0, Arg1, Arg2, Out].
+
+  delete_break[Arg0, Arg1, Out] :- int:delete_break[Arg0, Arg1, Out].
+
+  disable_break[Arg0, Arg1, Out] :- int:disable_break[Arg0, Arg1, Out].
+
+  enable_break[Arg0, Arg1, Out] :- int:enable_break[Arg0, Arg1, Out].
+
+  eval[Arg0, Arg1, Arg2, Out] :- int:eval[Arg0, Arg1, Arg2, Out].
+
+  file[Arg0, Out] :- int:file[Arg0, Out].
+
+  finish[Arg0, Out] :- int:finish[Arg0, Out].
+
+  functions[Arg0, Out] :- int:functions[Arg0, Out].
+
+  get_binding[Arg0, Arg1, Out] :- int:get_binding[Arg0, Arg1, Out].
+
+  i[Arg0, Out] :- int:i[Arg0, Out].
+
+  i[Arg0, Arg1, Out] :- int:i[Arg0, Arg1, Out].
+
+  interpretable[Arg0, Out] :- int:interpretable[Arg0, Out].
+
+  interpreted[Out] :- int:interpreted[Out].
+
+  meta[Arg0, Arg1, Out] :- int:meta[Arg0, Arg1, Out].
+
+  meta[Arg0, Arg1, Arg2, Out] :- int:meta[Arg0, Arg1, Arg2, Out].
+
+  n[Arg0, Out] :- int:n[Arg0, Out].
+
+  next[Arg0, Out] :- int:next[Arg0, Out].
+
+  ni[Arg0, Out] :- int:ni[Arg0, Out].
+
+  ni[Arg0, Arg1, Out] :- int:ni[Arg0, Arg1, Out].
+
+  nn[Arg0, Out] :- int:nn[Arg0, Out].
+
+  no_break[Out] :- int:no_break[Out].
+
+  no_break[Arg0, Out] :- int:no_break[Arg0, Out].
+
+  snapshot[Out] :- int:snapshot[Out].
+
+  stack_trace[Out] :- int:stack_trace[Out].
+
+  stack_trace[Arg0, Out] :- int:stack_trace[Arg0, Out].
+
+  start[Out] :- int:start[Out].
+
+  step[Arg0, Out] :- int:step[Arg0, Out].
+
+  stop[Out] :- int:stop[Out].
+
+  subscribe[Out] :- int:subscribe[Out].
+
+  test_at_break[Arg0, Arg1, Arg2, Out] :- int:test_at_break[Arg0, Arg1, Arg2, Out].
+
+}.

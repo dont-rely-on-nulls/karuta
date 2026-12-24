@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tftp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tftp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tftp-1.2.2.1/ebin"]] {
+    behaviour_info[_, _].
+    change_config[_, _, _].
+    info[_, _].
+    read_file[_, _, _, _].
+    start[_].
+    start[_, _].
+    stop[_].
+    write_file[_, _, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- tftp:behaviour_info[Arg0, Out].
+
+  change_config[Arg0, Arg1, Out] :- tftp:change_config[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- tftp:info[Arg0, Out].
+
+  read_file[Arg0, Arg1, Arg2, Out] :- tftp:read_file[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- tftp:start[Out].
+
+  start[Arg0, Out] :- tftp:start[Arg0, Out].
+
+  stop[Out] :- tftp:stop[Out].
+
+  write_file[Arg0, Arg1, Arg2, Out] :- tftp:write_file[Arg0, Arg1, Arg2, Out].
+
+}.

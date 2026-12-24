@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPageSetupDialog] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPageSetupDialog, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getPageSetupData[_, _].
+    new[_, _].
+    new[_, _, _].
+    parent_class[_, _].
+    showModal[_, _].
+  }.
+
+  destroy[Arg0, Out] :- wxPageSetupDialog:destroy[Arg0, Out].
+
+  getPageSetupData[Arg0, Out] :- wxPageSetupDialog:getPageSetupData[Arg0, Out].
+
+  new[Arg0, Out] :- wxPageSetupDialog:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxPageSetupDialog:new[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxPageSetupDialog:parent_class[Arg0, Out].
+
+  showModal[Arg0, Out] :- wxPageSetupDialog:showModal[Arg0, Out].
+
+}.

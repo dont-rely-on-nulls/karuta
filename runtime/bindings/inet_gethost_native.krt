@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_gethost_native] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_gethost_native, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    control[_, _].
+    gethostbyaddr[_, _].
+    gethostbyname[_, _].
+    gethostbyname[_, _, _].
+    init[_, _].
+    main_loop[_, _].
+    server_init[_, _, _].
+    start_link[_].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  control[Arg0, Out] :- inet_gethost_native:control[Arg0, Out].
+
+  gethostbyaddr[Arg0, Out] :- inet_gethost_native:gethostbyaddr[Arg0, Out].
+
+  gethostbyname[Arg0, Out] :- inet_gethost_native:gethostbyname[Arg0, Out].
+
+  gethostbyname[Arg0, Arg1, Out] :- inet_gethost_native:gethostbyname[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- inet_gethost_native:init[Arg0, Out].
+
+  main_loop[Arg0, Out] :- inet_gethost_native:main_loop[Arg0, Out].
+
+  server_init[Arg0, Arg1, Out] :- inet_gethost_native:server_init[Arg0, Arg1, Out].
+
+  start_link[Out] :- inet_gethost_native:start_link[Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- inet_gethost_native:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- inet_gethost_native:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- inet_gethost_native:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Arg1, Out] :- inet_gethost_native:terminate[Arg0, Arg1, Out].
+
+}.

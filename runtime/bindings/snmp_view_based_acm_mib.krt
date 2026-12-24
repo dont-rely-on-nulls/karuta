@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_view_based_acm_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_view_based_acm_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    add_access[_, _, _, _, _, _, _, _, _].
+    add_sec2group[_, _, _, _].
+    add_view_tree_fam[_, _, _, _, _].
+    check_vacm[_, _].
+    configure[_, _].
+    delete_access[_, _].
+    delete_sec2group[_, _].
+    delete_view_tree_fam[_, _].
+    emask2imask[_, _].
+    get[_, _, _, _].
+    reconfigure[_, _].
+    table_next[_, _, _].
+    vacmAccessTable[_, _].
+    vacmAccessTable[_, _, _, _].
+    vacmContextTable[_, _].
+    vacmContextTable[_, _, _, _].
+    vacmSecurityToGroupTable[_, _].
+    vacmSecurityToGroupTable[_, _, _, _].
+    vacmViewSpinLock[_, _].
+    vacmViewSpinLock[_, _, _].
+    vacmViewTreeFamilyTable[_, _].
+    vacmViewTreeFamilyTable[_, _, _, _].
+  }.
+
+  add_access[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmp_view_based_acm_mib:add_access[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  add_sec2group[Arg0, Arg1, Arg2, Out] :- snmp_view_based_acm_mib:add_sec2group[Arg0, Arg1, Arg2, Out].
+
+  add_view_tree_fam[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_view_based_acm_mib:add_view_tree_fam[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_vacm[Arg0, Out] :- snmp_view_based_acm_mib:check_vacm[Arg0, Out].
+
+  configure[Arg0, Out] :- snmp_view_based_acm_mib:configure[Arg0, Out].
+
+  delete_access[Arg0, Out] :- snmp_view_based_acm_mib:delete_access[Arg0, Out].
+
+  delete_sec2group[Arg0, Out] :- snmp_view_based_acm_mib:delete_sec2group[Arg0, Out].
+
+  delete_view_tree_fam[Arg0, Out] :- snmp_view_based_acm_mib:delete_view_tree_fam[Arg0, Out].
+
+  emask2imask[Arg0, Out] :- snmp_view_based_acm_mib:emask2imask[Arg0, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- snmp_view_based_acm_mib:get[Arg0, Arg1, Arg2, Out].
+
+  reconfigure[Arg0, Out] :- snmp_view_based_acm_mib:reconfigure[Arg0, Out].
+
+  table_next[Arg0, Arg1, Out] :- snmp_view_based_acm_mib:table_next[Arg0, Arg1, Out].
+
+  vacmAccessTable[Arg0, Out] :- snmp_view_based_acm_mib:vacmAccessTable[Arg0, Out].
+
+  vacmAccessTable[Arg0, Arg1, Arg2, Out] :- snmp_view_based_acm_mib:vacmAccessTable[Arg0, Arg1, Arg2, Out].
+
+  vacmContextTable[Arg0, Out] :- snmp_view_based_acm_mib:vacmContextTable[Arg0, Out].
+
+  vacmContextTable[Arg0, Arg1, Arg2, Out] :- snmp_view_based_acm_mib:vacmContextTable[Arg0, Arg1, Arg2, Out].
+
+  vacmSecurityToGroupTable[Arg0, Out] :- snmp_view_based_acm_mib:vacmSecurityToGroupTable[Arg0, Out].
+
+  vacmSecurityToGroupTable[Arg0, Arg1, Arg2, Out] :- snmp_view_based_acm_mib:vacmSecurityToGroupTable[Arg0, Arg1, Arg2, Out].
+
+  vacmViewSpinLock[Arg0, Out] :- snmp_view_based_acm_mib:vacmViewSpinLock[Arg0, Out].
+
+  vacmViewSpinLock[Arg0, Arg1, Out] :- snmp_view_based_acm_mib:vacmViewSpinLock[Arg0, Arg1, Out].
+
+  vacmViewTreeFamilyTable[Arg0, Out] :- snmp_view_based_acm_mib:vacmViewTreeFamilyTable[Arg0, Out].
+
+  vacmViewTreeFamilyTable[Arg0, Arg1, Arg2, Out] :- snmp_view_based_acm_mib:vacmViewTreeFamilyTable[Arg0, Arg1, Arg2, Out].
+
+}.

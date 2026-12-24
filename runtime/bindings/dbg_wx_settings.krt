@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_wx_settings] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_wx_settings, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    load[_, _, _, _].
+    save[_, _, _, _].
+  }.
+
+  load[Arg0, Arg1, Arg2, Out] :- dbg_wx_settings:load[Arg0, Arg1, Arg2, Out].
+
+  save[Arg0, Arg1, Arg2, Out] :- dbg_wx_settings:save[Arg0, Arg1, Arg2, Out].
+
+}.

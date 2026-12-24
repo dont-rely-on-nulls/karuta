@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit_tests] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit_tests, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    get_output_test[_].
+    if_test_[_].
+    let_test[_].
+    matches_test_[_].
+    test[_].
+    under_eunit_test[_].
+  }.
+
+  get_output_test[Out] :- eunit_tests:get_output_test[Out].
+
+  if_test_[Out] :- eunit_tests:if_test_[Out].
+
+  let_test[Out] :- eunit_tests:let_test[Out].
+
+  matches_test_[Out] :- eunit_tests:matches_test_[Out].
+
+  test[Out] :- eunit_tests:test[Out].
+
+  under_eunit_test[Out] :- eunit_tests:under_eunit_test[Out].
+
+}.

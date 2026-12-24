@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_layout] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_layout, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    authors[_, _].
+    behaviour_info[_, _].
+    copyright[_, _].
+    module[_, _, _].
+    overview[_, _, _].
+    references[_, _].
+    sees[_, _].
+    since[_, _].
+    todos[_, _].
+    type[_, _].
+    version[_, _].
+  }.
+
+  authors[Arg0, Out] :- edoc_layout:authors[Arg0, Out].
+
+  behaviour_info[Arg0, Out] :- edoc_layout:behaviour_info[Arg0, Out].
+
+  copyright[Arg0, Out] :- edoc_layout:copyright[Arg0, Out].
+
+  module[Arg0, Arg1, Out] :- edoc_layout:module[Arg0, Arg1, Out].
+
+  overview[Arg0, Arg1, Out] :- edoc_layout:overview[Arg0, Arg1, Out].
+
+  references[Arg0, Out] :- edoc_layout:references[Arg0, Out].
+
+  sees[Arg0, Out] :- edoc_layout:sees[Arg0, Out].
+
+  since[Arg0, Out] :- edoc_layout:since[Arg0, Out].
+
+  todos[Arg0, Out] :- edoc_layout:todos[Arg0, Out].
+
+  type[Arg0, Out] :- edoc_layout:type[Arg0, Out].
+
+  version[Arg0, Out] :- edoc_layout:version[Arg0, Out].
+
+}.

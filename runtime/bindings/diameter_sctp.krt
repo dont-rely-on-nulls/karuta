@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_sctp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_sctp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_, _].
+    init[_, _].
+    listener[_, _].
+    ports[_].
+    ports[_, _].
+    start[_, _, _, _].
+    start_link[_, _].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- diameter_sctp:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- diameter_sctp:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- diameter_sctp:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- diameter_sctp:handle_info[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- diameter_sctp:info[Arg0, Out].
+
+  init[Arg0, Out] :- diameter_sctp:init[Arg0, Out].
+
+  listener[Arg0, Out] :- diameter_sctp:listener[Arg0, Out].
+
+  ports[Out] :- diameter_sctp:ports[Out].
+
+  ports[Arg0, Out] :- diameter_sctp:ports[Arg0, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- diameter_sctp:start[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Out] :- diameter_sctp:start_link[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- diameter_sctp:terminate[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[net] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[net, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    broadcast[_, _, _, _].
+    call[_, _, _, _, _].
+    cast[_, _, _, _, _].
+    debug[_, _].
+    getaddrinfo[_, _].
+    getaddrinfo[_, _, _].
+    gethostname[_].
+    getifaddrs[_].
+    getifaddrs[_, _].
+    getifaddrs[_, _, _].
+    getnameinfo[_, _].
+    getnameinfo[_, _, _].
+    getservbyname[_, _].
+    getservbyname[_, _, _].
+    getservbyport[_, _].
+    getservbyport[_, _, _].
+    if_index2name[_, _].
+    if_name2index[_, _].
+    if_names[_].
+    info[_].
+    ping[_, _].
+    sleep[_, _].
+  }.
+
+  broadcast[Arg0, Arg1, Arg2, Out] :- net:broadcast[Arg0, Arg1, Arg2, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Out] :- net:call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cast[Arg0, Arg1, Arg2, Arg3, Out] :- net:cast[Arg0, Arg1, Arg2, Arg3, Out].
+
+  debug[Arg0, Out] :- net:debug[Arg0, Out].
+
+  getaddrinfo[Arg0, Out] :- net:getaddrinfo[Arg0, Out].
+
+  getaddrinfo[Arg0, Arg1, Out] :- net:getaddrinfo[Arg0, Arg1, Out].
+
+  gethostname[Out] :- net:gethostname[Out].
+
+  getifaddrs[Out] :- net:getifaddrs[Out].
+
+  getifaddrs[Arg0, Out] :- net:getifaddrs[Arg0, Out].
+
+  getifaddrs[Arg0, Arg1, Out] :- net:getifaddrs[Arg0, Arg1, Out].
+
+  getnameinfo[Arg0, Out] :- net:getnameinfo[Arg0, Out].
+
+  getnameinfo[Arg0, Arg1, Out] :- net:getnameinfo[Arg0, Arg1, Out].
+
+  getservbyname[Arg0, Out] :- net:getservbyname[Arg0, Out].
+
+  getservbyname[Arg0, Arg1, Out] :- net:getservbyname[Arg0, Arg1, Out].
+
+  getservbyport[Arg0, Out] :- net:getservbyport[Arg0, Out].
+
+  getservbyport[Arg0, Arg1, Out] :- net:getservbyport[Arg0, Arg1, Out].
+
+  if_index2name[Arg0, Out] :- net:if_index2name[Arg0, Out].
+
+  if_name2index[Arg0, Out] :- net:if_name2index[Arg0, Out].
+
+  if_names[Out] :- net:if_names[Out].
+
+  info[Out] :- net:info[Out].
+
+  ping[Arg0, Out] :- net:ping[Arg0, Out].
+
+  sleep[Arg0, Out] :- net:sleep[Arg0, Out].
+
+}.

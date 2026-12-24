@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_tcp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_tcp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    accept[_, _].
+    accept[_, _, _].
+    close[_, _].
+    connect[_, _, _, _].
+    connect[_, _, _, _, _].
+    controlling_process[_, _, _].
+    family[_].
+    fdopen[_, _, _].
+    getaddr[_, _].
+    getaddr[_, _, _].
+    getaddrs[_, _].
+    getaddrs[_, _, _].
+    getserv[_, _].
+    listen[_, _, _].
+    mask[_, _, _].
+    parse_address[_, _].
+    recv[_, _, _].
+    recv[_, _, _, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    shutdown[_, _, _].
+    translate_ip[_, _].
+    unrecv[_, _, _].
+  }.
+
+  accept[Arg0, Out] :- inet_tcp:accept[Arg0, Out].
+
+  accept[Arg0, Arg1, Out] :- inet_tcp:accept[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- inet_tcp:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- inet_tcp:connect[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- inet_tcp:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  controlling_process[Arg0, Arg1, Out] :- inet_tcp:controlling_process[Arg0, Arg1, Out].
+
+  family[Out] :- inet_tcp:family[Out].
+
+  fdopen[Arg0, Arg1, Out] :- inet_tcp:fdopen[Arg0, Arg1, Out].
+
+  getaddr[Arg0, Out] :- inet_tcp:getaddr[Arg0, Out].
+
+  getaddr[Arg0, Arg1, Out] :- inet_tcp:getaddr[Arg0, Arg1, Out].
+
+  getaddrs[Arg0, Out] :- inet_tcp:getaddrs[Arg0, Out].
+
+  getaddrs[Arg0, Arg1, Out] :- inet_tcp:getaddrs[Arg0, Arg1, Out].
+
+  getserv[Arg0, Out] :- inet_tcp:getserv[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- inet_tcp:listen[Arg0, Arg1, Out].
+
+  mask[Arg0, Arg1, Out] :- inet_tcp:mask[Arg0, Arg1, Out].
+
+  parse_address[Arg0, Out] :- inet_tcp:parse_address[Arg0, Out].
+
+  recv[Arg0, Arg1, Out] :- inet_tcp:recv[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- inet_tcp:recv[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Out] :- inet_tcp:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- inet_tcp:send[Arg0, Arg1, Arg2, Out].
+
+  shutdown[Arg0, Arg1, Out] :- inet_tcp:shutdown[Arg0, Arg1, Out].
+
+  translate_ip[Arg0, Out] :- inet_tcp:translate_ip[Arg0, Out].
+
+  unrecv[Arg0, Arg1, Out] :- inet_tcp:unrecv[Arg0, Arg1, Out].
+
+}.

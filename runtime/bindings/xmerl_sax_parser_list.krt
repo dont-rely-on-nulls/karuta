@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_sax_parser_list] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_sax_parser_list, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    cf[_, _, _, _].
+    cf[_, _, _, _, _].
+    cf[_, _, _, _, _, _].
+    is_name_char[_, _].
+    is_name_start[_, _].
+    parse[_, _, _].
+    parse_dtd[_, _, _].
+  }.
+
+  cf[Arg0, Arg1, Arg2, Out] :- xmerl_sax_parser_list:cf[Arg0, Arg1, Arg2, Out].
+
+  cf[Arg0, Arg1, Arg2, Arg3, Out] :- xmerl_sax_parser_list:cf[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cf[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- xmerl_sax_parser_list:cf[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  is_name_char[Arg0, Out] :- xmerl_sax_parser_list:is_name_char[Arg0, Out].
+
+  is_name_start[Arg0, Out] :- xmerl_sax_parser_list:is_name_start[Arg0, Out].
+
+  parse[Arg0, Arg1, Out] :- xmerl_sax_parser_list:parse[Arg0, Arg1, Out].
+
+  parse_dtd[Arg0, Arg1, Out] :- xmerl_sax_parser_list:parse_dtd[Arg0, Arg1, Out].
+
+}.

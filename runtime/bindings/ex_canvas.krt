@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ex_canvas] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ex_canvas, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/examples/demo"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    handle_sync_event[_, _, _, _].
+    init[_, _].
+    start[_, _].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- ex_canvas:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ex_canvas:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ex_canvas:handle_cast[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- ex_canvas:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ex_canvas:handle_info[Arg0, Arg1, Out].
+
+  handle_sync_event[Arg0, Arg1, Arg2, Out] :- ex_canvas:handle_sync_event[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- ex_canvas:init[Arg0, Out].
+
+  start[Arg0, Out] :- ex_canvas:start[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- ex_canvas:terminate[Arg0, Arg1, Out].
+
+}.

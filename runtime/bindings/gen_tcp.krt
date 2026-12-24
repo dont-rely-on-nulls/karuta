@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gen_tcp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gen_tcp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    accept[_, _].
+    accept[_, _, _].
+    close[_, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    connect[_, _, _, _, _].
+    controlling_process[_, _, _].
+    fdopen[_, _, _].
+    listen[_, _, _].
+    recv[_, _, _].
+    recv[_, _, _, _].
+    send[_, _, _].
+    shutdown[_, _, _].
+    unrecv[_, _, _].
+  }.
+
+  accept[Arg0, Out] :- gen_tcp:accept[Arg0, Out].
+
+  accept[Arg0, Arg1, Out] :- gen_tcp:accept[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- gen_tcp:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Out] :- gen_tcp:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- gen_tcp:connect[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- gen_tcp:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  controlling_process[Arg0, Arg1, Out] :- gen_tcp:controlling_process[Arg0, Arg1, Out].
+
+  fdopen[Arg0, Arg1, Out] :- gen_tcp:fdopen[Arg0, Arg1, Out].
+
+  listen[Arg0, Arg1, Out] :- gen_tcp:listen[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Out] :- gen_tcp:recv[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- gen_tcp:recv[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Out] :- gen_tcp:send[Arg0, Arg1, Out].
+
+  shutdown[Arg0, Arg1, Out] :- gen_tcp:shutdown[Arg0, Arg1, Out].
+
+  unrecv[Arg0, Arg1, Out] :- gen_tcp:unrecv[Arg0, Arg1, Out].
+
+}.

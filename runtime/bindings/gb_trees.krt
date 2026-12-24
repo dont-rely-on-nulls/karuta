@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gb_trees] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gb_trees, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    balance[_, _].
+    delete[_, _, _].
+    delete_any[_, _, _].
+    empty[_].
+    enter[_, _, _, _].
+    from_orddict[_, _].
+    get[_, _, _].
+    insert[_, _, _, _].
+    is_defined[_, _, _].
+    is_empty[_, _].
+    iterator[_, _].
+    iterator[_, _, _].
+    iterator_from[_, _, _].
+    iterator_from[_, _, _, _].
+    keys[_, _].
+    larger[_, _, _].
+    largest[_, _].
+    lookup[_, _, _].
+    map[_, _, _].
+    next[_, _].
+    size[_, _].
+    smaller[_, _, _].
+    smallest[_, _].
+    take[_, _, _].
+    take_any[_, _, _].
+    take_largest[_, _].
+    take_smallest[_, _].
+    to_list[_, _].
+    update[_, _, _, _].
+    values[_, _].
+  }.
+
+  balance[Arg0, Out] :- gb_trees:balance[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- gb_trees:delete[Arg0, Arg1, Out].
+
+  delete_any[Arg0, Arg1, Out] :- gb_trees:delete_any[Arg0, Arg1, Out].
+
+  empty[Out] :- gb_trees:empty[Out].
+
+  enter[Arg0, Arg1, Arg2, Out] :- gb_trees:enter[Arg0, Arg1, Arg2, Out].
+
+  from_orddict[Arg0, Out] :- gb_trees:from_orddict[Arg0, Out].
+
+  get[Arg0, Arg1, Out] :- gb_trees:get[Arg0, Arg1, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- gb_trees:insert[Arg0, Arg1, Arg2, Out].
+
+  is_defined[Arg0, Arg1, Out] :- gb_trees:is_defined[Arg0, Arg1, Out].
+
+  is_empty[Arg0, Out] :- gb_trees:is_empty[Arg0, Out].
+
+  iterator[Arg0, Out] :- gb_trees:iterator[Arg0, Out].
+
+  iterator[Arg0, Arg1, Out] :- gb_trees:iterator[Arg0, Arg1, Out].
+
+  iterator_from[Arg0, Arg1, Out] :- gb_trees:iterator_from[Arg0, Arg1, Out].
+
+  iterator_from[Arg0, Arg1, Arg2, Out] :- gb_trees:iterator_from[Arg0, Arg1, Arg2, Out].
+
+  keys[Arg0, Out] :- gb_trees:keys[Arg0, Out].
+
+  larger[Arg0, Arg1, Out] :- gb_trees:larger[Arg0, Arg1, Out].
+
+  largest[Arg0, Out] :- gb_trees:largest[Arg0, Out].
+
+  lookup[Arg0, Arg1, Out] :- gb_trees:lookup[Arg0, Arg1, Out].
+
+  map[Arg0, Arg1, Out] :- gb_trees:map[Arg0, Arg1, Out].
+
+  next[Arg0, Out] :- gb_trees:next[Arg0, Out].
+
+  size[Arg0, Out] :- gb_trees:size[Arg0, Out].
+
+  smaller[Arg0, Arg1, Out] :- gb_trees:smaller[Arg0, Arg1, Out].
+
+  smallest[Arg0, Out] :- gb_trees:smallest[Arg0, Out].
+
+  take[Arg0, Arg1, Out] :- gb_trees:take[Arg0, Arg1, Out].
+
+  take_any[Arg0, Arg1, Out] :- gb_trees:take_any[Arg0, Arg1, Out].
+
+  take_largest[Arg0, Out] :- gb_trees:take_largest[Arg0, Out].
+
+  take_smallest[Arg0, Out] :- gb_trees:take_smallest[Arg0, Out].
+
+  to_list[Arg0, Out] :- gb_trees:to_list[Arg0, Out].
+
+  update[Arg0, Arg1, Arg2, Out] :- gb_trees:update[Arg0, Arg1, Arg2, Out].
+
+  values[Arg0, Out] :- gb_trees:values[Arg0, Out].
+
+}.

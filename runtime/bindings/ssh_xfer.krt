@@ -1,0 +1,120 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_xfer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_xfer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    close[_, _, _, _].
+    decode_ATTR[_, _, _].
+    decode_ace_mask[_, _].
+    decode_ext[_, _].
+    decode_open_flags[_, _, _].
+    encode_ATTR[_, _, _].
+    encode_erlang_status[_, _].
+    encode_open_flags[_, _].
+    extended[_, _, _, _, _].
+    fsetstat[_, _, _, _, _].
+    fstat[_, _, _, _, _].
+    lstat[_, _, _, _, _].
+    mkdir[_, _, _, _, _].
+    open[_, _, _, _, _, _, _].
+    opendir[_, _, _, _].
+    protocol_version_request[_, _, _].
+    read[_, _, _, _, _, _].
+    readdir[_, _, _, _].
+    readlink[_, _, _, _].
+    realpath[_, _, _, _].
+    remove[_, _, _, _].
+    rename[_, _, _, _, _, _].
+    rmdir[_, _, _, _].
+    setstat[_, _, _, _, _].
+    stat[_, _, _, _, _].
+    symlink[_, _, _, _, _].
+    write[_, _, _, _, _, _].
+    xf_reply[_, _, _].
+    xf_send_attr[_, _, _, _].
+    xf_send_data[_, _, _, _].
+    xf_send_handle[_, _, _, _].
+    xf_send_name[_, _, _, _, _].
+    xf_send_names[_, _, _, _].
+    xf_send_reply[_, _, _, _].
+    xf_send_status[_, _, _, _].
+    xf_send_status[_, _, _, _, _].
+    xf_send_status[_, _, _, _, _, _].
+  }.
+
+  close[Arg0, Arg1, Arg2, Out] :- ssh_xfer:close[Arg0, Arg1, Arg2, Out].
+
+  decode_ATTR[Arg0, Arg1, Out] :- ssh_xfer:decode_ATTR[Arg0, Arg1, Out].
+
+  decode_ace_mask[Arg0, Out] :- ssh_xfer:decode_ace_mask[Arg0, Out].
+
+  decode_ext[Arg0, Out] :- ssh_xfer:decode_ext[Arg0, Out].
+
+  decode_open_flags[Arg0, Arg1, Out] :- ssh_xfer:decode_open_flags[Arg0, Arg1, Out].
+
+  encode_ATTR[Arg0, Arg1, Out] :- ssh_xfer:encode_ATTR[Arg0, Arg1, Out].
+
+  encode_erlang_status[Arg0, Out] :- ssh_xfer:encode_erlang_status[Arg0, Out].
+
+  encode_open_flags[Arg0, Out] :- ssh_xfer:encode_open_flags[Arg0, Out].
+
+  extended[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:extended[Arg0, Arg1, Arg2, Arg3, Out].
+
+  fsetstat[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:fsetstat[Arg0, Arg1, Arg2, Arg3, Out].
+
+  fstat[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:fstat[Arg0, Arg1, Arg2, Arg3, Out].
+
+  lstat[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:lstat[Arg0, Arg1, Arg2, Arg3, Out].
+
+  mkdir[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:mkdir[Arg0, Arg1, Arg2, Arg3, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssh_xfer:open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  opendir[Arg0, Arg1, Arg2, Out] :- ssh_xfer:opendir[Arg0, Arg1, Arg2, Out].
+
+  protocol_version_request[Arg0, Arg1, Out] :- ssh_xfer:protocol_version_request[Arg0, Arg1, Out].
+
+  read[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_xfer:read[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  readdir[Arg0, Arg1, Arg2, Out] :- ssh_xfer:readdir[Arg0, Arg1, Arg2, Out].
+
+  readlink[Arg0, Arg1, Arg2, Out] :- ssh_xfer:readlink[Arg0, Arg1, Arg2, Out].
+
+  realpath[Arg0, Arg1, Arg2, Out] :- ssh_xfer:realpath[Arg0, Arg1, Arg2, Out].
+
+  remove[Arg0, Arg1, Arg2, Out] :- ssh_xfer:remove[Arg0, Arg1, Arg2, Out].
+
+  rename[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_xfer:rename[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  rmdir[Arg0, Arg1, Arg2, Out] :- ssh_xfer:rmdir[Arg0, Arg1, Arg2, Out].
+
+  setstat[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:setstat[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stat[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:stat[Arg0, Arg1, Arg2, Arg3, Out].
+
+  symlink[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:symlink[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_xfer:write[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  xf_reply[Arg0, Arg1, Out] :- ssh_xfer:xf_reply[Arg0, Arg1, Out].
+
+  xf_send_attr[Arg0, Arg1, Arg2, Out] :- ssh_xfer:xf_send_attr[Arg0, Arg1, Arg2, Out].
+
+  xf_send_data[Arg0, Arg1, Arg2, Out] :- ssh_xfer:xf_send_data[Arg0, Arg1, Arg2, Out].
+
+  xf_send_handle[Arg0, Arg1, Arg2, Out] :- ssh_xfer:xf_send_handle[Arg0, Arg1, Arg2, Out].
+
+  xf_send_name[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:xf_send_name[Arg0, Arg1, Arg2, Arg3, Out].
+
+  xf_send_names[Arg0, Arg1, Arg2, Out] :- ssh_xfer:xf_send_names[Arg0, Arg1, Arg2, Out].
+
+  xf_send_reply[Arg0, Arg1, Arg2, Out] :- ssh_xfer:xf_send_reply[Arg0, Arg1, Arg2, Out].
+
+  xf_send_status[Arg0, Arg1, Arg2, Out] :- ssh_xfer:xf_send_status[Arg0, Arg1, Arg2, Out].
+
+  xf_send_status[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_xfer:xf_send_status[Arg0, Arg1, Arg2, Arg3, Out].
+
+  xf_send_status[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_xfer:xf_send_status[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

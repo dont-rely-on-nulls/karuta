@@ -1,0 +1,102 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpc_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpc_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    add_cdata[_, _, _].
+    check_notification[_, _, _, _].
+    check_notification_group[_, _, _, _, _].
+    check_object_group[_, _, _, _, _].
+    check_of[_, _].
+    check_trap[_, _, _].
+    check_trap[_, _, _, _].
+    check_trap_name[_, _, _, _].
+    error[_, _, _].
+    error[_, _, _, _].
+    fix_table_info_augmentation[_, _].
+    get_elem[_, _, _].
+    get_final_mib[_, _, _].
+    import[_, _].
+    is_consistent[_, _].
+    key1search[_, _, _].
+    key1search[_, _, _, _].
+    look_at[_, _].
+    makeInternalNode2[_, _, _].
+    make_ASN1type[_, _].
+    make_cdata[_, _].
+    make_table_info[_, _, _, _, _, _].
+    make_variable_info[_, _].
+    print_error[_, _, _].
+    print_error[_, _, _, _].
+    register_oid[_, _, _, _, _].
+    resolve_defval[_, _].
+    set_dir[_, _, _].
+    test_father[_, _, _, _, _].
+    vprint[_, _, _, _, _, _, _].
+    vvalidate[_, _].
+  }.
+
+  add_cdata[Arg0, Arg1, Out] :- snmpc_lib:add_cdata[Arg0, Arg1, Out].
+
+  check_notification[Arg0, Arg1, Arg2, Out] :- snmpc_lib:check_notification[Arg0, Arg1, Arg2, Out].
+
+  check_notification_group[Arg0, Arg1, Arg2, Arg3, Out] :- snmpc_lib:check_notification_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_object_group[Arg0, Arg1, Arg2, Arg3, Out] :- snmpc_lib:check_object_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_of[Arg0, Out] :- snmpc_lib:check_of[Arg0, Out].
+
+  check_trap[Arg0, Arg1, Out] :- snmpc_lib:check_trap[Arg0, Arg1, Out].
+
+  check_trap[Arg0, Arg1, Arg2, Out] :- snmpc_lib:check_trap[Arg0, Arg1, Arg2, Out].
+
+  check_trap_name[Arg0, Arg1, Arg2, Out] :- snmpc_lib:check_trap_name[Arg0, Arg1, Arg2, Out].
+
+  error[Arg0, Arg1, Out] :- snmpc_lib:error[Arg0, Arg1, Out].
+
+  error[Arg0, Arg1, Arg2, Out] :- snmpc_lib:error[Arg0, Arg1, Arg2, Out].
+
+  fix_table_info_augmentation[Arg0, Out] :- snmpc_lib:fix_table_info_augmentation[Arg0, Out].
+
+  get_elem[Arg0, Arg1, Out] :- snmpc_lib:get_elem[Arg0, Arg1, Out].
+
+  get_final_mib[Arg0, Arg1, Out] :- snmpc_lib:get_final_mib[Arg0, Arg1, Out].
+
+  import[Arg0, Out] :- snmpc_lib:import[Arg0, Out].
+
+  is_consistent[Arg0, Out] :- snmpc_lib:is_consistent[Arg0, Out].
+
+  key1search[Arg0, Arg1, Out] :- snmpc_lib:key1search[Arg0, Arg1, Out].
+
+  key1search[Arg0, Arg1, Arg2, Out] :- snmpc_lib:key1search[Arg0, Arg1, Arg2, Out].
+
+  look_at[Arg0, Out] :- snmpc_lib:look_at[Arg0, Out].
+
+  makeInternalNode2[Arg0, Arg1, Out] :- snmpc_lib:makeInternalNode2[Arg0, Arg1, Out].
+
+  make_ASN1type[Arg0, Out] :- snmpc_lib:make_ASN1type[Arg0, Out].
+
+  make_cdata[Arg0, Out] :- snmpc_lib:make_cdata[Arg0, Out].
+
+  make_table_info[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpc_lib:make_table_info[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  make_variable_info[Arg0, Out] :- snmpc_lib:make_variable_info[Arg0, Out].
+
+  print_error[Arg0, Arg1, Out] :- snmpc_lib:print_error[Arg0, Arg1, Out].
+
+  print_error[Arg0, Arg1, Arg2, Out] :- snmpc_lib:print_error[Arg0, Arg1, Arg2, Out].
+
+  register_oid[Arg0, Arg1, Arg2, Arg3, Out] :- snmpc_lib:register_oid[Arg0, Arg1, Arg2, Arg3, Out].
+
+  resolve_defval[Arg0, Out] :- snmpc_lib:resolve_defval[Arg0, Out].
+
+  set_dir[Arg0, Arg1, Out] :- snmpc_lib:set_dir[Arg0, Arg1, Out].
+
+  test_father[Arg0, Arg1, Arg2, Arg3, Out] :- snmpc_lib:test_father[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vprint[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpc_lib:vprint[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  vvalidate[Arg0, Out] :- snmpc_lib:vvalidate[Arg0, Out].
+
+}.

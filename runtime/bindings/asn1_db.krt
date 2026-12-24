@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1_db] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1_db, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    dbget[_, _, _].
+    dbload[_, _].
+    dbload[_, _, _, _, _].
+    dbnew[_, _, _, _].
+    dbput[_, _, _].
+    dbput[_, _, _, _].
+    dbsave[_, _, _].
+    dbstart[_, _].
+    dbstop[_].
+  }.
+
+  dbget[Arg0, Arg1, Out] :- asn1_db:dbget[Arg0, Arg1, Out].
+
+  dbload[Arg0, Out] :- asn1_db:dbload[Arg0, Out].
+
+  dbload[Arg0, Arg1, Arg2, Arg3, Out] :- asn1_db:dbload[Arg0, Arg1, Arg2, Arg3, Out].
+
+  dbnew[Arg0, Arg1, Arg2, Out] :- asn1_db:dbnew[Arg0, Arg1, Arg2, Out].
+
+  dbput[Arg0, Arg1, Out] :- asn1_db:dbput[Arg0, Arg1, Out].
+
+  dbput[Arg0, Arg1, Arg2, Out] :- asn1_db:dbput[Arg0, Arg1, Arg2, Out].
+
+  dbsave[Arg0, Arg1, Out] :- asn1_db:dbsave[Arg0, Arg1, Out].
+
+  dbstart[Arg0, Out] :- asn1_db:dbstart[Arg0, Out].
+
+  dbstop[Out] :- asn1_db:dbstop[Out].
+
+}.

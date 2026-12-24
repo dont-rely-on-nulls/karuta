@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[shell_docs] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[shell_docs, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    get_callback_doc[_, _, _, _].
+    get_doc[_, _].
+    get_doc[_, _, _, _].
+    get_type_doc[_, _, _, _].
+    normalize[_, _].
+    render[_, _, _].
+    render[_, _, _, _].
+    render[_, _, _, _, _].
+    render[_, _, _, _, _, _].
+    render_callback[_, _, _].
+    render_callback[_, _, _, _].
+    render_callback[_, _, _, _, _].
+    render_callback[_, _, _, _, _, _].
+    render_type[_, _, _].
+    render_type[_, _, _, _].
+    render_type[_, _, _, _, _].
+    render_type[_, _, _, _, _, _].
+    supported_tags[_].
+    validate[_, _].
+  }.
+
+  get_callback_doc[Arg0, Arg1, Arg2, Out] :- shell_docs:get_callback_doc[Arg0, Arg1, Arg2, Out].
+
+  get_doc[Arg0, Out] :- shell_docs:get_doc[Arg0, Out].
+
+  get_doc[Arg0, Arg1, Arg2, Out] :- shell_docs:get_doc[Arg0, Arg1, Arg2, Out].
+
+  get_type_doc[Arg0, Arg1, Arg2, Out] :- shell_docs:get_type_doc[Arg0, Arg1, Arg2, Out].
+
+  normalize[Arg0, Out] :- shell_docs:normalize[Arg0, Out].
+
+  render[Arg0, Arg1, Out] :- shell_docs:render[Arg0, Arg1, Out].
+
+  render[Arg0, Arg1, Arg2, Out] :- shell_docs:render[Arg0, Arg1, Arg2, Out].
+
+  render[Arg0, Arg1, Arg2, Arg3, Out] :- shell_docs:render[Arg0, Arg1, Arg2, Arg3, Out].
+
+  render[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- shell_docs:render[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  render_callback[Arg0, Arg1, Out] :- shell_docs:render_callback[Arg0, Arg1, Out].
+
+  render_callback[Arg0, Arg1, Arg2, Out] :- shell_docs:render_callback[Arg0, Arg1, Arg2, Out].
+
+  render_callback[Arg0, Arg1, Arg2, Arg3, Out] :- shell_docs:render_callback[Arg0, Arg1, Arg2, Arg3, Out].
+
+  render_callback[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- shell_docs:render_callback[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  render_type[Arg0, Arg1, Out] :- shell_docs:render_type[Arg0, Arg1, Out].
+
+  render_type[Arg0, Arg1, Arg2, Out] :- shell_docs:render_type[Arg0, Arg1, Arg2, Out].
+
+  render_type[Arg0, Arg1, Arg2, Arg3, Out] :- shell_docs:render_type[Arg0, Arg1, Arg2, Arg3, Out].
+
+  render_type[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- shell_docs:render_type[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  supported_tags[Out] :- shell_docs:supported_tags[Out].
+
+  validate[Arg0, Out] :- shell_docs:validate[Arg0, Out].
+
+}.

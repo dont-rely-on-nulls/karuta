@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[sudoku_board] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[sudoku_board, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/examples/sudoku"]] {
+    butt_correct[_, _, _, _].
+    clear_board[_, _].
+    code_change[_, _, _, _].
+    get_board_data[_, _].
+    get_state[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    handle_sync_event[_, _, _, _].
+    init[_, _].
+    left[_, _].
+    new[_, _].
+    redraw[_, _, _, _].
+    set_board_data[_, _, _].
+    set_butt[_, _, _, _].
+    setup_board[_, _, _].
+    terminate[_, _, _].
+  }.
+
+  butt_correct[Arg0, Arg1, Arg2, Out] :- sudoku_board:butt_correct[Arg0, Arg1, Arg2, Out].
+
+  clear_board[Arg0, Out] :- sudoku_board:clear_board[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- sudoku_board:code_change[Arg0, Arg1, Arg2, Out].
+
+  get_board_data[Arg0, Out] :- sudoku_board:get_board_data[Arg0, Out].
+
+  get_state[Arg0, Out] :- sudoku_board:get_state[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- sudoku_board:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- sudoku_board:handle_cast[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- sudoku_board:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- sudoku_board:handle_info[Arg0, Arg1, Out].
+
+  handle_sync_event[Arg0, Arg1, Arg2, Out] :- sudoku_board:handle_sync_event[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- sudoku_board:init[Arg0, Out].
+
+  left[Arg0, Out] :- sudoku_board:left[Arg0, Out].
+
+  new[Arg0, Out] :- sudoku_board:new[Arg0, Out].
+
+  redraw[Arg0, Arg1, Arg2, Out] :- sudoku_board:redraw[Arg0, Arg1, Arg2, Out].
+
+  set_board_data[Arg0, Arg1, Out] :- sudoku_board:set_board_data[Arg0, Arg1, Out].
+
+  set_butt[Arg0, Arg1, Arg2, Out] :- sudoku_board:set_butt[Arg0, Arg1, Arg2, Out].
+
+  setup_board[Arg0, Arg1, Out] :- sudoku_board:setup_board[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- sudoku_board:terminate[Arg0, Arg1, Out].
+
+}.

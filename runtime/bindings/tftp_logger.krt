@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tftp_logger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tftp_logger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tftp-1.2.2.1/ebin"]] {
+    behaviour_info[_, _].
+    error_msg[_, _, _].
+    info_msg[_, _, _].
+    warning_msg[_, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- tftp_logger:behaviour_info[Arg0, Out].
+
+  error_msg[Arg0, Arg1, Out] :- tftp_logger:error_msg[Arg0, Arg1, Out].
+
+  info_msg[Arg0, Arg1, Out] :- tftp_logger:info_msg[Arg0, Arg1, Out].
+
+  warning_msg[Arg0, Arg1, Out] :- tftp_logger:warning_msg[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,129 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    detect_charset[_, _].
+    detect_charset[_, _, _].
+    empty_tag[_, _].
+    empty_tag[_, _, _].
+    end_tag[_, _].
+    expand_attributes[_, _].
+    expand_attributes[_, _, _, _].
+    expand_content[_, _].
+    expand_content[_, _, _, _].
+    expand_element[_, _].
+    expand_element[_, _, _, _].
+    export_attribute[_, _].
+    export_cdata[_, _].
+    export_text[_, _].
+    find_attribute[_, _, _].
+    flatten_text[_, _].
+    foldxml[_, _, _, _].
+    is_builtin_simple_type[_, _].
+    is_char[_, _].
+    is_empty_data[_, _].
+    is_facet[_, _].
+    is_letter[_, _].
+    is_name[_, _].
+    is_namechar[_, _].
+    is_ncname[_, _].
+    is_xsd_string[_, _].
+    mapfoldxml[_, _, _, _].
+    mapxml[_, _, _].
+    markup[_, _, _].
+    markup[_, _, _, _].
+    normalize_content[_, _].
+    normalize_content[_, _, _, _].
+    normalize_element[_, _].
+    normalize_element[_, _, _, _].
+    remove_whitespace[_, _].
+    simplify_content[_, _].
+    simplify_element[_, _].
+    start_tag[_, _].
+    start_tag[_, _, _].
+    to_lower[_, _].
+  }.
+
+  detect_charset[Arg0, Out] :- xmerl_lib:detect_charset[Arg0, Out].
+
+  detect_charset[Arg0, Arg1, Out] :- xmerl_lib:detect_charset[Arg0, Arg1, Out].
+
+  empty_tag[Arg0, Out] :- xmerl_lib:empty_tag[Arg0, Out].
+
+  empty_tag[Arg0, Arg1, Out] :- xmerl_lib:empty_tag[Arg0, Arg1, Out].
+
+  end_tag[Arg0, Out] :- xmerl_lib:end_tag[Arg0, Out].
+
+  expand_attributes[Arg0, Out] :- xmerl_lib:expand_attributes[Arg0, Out].
+
+  expand_attributes[Arg0, Arg1, Arg2, Out] :- xmerl_lib:expand_attributes[Arg0, Arg1, Arg2, Out].
+
+  expand_content[Arg0, Out] :- xmerl_lib:expand_content[Arg0, Out].
+
+  expand_content[Arg0, Arg1, Arg2, Out] :- xmerl_lib:expand_content[Arg0, Arg1, Arg2, Out].
+
+  expand_element[Arg0, Out] :- xmerl_lib:expand_element[Arg0, Out].
+
+  expand_element[Arg0, Arg1, Arg2, Out] :- xmerl_lib:expand_element[Arg0, Arg1, Arg2, Out].
+
+  export_attribute[Arg0, Out] :- xmerl_lib:export_attribute[Arg0, Out].
+
+  export_cdata[Arg0, Out] :- xmerl_lib:export_cdata[Arg0, Out].
+
+  export_text[Arg0, Out] :- xmerl_lib:export_text[Arg0, Out].
+
+  find_attribute[Arg0, Arg1, Out] :- xmerl_lib:find_attribute[Arg0, Arg1, Out].
+
+  flatten_text[Arg0, Out] :- xmerl_lib:flatten_text[Arg0, Out].
+
+  foldxml[Arg0, Arg1, Arg2, Out] :- xmerl_lib:foldxml[Arg0, Arg1, Arg2, Out].
+
+  is_builtin_simple_type[Arg0, Out] :- xmerl_lib:is_builtin_simple_type[Arg0, Out].
+
+  is_char[Arg0, Out] :- xmerl_lib:is_char[Arg0, Out].
+
+  is_empty_data[Arg0, Out] :- xmerl_lib:is_empty_data[Arg0, Out].
+
+  is_facet[Arg0, Out] :- xmerl_lib:is_facet[Arg0, Out].
+
+  is_letter[Arg0, Out] :- xmerl_lib:is_letter[Arg0, Out].
+
+  is_name[Arg0, Out] :- xmerl_lib:is_name[Arg0, Out].
+
+  is_namechar[Arg0, Out] :- xmerl_lib:is_namechar[Arg0, Out].
+
+  is_ncname[Arg0, Out] :- xmerl_lib:is_ncname[Arg0, Out].
+
+  is_xsd_string[Arg0, Out] :- xmerl_lib:is_xsd_string[Arg0, Out].
+
+  mapfoldxml[Arg0, Arg1, Arg2, Out] :- xmerl_lib:mapfoldxml[Arg0, Arg1, Arg2, Out].
+
+  mapxml[Arg0, Arg1, Out] :- xmerl_lib:mapxml[Arg0, Arg1, Out].
+
+  markup[Arg0, Arg1, Out] :- xmerl_lib:markup[Arg0, Arg1, Out].
+
+  markup[Arg0, Arg1, Arg2, Out] :- xmerl_lib:markup[Arg0, Arg1, Arg2, Out].
+
+  normalize_content[Arg0, Out] :- xmerl_lib:normalize_content[Arg0, Out].
+
+  normalize_content[Arg0, Arg1, Arg2, Out] :- xmerl_lib:normalize_content[Arg0, Arg1, Arg2, Out].
+
+  normalize_element[Arg0, Out] :- xmerl_lib:normalize_element[Arg0, Out].
+
+  normalize_element[Arg0, Arg1, Arg2, Out] :- xmerl_lib:normalize_element[Arg0, Arg1, Arg2, Out].
+
+  remove_whitespace[Arg0, Out] :- xmerl_lib:remove_whitespace[Arg0, Out].
+
+  simplify_content[Arg0, Out] :- xmerl_lib:simplify_content[Arg0, Out].
+
+  simplify_element[Arg0, Out] :- xmerl_lib:simplify_element[Arg0, Out].
+
+  start_tag[Arg0, Out] :- xmerl_lib:start_tag[Arg0, Out].
+
+  start_tag[Arg0, Arg1, Out] :- xmerl_lib:start_tag[Arg0, Arg1, Out].
+
+  to_lower[Arg0, Out] :- xmerl_lib:to_lower[Arg0, Out].
+
+}.

@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpc_handler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpc_handler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    cancel[_, _, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_, _].
+    init[_, _].
+    send[_, _, _].
+    start_link[_, _, _, _, _].
+    stream_next[_, _].
+    terminate[_, _, _].
+  }.
+
+  cancel[Arg0, Arg1, Out] :- httpc_handler:cancel[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- httpc_handler:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- httpc_handler:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- httpc_handler:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- httpc_handler:handle_info[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- httpc_handler:info[Arg0, Out].
+
+  init[Arg0, Out] :- httpc_handler:init[Arg0, Out].
+
+  send[Arg0, Arg1, Out] :- httpc_handler:send[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- httpc_handler:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stream_next[Arg0, Out] :- httpc_handler:stream_next[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- httpc_handler:terminate[Arg0, Arg1, Out].
+
+}.

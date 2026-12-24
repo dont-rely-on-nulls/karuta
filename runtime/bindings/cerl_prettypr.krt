@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cerl_prettypr] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cerl_prettypr, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    annotate[_, _, _, _].
+    format[_, _].
+    format[_, _, _].
+  }.
+
+  annotate[Arg0, Arg1, Arg2, Out] :- cerl_prettypr:annotate[Arg0, Arg1, Arg2, Out].
+
+  format[Arg0, Out] :- cerl_prettypr:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- cerl_prettypr:format[Arg0, Arg1, Out].
+
+}.

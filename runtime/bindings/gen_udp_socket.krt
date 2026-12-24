@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gen_udp_socket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gen_udp_socket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    callback_mode[_].
+    cancel_monitor[_, _].
+    close[_, _].
+    connect[_, _, _, _].
+    controlling_process[_, _, _].
+    getopts[_, _, _].
+    getstat[_, _, _].
+    handle_event[_, _, _, _, _].
+    info[_, _].
+    init[_, _].
+    monitor[_, _].
+    open[_, _, _].
+    peername[_, _].
+    recv[_, _, _].
+    recv[_, _, _, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    send[_, _, _, _, _].
+    send[_, _, _, _, _, _].
+    setopts[_, _, _].
+    socket_to_list[_, _].
+    sockname[_, _].
+    socknames[_, _].
+    terminate[_, _, _, _].
+    which_sockets[_].
+  }.
+
+  callback_mode[Out] :- gen_udp_socket:callback_mode[Out].
+
+  cancel_monitor[Arg0, Out] :- gen_udp_socket:cancel_monitor[Arg0, Out].
+
+  close[Arg0, Out] :- gen_udp_socket:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- gen_udp_socket:connect[Arg0, Arg1, Arg2, Out].
+
+  controlling_process[Arg0, Arg1, Out] :- gen_udp_socket:controlling_process[Arg0, Arg1, Out].
+
+  getopts[Arg0, Arg1, Out] :- gen_udp_socket:getopts[Arg0, Arg1, Out].
+
+  getstat[Arg0, Arg1, Out] :- gen_udp_socket:getstat[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Arg2, Arg3, Out] :- gen_udp_socket:handle_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  info[Arg0, Out] :- gen_udp_socket:info[Arg0, Out].
+
+  init[Arg0, Out] :- gen_udp_socket:init[Arg0, Out].
+
+  monitor[Arg0, Out] :- gen_udp_socket:monitor[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- gen_udp_socket:open[Arg0, Arg1, Out].
+
+  peername[Arg0, Out] :- gen_udp_socket:peername[Arg0, Out].
+
+  recv[Arg0, Arg1, Out] :- gen_udp_socket:recv[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- gen_udp_socket:recv[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Out] :- gen_udp_socket:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- gen_udp_socket:send[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Out] :- gen_udp_socket:send[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen_udp_socket:send[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setopts[Arg0, Arg1, Out] :- gen_udp_socket:setopts[Arg0, Arg1, Out].
+
+  socket_to_list[Arg0, Out] :- gen_udp_socket:socket_to_list[Arg0, Out].
+
+  sockname[Arg0, Out] :- gen_udp_socket:sockname[Arg0, Out].
+
+  socknames[Arg0, Out] :- gen_udp_socket:socknames[Arg0, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- gen_udp_socket:terminate[Arg0, Arg1, Arg2, Out].
+
+  which_sockets[Out] :- gen_udp_socket:which_sockets[Out].
+
+}.

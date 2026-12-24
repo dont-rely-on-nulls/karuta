@@ -1,0 +1,270 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxImage] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxImage, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    'Destroy'[_, _].
+    blur[_, _, _].
+    blurHorizontal[_, _, _].
+    blurVertical[_, _, _].
+    convertAlphaToMask[_, _].
+    convertAlphaToMask[_, _, _].
+    convertAlphaToMask[_, _, _, _, _].
+    convertAlphaToMask[_, _, _, _, _, _].
+    convertToGreyscale[_, _].
+    convertToGreyscale[_, _, _, _, _].
+    convertToMono[_, _, _, _, _].
+    copy[_, _].
+    create[_, _, _].
+    create[_, _, _, _].
+    create[_, _, _, _, _].
+    create[_, _, _, _, _, _].
+    destroy[_, _].
+    findFirstUnusedColour[_, _].
+    findFirstUnusedColour[_, _, _].
+    getAlpha[_, _].
+    getAlpha[_, _, _, _].
+    getBlue[_, _, _, _].
+    getData[_, _].
+    getGreen[_, _, _, _].
+    getHeight[_, _].
+    getImageCount[_, _].
+    getImageCount[_, _, _].
+    getImageExtWildcard[_].
+    getMaskBlue[_, _].
+    getMaskGreen[_, _].
+    getMaskRed[_, _].
+    getOption[_, _, _].
+    getOptionInt[_, _, _].
+    getOrFindMaskColour[_, _].
+    getPalette[_, _].
+    getRed[_, _, _, _].
+    getSubImage[_, _, _].
+    getWidth[_, _].
+    hasAlpha[_, _].
+    hasMask[_, _].
+    hasOption[_, _, _].
+    initAlpha[_, _].
+    initStandardHandlers[_].
+    isOk[_, _].
+    isTransparent[_, _, _, _].
+    isTransparent[_, _, _, _, _].
+    loadFile[_, _, _].
+    loadFile[_, _, _, _].
+    loadFile[_, _, _, _, _].
+    mirror[_, _].
+    mirror[_, _, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    new[_, _, _, _].
+    new[_, _, _, _, _].
+    ok[_, _].
+    parent_class[_, _].
+    removeHandler[_, _].
+    replace[_, _, _, _, _, _, _, _].
+    rescale[_, _, _, _].
+    rescale[_, _, _, _, _].
+    resize[_, _, _, _].
+    resize[_, _, _, _, _].
+    rotate[_, _, _, _].
+    rotate[_, _, _, _, _].
+    rotate90[_, _].
+    rotate90[_, _, _].
+    rotateHue[_, _, _].
+    saveFile[_, _, _].
+    saveFile[_, _, _, _].
+    scale[_, _, _, _].
+    scale[_, _, _, _, _].
+    setAlpha[_, _, _].
+    setAlpha[_, _, _, _, _].
+    setData[_, _, _].
+    setData[_, _, _, _, _].
+    setMask[_, _].
+    setMask[_, _, _].
+    setMaskColour[_, _, _, _, _].
+    setMaskFromImage[_, _, _, _, _, _].
+    setOption[_, _, _, _].
+    setPalette[_, _, _].
+    setRGB[_, _, _, _, _, _].
+    setRGB[_, _, _, _, _, _, _].
+    size[_, _, _, _].
+    size[_, _, _, _, _].
+  }.
+
+  'Destroy'[Arg0, Out] :- wxImage:'Destroy'[Arg0, Out].
+
+  blur[Arg0, Arg1, Out] :- wxImage:blur[Arg0, Arg1, Out].
+
+  blurHorizontal[Arg0, Arg1, Out] :- wxImage:blurHorizontal[Arg0, Arg1, Out].
+
+  blurVertical[Arg0, Arg1, Out] :- wxImage:blurVertical[Arg0, Arg1, Out].
+
+  convertAlphaToMask[Arg0, Out] :- wxImage:convertAlphaToMask[Arg0, Out].
+
+  convertAlphaToMask[Arg0, Arg1, Out] :- wxImage:convertAlphaToMask[Arg0, Arg1, Out].
+
+  convertAlphaToMask[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:convertAlphaToMask[Arg0, Arg1, Arg2, Arg3, Out].
+
+  convertAlphaToMask[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxImage:convertAlphaToMask[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  convertToGreyscale[Arg0, Out] :- wxImage:convertToGreyscale[Arg0, Out].
+
+  convertToGreyscale[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:convertToGreyscale[Arg0, Arg1, Arg2, Arg3, Out].
+
+  convertToMono[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:convertToMono[Arg0, Arg1, Arg2, Arg3, Out].
+
+  copy[Arg0, Out] :- wxImage:copy[Arg0, Out].
+
+  create[Arg0, Arg1, Out] :- wxImage:create[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- wxImage:create[Arg0, Arg1, Arg2, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxImage:create[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  destroy[Arg0, Out] :- wxImage:destroy[Arg0, Out].
+
+  findFirstUnusedColour[Arg0, Out] :- wxImage:findFirstUnusedColour[Arg0, Out].
+
+  findFirstUnusedColour[Arg0, Arg1, Out] :- wxImage:findFirstUnusedColour[Arg0, Arg1, Out].
+
+  getAlpha[Arg0, Out] :- wxImage:getAlpha[Arg0, Out].
+
+  getAlpha[Arg0, Arg1, Arg2, Out] :- wxImage:getAlpha[Arg0, Arg1, Arg2, Out].
+
+  getBlue[Arg0, Arg1, Arg2, Out] :- wxImage:getBlue[Arg0, Arg1, Arg2, Out].
+
+  getData[Arg0, Out] :- wxImage:getData[Arg0, Out].
+
+  getGreen[Arg0, Arg1, Arg2, Out] :- wxImage:getGreen[Arg0, Arg1, Arg2, Out].
+
+  getHeight[Arg0, Out] :- wxImage:getHeight[Arg0, Out].
+
+  getImageCount[Arg0, Out] :- wxImage:getImageCount[Arg0, Out].
+
+  getImageCount[Arg0, Arg1, Out] :- wxImage:getImageCount[Arg0, Arg1, Out].
+
+  getImageExtWildcard[Out] :- wxImage:getImageExtWildcard[Out].
+
+  getMaskBlue[Arg0, Out] :- wxImage:getMaskBlue[Arg0, Out].
+
+  getMaskGreen[Arg0, Out] :- wxImage:getMaskGreen[Arg0, Out].
+
+  getMaskRed[Arg0, Out] :- wxImage:getMaskRed[Arg0, Out].
+
+  getOption[Arg0, Arg1, Out] :- wxImage:getOption[Arg0, Arg1, Out].
+
+  getOptionInt[Arg0, Arg1, Out] :- wxImage:getOptionInt[Arg0, Arg1, Out].
+
+  getOrFindMaskColour[Arg0, Out] :- wxImage:getOrFindMaskColour[Arg0, Out].
+
+  getPalette[Arg0, Out] :- wxImage:getPalette[Arg0, Out].
+
+  getRed[Arg0, Arg1, Arg2, Out] :- wxImage:getRed[Arg0, Arg1, Arg2, Out].
+
+  getSubImage[Arg0, Arg1, Out] :- wxImage:getSubImage[Arg0, Arg1, Out].
+
+  getWidth[Arg0, Out] :- wxImage:getWidth[Arg0, Out].
+
+  hasAlpha[Arg0, Out] :- wxImage:hasAlpha[Arg0, Out].
+
+  hasMask[Arg0, Out] :- wxImage:hasMask[Arg0, Out].
+
+  hasOption[Arg0, Arg1, Out] :- wxImage:hasOption[Arg0, Arg1, Out].
+
+  initAlpha[Arg0, Out] :- wxImage:initAlpha[Arg0, Out].
+
+  initStandardHandlers[Out] :- wxImage:initStandardHandlers[Out].
+
+  isOk[Arg0, Out] :- wxImage:isOk[Arg0, Out].
+
+  isTransparent[Arg0, Arg1, Arg2, Out] :- wxImage:isTransparent[Arg0, Arg1, Arg2, Out].
+
+  isTransparent[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:isTransparent[Arg0, Arg1, Arg2, Arg3, Out].
+
+  loadFile[Arg0, Arg1, Out] :- wxImage:loadFile[Arg0, Arg1, Out].
+
+  loadFile[Arg0, Arg1, Arg2, Out] :- wxImage:loadFile[Arg0, Arg1, Arg2, Out].
+
+  loadFile[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:loadFile[Arg0, Arg1, Arg2, Arg3, Out].
+
+  mirror[Arg0, Out] :- wxImage:mirror[Arg0, Out].
+
+  mirror[Arg0, Arg1, Out] :- wxImage:mirror[Arg0, Arg1, Out].
+
+  new[Out] :- wxImage:new[Out].
+
+  new[Arg0, Out] :- wxImage:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxImage:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxImage:new[Arg0, Arg1, Arg2, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:new[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ok[Arg0, Out] :- wxImage:ok[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxImage:parent_class[Arg0, Out].
+
+  removeHandler[Arg0, Out] :- wxImage:removeHandler[Arg0, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- wxImage:replace[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  rescale[Arg0, Arg1, Arg2, Out] :- wxImage:rescale[Arg0, Arg1, Arg2, Out].
+
+  rescale[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:rescale[Arg0, Arg1, Arg2, Arg3, Out].
+
+  resize[Arg0, Arg1, Arg2, Out] :- wxImage:resize[Arg0, Arg1, Arg2, Out].
+
+  resize[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:resize[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rotate[Arg0, Arg1, Arg2, Out] :- wxImage:rotate[Arg0, Arg1, Arg2, Out].
+
+  rotate[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:rotate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rotate90[Arg0, Out] :- wxImage:rotate90[Arg0, Out].
+
+  rotate90[Arg0, Arg1, Out] :- wxImage:rotate90[Arg0, Arg1, Out].
+
+  rotateHue[Arg0, Arg1, Out] :- wxImage:rotateHue[Arg0, Arg1, Out].
+
+  saveFile[Arg0, Arg1, Out] :- wxImage:saveFile[Arg0, Arg1, Out].
+
+  saveFile[Arg0, Arg1, Arg2, Out] :- wxImage:saveFile[Arg0, Arg1, Arg2, Out].
+
+  scale[Arg0, Arg1, Arg2, Out] :- wxImage:scale[Arg0, Arg1, Arg2, Out].
+
+  scale[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:scale[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setAlpha[Arg0, Arg1, Out] :- wxImage:setAlpha[Arg0, Arg1, Out].
+
+  setAlpha[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:setAlpha[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setData[Arg0, Arg1, Out] :- wxImage:setData[Arg0, Arg1, Out].
+
+  setData[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:setData[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setMask[Arg0, Out] :- wxImage:setMask[Arg0, Out].
+
+  setMask[Arg0, Arg1, Out] :- wxImage:setMask[Arg0, Arg1, Out].
+
+  setMaskColour[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:setMaskColour[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setMaskFromImage[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxImage:setMaskFromImage[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setOption[Arg0, Arg1, Arg2, Out] :- wxImage:setOption[Arg0, Arg1, Arg2, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxImage:setPalette[Arg0, Arg1, Out].
+
+  setRGB[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxImage:setRGB[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setRGB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxImage:setRGB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  size[Arg0, Arg1, Arg2, Out] :- wxImage:size[Arg0, Arg1, Arg2, Out].
+
+  size[Arg0, Arg1, Arg2, Arg3, Out] :- wxImage:size[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

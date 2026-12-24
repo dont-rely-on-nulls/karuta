@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_tags] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_tags, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    check_tags[_, _, _, _, _].
+    check_types[_, _, _, _].
+    filter_tags[_, _, _].
+    filter_tags[_, _, _, _].
+    parse_tags[_, _, _, _, _].
+    scan_lines[_, _, _].
+    tag_names[_].
+    tag_parsers[_].
+    tags[_].
+    tags[_, _].
+  }.
+
+  check_tags[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_tags:check_tags[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_types[Arg0, Arg1, Arg2, Out] :- edoc_tags:check_types[Arg0, Arg1, Arg2, Out].
+
+  filter_tags[Arg0, Arg1, Out] :- edoc_tags:filter_tags[Arg0, Arg1, Out].
+
+  filter_tags[Arg0, Arg1, Arg2, Out] :- edoc_tags:filter_tags[Arg0, Arg1, Arg2, Out].
+
+  parse_tags[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_tags:parse_tags[Arg0, Arg1, Arg2, Arg3, Out].
+
+  scan_lines[Arg0, Arg1, Out] :- edoc_tags:scan_lines[Arg0, Arg1, Out].
+
+  tag_names[Out] :- edoc_tags:tag_names[Out].
+
+  tag_parsers[Out] :- edoc_tags:tag_parsers[Out].
+
+  tags[Out] :- edoc_tags:tags[Out].
+
+  tags[Arg0, Out] :- edoc_tags:tags[Arg0, Out].
+
+}.

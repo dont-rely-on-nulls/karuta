@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[merl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[merl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/syntax_tools-3.2.2.2/ebin"]] {
+    alpha[_, _, _].
+    compile[_, _].
+    compile[_, _, _].
+    compile_and_load[_, _].
+    compile_and_load[_, _, _].
+    match[_, _, _].
+    meta_template[_, _].
+    print[_, _].
+    qquote[_, _, _].
+    qquote[_, _, _, _].
+    quote[_, _].
+    quote[_, _, _].
+    show[_, _].
+    subst[_, _, _].
+    switch[_, _, _].
+    template[_, _].
+    template_vars[_, _].
+    term[_, _].
+    tree[_, _].
+    tsubst[_, _, _].
+    var[_, _].
+  }.
+
+  alpha[Arg0, Arg1, Out] :- merl:alpha[Arg0, Arg1, Out].
+
+  compile[Arg0, Out] :- merl:compile[Arg0, Out].
+
+  compile[Arg0, Arg1, Out] :- merl:compile[Arg0, Arg1, Out].
+
+  compile_and_load[Arg0, Out] :- merl:compile_and_load[Arg0, Out].
+
+  compile_and_load[Arg0, Arg1, Out] :- merl:compile_and_load[Arg0, Arg1, Out].
+
+  match[Arg0, Arg1, Out] :- merl:match[Arg0, Arg1, Out].
+
+  meta_template[Arg0, Out] :- merl:meta_template[Arg0, Out].
+
+  print[Arg0, Out] :- merl:print[Arg0, Out].
+
+  qquote[Arg0, Arg1, Out] :- merl:qquote[Arg0, Arg1, Out].
+
+  qquote[Arg0, Arg1, Arg2, Out] :- merl:qquote[Arg0, Arg1, Arg2, Out].
+
+  quote[Arg0, Out] :- merl:quote[Arg0, Out].
+
+  quote[Arg0, Arg1, Out] :- merl:quote[Arg0, Arg1, Out].
+
+  show[Arg0, Out] :- merl:show[Arg0, Out].
+
+  subst[Arg0, Arg1, Out] :- merl:subst[Arg0, Arg1, Out].
+
+  switch[Arg0, Arg1, Out] :- merl:switch[Arg0, Arg1, Out].
+
+  template[Arg0, Out] :- merl:template[Arg0, Out].
+
+  template_vars[Arg0, Out] :- merl:template_vars[Arg0, Out].
+
+  term[Arg0, Out] :- merl:term[Arg0, Out].
+
+  tree[Arg0, Out] :- merl:tree[Arg0, Out].
+
+  tsubst[Arg0, Arg1, Out] :- merl:tsubst[Arg0, Arg1, Out].
+
+  var[Arg0, Out] :- merl:var[Arg0, Out].
+
+}.

@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[filelib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[filelib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    compile_wildcard[_, _].
+    ensure_dir[_, _].
+    ensure_path[_, _].
+    file_size[_, _].
+    file_size[_, _, _].
+    find_file[_, _, _].
+    find_file[_, _, _, _].
+    find_source[_, _].
+    find_source[_, _, _].
+    find_source[_, _, _, _].
+    fold_files[_, _, _, _, _, _].
+    fold_files[_, _, _, _, _, _, _].
+    is_dir[_, _].
+    is_dir[_, _, _].
+    is_file[_, _].
+    is_file[_, _, _].
+    is_regular[_, _].
+    is_regular[_, _, _].
+    last_modified[_, _].
+    last_modified[_, _, _].
+    safe_relative_path[_, _, _].
+    wildcard[_, _].
+    wildcard[_, _, _].
+    wildcard[_, _, _, _].
+  }.
+
+  compile_wildcard[Arg0, Out] :- filelib:compile_wildcard[Arg0, Out].
+
+  ensure_dir[Arg0, Out] :- filelib:ensure_dir[Arg0, Out].
+
+  ensure_path[Arg0, Out] :- filelib:ensure_path[Arg0, Out].
+
+  file_size[Arg0, Out] :- filelib:file_size[Arg0, Out].
+
+  file_size[Arg0, Arg1, Out] :- filelib:file_size[Arg0, Arg1, Out].
+
+  find_file[Arg0, Arg1, Out] :- filelib:find_file[Arg0, Arg1, Out].
+
+  find_file[Arg0, Arg1, Arg2, Out] :- filelib:find_file[Arg0, Arg1, Arg2, Out].
+
+  find_source[Arg0, Out] :- filelib:find_source[Arg0, Out].
+
+  find_source[Arg0, Arg1, Out] :- filelib:find_source[Arg0, Arg1, Out].
+
+  find_source[Arg0, Arg1, Arg2, Out] :- filelib:find_source[Arg0, Arg1, Arg2, Out].
+
+  fold_files[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- filelib:fold_files[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  fold_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- filelib:fold_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  is_dir[Arg0, Out] :- filelib:is_dir[Arg0, Out].
+
+  is_dir[Arg0, Arg1, Out] :- filelib:is_dir[Arg0, Arg1, Out].
+
+  is_file[Arg0, Out] :- filelib:is_file[Arg0, Out].
+
+  is_file[Arg0, Arg1, Out] :- filelib:is_file[Arg0, Arg1, Out].
+
+  is_regular[Arg0, Out] :- filelib:is_regular[Arg0, Out].
+
+  is_regular[Arg0, Arg1, Out] :- filelib:is_regular[Arg0, Arg1, Out].
+
+  last_modified[Arg0, Out] :- filelib:last_modified[Arg0, Out].
+
+  last_modified[Arg0, Arg1, Out] :- filelib:last_modified[Arg0, Arg1, Out].
+
+  safe_relative_path[Arg0, Arg1, Out] :- filelib:safe_relative_path[Arg0, Arg1, Out].
+
+  wildcard[Arg0, Out] :- filelib:wildcard[Arg0, Out].
+
+  wildcard[Arg0, Arg1, Out] :- filelib:wildcard[Arg0, Arg1, Out].
+
+  wildcard[Arg0, Arg1, Arg2, Out] :- filelib:wildcard[Arg0, Arg1, Arg2, Out].
+
+}.

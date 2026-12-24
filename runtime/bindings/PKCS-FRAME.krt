@@ -1,0 +1,324 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[''PKCS-FRAME''] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[''PKCS-FRAME'', ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    bit_string_format[_].
+    dec_AttributeUsage[_, _, _].
+    dec_Attributes[_, _, _].
+    dec_Context[_, _, _].
+    dec_EncryptedData[_, _, _].
+    dec_EncryptedPrivateKeyInfo[_, _, _].
+    dec_OneAsymmetricKey[_, _, _].
+    dec_PBEParameter[_, _, _].
+    'dec_PBES2-params'[_, _, _].
+    'dec_PBKDF2-params'[_, _, _].
+    'dec_PBMAC1-params'[_, _, _].
+    dec_PrivateKey[_, _, _].
+    dec_PrivateKeyInfo[_, _, _].
+    dec_PublicKey[_, _, _].
+    'dec_RC2-CBC-Parameter'[_, _, _].
+    'dec_RC5-CBC-Parameters'[_, _, _].
+    dec_Version[_, _, _].
+    decode[_, _, _].
+    'des-EDE3-CBC'[_].
+    desCBC[_].
+    'dialyzer-suppressions'[_, _].
+    digestAlgorithm[_].
+    enc_AttributeUsage[_, _, _].
+    enc_Attributes[_, _, _].
+    enc_Context[_, _, _].
+    enc_EncryptedData[_, _, _].
+    enc_EncryptedPrivateKeyInfo[_, _, _].
+    enc_OneAsymmetricKey[_, _, _].
+    enc_PBEParameter[_, _, _].
+    'enc_PBES2-params'[_, _, _].
+    'enc_PBKDF2-params'[_, _, _].
+    'enc_PBMAC1-params'[_, _, _].
+    enc_PrivateKey[_, _, _].
+    enc_PrivateKeyInfo[_, _, _].
+    enc_PublicKey[_, _, _].
+    'enc_RC2-CBC-Parameter'[_, _, _].
+    'enc_RC5-CBC-Parameters'[_, _, _].
+    enc_Version[_, _, _].
+    encode[_, _, _].
+    encoding_rule[_].
+    encryptionAlgorithm[_].
+    getdec_KeyEncryptionAlgorithms[_, _].
+    getdec_PBES1Algorithms[_, _].
+    'getdec_PBES2-Encs'[_, _].
+    'getdec_PBES2-KDFs'[_, _].
+    getdec_PBES2Algorithms[_, _].
+    'getdec_PBKDF2-PRFs'[_, _].
+    'getdec_PBKDF2-SaltSources'[_, _].
+    'getdec_PBMAC1-KDFs'[_, _].
+    'getdec_PBMAC1-MACs'[_, _].
+    getdec_PBMAC1Algorithms[_, _].
+    getdec_PrivateKeyAlgorithms[_, _].
+    getdec_SupportedContexts[_, _].
+    getdec_SupportingAlgorithms[_, _].
+    getdec_internal_object_set_argument_1[_, _].
+    getdec_internal_object_set_argument_10[_, _].
+    getdec_internal_object_set_argument_2[_, _].
+    getdec_internal_object_set_argument_3[_, _].
+    getdec_internal_object_set_argument_4[_, _].
+    getdec_internal_object_set_argument_5[_, _].
+    getdec_internal_object_set_argument_6[_, _].
+    getdec_internal_object_set_argument_7[_, _].
+    getdec_internal_object_set_argument_8[_, _].
+    getdec_internal_object_set_argument_9[_, _].
+    getenc_KeyEncryptionAlgorithms[_, _].
+    getenc_PBES1Algorithms[_, _].
+    'getenc_PBES2-Encs'[_, _].
+    'getenc_PBES2-KDFs'[_, _].
+    getenc_PBES2Algorithms[_, _].
+    'getenc_PBKDF2-PRFs'[_, _].
+    'getenc_PBKDF2-SaltSources'[_, _].
+    'getenc_PBMAC1-KDFs'[_, _].
+    'getenc_PBMAC1-MACs'[_, _].
+    getenc_PBMAC1Algorithms[_, _].
+    getenc_PrivateKeyAlgorithms[_, _].
+    getenc_SupportedContexts[_, _].
+    getenc_SupportingAlgorithms[_, _].
+    getenc_internal_object_set_argument_1[_, _].
+    getenc_internal_object_set_argument_10[_, _].
+    getenc_internal_object_set_argument_2[_, _].
+    getenc_internal_object_set_argument_3[_, _].
+    getenc_internal_object_set_argument_4[_, _].
+    getenc_internal_object_set_argument_5[_, _].
+    getenc_internal_object_set_argument_6[_, _].
+    getenc_internal_object_set_argument_7[_, _].
+    getenc_internal_object_set_argument_8[_, _].
+    getenc_internal_object_set_argument_9[_, _].
+    'id-PBES2'[_].
+    'id-PBKDF2'[_].
+    'id-PBMAC1'[_].
+    'id-hmacWithSHA1'[_].
+    info[_].
+    legacy_erlang_types[_].
+    maps[_].
+    'pbeWithMD2AndDES-CBC'[_].
+    'pbeWithMD2AndRC2-CBC'[_].
+    'pbeWithMD5AndDES-CBC'[_].
+    'pbeWithMD5AndRC2-CBC'[_].
+    'pbeWithSHA1AndDES-CBC'[_].
+    'pbeWithSHA1AndRC2-CBC'[_].
+    pkcs[_].
+    'pkcs-5'[_].
+    rc2CBC[_].
+    'rc5-CBC-PAD'[_].
+    rsadsi[_].
+  }.
+
+  bit_string_format[Out] :- 'PKCS-FRAME':bit_string_format[Out].
+
+  dec_AttributeUsage[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_AttributeUsage[Arg0, Arg1, Out].
+
+  dec_Attributes[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_Attributes[Arg0, Arg1, Out].
+
+  dec_Context[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_Context[Arg0, Arg1, Out].
+
+  dec_EncryptedData[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_EncryptedData[Arg0, Arg1, Out].
+
+  dec_EncryptedPrivateKeyInfo[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_EncryptedPrivateKeyInfo[Arg0, Arg1, Out].
+
+  dec_OneAsymmetricKey[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_OneAsymmetricKey[Arg0, Arg1, Out].
+
+  dec_PBEParameter[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_PBEParameter[Arg0, Arg1, Out].
+
+  'dec_PBES2-params'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'dec_PBES2-params'[Arg0, Arg1, Out].
+
+  'dec_PBKDF2-params'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'dec_PBKDF2-params'[Arg0, Arg1, Out].
+
+  'dec_PBMAC1-params'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'dec_PBMAC1-params'[Arg0, Arg1, Out].
+
+  dec_PrivateKey[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_PrivateKey[Arg0, Arg1, Out].
+
+  dec_PrivateKeyInfo[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_PrivateKeyInfo[Arg0, Arg1, Out].
+
+  dec_PublicKey[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_PublicKey[Arg0, Arg1, Out].
+
+  'dec_RC2-CBC-Parameter'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'dec_RC2-CBC-Parameter'[Arg0, Arg1, Out].
+
+  'dec_RC5-CBC-Parameters'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'dec_RC5-CBC-Parameters'[Arg0, Arg1, Out].
+
+  dec_Version[Arg0, Arg1, Out] :- 'PKCS-FRAME':dec_Version[Arg0, Arg1, Out].
+
+  decode[Arg0, Arg1, Out] :- 'PKCS-FRAME':decode[Arg0, Arg1, Out].
+
+  'des-EDE3-CBC'[Out] :- 'PKCS-FRAME':'des-EDE3-CBC'[Out].
+
+  desCBC[Out] :- 'PKCS-FRAME':desCBC[Out].
+
+  'dialyzer-suppressions'[Arg0, Out] :- 'PKCS-FRAME':'dialyzer-suppressions'[Arg0, Out].
+
+  digestAlgorithm[Out] :- 'PKCS-FRAME':digestAlgorithm[Out].
+
+  enc_AttributeUsage[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_AttributeUsage[Arg0, Arg1, Out].
+
+  enc_Attributes[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_Attributes[Arg0, Arg1, Out].
+
+  enc_Context[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_Context[Arg0, Arg1, Out].
+
+  enc_EncryptedData[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_EncryptedData[Arg0, Arg1, Out].
+
+  enc_EncryptedPrivateKeyInfo[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_EncryptedPrivateKeyInfo[Arg0, Arg1, Out].
+
+  enc_OneAsymmetricKey[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_OneAsymmetricKey[Arg0, Arg1, Out].
+
+  enc_PBEParameter[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_PBEParameter[Arg0, Arg1, Out].
+
+  'enc_PBES2-params'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'enc_PBES2-params'[Arg0, Arg1, Out].
+
+  'enc_PBKDF2-params'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'enc_PBKDF2-params'[Arg0, Arg1, Out].
+
+  'enc_PBMAC1-params'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'enc_PBMAC1-params'[Arg0, Arg1, Out].
+
+  enc_PrivateKey[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_PrivateKey[Arg0, Arg1, Out].
+
+  enc_PrivateKeyInfo[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_PrivateKeyInfo[Arg0, Arg1, Out].
+
+  enc_PublicKey[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_PublicKey[Arg0, Arg1, Out].
+
+  'enc_RC2-CBC-Parameter'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'enc_RC2-CBC-Parameter'[Arg0, Arg1, Out].
+
+  'enc_RC5-CBC-Parameters'[Arg0, Arg1, Out] :- 'PKCS-FRAME':'enc_RC5-CBC-Parameters'[Arg0, Arg1, Out].
+
+  enc_Version[Arg0, Arg1, Out] :- 'PKCS-FRAME':enc_Version[Arg0, Arg1, Out].
+
+  encode[Arg0, Arg1, Out] :- 'PKCS-FRAME':encode[Arg0, Arg1, Out].
+
+  encoding_rule[Out] :- 'PKCS-FRAME':encoding_rule[Out].
+
+  encryptionAlgorithm[Out] :- 'PKCS-FRAME':encryptionAlgorithm[Out].
+
+  getdec_KeyEncryptionAlgorithms[Arg0, Out] :- 'PKCS-FRAME':getdec_KeyEncryptionAlgorithms[Arg0, Out].
+
+  getdec_PBES1Algorithms[Arg0, Out] :- 'PKCS-FRAME':getdec_PBES1Algorithms[Arg0, Out].
+
+  'getdec_PBES2-Encs'[Arg0, Out] :- 'PKCS-FRAME':'getdec_PBES2-Encs'[Arg0, Out].
+
+  'getdec_PBES2-KDFs'[Arg0, Out] :- 'PKCS-FRAME':'getdec_PBES2-KDFs'[Arg0, Out].
+
+  getdec_PBES2Algorithms[Arg0, Out] :- 'PKCS-FRAME':getdec_PBES2Algorithms[Arg0, Out].
+
+  'getdec_PBKDF2-PRFs'[Arg0, Out] :- 'PKCS-FRAME':'getdec_PBKDF2-PRFs'[Arg0, Out].
+
+  'getdec_PBKDF2-SaltSources'[Arg0, Out] :- 'PKCS-FRAME':'getdec_PBKDF2-SaltSources'[Arg0, Out].
+
+  'getdec_PBMAC1-KDFs'[Arg0, Out] :- 'PKCS-FRAME':'getdec_PBMAC1-KDFs'[Arg0, Out].
+
+  'getdec_PBMAC1-MACs'[Arg0, Out] :- 'PKCS-FRAME':'getdec_PBMAC1-MACs'[Arg0, Out].
+
+  getdec_PBMAC1Algorithms[Arg0, Out] :- 'PKCS-FRAME':getdec_PBMAC1Algorithms[Arg0, Out].
+
+  getdec_PrivateKeyAlgorithms[Arg0, Out] :- 'PKCS-FRAME':getdec_PrivateKeyAlgorithms[Arg0, Out].
+
+  getdec_SupportedContexts[Arg0, Out] :- 'PKCS-FRAME':getdec_SupportedContexts[Arg0, Out].
+
+  getdec_SupportingAlgorithms[Arg0, Out] :- 'PKCS-FRAME':getdec_SupportingAlgorithms[Arg0, Out].
+
+  getdec_internal_object_set_argument_1[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_1[Arg0, Out].
+
+  getdec_internal_object_set_argument_10[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_10[Arg0, Out].
+
+  getdec_internal_object_set_argument_2[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_2[Arg0, Out].
+
+  getdec_internal_object_set_argument_3[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_3[Arg0, Out].
+
+  getdec_internal_object_set_argument_4[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_4[Arg0, Out].
+
+  getdec_internal_object_set_argument_5[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_5[Arg0, Out].
+
+  getdec_internal_object_set_argument_6[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_6[Arg0, Out].
+
+  getdec_internal_object_set_argument_7[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_7[Arg0, Out].
+
+  getdec_internal_object_set_argument_8[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_8[Arg0, Out].
+
+  getdec_internal_object_set_argument_9[Arg0, Out] :- 'PKCS-FRAME':getdec_internal_object_set_argument_9[Arg0, Out].
+
+  getenc_KeyEncryptionAlgorithms[Arg0, Out] :- 'PKCS-FRAME':getenc_KeyEncryptionAlgorithms[Arg0, Out].
+
+  getenc_PBES1Algorithms[Arg0, Out] :- 'PKCS-FRAME':getenc_PBES1Algorithms[Arg0, Out].
+
+  'getenc_PBES2-Encs'[Arg0, Out] :- 'PKCS-FRAME':'getenc_PBES2-Encs'[Arg0, Out].
+
+  'getenc_PBES2-KDFs'[Arg0, Out] :- 'PKCS-FRAME':'getenc_PBES2-KDFs'[Arg0, Out].
+
+  getenc_PBES2Algorithms[Arg0, Out] :- 'PKCS-FRAME':getenc_PBES2Algorithms[Arg0, Out].
+
+  'getenc_PBKDF2-PRFs'[Arg0, Out] :- 'PKCS-FRAME':'getenc_PBKDF2-PRFs'[Arg0, Out].
+
+  'getenc_PBKDF2-SaltSources'[Arg0, Out] :- 'PKCS-FRAME':'getenc_PBKDF2-SaltSources'[Arg0, Out].
+
+  'getenc_PBMAC1-KDFs'[Arg0, Out] :- 'PKCS-FRAME':'getenc_PBMAC1-KDFs'[Arg0, Out].
+
+  'getenc_PBMAC1-MACs'[Arg0, Out] :- 'PKCS-FRAME':'getenc_PBMAC1-MACs'[Arg0, Out].
+
+  getenc_PBMAC1Algorithms[Arg0, Out] :- 'PKCS-FRAME':getenc_PBMAC1Algorithms[Arg0, Out].
+
+  getenc_PrivateKeyAlgorithms[Arg0, Out] :- 'PKCS-FRAME':getenc_PrivateKeyAlgorithms[Arg0, Out].
+
+  getenc_SupportedContexts[Arg0, Out] :- 'PKCS-FRAME':getenc_SupportedContexts[Arg0, Out].
+
+  getenc_SupportingAlgorithms[Arg0, Out] :- 'PKCS-FRAME':getenc_SupportingAlgorithms[Arg0, Out].
+
+  getenc_internal_object_set_argument_1[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_1[Arg0, Out].
+
+  getenc_internal_object_set_argument_10[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_10[Arg0, Out].
+
+  getenc_internal_object_set_argument_2[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_2[Arg0, Out].
+
+  getenc_internal_object_set_argument_3[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_3[Arg0, Out].
+
+  getenc_internal_object_set_argument_4[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_4[Arg0, Out].
+
+  getenc_internal_object_set_argument_5[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_5[Arg0, Out].
+
+  getenc_internal_object_set_argument_6[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_6[Arg0, Out].
+
+  getenc_internal_object_set_argument_7[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_7[Arg0, Out].
+
+  getenc_internal_object_set_argument_8[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_8[Arg0, Out].
+
+  getenc_internal_object_set_argument_9[Arg0, Out] :- 'PKCS-FRAME':getenc_internal_object_set_argument_9[Arg0, Out].
+
+  'id-PBES2'[Out] :- 'PKCS-FRAME':'id-PBES2'[Out].
+
+  'id-PBKDF2'[Out] :- 'PKCS-FRAME':'id-PBKDF2'[Out].
+
+  'id-PBMAC1'[Out] :- 'PKCS-FRAME':'id-PBMAC1'[Out].
+
+  'id-hmacWithSHA1'[Out] :- 'PKCS-FRAME':'id-hmacWithSHA1'[Out].
+
+  info[Out] :- 'PKCS-FRAME':info[Out].
+
+  legacy_erlang_types[Out] :- 'PKCS-FRAME':legacy_erlang_types[Out].
+
+  maps[Out] :- 'PKCS-FRAME':maps[Out].
+
+  'pbeWithMD2AndDES-CBC'[Out] :- 'PKCS-FRAME':'pbeWithMD2AndDES-CBC'[Out].
+
+  'pbeWithMD2AndRC2-CBC'[Out] :- 'PKCS-FRAME':'pbeWithMD2AndRC2-CBC'[Out].
+
+  'pbeWithMD5AndDES-CBC'[Out] :- 'PKCS-FRAME':'pbeWithMD5AndDES-CBC'[Out].
+
+  'pbeWithMD5AndRC2-CBC'[Out] :- 'PKCS-FRAME':'pbeWithMD5AndRC2-CBC'[Out].
+
+  'pbeWithSHA1AndDES-CBC'[Out] :- 'PKCS-FRAME':'pbeWithSHA1AndDES-CBC'[Out].
+
+  'pbeWithSHA1AndRC2-CBC'[Out] :- 'PKCS-FRAME':'pbeWithSHA1AndRC2-CBC'[Out].
+
+  pkcs[Out] :- 'PKCS-FRAME':pkcs[Out].
+
+  'pkcs-5'[Out] :- 'PKCS-FRAME':'pkcs-5'[Out].
+
+  rc2CBC[Out] :- 'PKCS-FRAME':rc2CBC[Out].
+
+  'rc5-CBC-PAD'[Out] :- 'PKCS-FRAME':'rc5-CBC-PAD'[Out].
+
+  rsadsi[Out] :- 'PKCS-FRAME':rsadsi[Out].
+
+}.

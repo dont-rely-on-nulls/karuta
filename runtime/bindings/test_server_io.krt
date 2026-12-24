@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[test_server_io] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[test_server_io, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    end_transaction[_].
+    finish[_].
+    get_gl[_, _].
+    handle_call[_, _, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    print[_, _, _, _].
+    print_buffered[_, _].
+    print_unexpected[_, _].
+    reset_state[_].
+    set_fd[_, _, _].
+    set_footer[_, _].
+    set_gl_props[_, _].
+    set_job_name[_, _].
+    start_link[_].
+    start_transaction[_].
+    stop[_, _].
+    terminate[_, _, _].
+  }.
+
+  end_transaction[Out] :- test_server_io:end_transaction[Out].
+
+  finish[Out] :- test_server_io:finish[Out].
+
+  get_gl[Arg0, Out] :- test_server_io:get_gl[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- test_server_io:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_info[Arg0, Arg1, Out] :- test_server_io:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- test_server_io:init[Arg0, Out].
+
+  print[Arg0, Arg1, Arg2, Out] :- test_server_io:print[Arg0, Arg1, Arg2, Out].
+
+  print_buffered[Arg0, Out] :- test_server_io:print_buffered[Arg0, Out].
+
+  print_unexpected[Arg0, Out] :- test_server_io:print_unexpected[Arg0, Out].
+
+  reset_state[Out] :- test_server_io:reset_state[Out].
+
+  set_fd[Arg0, Arg1, Out] :- test_server_io:set_fd[Arg0, Arg1, Out].
+
+  set_footer[Arg0, Out] :- test_server_io:set_footer[Arg0, Out].
+
+  set_gl_props[Arg0, Out] :- test_server_io:set_gl_props[Arg0, Out].
+
+  set_job_name[Arg0, Out] :- test_server_io:set_job_name[Arg0, Out].
+
+  start_link[Out] :- test_server_io:start_link[Out].
+
+  start_transaction[Out] :- test_server_io:start_transaction[Out].
+
+  stop[Arg0, Out] :- test_server_io:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- test_server_io:terminate[Arg0, Arg1, Out].
+
+}.

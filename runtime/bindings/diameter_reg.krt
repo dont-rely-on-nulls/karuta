@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_reg] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_reg, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    add[_, _].
+    add_new[_, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    match[_, _].
+    pids[_].
+    remove[_, _].
+    start_link[_].
+    state[_].
+    subs[_].
+    subscribe[_, _, _].
+    terminate[_, _, _].
+    terms[_].
+    uptime[_].
+    wait[_, _].
+    waits[_].
+  }.
+
+  add[Arg0, Out] :- diameter_reg:add[Arg0, Out].
+
+  add_new[Arg0, Out] :- diameter_reg:add_new[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- diameter_reg:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- diameter_reg:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- diameter_reg:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- diameter_reg:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- diameter_reg:init[Arg0, Out].
+
+  match[Arg0, Out] :- diameter_reg:match[Arg0, Out].
+
+  pids[Out] :- diameter_reg:pids[Out].
+
+  remove[Arg0, Out] :- diameter_reg:remove[Arg0, Out].
+
+  start_link[Out] :- diameter_reg:start_link[Out].
+
+  state[Out] :- diameter_reg:state[Out].
+
+  subs[Out] :- diameter_reg:subs[Out].
+
+  subscribe[Arg0, Arg1, Out] :- diameter_reg:subscribe[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- diameter_reg:terminate[Arg0, Arg1, Out].
+
+  terms[Out] :- diameter_reg:terms[Out].
+
+  uptime[Out] :- diameter_reg:uptime[Out].
+
+  wait[Arg0, Out] :- diameter_reg:wait[Arg0, Out].
+
+  waits[Out] :- diameter_reg:waits[Out].
+
+}.

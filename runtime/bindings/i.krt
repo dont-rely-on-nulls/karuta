@@ -1,0 +1,105 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[i] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[i, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    help[_].
+    ia[_, _].
+    ia[_, _, _].
+    ia[_, _, _, _].
+    ia[_, _, _, _, _].
+    iaa[_, _].
+    iaa[_, _, _].
+    ib[_, _, _].
+    ib[_, _, _, _].
+    ib[_, _, _, _, _].
+    iba[_, _, _, _].
+    ibc[_, _, _, _].
+    ibd[_, _, _].
+    ibe[_, _, _].
+    ic[_].
+    ii[_, _].
+    ii[_, _, _].
+    il[_].
+    im[_].
+    ini[_, _].
+    ini[_, _, _].
+    inq[_, _].
+    ip[_].
+    ipb[_].
+    ipb[_, _].
+    iq[_, _].
+    ir[_].
+    ir[_, _].
+    ir[_, _, _].
+    ir[_, _, _, _].
+    ist[_, _].
+    iv[_].
+  }.
+
+  help[Out] :- i:help[Out].
+
+  ia[Arg0, Out] :- i:ia[Arg0, Out].
+
+  ia[Arg0, Arg1, Out] :- i:ia[Arg0, Arg1, Out].
+
+  ia[Arg0, Arg1, Arg2, Out] :- i:ia[Arg0, Arg1, Arg2, Out].
+
+  ia[Arg0, Arg1, Arg2, Arg3, Out] :- i:ia[Arg0, Arg1, Arg2, Arg3, Out].
+
+  iaa[Arg0, Out] :- i:iaa[Arg0, Out].
+
+  iaa[Arg0, Arg1, Out] :- i:iaa[Arg0, Arg1, Out].
+
+  ib[Arg0, Arg1, Out] :- i:ib[Arg0, Arg1, Out].
+
+  ib[Arg0, Arg1, Arg2, Out] :- i:ib[Arg0, Arg1, Arg2, Out].
+
+  ib[Arg0, Arg1, Arg2, Arg3, Out] :- i:ib[Arg0, Arg1, Arg2, Arg3, Out].
+
+  iba[Arg0, Arg1, Arg2, Out] :- i:iba[Arg0, Arg1, Arg2, Out].
+
+  ibc[Arg0, Arg1, Arg2, Out] :- i:ibc[Arg0, Arg1, Arg2, Out].
+
+  ibd[Arg0, Arg1, Out] :- i:ibd[Arg0, Arg1, Out].
+
+  ibe[Arg0, Arg1, Out] :- i:ibe[Arg0, Arg1, Out].
+
+  ic[Out] :- i:ic[Out].
+
+  ii[Arg0, Out] :- i:ii[Arg0, Out].
+
+  ii[Arg0, Arg1, Out] :- i:ii[Arg0, Arg1, Out].
+
+  il[Out] :- i:il[Out].
+
+  im[Out] :- i:im[Out].
+
+  ini[Arg0, Out] :- i:ini[Arg0, Out].
+
+  ini[Arg0, Arg1, Out] :- i:ini[Arg0, Arg1, Out].
+
+  inq[Arg0, Out] :- i:inq[Arg0, Out].
+
+  ip[Out] :- i:ip[Out].
+
+  ipb[Out] :- i:ipb[Out].
+
+  ipb[Arg0, Out] :- i:ipb[Arg0, Out].
+
+  iq[Arg0, Out] :- i:iq[Arg0, Out].
+
+  ir[Out] :- i:ir[Out].
+
+  ir[Arg0, Out] :- i:ir[Arg0, Out].
+
+  ir[Arg0, Arg1, Out] :- i:ir[Arg0, Arg1, Out].
+
+  ir[Arg0, Arg1, Arg2, Out] :- i:ir[Arg0, Arg1, Arg2, Out].
+
+  ist[Arg0, Out] :- i:ist[Arg0, Out].
+
+  iv[Out] :- i:iv[Out].
+
+}.

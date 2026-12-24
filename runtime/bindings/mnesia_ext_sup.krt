@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_ext_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_ext_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    init[_, _].
+    start[_].
+    start_proc[_, _, _, _, _].
+    start_proc[_, _, _, _, _, _].
+    stop_proc[_, _].
+  }.
+
+  init[Arg0, Out] :- mnesia_ext_sup:init[Arg0, Out].
+
+  start[Out] :- mnesia_ext_sup:start[Out].
+
+  start_proc[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_ext_sup:start_proc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_proc[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_ext_sup:start_proc[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  stop_proc[Arg0, Out] :- mnesia_ext_sup:stop_proc[Arg0, Out].
+
+}.

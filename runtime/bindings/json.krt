@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[json] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[json, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    decode[_, _].
+    decode[_, _, _, _].
+    decode_continue[_, _, _].
+    decode_start[_, _, _, _].
+    encode[_, _].
+    encode[_, _, _].
+    encode_atom[_, _, _].
+    encode_binary[_, _].
+    encode_binary_escape_all[_, _].
+    encode_float[_, _].
+    encode_integer[_, _].
+    encode_key_value_list[_, _, _].
+    encode_key_value_list_checked[_, _, _].
+    encode_list[_, _, _].
+    encode_map[_, _, _].
+    encode_map_checked[_, _, _].
+    encode_value[_, _, _].
+    format[_, _].
+    format[_, _, _].
+    format[_, _, _, _].
+    format_key_value_list[_, _, _, _].
+    format_key_value_list_checked[_, _, _, _].
+    format_value[_, _, _, _].
+  }.
+
+  decode[Arg0, Out] :- json:decode[Arg0, Out].
+
+  decode[Arg0, Arg1, Arg2, Out] :- json:decode[Arg0, Arg1, Arg2, Out].
+
+  decode_continue[Arg0, Arg1, Out] :- json:decode_continue[Arg0, Arg1, Out].
+
+  decode_start[Arg0, Arg1, Arg2, Out] :- json:decode_start[Arg0, Arg1, Arg2, Out].
+
+  encode[Arg0, Out] :- json:encode[Arg0, Out].
+
+  encode[Arg0, Arg1, Out] :- json:encode[Arg0, Arg1, Out].
+
+  encode_atom[Arg0, Arg1, Out] :- json:encode_atom[Arg0, Arg1, Out].
+
+  encode_binary[Arg0, Out] :- json:encode_binary[Arg0, Out].
+
+  encode_binary_escape_all[Arg0, Out] :- json:encode_binary_escape_all[Arg0, Out].
+
+  encode_float[Arg0, Out] :- json:encode_float[Arg0, Out].
+
+  encode_integer[Arg0, Out] :- json:encode_integer[Arg0, Out].
+
+  encode_key_value_list[Arg0, Arg1, Out] :- json:encode_key_value_list[Arg0, Arg1, Out].
+
+  encode_key_value_list_checked[Arg0, Arg1, Out] :- json:encode_key_value_list_checked[Arg0, Arg1, Out].
+
+  encode_list[Arg0, Arg1, Out] :- json:encode_list[Arg0, Arg1, Out].
+
+  encode_map[Arg0, Arg1, Out] :- json:encode_map[Arg0, Arg1, Out].
+
+  encode_map_checked[Arg0, Arg1, Out] :- json:encode_map_checked[Arg0, Arg1, Out].
+
+  encode_value[Arg0, Arg1, Out] :- json:encode_value[Arg0, Arg1, Out].
+
+  format[Arg0, Out] :- json:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- json:format[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- json:format[Arg0, Arg1, Arg2, Out].
+
+  format_key_value_list[Arg0, Arg1, Arg2, Out] :- json:format_key_value_list[Arg0, Arg1, Arg2, Out].
+
+  format_key_value_list_checked[Arg0, Arg1, Arg2, Out] :- json:format_key_value_list_checked[Arg0, Arg1, Arg2, Out].
+
+  format_value[Arg0, Arg1, Arg2, Out] :- json:format_value[Arg0, Arg1, Arg2, Out].
+
+}.

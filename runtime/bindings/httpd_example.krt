@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_example] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_example, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    chunk_timeout[_, _, _, _].
+    delay[_, _, _, _].
+    get[_, _, _, _].
+    get_bin[_, _, _, _].
+    get_chunks[_, _, _, _].
+    get_reply_headers[_, _, _, _].
+    ignore_invalid_header[_, _, _, _].
+    new_status_and_location[_, _, _, _].
+    newformat[_, _, _, _].
+    patch[_, _, _, _].
+    peer[_, _, _, _].
+    post[_, _, _, _].
+    post_204[_, _, _, _].
+    post_chunked[_, _, _, _].
+    print[_, _, _, _].
+    put[_, _, _, _].
+    test1[_, _, _, _].
+    yahoo[_, _, _, _].
+  }.
+
+  chunk_timeout[Arg0, Arg1, Arg2, Out] :- httpd_example:chunk_timeout[Arg0, Arg1, Arg2, Out].
+
+  delay[Arg0, Arg1, Arg2, Out] :- httpd_example:delay[Arg0, Arg1, Arg2, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- httpd_example:get[Arg0, Arg1, Arg2, Out].
+
+  get_bin[Arg0, Arg1, Arg2, Out] :- httpd_example:get_bin[Arg0, Arg1, Arg2, Out].
+
+  get_chunks[Arg0, Arg1, Arg2, Out] :- httpd_example:get_chunks[Arg0, Arg1, Arg2, Out].
+
+  get_reply_headers[Arg0, Arg1, Arg2, Out] :- httpd_example:get_reply_headers[Arg0, Arg1, Arg2, Out].
+
+  ignore_invalid_header[Arg0, Arg1, Arg2, Out] :- httpd_example:ignore_invalid_header[Arg0, Arg1, Arg2, Out].
+
+  new_status_and_location[Arg0, Arg1, Arg2, Out] :- httpd_example:new_status_and_location[Arg0, Arg1, Arg2, Out].
+
+  newformat[Arg0, Arg1, Arg2, Out] :- httpd_example:newformat[Arg0, Arg1, Arg2, Out].
+
+  patch[Arg0, Arg1, Arg2, Out] :- httpd_example:patch[Arg0, Arg1, Arg2, Out].
+
+  peer[Arg0, Arg1, Arg2, Out] :- httpd_example:peer[Arg0, Arg1, Arg2, Out].
+
+  post[Arg0, Arg1, Arg2, Out] :- httpd_example:post[Arg0, Arg1, Arg2, Out].
+
+  post_204[Arg0, Arg1, Arg2, Out] :- httpd_example:post_204[Arg0, Arg1, Arg2, Out].
+
+  post_chunked[Arg0, Arg1, Arg2, Out] :- httpd_example:post_chunked[Arg0, Arg1, Arg2, Out].
+
+  print[Arg0, Arg1, Arg2, Out] :- httpd_example:print[Arg0, Arg1, Arg2, Out].
+
+  put[Arg0, Arg1, Arg2, Out] :- httpd_example:put[Arg0, Arg1, Arg2, Out].
+
+  test1[Arg0, Arg1, Arg2, Out] :- httpd_example:test1[Arg0, Arg1, Arg2, Out].
+
+  yahoo[Arg0, Arg1, Arg2, Out] :- httpd_example:yahoo[Arg0, Arg1, Arg2, Out].
+
+}.

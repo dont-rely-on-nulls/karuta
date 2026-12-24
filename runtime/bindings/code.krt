@@ -1,0 +1,213 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[code] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[code, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    add_path[_, _].
+    add_path[_, _, _].
+    add_patha[_, _].
+    add_patha[_, _, _].
+    add_paths[_, _].
+    add_paths[_, _, _].
+    add_pathsa[_, _].
+    add_pathsa[_, _, _].
+    add_pathsz[_, _].
+    add_pathsz[_, _, _].
+    add_pathz[_, _].
+    add_pathz[_, _, _].
+    all_available[_].
+    all_loaded[_].
+    atomic_load[_, _].
+    clash[_].
+    clear_cache[_].
+    compiler_dir[_].
+    coverage_support[_].
+    del_path[_, _].
+    del_paths[_, _].
+    delete[_, _].
+    ensure_loaded[_, _].
+    ensure_modules_loaded[_, _].
+    finish_loading[_, _].
+    get_chunk[_, _, _].
+    get_coverage[_, _, _].
+    get_coverage_mode[_].
+    get_coverage_mode[_, _].
+    get_doc[_, _].
+    get_doc[_, _, _].
+    get_mode[_].
+    get_object_code[_, _].
+    get_path[_].
+    is_loaded[_, _].
+    is_sticky[_, _].
+    lib_dir[_].
+    lib_dir[_, _].
+    lib_dir[_, _, _].
+    load_abs[_, _].
+    load_abs[_, _, _].
+    load_binary[_, _, _, _].
+    load_file[_, _].
+    modified_modules[_].
+    module_md5[_, _].
+    module_status[_].
+    module_status[_, _].
+    objfile_extension[_].
+    prepare_loading[_, _].
+    priv_dir[_, _].
+    purge[_, _].
+    replace_path[_, _, _].
+    replace_path[_, _, _, _].
+    reset_coverage[_, _].
+    root_dir[_].
+    set_coverage_mode[_, _].
+    set_path[_, _].
+    set_path[_, _, _].
+    soft_purge[_, _].
+    start_link[_].
+    stick_dir[_, _].
+    stick_mod[_, _].
+    stop[_].
+    unstick_dir[_, _].
+    unstick_mod[_, _].
+    where_is_file[_, _].
+    where_is_file[_, _, _].
+    which[_, _].
+  }.
+
+  add_path[Arg0, Out] :- code:add_path[Arg0, Out].
+
+  add_path[Arg0, Arg1, Out] :- code:add_path[Arg0, Arg1, Out].
+
+  add_patha[Arg0, Out] :- code:add_patha[Arg0, Out].
+
+  add_patha[Arg0, Arg1, Out] :- code:add_patha[Arg0, Arg1, Out].
+
+  add_paths[Arg0, Out] :- code:add_paths[Arg0, Out].
+
+  add_paths[Arg0, Arg1, Out] :- code:add_paths[Arg0, Arg1, Out].
+
+  add_pathsa[Arg0, Out] :- code:add_pathsa[Arg0, Out].
+
+  add_pathsa[Arg0, Arg1, Out] :- code:add_pathsa[Arg0, Arg1, Out].
+
+  add_pathsz[Arg0, Out] :- code:add_pathsz[Arg0, Out].
+
+  add_pathsz[Arg0, Arg1, Out] :- code:add_pathsz[Arg0, Arg1, Out].
+
+  add_pathz[Arg0, Out] :- code:add_pathz[Arg0, Out].
+
+  add_pathz[Arg0, Arg1, Out] :- code:add_pathz[Arg0, Arg1, Out].
+
+  all_available[Out] :- code:all_available[Out].
+
+  all_loaded[Out] :- code:all_loaded[Out].
+
+  atomic_load[Arg0, Out] :- code:atomic_load[Arg0, Out].
+
+  clash[Out] :- code:clash[Out].
+
+  clear_cache[Out] :- code:clear_cache[Out].
+
+  compiler_dir[Out] :- code:compiler_dir[Out].
+
+  coverage_support[Out] :- code:coverage_support[Out].
+
+  del_path[Arg0, Out] :- code:del_path[Arg0, Out].
+
+  del_paths[Arg0, Out] :- code:del_paths[Arg0, Out].
+
+  delete[Arg0, Out] :- code:delete[Arg0, Out].
+
+  ensure_loaded[Arg0, Out] :- code:ensure_loaded[Arg0, Out].
+
+  ensure_modules_loaded[Arg0, Out] :- code:ensure_modules_loaded[Arg0, Out].
+
+  finish_loading[Arg0, Out] :- code:finish_loading[Arg0, Out].
+
+  get_chunk[Arg0, Arg1, Out] :- code:get_chunk[Arg0, Arg1, Out].
+
+  get_coverage[Arg0, Arg1, Out] :- code:get_coverage[Arg0, Arg1, Out].
+
+  get_coverage_mode[Out] :- code:get_coverage_mode[Out].
+
+  get_coverage_mode[Arg0, Out] :- code:get_coverage_mode[Arg0, Out].
+
+  get_doc[Arg0, Out] :- code:get_doc[Arg0, Out].
+
+  get_doc[Arg0, Arg1, Out] :- code:get_doc[Arg0, Arg1, Out].
+
+  get_mode[Out] :- code:get_mode[Out].
+
+  get_object_code[Arg0, Out] :- code:get_object_code[Arg0, Out].
+
+  get_path[Out] :- code:get_path[Out].
+
+  is_loaded[Arg0, Out] :- code:is_loaded[Arg0, Out].
+
+  is_sticky[Arg0, Out] :- code:is_sticky[Arg0, Out].
+
+  lib_dir[Out] :- code:lib_dir[Out].
+
+  lib_dir[Arg0, Out] :- code:lib_dir[Arg0, Out].
+
+  lib_dir[Arg0, Arg1, Out] :- code:lib_dir[Arg0, Arg1, Out].
+
+  load_abs[Arg0, Out] :- code:load_abs[Arg0, Out].
+
+  load_abs[Arg0, Arg1, Out] :- code:load_abs[Arg0, Arg1, Out].
+
+  load_binary[Arg0, Arg1, Arg2, Out] :- code:load_binary[Arg0, Arg1, Arg2, Out].
+
+  load_file[Arg0, Out] :- code:load_file[Arg0, Out].
+
+  modified_modules[Out] :- code:modified_modules[Out].
+
+  module_md5[Arg0, Out] :- code:module_md5[Arg0, Out].
+
+  module_status[Out] :- code:module_status[Out].
+
+  module_status[Arg0, Out] :- code:module_status[Arg0, Out].
+
+  objfile_extension[Out] :- code:objfile_extension[Out].
+
+  prepare_loading[Arg0, Out] :- code:prepare_loading[Arg0, Out].
+
+  priv_dir[Arg0, Out] :- code:priv_dir[Arg0, Out].
+
+  purge[Arg0, Out] :- code:purge[Arg0, Out].
+
+  replace_path[Arg0, Arg1, Out] :- code:replace_path[Arg0, Arg1, Out].
+
+  replace_path[Arg0, Arg1, Arg2, Out] :- code:replace_path[Arg0, Arg1, Arg2, Out].
+
+  reset_coverage[Arg0, Out] :- code:reset_coverage[Arg0, Out].
+
+  root_dir[Out] :- code:root_dir[Out].
+
+  set_coverage_mode[Arg0, Out] :- code:set_coverage_mode[Arg0, Out].
+
+  set_path[Arg0, Out] :- code:set_path[Arg0, Out].
+
+  set_path[Arg0, Arg1, Out] :- code:set_path[Arg0, Arg1, Out].
+
+  soft_purge[Arg0, Out] :- code:soft_purge[Arg0, Out].
+
+  start_link[Out] :- code:start_link[Out].
+
+  stick_dir[Arg0, Out] :- code:stick_dir[Arg0, Out].
+
+  stick_mod[Arg0, Out] :- code:stick_mod[Arg0, Out].
+
+  stop[Out] :- code:stop[Out].
+
+  unstick_dir[Arg0, Out] :- code:unstick_dir[Arg0, Out].
+
+  unstick_mod[Arg0, Out] :- code:unstick_mod[Arg0, Out].
+
+  where_is_file[Arg0, Out] :- code:where_is_file[Arg0, Out].
+
+  where_is_file[Arg0, Arg1, Out] :- code:where_is_file[Arg0, Arg1, Out].
+
+  which[Arg0, Out] :- code:which[Arg0, Out].
+
+}.

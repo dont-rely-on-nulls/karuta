@@ -1,0 +1,177 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_standard_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_standard_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    add_agent_caps[_, _, _].
+    check_standard[_, _].
+    configure[_, _].
+    del_agent_caps[_, _].
+    dummy[_, _].
+    get_agent_caps[_].
+    inc[_, _].
+    inc[_, _, _].
+    reconfigure[_, _].
+    reset[_].
+    snmpEnableAuthenTraps[_, _].
+    snmpInASNParseErrs[_, _].
+    snmpInBadCommunityNames[_, _].
+    snmpInBadCommunityUses[_, _].
+    snmpInBadValues[_, _].
+    snmpInBadVersions[_, _].
+    snmpInGenErrs[_, _].
+    snmpInGetNexts[_, _].
+    snmpInGetRequests[_, _].
+    snmpInGetResponses[_, _].
+    snmpInNoSuchNames[_, _].
+    snmpInPkts[_, _].
+    snmpInReadOnlys[_, _].
+    snmpInSetRequests[_, _].
+    snmpInTooBigs[_, _].
+    snmpInTotalReqVars[_, _].
+    snmpInTotalSetVars[_, _].
+    snmpInTraps[_, _].
+    snmpOutBadValues[_, _].
+    snmpOutGenErrs[_, _].
+    snmpOutGetNexts[_, _].
+    snmpOutGetRequests[_, _].
+    snmpOutGetResponses[_, _].
+    snmpOutNoSuchNames[_, _].
+    snmpOutPkts[_, _].
+    snmpOutSetRequests[_, _].
+    snmpOutTooBigs[_, _].
+    snmpOutTraps[_, _].
+    snmp_enable_authen_traps[_, _].
+    snmp_enable_authen_traps[_, _, _].
+    snmp_set_serial_no[_, _].
+    snmp_set_serial_no[_, _, _].
+    sysContact[_, _].
+    sysDescr[_, _].
+    sysLocation[_, _].
+    sysName[_, _].
+    sysObjectID[_, _].
+    sysServices[_, _].
+    sysUpTime[_, _].
+    sys_object_id[_, _].
+    sys_object_id[_, _, _].
+    sys_or_table[_, _, _, _].
+    sys_up_time[_].
+    sys_up_time[_, _].
+    variable_func[_, _].
+    variable_func[_, _, _].
+  }.
+
+  add_agent_caps[Arg0, Arg1, Out] :- snmp_standard_mib:add_agent_caps[Arg0, Arg1, Out].
+
+  check_standard[Arg0, Out] :- snmp_standard_mib:check_standard[Arg0, Out].
+
+  configure[Arg0, Out] :- snmp_standard_mib:configure[Arg0, Out].
+
+  del_agent_caps[Arg0, Out] :- snmp_standard_mib:del_agent_caps[Arg0, Out].
+
+  dummy[Arg0, Out] :- snmp_standard_mib:dummy[Arg0, Out].
+
+  get_agent_caps[Out] :- snmp_standard_mib:get_agent_caps[Out].
+
+  inc[Arg0, Out] :- snmp_standard_mib:inc[Arg0, Out].
+
+  inc[Arg0, Arg1, Out] :- snmp_standard_mib:inc[Arg0, Arg1, Out].
+
+  reconfigure[Arg0, Out] :- snmp_standard_mib:reconfigure[Arg0, Out].
+
+  reset[Out] :- snmp_standard_mib:reset[Out].
+
+  snmpEnableAuthenTraps[Arg0, Out] :- snmp_standard_mib:snmpEnableAuthenTraps[Arg0, Out].
+
+  snmpInASNParseErrs[Arg0, Out] :- snmp_standard_mib:snmpInASNParseErrs[Arg0, Out].
+
+  snmpInBadCommunityNames[Arg0, Out] :- snmp_standard_mib:snmpInBadCommunityNames[Arg0, Out].
+
+  snmpInBadCommunityUses[Arg0, Out] :- snmp_standard_mib:snmpInBadCommunityUses[Arg0, Out].
+
+  snmpInBadValues[Arg0, Out] :- snmp_standard_mib:snmpInBadValues[Arg0, Out].
+
+  snmpInBadVersions[Arg0, Out] :- snmp_standard_mib:snmpInBadVersions[Arg0, Out].
+
+  snmpInGenErrs[Arg0, Out] :- snmp_standard_mib:snmpInGenErrs[Arg0, Out].
+
+  snmpInGetNexts[Arg0, Out] :- snmp_standard_mib:snmpInGetNexts[Arg0, Out].
+
+  snmpInGetRequests[Arg0, Out] :- snmp_standard_mib:snmpInGetRequests[Arg0, Out].
+
+  snmpInGetResponses[Arg0, Out] :- snmp_standard_mib:snmpInGetResponses[Arg0, Out].
+
+  snmpInNoSuchNames[Arg0, Out] :- snmp_standard_mib:snmpInNoSuchNames[Arg0, Out].
+
+  snmpInPkts[Arg0, Out] :- snmp_standard_mib:snmpInPkts[Arg0, Out].
+
+  snmpInReadOnlys[Arg0, Out] :- snmp_standard_mib:snmpInReadOnlys[Arg0, Out].
+
+  snmpInSetRequests[Arg0, Out] :- snmp_standard_mib:snmpInSetRequests[Arg0, Out].
+
+  snmpInTooBigs[Arg0, Out] :- snmp_standard_mib:snmpInTooBigs[Arg0, Out].
+
+  snmpInTotalReqVars[Arg0, Out] :- snmp_standard_mib:snmpInTotalReqVars[Arg0, Out].
+
+  snmpInTotalSetVars[Arg0, Out] :- snmp_standard_mib:snmpInTotalSetVars[Arg0, Out].
+
+  snmpInTraps[Arg0, Out] :- snmp_standard_mib:snmpInTraps[Arg0, Out].
+
+  snmpOutBadValues[Arg0, Out] :- snmp_standard_mib:snmpOutBadValues[Arg0, Out].
+
+  snmpOutGenErrs[Arg0, Out] :- snmp_standard_mib:snmpOutGenErrs[Arg0, Out].
+
+  snmpOutGetNexts[Arg0, Out] :- snmp_standard_mib:snmpOutGetNexts[Arg0, Out].
+
+  snmpOutGetRequests[Arg0, Out] :- snmp_standard_mib:snmpOutGetRequests[Arg0, Out].
+
+  snmpOutGetResponses[Arg0, Out] :- snmp_standard_mib:snmpOutGetResponses[Arg0, Out].
+
+  snmpOutNoSuchNames[Arg0, Out] :- snmp_standard_mib:snmpOutNoSuchNames[Arg0, Out].
+
+  snmpOutPkts[Arg0, Out] :- snmp_standard_mib:snmpOutPkts[Arg0, Out].
+
+  snmpOutSetRequests[Arg0, Out] :- snmp_standard_mib:snmpOutSetRequests[Arg0, Out].
+
+  snmpOutTooBigs[Arg0, Out] :- snmp_standard_mib:snmpOutTooBigs[Arg0, Out].
+
+  snmpOutTraps[Arg0, Out] :- snmp_standard_mib:snmpOutTraps[Arg0, Out].
+
+  snmp_enable_authen_traps[Arg0, Out] :- snmp_standard_mib:snmp_enable_authen_traps[Arg0, Out].
+
+  snmp_enable_authen_traps[Arg0, Arg1, Out] :- snmp_standard_mib:snmp_enable_authen_traps[Arg0, Arg1, Out].
+
+  snmp_set_serial_no[Arg0, Out] :- snmp_standard_mib:snmp_set_serial_no[Arg0, Out].
+
+  snmp_set_serial_no[Arg0, Arg1, Out] :- snmp_standard_mib:snmp_set_serial_no[Arg0, Arg1, Out].
+
+  sysContact[Arg0, Out] :- snmp_standard_mib:sysContact[Arg0, Out].
+
+  sysDescr[Arg0, Out] :- snmp_standard_mib:sysDescr[Arg0, Out].
+
+  sysLocation[Arg0, Out] :- snmp_standard_mib:sysLocation[Arg0, Out].
+
+  sysName[Arg0, Out] :- snmp_standard_mib:sysName[Arg0, Out].
+
+  sysObjectID[Arg0, Out] :- snmp_standard_mib:sysObjectID[Arg0, Out].
+
+  sysServices[Arg0, Out] :- snmp_standard_mib:sysServices[Arg0, Out].
+
+  sysUpTime[Arg0, Out] :- snmp_standard_mib:sysUpTime[Arg0, Out].
+
+  sys_object_id[Arg0, Out] :- snmp_standard_mib:sys_object_id[Arg0, Out].
+
+  sys_object_id[Arg0, Arg1, Out] :- snmp_standard_mib:sys_object_id[Arg0, Arg1, Out].
+
+  sys_or_table[Arg0, Arg1, Arg2, Out] :- snmp_standard_mib:sys_or_table[Arg0, Arg1, Arg2, Out].
+
+  sys_up_time[Out] :- snmp_standard_mib:sys_up_time[Out].
+
+  sys_up_time[Arg0, Out] :- snmp_standard_mib:sys_up_time[Arg0, Out].
+
+  variable_func[Arg0, Out] :- snmp_standard_mib:variable_func[Arg0, Out].
+
+  variable_func[Arg0, Arg1, Out] :- snmp_standard_mib:variable_func[Arg0, Arg1, Out].
+
+}.

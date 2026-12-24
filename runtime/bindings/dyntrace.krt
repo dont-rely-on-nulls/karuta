@@ -1,0 +1,141 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dyntrace] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dyntrace, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    available[_].
+    enabled[_, _, _, _].
+    enabled_call[_, _, _, _].
+    enabled_garbage_collection[_, _, _, _].
+    enabled_ports[_, _, _, _].
+    enabled_procs[_, _, _, _].
+    enabled_receive[_, _, _, _].
+    enabled_running_ports[_, _, _, _].
+    enabled_running_procs[_, _, _, _].
+    enabled_send[_, _, _, _].
+    get_tag[_].
+    get_tag_data[_].
+    p[_].
+    p[_, _].
+    p[_, _, _].
+    p[_, _, _, _].
+    p[_, _, _, _, _].
+    p[_, _, _, _, _, _].
+    p[_, _, _, _, _, _, _].
+    p[_, _, _, _, _, _, _, _].
+    p[_, _, _, _, _, _, _, _, _].
+    pn[_, _].
+    pn[_, _, _].
+    pn[_, _, _, _].
+    pn[_, _, _, _, _].
+    pn[_, _, _, _, _, _].
+    pn[_, _, _, _, _, _, _].
+    pn[_, _, _, _, _, _, _, _].
+    pn[_, _, _, _, _, _, _, _, _].
+    pn[_, _, _, _, _, _, _, _, _, _].
+    put_tag[_, _].
+    restore_tag[_, _].
+    spread_tag[_, _].
+    trace[_, _, _, _, _, _].
+    trace_call[_, _, _, _, _, _].
+    trace_garbage_collection[_, _, _, _, _, _].
+    trace_ports[_, _, _, _, _, _].
+    trace_procs[_, _, _, _, _, _].
+    trace_receive[_, _, _, _, _, _].
+    trace_running_ports[_, _, _, _, _, _].
+    trace_running_procs[_, _, _, _, _, _].
+    trace_send[_, _, _, _, _, _].
+    user_trace_i4s4[_, _, _, _, _, _, _, _, _, _].
+    user_trace_s1[_, _].
+  }.
+
+  available[Out] :- dyntrace:available[Out].
+
+  enabled[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled[Arg0, Arg1, Arg2, Out].
+
+  enabled_call[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled_call[Arg0, Arg1, Arg2, Out].
+
+  enabled_garbage_collection[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled_garbage_collection[Arg0, Arg1, Arg2, Out].
+
+  enabled_ports[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled_ports[Arg0, Arg1, Arg2, Out].
+
+  enabled_procs[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled_procs[Arg0, Arg1, Arg2, Out].
+
+  enabled_receive[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled_receive[Arg0, Arg1, Arg2, Out].
+
+  enabled_running_ports[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled_running_ports[Arg0, Arg1, Arg2, Out].
+
+  enabled_running_procs[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled_running_procs[Arg0, Arg1, Arg2, Out].
+
+  enabled_send[Arg0, Arg1, Arg2, Out] :- dyntrace:enabled_send[Arg0, Arg1, Arg2, Out].
+
+  get_tag[Out] :- dyntrace:get_tag[Out].
+
+  get_tag_data[Out] :- dyntrace:get_tag_data[Out].
+
+  p[Out] :- dyntrace:p[Out].
+
+  p[Arg0, Out] :- dyntrace:p[Arg0, Out].
+
+  p[Arg0, Arg1, Out] :- dyntrace:p[Arg0, Arg1, Out].
+
+  p[Arg0, Arg1, Arg2, Out] :- dyntrace:p[Arg0, Arg1, Arg2, Out].
+
+  p[Arg0, Arg1, Arg2, Arg3, Out] :- dyntrace:p[Arg0, Arg1, Arg2, Arg3, Out].
+
+  p[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:p[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  p[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- dyntrace:p[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  p[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- dyntrace:p[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  p[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- dyntrace:p[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  pn[Arg0, Out] :- dyntrace:pn[Arg0, Out].
+
+  pn[Arg0, Arg1, Out] :- dyntrace:pn[Arg0, Arg1, Out].
+
+  pn[Arg0, Arg1, Arg2, Out] :- dyntrace:pn[Arg0, Arg1, Arg2, Out].
+
+  pn[Arg0, Arg1, Arg2, Arg3, Out] :- dyntrace:pn[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pn[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:pn[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  pn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- dyntrace:pn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  pn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- dyntrace:pn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  pn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- dyntrace:pn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  pn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- dyntrace:pn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  put_tag[Arg0, Out] :- dyntrace:put_tag[Arg0, Out].
+
+  restore_tag[Arg0, Out] :- dyntrace:restore_tag[Arg0, Out].
+
+  spread_tag[Arg0, Out] :- dyntrace:spread_tag[Arg0, Out].
+
+  trace[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_call[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace_call[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_garbage_collection[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace_garbage_collection[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_ports[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace_ports[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_procs[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace_procs[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_receive[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace_receive[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_running_ports[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace_running_ports[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_running_procs[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace_running_procs[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  trace_send[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dyntrace:trace_send[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  user_trace_i4s4[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- dyntrace:user_trace_i4s4[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  user_trace_s1[Arg0, Out] :- dyntrace:user_trace_s1[Arg0, Out].
+
+}.

@@ -1,0 +1,282 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_config] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_config, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    agent_info[_].
+    agent_info[_, _, _].
+    agent_info[_, _, _, _].
+    backup[_, _].
+    check_agent_config[_, _].
+    check_manager_config[_, _, _].
+    check_user_config[_, _].
+    check_usm_user_config[_, _].
+    code_change[_, _, _, _].
+    cre_counter[_, _, _].
+    cre_stats_counter[_, _, _].
+    default_transport_domain[_].
+    get_agent_engine_id[_, _].
+    get_agent_engine_id[_, _, _].
+    get_agent_engine_max_message_size[_, _].
+    get_agent_engine_max_message_size[_, _, _].
+    get_agent_mp_model[_, _].
+    get_agent_mp_model[_, _, _].
+    get_agent_user_id[_, _].
+    get_agent_user_id[_, _, _].
+    get_agent_user_info[_, _, _].
+    get_agent_version[_, _].
+    get_agent_version[_, _, _].
+    get_engine_boots[_].
+    get_engine_id[_].
+    get_engine_max_message_size[_].
+    get_engine_time[_].
+    get_stats_counter[_, _].
+    get_stats_counters[_].
+    get_usm_eboots[_, _].
+    get_usm_eltime[_, _].
+    get_usm_etime[_, _].
+    get_usm_user[_, _, _].
+    get_usm_user_from_sec_name[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    incr_counter[_, _, _].
+    incr_stats_counter[_, _, _].
+    increment_counter[_, _, _, _].
+    increment_counter[_, _, _, _, _].
+    info[_].
+    init[_, _].
+    is_known_engine_id[_, _].
+    is_known_engine_id[_, _, _].
+    is_known_engine_id[_, _, _, _].
+    is_started[_].
+    is_usm_engine_id_known[_, _].
+    load_mib[_, _].
+    make_mini_mib[_].
+    maybe_cre_stats_counter[_, _, _].
+    mk_target_name[_, _, _, _].
+    name_to_oid[_, _].
+    oid_to_name[_, _].
+    oid_to_type[_, _].
+    order_manager_config[_, _, _].
+    register_agent[_, _, _, _].
+    register_user[_, _, _, _, _].
+    register_usm_user[_, _, _, _].
+    reset_stats_counter[_, _].
+    reset_usm_cache[_, _].
+    set_engine_boots[_, _].
+    set_engine_time[_, _].
+    set_usm_eboots[_, _, _].
+    set_usm_eltime[_, _, _].
+    set_usm_etime[_, _, _].
+    start_link[_, _].
+    stop[_].
+    system_info[_].
+    system_info[_, _].
+    system_start_time[_].
+    terminate[_, _, _].
+    unload_mib[_, _].
+    unregister_agent[_, _, _].
+    unregister_agent[_, _, _, _].
+    unregister_user[_, _].
+    unregister_usm_user[_, _, _].
+    update_agent_info[_, _, _, _].
+    update_usm_user_info[_, _, _, _, _].
+    user_info[_].
+    user_info[_, _].
+    user_info[_, _, _].
+    usm_user_info[_, _, _, _].
+    verbosity[_, _].
+    which_agents[_].
+    which_agents[_, _].
+    which_agents[_, _, _].
+    which_mibs[_].
+    which_users[_].
+    which_usm_users[_].
+    which_usm_users[_, _].
+  }.
+
+  agent_info[Out] :- snmpm_config:agent_info[Out].
+
+  agent_info[Arg0, Arg1, Out] :- snmpm_config:agent_info[Arg0, Arg1, Out].
+
+  agent_info[Arg0, Arg1, Arg2, Out] :- snmpm_config:agent_info[Arg0, Arg1, Arg2, Out].
+
+  backup[Arg0, Out] :- snmpm_config:backup[Arg0, Out].
+
+  check_agent_config[Arg0, Out] :- snmpm_config:check_agent_config[Arg0, Out].
+
+  check_manager_config[Arg0, Arg1, Out] :- snmpm_config:check_manager_config[Arg0, Arg1, Out].
+
+  check_user_config[Arg0, Out] :- snmpm_config:check_user_config[Arg0, Out].
+
+  check_usm_user_config[Arg0, Out] :- snmpm_config:check_usm_user_config[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- snmpm_config:code_change[Arg0, Arg1, Arg2, Out].
+
+  cre_counter[Arg0, Arg1, Out] :- snmpm_config:cre_counter[Arg0, Arg1, Out].
+
+  cre_stats_counter[Arg0, Arg1, Out] :- snmpm_config:cre_stats_counter[Arg0, Arg1, Out].
+
+  default_transport_domain[Out] :- snmpm_config:default_transport_domain[Out].
+
+  get_agent_engine_id[Arg0, Out] :- snmpm_config:get_agent_engine_id[Arg0, Out].
+
+  get_agent_engine_id[Arg0, Arg1, Out] :- snmpm_config:get_agent_engine_id[Arg0, Arg1, Out].
+
+  get_agent_engine_max_message_size[Arg0, Out] :- snmpm_config:get_agent_engine_max_message_size[Arg0, Out].
+
+  get_agent_engine_max_message_size[Arg0, Arg1, Out] :- snmpm_config:get_agent_engine_max_message_size[Arg0, Arg1, Out].
+
+  get_agent_mp_model[Arg0, Out] :- snmpm_config:get_agent_mp_model[Arg0, Out].
+
+  get_agent_mp_model[Arg0, Arg1, Out] :- snmpm_config:get_agent_mp_model[Arg0, Arg1, Out].
+
+  get_agent_user_id[Arg0, Out] :- snmpm_config:get_agent_user_id[Arg0, Out].
+
+  get_agent_user_id[Arg0, Arg1, Out] :- snmpm_config:get_agent_user_id[Arg0, Arg1, Out].
+
+  get_agent_user_info[Arg0, Arg1, Out] :- snmpm_config:get_agent_user_info[Arg0, Arg1, Out].
+
+  get_agent_version[Arg0, Out] :- snmpm_config:get_agent_version[Arg0, Out].
+
+  get_agent_version[Arg0, Arg1, Out] :- snmpm_config:get_agent_version[Arg0, Arg1, Out].
+
+  get_engine_boots[Out] :- snmpm_config:get_engine_boots[Out].
+
+  get_engine_id[Out] :- snmpm_config:get_engine_id[Out].
+
+  get_engine_max_message_size[Out] :- snmpm_config:get_engine_max_message_size[Out].
+
+  get_engine_time[Out] :- snmpm_config:get_engine_time[Out].
+
+  get_stats_counter[Arg0, Out] :- snmpm_config:get_stats_counter[Arg0, Out].
+
+  get_stats_counters[Out] :- snmpm_config:get_stats_counters[Out].
+
+  get_usm_eboots[Arg0, Out] :- snmpm_config:get_usm_eboots[Arg0, Out].
+
+  get_usm_eltime[Arg0, Out] :- snmpm_config:get_usm_eltime[Arg0, Out].
+
+  get_usm_etime[Arg0, Out] :- snmpm_config:get_usm_etime[Arg0, Out].
+
+  get_usm_user[Arg0, Arg1, Out] :- snmpm_config:get_usm_user[Arg0, Arg1, Out].
+
+  get_usm_user_from_sec_name[Arg0, Arg1, Out] :- snmpm_config:get_usm_user_from_sec_name[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmpm_config:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- snmpm_config:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- snmpm_config:handle_info[Arg0, Arg1, Out].
+
+  incr_counter[Arg0, Arg1, Out] :- snmpm_config:incr_counter[Arg0, Arg1, Out].
+
+  incr_stats_counter[Arg0, Arg1, Out] :- snmpm_config:incr_stats_counter[Arg0, Arg1, Out].
+
+  increment_counter[Arg0, Arg1, Arg2, Out] :- snmpm_config:increment_counter[Arg0, Arg1, Arg2, Out].
+
+  increment_counter[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_config:increment_counter[Arg0, Arg1, Arg2, Arg3, Out].
+
+  info[Out] :- snmpm_config:info[Out].
+
+  init[Arg0, Out] :- snmpm_config:init[Arg0, Out].
+
+  is_known_engine_id[Arg0, Out] :- snmpm_config:is_known_engine_id[Arg0, Out].
+
+  is_known_engine_id[Arg0, Arg1, Out] :- snmpm_config:is_known_engine_id[Arg0, Arg1, Out].
+
+  is_known_engine_id[Arg0, Arg1, Arg2, Out] :- snmpm_config:is_known_engine_id[Arg0, Arg1, Arg2, Out].
+
+  is_started[Out] :- snmpm_config:is_started[Out].
+
+  is_usm_engine_id_known[Arg0, Out] :- snmpm_config:is_usm_engine_id_known[Arg0, Out].
+
+  load_mib[Arg0, Out] :- snmpm_config:load_mib[Arg0, Out].
+
+  make_mini_mib[Out] :- snmpm_config:make_mini_mib[Out].
+
+  maybe_cre_stats_counter[Arg0, Arg1, Out] :- snmpm_config:maybe_cre_stats_counter[Arg0, Arg1, Out].
+
+  mk_target_name[Arg0, Arg1, Arg2, Out] :- snmpm_config:mk_target_name[Arg0, Arg1, Arg2, Out].
+
+  name_to_oid[Arg0, Out] :- snmpm_config:name_to_oid[Arg0, Out].
+
+  oid_to_name[Arg0, Out] :- snmpm_config:oid_to_name[Arg0, Out].
+
+  oid_to_type[Arg0, Out] :- snmpm_config:oid_to_type[Arg0, Out].
+
+  order_manager_config[Arg0, Arg1, Out] :- snmpm_config:order_manager_config[Arg0, Arg1, Out].
+
+  register_agent[Arg0, Arg1, Arg2, Out] :- snmpm_config:register_agent[Arg0, Arg1, Arg2, Out].
+
+  register_user[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_config:register_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+  register_usm_user[Arg0, Arg1, Arg2, Out] :- snmpm_config:register_usm_user[Arg0, Arg1, Arg2, Out].
+
+  reset_stats_counter[Arg0, Out] :- snmpm_config:reset_stats_counter[Arg0, Out].
+
+  reset_usm_cache[Arg0, Out] :- snmpm_config:reset_usm_cache[Arg0, Out].
+
+  set_engine_boots[Arg0, Out] :- snmpm_config:set_engine_boots[Arg0, Out].
+
+  set_engine_time[Arg0, Out] :- snmpm_config:set_engine_time[Arg0, Out].
+
+  set_usm_eboots[Arg0, Arg1, Out] :- snmpm_config:set_usm_eboots[Arg0, Arg1, Out].
+
+  set_usm_eltime[Arg0, Arg1, Out] :- snmpm_config:set_usm_eltime[Arg0, Arg1, Out].
+
+  set_usm_etime[Arg0, Arg1, Out] :- snmpm_config:set_usm_etime[Arg0, Arg1, Out].
+
+  start_link[Arg0, Out] :- snmpm_config:start_link[Arg0, Out].
+
+  stop[Out] :- snmpm_config:stop[Out].
+
+  system_info[Out] :- snmpm_config:system_info[Out].
+
+  system_info[Arg0, Out] :- snmpm_config:system_info[Arg0, Out].
+
+  system_start_time[Out] :- snmpm_config:system_start_time[Out].
+
+  terminate[Arg0, Arg1, Out] :- snmpm_config:terminate[Arg0, Arg1, Out].
+
+  unload_mib[Arg0, Out] :- snmpm_config:unload_mib[Arg0, Out].
+
+  unregister_agent[Arg0, Arg1, Out] :- snmpm_config:unregister_agent[Arg0, Arg1, Out].
+
+  unregister_agent[Arg0, Arg1, Arg2, Out] :- snmpm_config:unregister_agent[Arg0, Arg1, Arg2, Out].
+
+  unregister_user[Arg0, Out] :- snmpm_config:unregister_user[Arg0, Out].
+
+  unregister_usm_user[Arg0, Arg1, Out] :- snmpm_config:unregister_usm_user[Arg0, Arg1, Out].
+
+  update_agent_info[Arg0, Arg1, Arg2, Out] :- snmpm_config:update_agent_info[Arg0, Arg1, Arg2, Out].
+
+  update_usm_user_info[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_config:update_usm_user_info[Arg0, Arg1, Arg2, Arg3, Out].
+
+  user_info[Out] :- snmpm_config:user_info[Out].
+
+  user_info[Arg0, Out] :- snmpm_config:user_info[Arg0, Out].
+
+  user_info[Arg0, Arg1, Out] :- snmpm_config:user_info[Arg0, Arg1, Out].
+
+  usm_user_info[Arg0, Arg1, Arg2, Out] :- snmpm_config:usm_user_info[Arg0, Arg1, Arg2, Out].
+
+  verbosity[Arg0, Out] :- snmpm_config:verbosity[Arg0, Out].
+
+  which_agents[Out] :- snmpm_config:which_agents[Out].
+
+  which_agents[Arg0, Out] :- snmpm_config:which_agents[Arg0, Out].
+
+  which_agents[Arg0, Arg1, Out] :- snmpm_config:which_agents[Arg0, Arg1, Out].
+
+  which_mibs[Out] :- snmpm_config:which_mibs[Out].
+
+  which_users[Out] :- snmpm_config:which_users[Out].
+
+  which_usm_users[Out] :- snmpm_config:which_usm_users[Out].
+
+  which_usm_users[Arg0, Out] :- snmpm_config:which_usm_users[Arg0, Out].
+
+}.

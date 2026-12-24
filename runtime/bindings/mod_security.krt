@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mod_security] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mod_security, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    behaviour_info[_, _].
+    block_user[_, _, _, _, _].
+    block_user[_, _, _, _, _, _].
+    do[_, _].
+    list_auth_users[_, _].
+    list_auth_users[_, _, _].
+    list_auth_users[_, _, _, _].
+    list_blocked_users[_, _].
+    list_blocked_users[_, _, _].
+    list_blocked_users[_, _, _, _].
+    remove[_, _].
+    store[_, _, _].
+    unblock_user[_, _, _].
+    unblock_user[_, _, _, _].
+    unblock_user[_, _, _, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- mod_security:behaviour_info[Arg0, Out].
+
+  block_user[Arg0, Arg1, Arg2, Arg3, Out] :- mod_security:block_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+  block_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_security:block_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  do[Arg0, Out] :- mod_security:do[Arg0, Out].
+
+  list_auth_users[Arg0, Out] :- mod_security:list_auth_users[Arg0, Out].
+
+  list_auth_users[Arg0, Arg1, Out] :- mod_security:list_auth_users[Arg0, Arg1, Out].
+
+  list_auth_users[Arg0, Arg1, Arg2, Out] :- mod_security:list_auth_users[Arg0, Arg1, Arg2, Out].
+
+  list_blocked_users[Arg0, Out] :- mod_security:list_blocked_users[Arg0, Out].
+
+  list_blocked_users[Arg0, Arg1, Out] :- mod_security:list_blocked_users[Arg0, Arg1, Out].
+
+  list_blocked_users[Arg0, Arg1, Arg2, Out] :- mod_security:list_blocked_users[Arg0, Arg1, Arg2, Out].
+
+  remove[Arg0, Out] :- mod_security:remove[Arg0, Out].
+
+  store[Arg0, Arg1, Out] :- mod_security:store[Arg0, Arg1, Out].
+
+  unblock_user[Arg0, Arg1, Out] :- mod_security:unblock_user[Arg0, Arg1, Out].
+
+  unblock_user[Arg0, Arg1, Arg2, Out] :- mod_security:unblock_user[Arg0, Arg1, Arg2, Out].
+
+  unblock_user[Arg0, Arg1, Arg2, Arg3, Out] :- mod_security:unblock_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

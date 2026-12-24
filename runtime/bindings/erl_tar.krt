@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_tar] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_tar, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    add[_, _, _, _].
+    add[_, _, _, _, _].
+    close[_, _].
+    create[_, _, _].
+    create[_, _, _, _].
+    extract[_, _].
+    extract[_, _, _].
+    format_error[_, _].
+    init[_, _, _, _].
+    open[_, _, _].
+    t[_, _].
+    table[_, _].
+    table[_, _, _].
+    tt[_, _].
+  }.
+
+  add[Arg0, Arg1, Arg2, Out] :- erl_tar:add[Arg0, Arg1, Arg2, Out].
+
+  add[Arg0, Arg1, Arg2, Arg3, Out] :- erl_tar:add[Arg0, Arg1, Arg2, Arg3, Out].
+
+  close[Arg0, Out] :- erl_tar:close[Arg0, Out].
+
+  create[Arg0, Arg1, Out] :- erl_tar:create[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- erl_tar:create[Arg0, Arg1, Arg2, Out].
+
+  extract[Arg0, Out] :- erl_tar:extract[Arg0, Out].
+
+  extract[Arg0, Arg1, Out] :- erl_tar:extract[Arg0, Arg1, Out].
+
+  format_error[Arg0, Out] :- erl_tar:format_error[Arg0, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- erl_tar:init[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Out] :- erl_tar:open[Arg0, Arg1, Out].
+
+  t[Arg0, Out] :- erl_tar:t[Arg0, Out].
+
+  table[Arg0, Out] :- erl_tar:table[Arg0, Out].
+
+  table[Arg0, Arg1, Out] :- erl_tar:table[Arg0, Arg1, Out].
+
+  tt[Arg0, Out] :- erl_tar:tt[Arg0, Out].
+
+}.

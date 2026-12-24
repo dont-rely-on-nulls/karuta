@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_extract] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_extract, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    file[_, _, _, _, _].
+    header[_, _, _, _].
+    header[_, _, _, _, _].
+    header[_, _, _, _, _, _].
+    source[_, _, _, _].
+    source[_, _, _, _, _].
+    source[_, _, _, _, _, _].
+    text[_, _, _, _, _].
+  }.
+
+  file[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_extract:file[Arg0, Arg1, Arg2, Arg3, Out].
+
+  header[Arg0, Arg1, Arg2, Out] :- edoc_extract:header[Arg0, Arg1, Arg2, Out].
+
+  header[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_extract:header[Arg0, Arg1, Arg2, Arg3, Out].
+
+  header[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- edoc_extract:header[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  source[Arg0, Arg1, Arg2, Out] :- edoc_extract:source[Arg0, Arg1, Arg2, Out].
+
+  source[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_extract:source[Arg0, Arg1, Arg2, Arg3, Out].
+
+  source[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- edoc_extract:source[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  text[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_extract:text[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGraphicsRenderer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGraphicsRenderer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    createBrush[_, _, _].
+    createContext[_, _, _].
+    createFont[_, _, _].
+    createFont[_, _, _, _].
+    createFont[_, _, _, _, _].
+    createLinearGradientBrush[_, _, _, _, _, _, _].
+    createMatrix[_, _].
+    createMatrix[_, _, _].
+    createPath[_, _].
+    createRadialGradientBrush[_, _, _, _, _, _, _, _].
+    getDefaultRenderer[_].
+    parent_class[_, _].
+  }.
+
+  createBrush[Arg0, Arg1, Out] :- wxGraphicsRenderer:createBrush[Arg0, Arg1, Out].
+
+  createContext[Arg0, Arg1, Out] :- wxGraphicsRenderer:createContext[Arg0, Arg1, Out].
+
+  createFont[Arg0, Arg1, Out] :- wxGraphicsRenderer:createFont[Arg0, Arg1, Out].
+
+  createFont[Arg0, Arg1, Arg2, Out] :- wxGraphicsRenderer:createFont[Arg0, Arg1, Arg2, Out].
+
+  createFont[Arg0, Arg1, Arg2, Arg3, Out] :- wxGraphicsRenderer:createFont[Arg0, Arg1, Arg2, Arg3, Out].
+
+  createLinearGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsRenderer:createLinearGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  createMatrix[Arg0, Out] :- wxGraphicsRenderer:createMatrix[Arg0, Out].
+
+  createMatrix[Arg0, Arg1, Out] :- wxGraphicsRenderer:createMatrix[Arg0, Arg1, Out].
+
+  createPath[Arg0, Out] :- wxGraphicsRenderer:createPath[Arg0, Out].
+
+  createRadialGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- wxGraphicsRenderer:createRadialGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  getDefaultRenderer[Out] :- wxGraphicsRenderer:getDefaultRenderer[Out].
+
+  parent_class[Arg0, Out] :- wxGraphicsRenderer:parent_class[Arg0, Out].
+
+}.

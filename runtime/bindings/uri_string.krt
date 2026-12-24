@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[uri_string] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[uri_string, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    allowed_characters[_].
+    compose_query[_, _].
+    compose_query[_, _, _].
+    dissect_query[_, _].
+    is_host[_, _].
+    is_path[_, _].
+    normalize[_, _].
+    normalize[_, _, _].
+    parse[_, _].
+    percent_decode[_, _].
+    quote[_, _].
+    quote[_, _, _].
+    recompose[_, _].
+    resolve[_, _, _].
+    resolve[_, _, _, _].
+    transcode[_, _, _].
+    unquote[_, _].
+  }.
+
+  allowed_characters[Out] :- uri_string:allowed_characters[Out].
+
+  compose_query[Arg0, Out] :- uri_string:compose_query[Arg0, Out].
+
+  compose_query[Arg0, Arg1, Out] :- uri_string:compose_query[Arg0, Arg1, Out].
+
+  dissect_query[Arg0, Out] :- uri_string:dissect_query[Arg0, Out].
+
+  is_host[Arg0, Out] :- uri_string:is_host[Arg0, Out].
+
+  is_path[Arg0, Out] :- uri_string:is_path[Arg0, Out].
+
+  normalize[Arg0, Out] :- uri_string:normalize[Arg0, Out].
+
+  normalize[Arg0, Arg1, Out] :- uri_string:normalize[Arg0, Arg1, Out].
+
+  parse[Arg0, Out] :- uri_string:parse[Arg0, Out].
+
+  percent_decode[Arg0, Out] :- uri_string:percent_decode[Arg0, Out].
+
+  quote[Arg0, Out] :- uri_string:quote[Arg0, Out].
+
+  quote[Arg0, Arg1, Out] :- uri_string:quote[Arg0, Arg1, Out].
+
+  recompose[Arg0, Out] :- uri_string:recompose[Arg0, Out].
+
+  resolve[Arg0, Arg1, Out] :- uri_string:resolve[Arg0, Arg1, Out].
+
+  resolve[Arg0, Arg1, Arg2, Out] :- uri_string:resolve[Arg0, Arg1, Arg2, Out].
+
+  transcode[Arg0, Arg1, Out] :- uri_string:transcode[Arg0, Arg1, Out].
+
+  unquote[Arg0, Out] :- uri_string:unquote[Arg0, Out].
+
+}.

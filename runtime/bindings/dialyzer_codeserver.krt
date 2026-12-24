@@ -1,0 +1,120 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_codeserver] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_codeserver, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    all_temp_modules[_, _].
+    delete[_, _].
+    extract_exported_types[_, _].
+    extract_records[_, _].
+    finalize_contracts[_, _].
+    finalize_exported_types[_, _, _].
+    finalize_records[_, _].
+    get_callbacks[_, _].
+    get_contracts[_, _].
+    get_exported_types_table[_, _].
+    get_exports[_, _].
+    get_next_core_label[_, _].
+    get_records_table[_, _].
+    get_temp_contracts[_, _, _].
+    get_temp_exported_types[_, _].
+    get_temp_records_table[_, _].
+    give_away[_, _, _].
+    insert[_, _, _, _].
+    insert_exports[_, _, _].
+    insert_fun_meta_info[_, _, _].
+    insert_temp_exported_types[_, _, _].
+    is_exported[_, _, _].
+    is_member_meta_info[_, _, _].
+    lookup_meta_info[_, _, _].
+    lookup_mfa_code[_, _, _].
+    lookup_mfa_contract[_, _, _].
+    lookup_mfa_var_label[_, _, _].
+    lookup_mod_code[_, _, _].
+    lookup_mod_contracts[_, _, _].
+    lookup_mod_records[_, _, _].
+    lookup_temp_mod_records[_, _, _].
+    new[_].
+    set_next_core_label[_, _, _].
+    store_contracts[_, _, _, _, _].
+    store_temp_contracts[_, _, _, _, _].
+    store_temp_records[_, _, _, _].
+    translate_fake_file[_, _, _, _].
+  }.
+
+  all_temp_modules[Arg0, Out] :- dialyzer_codeserver:all_temp_modules[Arg0, Out].
+
+  delete[Arg0, Out] :- dialyzer_codeserver:delete[Arg0, Out].
+
+  extract_exported_types[Arg0, Out] :- dialyzer_codeserver:extract_exported_types[Arg0, Out].
+
+  extract_records[Arg0, Out] :- dialyzer_codeserver:extract_records[Arg0, Out].
+
+  finalize_contracts[Arg0, Out] :- dialyzer_codeserver:finalize_contracts[Arg0, Out].
+
+  finalize_exported_types[Arg0, Arg1, Out] :- dialyzer_codeserver:finalize_exported_types[Arg0, Arg1, Out].
+
+  finalize_records[Arg0, Out] :- dialyzer_codeserver:finalize_records[Arg0, Out].
+
+  get_callbacks[Arg0, Out] :- dialyzer_codeserver:get_callbacks[Arg0, Out].
+
+  get_contracts[Arg0, Out] :- dialyzer_codeserver:get_contracts[Arg0, Out].
+
+  get_exported_types_table[Arg0, Out] :- dialyzer_codeserver:get_exported_types_table[Arg0, Out].
+
+  get_exports[Arg0, Out] :- dialyzer_codeserver:get_exports[Arg0, Out].
+
+  get_next_core_label[Arg0, Out] :- dialyzer_codeserver:get_next_core_label[Arg0, Out].
+
+  get_records_table[Arg0, Out] :- dialyzer_codeserver:get_records_table[Arg0, Out].
+
+  get_temp_contracts[Arg0, Arg1, Out] :- dialyzer_codeserver:get_temp_contracts[Arg0, Arg1, Out].
+
+  get_temp_exported_types[Arg0, Out] :- dialyzer_codeserver:get_temp_exported_types[Arg0, Out].
+
+  get_temp_records_table[Arg0, Out] :- dialyzer_codeserver:get_temp_records_table[Arg0, Out].
+
+  give_away[Arg0, Arg1, Out] :- dialyzer_codeserver:give_away[Arg0, Arg1, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- dialyzer_codeserver:insert[Arg0, Arg1, Arg2, Out].
+
+  insert_exports[Arg0, Arg1, Out] :- dialyzer_codeserver:insert_exports[Arg0, Arg1, Out].
+
+  insert_fun_meta_info[Arg0, Arg1, Out] :- dialyzer_codeserver:insert_fun_meta_info[Arg0, Arg1, Out].
+
+  insert_temp_exported_types[Arg0, Arg1, Out] :- dialyzer_codeserver:insert_temp_exported_types[Arg0, Arg1, Out].
+
+  is_exported[Arg0, Arg1, Out] :- dialyzer_codeserver:is_exported[Arg0, Arg1, Out].
+
+  is_member_meta_info[Arg0, Arg1, Out] :- dialyzer_codeserver:is_member_meta_info[Arg0, Arg1, Out].
+
+  lookup_meta_info[Arg0, Arg1, Out] :- dialyzer_codeserver:lookup_meta_info[Arg0, Arg1, Out].
+
+  lookup_mfa_code[Arg0, Arg1, Out] :- dialyzer_codeserver:lookup_mfa_code[Arg0, Arg1, Out].
+
+  lookup_mfa_contract[Arg0, Arg1, Out] :- dialyzer_codeserver:lookup_mfa_contract[Arg0, Arg1, Out].
+
+  lookup_mfa_var_label[Arg0, Arg1, Out] :- dialyzer_codeserver:lookup_mfa_var_label[Arg0, Arg1, Out].
+
+  lookup_mod_code[Arg0, Arg1, Out] :- dialyzer_codeserver:lookup_mod_code[Arg0, Arg1, Out].
+
+  lookup_mod_contracts[Arg0, Arg1, Out] :- dialyzer_codeserver:lookup_mod_contracts[Arg0, Arg1, Out].
+
+  lookup_mod_records[Arg0, Arg1, Out] :- dialyzer_codeserver:lookup_mod_records[Arg0, Arg1, Out].
+
+  lookup_temp_mod_records[Arg0, Arg1, Out] :- dialyzer_codeserver:lookup_temp_mod_records[Arg0, Arg1, Out].
+
+  new[Out] :- dialyzer_codeserver:new[Out].
+
+  set_next_core_label[Arg0, Arg1, Out] :- dialyzer_codeserver:set_next_core_label[Arg0, Arg1, Out].
+
+  store_contracts[Arg0, Arg1, Arg2, Arg3, Out] :- dialyzer_codeserver:store_contracts[Arg0, Arg1, Arg2, Arg3, Out].
+
+  store_temp_contracts[Arg0, Arg1, Arg2, Arg3, Out] :- dialyzer_codeserver:store_temp_contracts[Arg0, Arg1, Arg2, Arg3, Out].
+
+  store_temp_records[Arg0, Arg1, Arg2, Out] :- dialyzer_codeserver:store_temp_records[Arg0, Arg1, Arg2, Out].
+
+  translate_fake_file[Arg0, Arg1, Arg2, Out] :- dialyzer_codeserver:translate_fake_file[Arg0, Arg1, Arg2, Out].
+
+}.

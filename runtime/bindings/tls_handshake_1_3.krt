@@ -1,0 +1,171 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_handshake_1_3] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_handshake_1_3, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    calculate_client_early_traffic_secret[_, _, _].
+    calculate_client_early_traffic_secret[_, _, _, _, _, _].
+    calculate_exporter_master_secret[_, _].
+    calculate_handshake_secrets[_, _, _, _, _, _].
+    calculate_read_traffic_secrets[_, _].
+    calculate_write_traffic_secrets[_, _].
+    certificate[_, _, _, _, _, _].
+    certificate_request[_, _, _, _, _, _].
+    certificate_verify[_, _, _, _, _].
+    check_cert_sign_algo[_, _, _, _, _].
+    choose_ticket[_, _, _].
+    ciphers_for_early_data[_, _].
+    create_change_cipher_spec[_, _].
+    decode_handshake[_, _, _].
+    early_data_secret[_, _].
+    early_data_size[_, _].
+    encode_early_data[_, _, _].
+    encode_handshake[_, _].
+    encrypted_extensions[_, _].
+    finished[_, _].
+    forget_master_secret[_, _].
+    get_certificate_authorities[_, _].
+    get_certificate_params[_, _].
+    get_max_early_data[_, _].
+    get_pre_shared_key[_, _, _].
+    get_pre_shared_key[_, _, _, _, _].
+    get_pre_shared_key_early_data[_, _, _].
+    get_signature_scheme_list[_, _].
+    get_supported_groups[_, _].
+    get_ticket_data[_, _, _, _].
+    handle_pre_shared_key[_, _, _, _].
+    hs_traffic_secrets[_, _, _].
+    is_valid_binder[_, _, _, _, _].
+    key_update[_, _].
+    maybe_add_binders[_, _, _, _].
+    maybe_add_binders[_, _, _, _, _].
+    maybe_add_cookie_extension[_, _, _].
+    maybe_add_early_data_indication[_, _, _, _].
+    maybe_calculate_resumption_master_secret[_, _].
+    maybe_hello_retry_request[_, _, _].
+    path_validation[_, _, _, _, _, _, _, _, _, _, _].
+    prepare_connection[_, _].
+    process_certificate[_, _, _].
+    process_certificate_request[_, _, _].
+    replace_ch1_with_message_hash[_, _].
+    select_common_groups[_, _, _].
+    select_sign_algo[_, _, _, _, _, _].
+    server_hello[_, _, _, _, _, _].
+    set_client_random[_, _, _].
+    supported_groups_from_extensions[_, _].
+    update_start_state[_, _, _].
+    validate_finished[_, _, _].
+    verify_certificate_verify[_, _, _].
+    verify_signature_algorithm[_, _, _].
+  }.
+
+  calculate_client_early_traffic_secret[Arg0, Arg1, Out] :- tls_handshake_1_3:calculate_client_early_traffic_secret[Arg0, Arg1, Out].
+
+  calculate_client_early_traffic_secret[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_handshake_1_3:calculate_client_early_traffic_secret[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  calculate_exporter_master_secret[Arg0, Out] :- tls_handshake_1_3:calculate_exporter_master_secret[Arg0, Out].
+
+  calculate_handshake_secrets[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_handshake_1_3:calculate_handshake_secrets[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  calculate_read_traffic_secrets[Arg0, Out] :- tls_handshake_1_3:calculate_read_traffic_secrets[Arg0, Out].
+
+  calculate_write_traffic_secrets[Arg0, Out] :- tls_handshake_1_3:calculate_write_traffic_secrets[Arg0, Out].
+
+  certificate[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_handshake_1_3:certificate[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  certificate_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_handshake_1_3:certificate_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  certificate_verify[Arg0, Arg1, Arg2, Arg3, Out] :- tls_handshake_1_3:certificate_verify[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_cert_sign_algo[Arg0, Arg1, Arg2, Arg3, Out] :- tls_handshake_1_3:check_cert_sign_algo[Arg0, Arg1, Arg2, Arg3, Out].
+
+  choose_ticket[Arg0, Arg1, Out] :- tls_handshake_1_3:choose_ticket[Arg0, Arg1, Out].
+
+  ciphers_for_early_data[Arg0, Out] :- tls_handshake_1_3:ciphers_for_early_data[Arg0, Out].
+
+  create_change_cipher_spec[Arg0, Out] :- tls_handshake_1_3:create_change_cipher_spec[Arg0, Out].
+
+  decode_handshake[Arg0, Arg1, Out] :- tls_handshake_1_3:decode_handshake[Arg0, Arg1, Out].
+
+  early_data_secret[Arg0, Out] :- tls_handshake_1_3:early_data_secret[Arg0, Out].
+
+  early_data_size[Arg0, Out] :- tls_handshake_1_3:early_data_size[Arg0, Out].
+
+  encode_early_data[Arg0, Arg1, Out] :- tls_handshake_1_3:encode_early_data[Arg0, Arg1, Out].
+
+  encode_handshake[Arg0, Out] :- tls_handshake_1_3:encode_handshake[Arg0, Out].
+
+  encrypted_extensions[Arg0, Out] :- tls_handshake_1_3:encrypted_extensions[Arg0, Out].
+
+  finished[Arg0, Out] :- tls_handshake_1_3:finished[Arg0, Out].
+
+  forget_master_secret[Arg0, Out] :- tls_handshake_1_3:forget_master_secret[Arg0, Out].
+
+  get_certificate_authorities[Arg0, Out] :- tls_handshake_1_3:get_certificate_authorities[Arg0, Out].
+
+  get_certificate_params[Arg0, Out] :- tls_handshake_1_3:get_certificate_params[Arg0, Out].
+
+  get_max_early_data[Arg0, Out] :- tls_handshake_1_3:get_max_early_data[Arg0, Out].
+
+  get_pre_shared_key[Arg0, Arg1, Out] :- tls_handshake_1_3:get_pre_shared_key[Arg0, Arg1, Out].
+
+  get_pre_shared_key[Arg0, Arg1, Arg2, Arg3, Out] :- tls_handshake_1_3:get_pre_shared_key[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_pre_shared_key_early_data[Arg0, Arg1, Out] :- tls_handshake_1_3:get_pre_shared_key_early_data[Arg0, Arg1, Out].
+
+  get_signature_scheme_list[Arg0, Out] :- tls_handshake_1_3:get_signature_scheme_list[Arg0, Out].
+
+  get_supported_groups[Arg0, Out] :- tls_handshake_1_3:get_supported_groups[Arg0, Out].
+
+  get_ticket_data[Arg0, Arg1, Arg2, Out] :- tls_handshake_1_3:get_ticket_data[Arg0, Arg1, Arg2, Out].
+
+  handle_pre_shared_key[Arg0, Arg1, Arg2, Out] :- tls_handshake_1_3:handle_pre_shared_key[Arg0, Arg1, Arg2, Out].
+
+  hs_traffic_secrets[Arg0, Arg1, Out] :- tls_handshake_1_3:hs_traffic_secrets[Arg0, Arg1, Out].
+
+  is_valid_binder[Arg0, Arg1, Arg2, Arg3, Out] :- tls_handshake_1_3:is_valid_binder[Arg0, Arg1, Arg2, Arg3, Out].
+
+  key_update[Arg0, Out] :- tls_handshake_1_3:key_update[Arg0, Out].
+
+  maybe_add_binders[Arg0, Arg1, Arg2, Out] :- tls_handshake_1_3:maybe_add_binders[Arg0, Arg1, Arg2, Out].
+
+  maybe_add_binders[Arg0, Arg1, Arg2, Arg3, Out] :- tls_handshake_1_3:maybe_add_binders[Arg0, Arg1, Arg2, Arg3, Out].
+
+  maybe_add_cookie_extension[Arg0, Arg1, Out] :- tls_handshake_1_3:maybe_add_cookie_extension[Arg0, Arg1, Out].
+
+  maybe_add_early_data_indication[Arg0, Arg1, Arg2, Out] :- tls_handshake_1_3:maybe_add_early_data_indication[Arg0, Arg1, Arg2, Out].
+
+  maybe_calculate_resumption_master_secret[Arg0, Out] :- tls_handshake_1_3:maybe_calculate_resumption_master_secret[Arg0, Out].
+
+  maybe_hello_retry_request[Arg0, Arg1, Out] :- tls_handshake_1_3:maybe_hello_retry_request[Arg0, Arg1, Out].
+
+  path_validation[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- tls_handshake_1_3:path_validation[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  prepare_connection[Arg0, Out] :- tls_handshake_1_3:prepare_connection[Arg0, Out].
+
+  process_certificate[Arg0, Arg1, Out] :- tls_handshake_1_3:process_certificate[Arg0, Arg1, Out].
+
+  process_certificate_request[Arg0, Arg1, Out] :- tls_handshake_1_3:process_certificate_request[Arg0, Arg1, Out].
+
+  replace_ch1_with_message_hash[Arg0, Out] :- tls_handshake_1_3:replace_ch1_with_message_hash[Arg0, Out].
+
+  select_common_groups[Arg0, Arg1, Out] :- tls_handshake_1_3:select_common_groups[Arg0, Arg1, Out].
+
+  select_sign_algo[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_handshake_1_3:select_sign_algo[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  server_hello[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_handshake_1_3:server_hello[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  set_client_random[Arg0, Arg1, Out] :- tls_handshake_1_3:set_client_random[Arg0, Arg1, Out].
+
+  supported_groups_from_extensions[Arg0, Out] :- tls_handshake_1_3:supported_groups_from_extensions[Arg0, Out].
+
+  update_start_state[Arg0, Arg1, Out] :- tls_handshake_1_3:update_start_state[Arg0, Arg1, Out].
+
+  validate_finished[Arg0, Arg1, Out] :- tls_handshake_1_3:validate_finished[Arg0, Arg1, Out].
+
+  verify_certificate_verify[Arg0, Arg1, Out] :- tls_handshake_1_3:verify_certificate_verify[Arg0, Arg1, Out].
+
+  verify_signature_algorithm[Arg0, Arg1, Out] :- tls_handshake_1_3:verify_signature_algorithm[Arg0, Arg1, Out].
+
+}.

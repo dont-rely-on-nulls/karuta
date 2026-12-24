@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[seq_trace] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[seq_trace, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    get_system_tracer[_].
+    get_token[_].
+    get_token[_, _].
+    print[_, _].
+    print[_, _, _].
+    reset_trace[_].
+    set_system_tracer[_, _].
+    set_token[_, _].
+    set_token[_, _, _].
+  }.
+
+  get_system_tracer[Out] :- seq_trace:get_system_tracer[Out].
+
+  get_token[Out] :- seq_trace:get_token[Out].
+
+  get_token[Arg0, Out] :- seq_trace:get_token[Arg0, Out].
+
+  print[Arg0, Out] :- seq_trace:print[Arg0, Out].
+
+  print[Arg0, Arg1, Out] :- seq_trace:print[Arg0, Arg1, Out].
+
+  reset_trace[Out] :- seq_trace:reset_trace[Out].
+
+  set_system_tracer[Arg0, Out] :- seq_trace:set_system_tracer[Arg0, Out].
+
+  set_token[Arg0, Out] :- seq_trace:set_token[Arg0, Out].
+
+  set_token[Arg0, Arg1, Out] :- seq_trace:set_token[Arg0, Arg1, Out].
+
+}.

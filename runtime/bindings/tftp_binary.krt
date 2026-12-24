@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tftp_binary] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tftp_binary, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tftp-1.2.2.1/ebin"]] {
+    abort[_, _, _, _].
+    open[_, _, _, _, _, _, _].
+    prepare[_, _, _, _, _, _, _].
+    read[_, _].
+    write[_, _, _].
+  }.
+
+  abort[Arg0, Arg1, Arg2, Out] :- tftp_binary:abort[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- tftp_binary:open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  prepare[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- tftp_binary:prepare[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  read[Arg0, Out] :- tftp_binary:read[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- tftp_binary:write[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,114 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_messenger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_messenger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    call[_, _, _, _].
+    cancel[_, _, _].
+    cast[_, _, _, _].
+    cleanup[_, _, _].
+    connect[_, _, _, _, _].
+    connect[_, _, _, _, _, _].
+    connect_remote[_, _, _, _].
+    disconnect[_, _, _].
+    disconnect_local[_, _, _].
+    disconnect_remote[_, _, _, _].
+    encode_actions[_, _, _, _].
+    get_stats[_].
+    get_stats[_, _].
+    get_stats[_, _, _].
+    handle_long_request[_, _, _].
+    handle_request[_, _, _].
+    pending_timeout[_, _, _, _].
+    process_received_message[_, _, _, _, _].
+    process_received_message[_, _, _, _, _, _].
+    process_received_message[_, _, _, _, _, _, _].
+    receive_message[_, _, _, _, _].
+    receive_message[_, _, _, _, _, _].
+    receive_reply_remote[_, _, _].
+    receive_reply_remote[_, _, _, _].
+    reply_timeout[_, _, _, _].
+    request_keep_alive_timeout[_, _, _].
+    request_timeout[_, _, _].
+    reset_stats[_].
+    reset_stats[_, _].
+    segment_timeout[_, _, _, _].
+    send_request_remote[_, _, _, _, _].
+    test_reply[_, _, _, _, _, _].
+    test_request[_, _, _, _, _, _].
+    which_replies[_, _].
+    which_requests[_, _].
+  }.
+
+  call[Arg0, Arg1, Arg2, Out] :- megaco_messenger:call[Arg0, Arg1, Arg2, Out].
+
+  cancel[Arg0, Arg1, Out] :- megaco_messenger:cancel[Arg0, Arg1, Out].
+
+  cast[Arg0, Arg1, Arg2, Out] :- megaco_messenger:cast[Arg0, Arg1, Arg2, Out].
+
+  cleanup[Arg0, Arg1, Out] :- megaco_messenger:cleanup[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_messenger:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_messenger:connect[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  connect_remote[Arg0, Arg1, Arg2, Out] :- megaco_messenger:connect_remote[Arg0, Arg1, Arg2, Out].
+
+  disconnect[Arg0, Arg1, Out] :- megaco_messenger:disconnect[Arg0, Arg1, Out].
+
+  disconnect_local[Arg0, Arg1, Out] :- megaco_messenger:disconnect_local[Arg0, Arg1, Out].
+
+  disconnect_remote[Arg0, Arg1, Arg2, Out] :- megaco_messenger:disconnect_remote[Arg0, Arg1, Arg2, Out].
+
+  encode_actions[Arg0, Arg1, Arg2, Out] :- megaco_messenger:encode_actions[Arg0, Arg1, Arg2, Out].
+
+  get_stats[Out] :- megaco_messenger:get_stats[Out].
+
+  get_stats[Arg0, Out] :- megaco_messenger:get_stats[Arg0, Out].
+
+  get_stats[Arg0, Arg1, Out] :- megaco_messenger:get_stats[Arg0, Arg1, Out].
+
+  handle_long_request[Arg0, Arg1, Out] :- megaco_messenger:handle_long_request[Arg0, Arg1, Out].
+
+  handle_request[Arg0, Arg1, Out] :- megaco_messenger:handle_request[Arg0, Arg1, Out].
+
+  pending_timeout[Arg0, Arg1, Arg2, Out] :- megaco_messenger:pending_timeout[Arg0, Arg1, Arg2, Out].
+
+  process_received_message[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_messenger:process_received_message[Arg0, Arg1, Arg2, Arg3, Out].
+
+  process_received_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_messenger:process_received_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  process_received_message[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- megaco_messenger:process_received_message[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  receive_message[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_messenger:receive_message[Arg0, Arg1, Arg2, Arg3, Out].
+
+  receive_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_messenger:receive_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  receive_reply_remote[Arg0, Arg1, Out] :- megaco_messenger:receive_reply_remote[Arg0, Arg1, Out].
+
+  receive_reply_remote[Arg0, Arg1, Arg2, Out] :- megaco_messenger:receive_reply_remote[Arg0, Arg1, Arg2, Out].
+
+  reply_timeout[Arg0, Arg1, Arg2, Out] :- megaco_messenger:reply_timeout[Arg0, Arg1, Arg2, Out].
+
+  request_keep_alive_timeout[Arg0, Arg1, Out] :- megaco_messenger:request_keep_alive_timeout[Arg0, Arg1, Out].
+
+  request_timeout[Arg0, Arg1, Out] :- megaco_messenger:request_timeout[Arg0, Arg1, Out].
+
+  reset_stats[Out] :- megaco_messenger:reset_stats[Out].
+
+  reset_stats[Arg0, Out] :- megaco_messenger:reset_stats[Arg0, Out].
+
+  segment_timeout[Arg0, Arg1, Arg2, Out] :- megaco_messenger:segment_timeout[Arg0, Arg1, Arg2, Out].
+
+  send_request_remote[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_messenger:send_request_remote[Arg0, Arg1, Arg2, Arg3, Out].
+
+  test_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_messenger:test_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  test_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_messenger:test_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  which_replies[Arg0, Out] :- megaco_messenger:which_replies[Arg0, Out].
+
+  which_requests[Arg0, Out] :- megaco_messenger:which_requests[Arg0, Out].
+
+}.

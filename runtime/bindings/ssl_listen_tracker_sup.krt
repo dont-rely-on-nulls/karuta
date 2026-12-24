@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_listen_tracker_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_listen_tracker_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    init[_, _].
+    start_child[_, _].
+    start_child_dist[_, _].
+    start_link[_].
+    start_link_dist[_].
+  }.
+
+  init[Arg0, Out] :- ssl_listen_tracker_sup:init[Arg0, Out].
+
+  start_child[Arg0, Out] :- ssl_listen_tracker_sup:start_child[Arg0, Out].
+
+  start_child_dist[Arg0, Out] :- ssl_listen_tracker_sup:start_child_dist[Arg0, Out].
+
+  start_link[Out] :- ssl_listen_tracker_sup:start_link[Out].
+
+  start_link_dist[Out] :- ssl_listen_tracker_sup:start_link_dist[Out].
+
+}.

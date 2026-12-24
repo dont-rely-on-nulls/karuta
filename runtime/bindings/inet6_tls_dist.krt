@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet6_tls_dist] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet6_tls_dist, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    accept[_, _].
+    accept_connection[_, _, _, _, _, _].
+    address[_].
+    childspecs[_].
+    close[_, _].
+    listen[_, _, _].
+    select[_, _].
+    setup[_, _, _, _, _, _].
+  }.
+
+  accept[Arg0, Out] :- inet6_tls_dist:accept[Arg0, Out].
+
+  accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet6_tls_dist:accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  address[Out] :- inet6_tls_dist:address[Out].
+
+  childspecs[Out] :- inet6_tls_dist:childspecs[Out].
+
+  close[Arg0, Out] :- inet6_tls_dist:close[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- inet6_tls_dist:listen[Arg0, Arg1, Out].
+
+  select[Arg0, Out] :- inet6_tls_dist:select[Arg0, Out].
+
+  setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet6_tls_dist:setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

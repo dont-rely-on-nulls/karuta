@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxCalendarDateAttr] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxCalendarDateAttr, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getBackgroundColour[_, _].
+    getBorder[_, _].
+    getBorderColour[_, _].
+    getFont[_, _].
+    getTextColour[_, _].
+    hasBackgroundColour[_, _].
+    hasBorder[_, _].
+    hasBorderColour[_, _].
+    hasFont[_, _].
+    hasTextColour[_, _].
+    isHoliday[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    parent_class[_, _].
+    setBackgroundColour[_, _, _].
+    setBorder[_, _, _].
+    setBorderColour[_, _, _].
+    setFont[_, _, _].
+    setHoliday[_, _, _].
+    setTextColour[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxCalendarDateAttr:destroy[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxCalendarDateAttr:getBackgroundColour[Arg0, Out].
+
+  getBorder[Arg0, Out] :- wxCalendarDateAttr:getBorder[Arg0, Out].
+
+  getBorderColour[Arg0, Out] :- wxCalendarDateAttr:getBorderColour[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxCalendarDateAttr:getFont[Arg0, Out].
+
+  getTextColour[Arg0, Out] :- wxCalendarDateAttr:getTextColour[Arg0, Out].
+
+  hasBackgroundColour[Arg0, Out] :- wxCalendarDateAttr:hasBackgroundColour[Arg0, Out].
+
+  hasBorder[Arg0, Out] :- wxCalendarDateAttr:hasBorder[Arg0, Out].
+
+  hasBorderColour[Arg0, Out] :- wxCalendarDateAttr:hasBorderColour[Arg0, Out].
+
+  hasFont[Arg0, Out] :- wxCalendarDateAttr:hasFont[Arg0, Out].
+
+  hasTextColour[Arg0, Out] :- wxCalendarDateAttr:hasTextColour[Arg0, Out].
+
+  isHoliday[Arg0, Out] :- wxCalendarDateAttr:isHoliday[Arg0, Out].
+
+  new[Out] :- wxCalendarDateAttr:new[Out].
+
+  new[Arg0, Out] :- wxCalendarDateAttr:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxCalendarDateAttr:new[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxCalendarDateAttr:parent_class[Arg0, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxCalendarDateAttr:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBorder[Arg0, Arg1, Out] :- wxCalendarDateAttr:setBorder[Arg0, Arg1, Out].
+
+  setBorderColour[Arg0, Arg1, Out] :- wxCalendarDateAttr:setBorderColour[Arg0, Arg1, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxCalendarDateAttr:setFont[Arg0, Arg1, Out].
+
+  setHoliday[Arg0, Arg1, Out] :- wxCalendarDateAttr:setHoliday[Arg0, Arg1, Out].
+
+  setTextColour[Arg0, Arg1, Out] :- wxCalendarDateAttr:setTextColour[Arg0, Arg1, Out].
+
+}.

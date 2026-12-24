@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_checkpoint] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_checkpoint, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    activate[_, _].
+    call[_, _, _].
+    cast[_, _, _].
+    checkpoints[_].
+    deactivate[_, _].
+    deactivate[_, _, _].
+    init[_, _].
+    iterate[_, _, _, _, _, _, _].
+    most_local_node[_, _, _].
+    really_retain[_, _, _].
+    remote_deactivate[_, _].
+    start[_, _].
+    stop[_].
+    stop_iteration[_, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    tables_and_cookie[_, _].
+    tm_add_copy[_, _, _].
+    tm_change_table_copy_type[_, _, _, _].
+    tm_del_copy[_, _, _].
+    tm_enter_pending[_, _].
+    tm_enter_pending[_, _, _, _].
+    tm_exit_pending[_, _].
+    tm_mnesia_down[_, _].
+    tm_prepare[_, _].
+    tm_retain[_, _, _, _, _].
+    tm_retain[_, _, _, _, _, _].
+  }.
+
+  activate[Arg0, Out] :- mnesia_checkpoint:activate[Arg0, Out].
+
+  call[Arg0, Arg1, Out] :- mnesia_checkpoint:call[Arg0, Arg1, Out].
+
+  cast[Arg0, Arg1, Out] :- mnesia_checkpoint:cast[Arg0, Arg1, Out].
+
+  checkpoints[Out] :- mnesia_checkpoint:checkpoints[Out].
+
+  deactivate[Arg0, Out] :- mnesia_checkpoint:deactivate[Arg0, Out].
+
+  deactivate[Arg0, Arg1, Out] :- mnesia_checkpoint:deactivate[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- mnesia_checkpoint:init[Arg0, Out].
+
+  iterate[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_checkpoint:iterate[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  most_local_node[Arg0, Arg1, Out] :- mnesia_checkpoint:most_local_node[Arg0, Arg1, Out].
+
+  really_retain[Arg0, Arg1, Out] :- mnesia_checkpoint:really_retain[Arg0, Arg1, Out].
+
+  remote_deactivate[Arg0, Out] :- mnesia_checkpoint:remote_deactivate[Arg0, Out].
+
+  start[Arg0, Out] :- mnesia_checkpoint:start[Arg0, Out].
+
+  stop[Out] :- mnesia_checkpoint:stop[Out].
+
+  stop_iteration[Arg0, Out] :- mnesia_checkpoint:stop_iteration[Arg0, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_checkpoint:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- mnesia_checkpoint:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_checkpoint:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tables_and_cookie[Arg0, Out] :- mnesia_checkpoint:tables_and_cookie[Arg0, Out].
+
+  tm_add_copy[Arg0, Arg1, Out] :- mnesia_checkpoint:tm_add_copy[Arg0, Arg1, Out].
+
+  tm_change_table_copy_type[Arg0, Arg1, Arg2, Out] :- mnesia_checkpoint:tm_change_table_copy_type[Arg0, Arg1, Arg2, Out].
+
+  tm_del_copy[Arg0, Arg1, Out] :- mnesia_checkpoint:tm_del_copy[Arg0, Arg1, Out].
+
+  tm_enter_pending[Arg0, Out] :- mnesia_checkpoint:tm_enter_pending[Arg0, Out].
+
+  tm_enter_pending[Arg0, Arg1, Arg2, Out] :- mnesia_checkpoint:tm_enter_pending[Arg0, Arg1, Arg2, Out].
+
+  tm_exit_pending[Arg0, Out] :- mnesia_checkpoint:tm_exit_pending[Arg0, Out].
+
+  tm_mnesia_down[Arg0, Out] :- mnesia_checkpoint:tm_mnesia_down[Arg0, Out].
+
+  tm_prepare[Arg0, Out] :- mnesia_checkpoint:tm_prepare[Arg0, Out].
+
+  tm_retain[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_checkpoint:tm_retain[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tm_retain[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_checkpoint:tm_retain[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

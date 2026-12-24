@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_snmp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_snmp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    get_next_values[_, _, _, _].
+    get_values[_, _, _, _].
+    load_mibs[_, _].
+    register_agents[_, _, _].
+    register_users[_, _, _].
+    register_usm_users[_, _, _].
+    set_info[_, _].
+    set_values[_, _, _, _, _].
+    start[_, _, _].
+    start[_, _, _, _].
+    stop[_, _].
+    unload_mibs[_, _].
+    unregister_agents[_, _].
+    unregister_agents[_, _, _].
+    unregister_users[_, _].
+    unregister_users[_, _, _].
+    unregister_usm_users[_, _].
+    unregister_usm_users[_, _, _].
+  }.
+
+  get_next_values[Arg0, Arg1, Arg2, Out] :- ct_snmp:get_next_values[Arg0, Arg1, Arg2, Out].
+
+  get_values[Arg0, Arg1, Arg2, Out] :- ct_snmp:get_values[Arg0, Arg1, Arg2, Out].
+
+  load_mibs[Arg0, Out] :- ct_snmp:load_mibs[Arg0, Out].
+
+  register_agents[Arg0, Arg1, Out] :- ct_snmp:register_agents[Arg0, Arg1, Out].
+
+  register_users[Arg0, Arg1, Out] :- ct_snmp:register_users[Arg0, Arg1, Out].
+
+  register_usm_users[Arg0, Arg1, Out] :- ct_snmp:register_usm_users[Arg0, Arg1, Out].
+
+  set_info[Arg0, Out] :- ct_snmp:set_info[Arg0, Out].
+
+  set_values[Arg0, Arg1, Arg2, Arg3, Out] :- ct_snmp:set_values[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Arg0, Arg1, Out] :- ct_snmp:start[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- ct_snmp:start[Arg0, Arg1, Arg2, Out].
+
+  stop[Arg0, Out] :- ct_snmp:stop[Arg0, Out].
+
+  unload_mibs[Arg0, Out] :- ct_snmp:unload_mibs[Arg0, Out].
+
+  unregister_agents[Arg0, Out] :- ct_snmp:unregister_agents[Arg0, Out].
+
+  unregister_agents[Arg0, Arg1, Out] :- ct_snmp:unregister_agents[Arg0, Arg1, Out].
+
+  unregister_users[Arg0, Out] :- ct_snmp:unregister_users[Arg0, Out].
+
+  unregister_users[Arg0, Arg1, Out] :- ct_snmp:unregister_users[Arg0, Arg1, Out].
+
+  unregister_usm_users[Arg0, Out] :- ct_snmp:unregister_usm_users[Arg0, Out].
+
+  unregister_usm_users[Arg0, Arg1, Out] :- ct_snmp:unregister_usm_users[Arg0, Arg1, Out].
+
+}.

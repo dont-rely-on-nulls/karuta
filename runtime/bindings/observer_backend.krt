@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[observer_backend] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[observer_backend, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    etop_collect[_, _].
+    fetch_stats[_, _, _].
+    get_port_list[_].
+    get_socket_list[_].
+    get_table[_, _, _, _].
+    get_table_list[_, _, _].
+    procs_info[_, _].
+    socket_info[_].
+    sys_info[_].
+    ttb_fetch[_, _, _].
+    ttb_fetch[_, _, _, _].
+    ttb_get_filenames[_, _].
+    ttb_init_node[_, _, _, _].
+    ttb_resume_trace[_].
+    ttb_stop[_, _].
+    ttb_write_binary[_, _, _].
+    ttb_write_trace_info[_, _, _, _].
+    vsn[_].
+  }.
+
+  etop_collect[Arg0, Out] :- observer_backend:etop_collect[Arg0, Out].
+
+  fetch_stats[Arg0, Arg1, Out] :- observer_backend:fetch_stats[Arg0, Arg1, Out].
+
+  get_port_list[Out] :- observer_backend:get_port_list[Out].
+
+  get_socket_list[Out] :- observer_backend:get_socket_list[Out].
+
+  get_table[Arg0, Arg1, Arg2, Out] :- observer_backend:get_table[Arg0, Arg1, Arg2, Out].
+
+  get_table_list[Arg0, Arg1, Out] :- observer_backend:get_table_list[Arg0, Arg1, Out].
+
+  procs_info[Arg0, Out] :- observer_backend:procs_info[Arg0, Out].
+
+  socket_info[Out] :- observer_backend:socket_info[Out].
+
+  sys_info[Out] :- observer_backend:sys_info[Out].
+
+  ttb_fetch[Arg0, Arg1, Out] :- observer_backend:ttb_fetch[Arg0, Arg1, Out].
+
+  ttb_fetch[Arg0, Arg1, Arg2, Out] :- observer_backend:ttb_fetch[Arg0, Arg1, Arg2, Out].
+
+  ttb_get_filenames[Arg0, Out] :- observer_backend:ttb_get_filenames[Arg0, Out].
+
+  ttb_init_node[Arg0, Arg1, Arg2, Out] :- observer_backend:ttb_init_node[Arg0, Arg1, Arg2, Out].
+
+  ttb_resume_trace[Out] :- observer_backend:ttb_resume_trace[Out].
+
+  ttb_stop[Arg0, Out] :- observer_backend:ttb_stop[Arg0, Out].
+
+  ttb_write_binary[Arg0, Arg1, Out] :- observer_backend:ttb_write_binary[Arg0, Arg1, Out].
+
+  ttb_write_trace_info[Arg0, Arg1, Arg2, Out] :- observer_backend:ttb_write_trace_info[Arg0, Arg1, Arg2, Out].
+
+  vsn[Out] :- observer_backend:vsn[Out].
+
+}.

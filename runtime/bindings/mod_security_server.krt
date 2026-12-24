@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mod_security_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mod_security_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    block_user[_, _, _, _, _, _].
+    check_blocked_user[_, _, _, _, _, _, _].
+    code_change[_, _, _, _].
+    delete_tables[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    list_auth_users[_, _, _].
+    list_auth_users[_, _, _, _].
+    list_blocked_users[_, _, _].
+    list_blocked_users[_, _, _, _].
+    new_table[_, _, _, _, _].
+    start[_, _, _, _].
+    start_link[_, _, _, _].
+    stop[_, _, _].
+    stop[_, _, _, _].
+    store_failed_auth[_, _, _, _, _, _, _].
+    store_successful_auth[_, _, _, _, _, _].
+    terminate[_, _, _].
+    unblock_user[_, _, _, _].
+    unblock_user[_, _, _, _, _].
+  }.
+
+  block_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_security_server:block_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  check_blocked_user[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mod_security_server:check_blocked_user[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- mod_security_server:code_change[Arg0, Arg1, Arg2, Out].
+
+  delete_tables[Arg0, Arg1, Arg2, Out] :- mod_security_server:delete_tables[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- mod_security_server:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- mod_security_server:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- mod_security_server:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- mod_security_server:init[Arg0, Out].
+
+  list_auth_users[Arg0, Arg1, Out] :- mod_security_server:list_auth_users[Arg0, Arg1, Out].
+
+  list_auth_users[Arg0, Arg1, Arg2, Out] :- mod_security_server:list_auth_users[Arg0, Arg1, Arg2, Out].
+
+  list_blocked_users[Arg0, Arg1, Out] :- mod_security_server:list_blocked_users[Arg0, Arg1, Out].
+
+  list_blocked_users[Arg0, Arg1, Arg2, Out] :- mod_security_server:list_blocked_users[Arg0, Arg1, Arg2, Out].
+
+  new_table[Arg0, Arg1, Arg2, Arg3, Out] :- mod_security_server:new_table[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- mod_security_server:start[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- mod_security_server:start_link[Arg0, Arg1, Arg2, Out].
+
+  stop[Arg0, Arg1, Out] :- mod_security_server:stop[Arg0, Arg1, Out].
+
+  stop[Arg0, Arg1, Arg2, Out] :- mod_security_server:stop[Arg0, Arg1, Arg2, Out].
+
+  store_failed_auth[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mod_security_server:store_failed_auth[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  store_successful_auth[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_security_server:store_successful_auth[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  terminate[Arg0, Arg1, Out] :- mod_security_server:terminate[Arg0, Arg1, Out].
+
+  unblock_user[Arg0, Arg1, Arg2, Out] :- mod_security_server:unblock_user[Arg0, Arg1, Arg2, Out].
+
+  unblock_user[Arg0, Arg1, Arg2, Arg3, Out] :- mod_security_server:unblock_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxSizerFlags] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxSizerFlags, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    align[_, _, _].
+    border[_, _].
+    border[_, _, _].
+    border[_, _, _, _].
+    center[_, _].
+    centre[_, _].
+    destroy[_, _].
+    expand[_, _].
+    left[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    proportion[_, _, _].
+    right[_, _].
+  }.
+
+  align[Arg0, Arg1, Out] :- wxSizerFlags:align[Arg0, Arg1, Out].
+
+  border[Arg0, Out] :- wxSizerFlags:border[Arg0, Out].
+
+  border[Arg0, Arg1, Out] :- wxSizerFlags:border[Arg0, Arg1, Out].
+
+  border[Arg0, Arg1, Arg2, Out] :- wxSizerFlags:border[Arg0, Arg1, Arg2, Out].
+
+  center[Arg0, Out] :- wxSizerFlags:center[Arg0, Out].
+
+  centre[Arg0, Out] :- wxSizerFlags:centre[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxSizerFlags:destroy[Arg0, Out].
+
+  expand[Arg0, Out] :- wxSizerFlags:expand[Arg0, Out].
+
+  left[Arg0, Out] :- wxSizerFlags:left[Arg0, Out].
+
+  new[Out] :- wxSizerFlags:new[Out].
+
+  new[Arg0, Out] :- wxSizerFlags:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxSizerFlags:parent_class[Arg0, Out].
+
+  proportion[Arg0, Arg1, Out] :- wxSizerFlags:proportion[Arg0, Arg1, Out].
+
+  right[Arg0, Out] :- wxSizerFlags:right[Arg0, Out].
+
+}.

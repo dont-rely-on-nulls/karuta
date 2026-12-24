@@ -1,0 +1,174 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxMenu] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxMenu, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    'Destroy'[_, _, _].
+    append[_, _, _].
+    append[_, _, _, _].
+    append[_, _, _, _, _].
+    append[_, _, _, _, _, _].
+    appendCheckItem[_, _, _, _].
+    appendCheckItem[_, _, _, _, _].
+    appendRadioItem[_, _, _, _].
+    appendRadioItem[_, _, _, _, _].
+    appendSeparator[_, _].
+    break[_, _].
+    check[_, _, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    delete[_, _, _].
+    destroy[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    enable[_, _, _, _].
+    findItem[_, _, _].
+    findItemByPosition[_, _, _].
+    getHelpString[_, _, _].
+    getLabel[_, _, _].
+    getMenuItemCount[_, _].
+    getMenuItems[_, _].
+    getTitle[_, _].
+    insert[_, _, _, _].
+    insert[_, _, _, _, _].
+    insert[_, _, _, _, _, _].
+    insert[_, _, _, _, _, _, _].
+    insertCheckItem[_, _, _, _, _].
+    insertCheckItem[_, _, _, _, _, _].
+    insertRadioItem[_, _, _, _, _].
+    insertRadioItem[_, _, _, _, _, _].
+    insertSeparator[_, _, _].
+    isChecked[_, _, _].
+    isEnabled[_, _, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    parent_class[_, _].
+    prepend[_, _, _].
+    prepend[_, _, _, _].
+    prepend[_, _, _, _, _].
+    prepend[_, _, _, _, _, _].
+    prependCheckItem[_, _, _, _].
+    prependCheckItem[_, _, _, _, _].
+    prependRadioItem[_, _, _, _].
+    prependRadioItem[_, _, _, _, _].
+    prependSeparator[_, _].
+    remove[_, _, _].
+    setHelpString[_, _, _, _].
+    setLabel[_, _, _, _].
+    setTitle[_, _, _].
+  }.
+
+  'Destroy'[Arg0, Arg1, Out] :- wxMenu:'Destroy'[Arg0, Arg1, Out].
+
+  append[Arg0, Arg1, Out] :- wxMenu:append[Arg0, Arg1, Out].
+
+  append[Arg0, Arg1, Arg2, Out] :- wxMenu:append[Arg0, Arg1, Arg2, Out].
+
+  append[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:append[Arg0, Arg1, Arg2, Arg3, Out].
+
+  append[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMenu:append[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  appendCheckItem[Arg0, Arg1, Arg2, Out] :- wxMenu:appendCheckItem[Arg0, Arg1, Arg2, Out].
+
+  appendCheckItem[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:appendCheckItem[Arg0, Arg1, Arg2, Arg3, Out].
+
+  appendRadioItem[Arg0, Arg1, Arg2, Out] :- wxMenu:appendRadioItem[Arg0, Arg1, Arg2, Out].
+
+  appendRadioItem[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:appendRadioItem[Arg0, Arg1, Arg2, Arg3, Out].
+
+  appendSeparator[Arg0, Out] :- wxMenu:appendSeparator[Arg0, Out].
+
+  break[Arg0, Out] :- wxMenu:break[Arg0, Out].
+
+  check[Arg0, Arg1, Arg2, Out] :- wxMenu:check[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Out] :- wxMenu:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxMenu:connect[Arg0, Arg1, Arg2, Out].
+
+  delete[Arg0, Arg1, Out] :- wxMenu:delete[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxMenu:destroy[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxMenu:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxMenu:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxMenu:disconnect[Arg0, Arg1, Arg2, Out].
+
+  enable[Arg0, Arg1, Arg2, Out] :- wxMenu:enable[Arg0, Arg1, Arg2, Out].
+
+  findItem[Arg0, Arg1, Out] :- wxMenu:findItem[Arg0, Arg1, Out].
+
+  findItemByPosition[Arg0, Arg1, Out] :- wxMenu:findItemByPosition[Arg0, Arg1, Out].
+
+  getHelpString[Arg0, Arg1, Out] :- wxMenu:getHelpString[Arg0, Arg1, Out].
+
+  getLabel[Arg0, Arg1, Out] :- wxMenu:getLabel[Arg0, Arg1, Out].
+
+  getMenuItemCount[Arg0, Out] :- wxMenu:getMenuItemCount[Arg0, Out].
+
+  getMenuItems[Arg0, Out] :- wxMenu:getMenuItems[Arg0, Out].
+
+  getTitle[Arg0, Out] :- wxMenu:getTitle[Arg0, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- wxMenu:insert[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:insert[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMenu:insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxMenu:insert[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  insertCheckItem[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:insertCheckItem[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insertCheckItem[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMenu:insertCheckItem[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  insertRadioItem[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:insertRadioItem[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insertRadioItem[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMenu:insertRadioItem[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  insertSeparator[Arg0, Arg1, Out] :- wxMenu:insertSeparator[Arg0, Arg1, Out].
+
+  isChecked[Arg0, Arg1, Out] :- wxMenu:isChecked[Arg0, Arg1, Out].
+
+  isEnabled[Arg0, Arg1, Out] :- wxMenu:isEnabled[Arg0, Arg1, Out].
+
+  new[Out] :- wxMenu:new[Out].
+
+  new[Arg0, Out] :- wxMenu:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxMenu:new[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxMenu:parent_class[Arg0, Out].
+
+  prepend[Arg0, Arg1, Out] :- wxMenu:prepend[Arg0, Arg1, Out].
+
+  prepend[Arg0, Arg1, Arg2, Out] :- wxMenu:prepend[Arg0, Arg1, Arg2, Out].
+
+  prepend[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:prepend[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prepend[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMenu:prepend[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  prependCheckItem[Arg0, Arg1, Arg2, Out] :- wxMenu:prependCheckItem[Arg0, Arg1, Arg2, Out].
+
+  prependCheckItem[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:prependCheckItem[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prependRadioItem[Arg0, Arg1, Arg2, Out] :- wxMenu:prependRadioItem[Arg0, Arg1, Arg2, Out].
+
+  prependRadioItem[Arg0, Arg1, Arg2, Arg3, Out] :- wxMenu:prependRadioItem[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prependSeparator[Arg0, Out] :- wxMenu:prependSeparator[Arg0, Out].
+
+  remove[Arg0, Arg1, Out] :- wxMenu:remove[Arg0, Arg1, Out].
+
+  setHelpString[Arg0, Arg1, Arg2, Out] :- wxMenu:setHelpString[Arg0, Arg1, Arg2, Out].
+
+  setLabel[Arg0, Arg1, Arg2, Out] :- wxMenu:setLabel[Arg0, Arg1, Arg2, Out].
+
+  setTitle[Arg0, Arg1, Out] :- wxMenu:setTitle[Arg0, Arg1, Out].
+
+}.

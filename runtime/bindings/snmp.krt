@@ -1,0 +1,147 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    bits_to_octet_string[_, _].
+    change_log_size[_, _, _].
+    config[_].
+    date_and_time[_].
+    date_and_time_to_string[_, _].
+    date_and_time_to_string[_, _, _].
+    date_and_time_to_string2[_, _].
+    date_and_time_to_universal_time_dst[_, _].
+    disable_trace[_].
+    enable_trace[_].
+    local_time_to_date_and_time_dst[_, _].
+    localize_key[_, _, _, _].
+    log_to_io[_, _, _, _, _].
+    log_to_io[_, _, _, _, _, _].
+    log_to_io[_, _, _, _, _, _, _].
+    log_to_io[_, _, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _, _, _].
+    octet_string_to_bits[_, _].
+    passwd2localized_key[_, _, _, _].
+    print_version_info[_].
+    print_version_info[_, _].
+    print_versions[_, _].
+    print_versions[_, _, _].
+    read_mib[_, _].
+    reset_trace[_, _].
+    set_trace[_, _].
+    set_trace[_, _, _].
+    set_trace[_, _, _, _].
+    start[_].
+    start[_, _].
+    start_agent[_].
+    start_agent[_, _].
+    start_manager[_].
+    start_manager[_, _].
+    stop[_].
+    str_apply[_, _].
+    sys_up_time[_, _].
+    system_start_time[_, _].
+    universal_time_to_date_and_time[_, _].
+    validate_date_and_time[_, _].
+    validate_date_and_time[_, _, _].
+    versions1[_].
+    versions2[_].
+  }.
+
+  bits_to_octet_string[Arg0, Out] :- snmp:bits_to_octet_string[Arg0, Out].
+
+  change_log_size[Arg0, Arg1, Out] :- snmp:change_log_size[Arg0, Arg1, Out].
+
+  config[Out] :- snmp:config[Out].
+
+  date_and_time[Out] :- snmp:date_and_time[Out].
+
+  date_and_time_to_string[Arg0, Out] :- snmp:date_and_time_to_string[Arg0, Out].
+
+  date_and_time_to_string[Arg0, Arg1, Out] :- snmp:date_and_time_to_string[Arg0, Arg1, Out].
+
+  date_and_time_to_string2[Arg0, Out] :- snmp:date_and_time_to_string2[Arg0, Out].
+
+  date_and_time_to_universal_time_dst[Arg0, Out] :- snmp:date_and_time_to_universal_time_dst[Arg0, Out].
+
+  disable_trace[Out] :- snmp:disable_trace[Out].
+
+  enable_trace[Out] :- snmp:enable_trace[Out].
+
+  local_time_to_date_and_time_dst[Arg0, Out] :- snmp:local_time_to_date_and_time_dst[Arg0, Out].
+
+  localize_key[Arg0, Arg1, Arg2, Out] :- snmp:localize_key[Arg0, Arg1, Arg2, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Out] :- snmp:log_to_io[Arg0, Arg1, Arg2, Arg3, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmp:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmp:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmp:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  octet_string_to_bits[Arg0, Out] :- snmp:octet_string_to_bits[Arg0, Out].
+
+  passwd2localized_key[Arg0, Arg1, Arg2, Out] :- snmp:passwd2localized_key[Arg0, Arg1, Arg2, Out].
+
+  print_version_info[Out] :- snmp:print_version_info[Out].
+
+  print_version_info[Arg0, Out] :- snmp:print_version_info[Arg0, Out].
+
+  print_versions[Arg0, Out] :- snmp:print_versions[Arg0, Out].
+
+  print_versions[Arg0, Arg1, Out] :- snmp:print_versions[Arg0, Arg1, Out].
+
+  read_mib[Arg0, Out] :- snmp:read_mib[Arg0, Out].
+
+  reset_trace[Arg0, Out] :- snmp:reset_trace[Arg0, Out].
+
+  set_trace[Arg0, Out] :- snmp:set_trace[Arg0, Out].
+
+  set_trace[Arg0, Arg1, Out] :- snmp:set_trace[Arg0, Arg1, Out].
+
+  set_trace[Arg0, Arg1, Arg2, Out] :- snmp:set_trace[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- snmp:start[Out].
+
+  start[Arg0, Out] :- snmp:start[Arg0, Out].
+
+  start_agent[Out] :- snmp:start_agent[Out].
+
+  start_agent[Arg0, Out] :- snmp:start_agent[Arg0, Out].
+
+  start_manager[Out] :- snmp:start_manager[Out].
+
+  start_manager[Arg0, Out] :- snmp:start_manager[Arg0, Out].
+
+  stop[Out] :- snmp:stop[Out].
+
+  str_apply[Arg0, Out] :- snmp:str_apply[Arg0, Out].
+
+  sys_up_time[Arg0, Out] :- snmp:sys_up_time[Arg0, Out].
+
+  system_start_time[Arg0, Out] :- snmp:system_start_time[Arg0, Out].
+
+  universal_time_to_date_and_time[Arg0, Out] :- snmp:universal_time_to_date_and_time[Arg0, Out].
+
+  validate_date_and_time[Arg0, Out] :- snmp:validate_date_and_time[Arg0, Out].
+
+  validate_date_and_time[Arg0, Arg1, Out] :- snmp:validate_date_and_time[Arg0, Arg1, Out].
+
+  versions1[Out] :- snmp:versions1[Out].
+
+  versions2[Out] :- snmp:versions2[Out].
+
+}.

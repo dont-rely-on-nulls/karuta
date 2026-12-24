@@ -1,0 +1,630 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxControlWithItems] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxControlWithItems, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    append[_, _, _].
+    append[_, _, _, _].
+    appendStrings[_, _, _].
+    appendStrings[_, _, _, _].
+    cacheBestSize[_, _, _].
+    canSetTransparent[_, _].
+    captureMouse[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    clear[_, _].
+    clearBackground[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    delete[_, _, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    dragAcceptFiles[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    findString[_, _, _].
+    findString[_, _, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getCaret[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientData[_, _, _].
+    getClientSize[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCount[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getId[_, _].
+    getLabel[_, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getParent[_, _].
+    getPosition[_, _].
+    getRect[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSelection[_, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getString[_, _, _].
+    getStringSelection[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    insert[_, _, _, _].
+    insert[_, _, _, _, _].
+    insertStrings[_, _, _, _].
+    insertStrings[_, _, _, _, _].
+    invalidateBestSize[_, _].
+    isDoubleBuffered[_, _].
+    isEmpty[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    lower[_, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    raise[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    releaseMouse[_, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    select[_, _, _].
+    setAcceleratorTable[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setCaret[_, _, _].
+    setClientData[_, _, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHelpText[_, _, _].
+    setId[_, _, _].
+    setLabel[_, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPalette[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setSelection[_, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setString[_, _, _, _].
+    setStringSelection[_, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    thaw[_, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+  }.
+
+  append[Arg0, Arg1, Out] :- wxControlWithItems:append[Arg0, Arg1, Out].
+
+  append[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:append[Arg0, Arg1, Arg2, Out].
+
+  appendStrings[Arg0, Arg1, Out] :- wxControlWithItems:appendStrings[Arg0, Arg1, Out].
+
+  appendStrings[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:appendStrings[Arg0, Arg1, Arg2, Out].
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxControlWithItems:cacheBestSize[Arg0, Arg1, Out].
+
+  canSetTransparent[Arg0, Out] :- wxControlWithItems:canSetTransparent[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxControlWithItems:captureMouse[Arg0, Out].
+
+  center[Arg0, Out] :- wxControlWithItems:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxControlWithItems:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxControlWithItems:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxControlWithItems:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxControlWithItems:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxControlWithItems:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxControlWithItems:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxControlWithItems:centreOnParent[Arg0, Arg1, Out].
+
+  clear[Arg0, Out] :- wxControlWithItems:clear[Arg0, Out].
+
+  clearBackground[Arg0, Out] :- wxControlWithItems:clearBackground[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxControlWithItems:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxControlWithItems:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxControlWithItems:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxControlWithItems:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxControlWithItems:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxControlWithItems:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  delete[Arg0, Arg1, Out] :- wxControlWithItems:delete[Arg0, Arg1, Out].
+
+  destroyChildren[Arg0, Out] :- wxControlWithItems:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxControlWithItems:disable[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxControlWithItems:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxControlWithItems:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:disconnect[Arg0, Arg1, Arg2, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxControlWithItems:dragAcceptFiles[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxControlWithItems:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxControlWithItems:enable[Arg0, Arg1, Out].
+
+  findString[Arg0, Arg1, Out] :- wxControlWithItems:findString[Arg0, Arg1, Out].
+
+  findString[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:findString[Arg0, Arg1, Arg2, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxControlWithItems:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxControlWithItems:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxControlWithItems:fitInside[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxControlWithItems:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxControlWithItems:getAcceleratorTable[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxControlWithItems:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxControlWithItems:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxControlWithItems:getBestSize[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxControlWithItems:getCaret[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxControlWithItems:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxControlWithItems:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxControlWithItems:getChildren[Arg0, Out].
+
+  getClientData[Arg0, Arg1, Out] :- wxControlWithItems:getClientData[Arg0, Arg1, Out].
+
+  getClientSize[Arg0, Out] :- wxControlWithItems:getClientSize[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxControlWithItems:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxControlWithItems:getContentScaleFactor[Arg0, Out].
+
+  getCount[Arg0, Out] :- wxControlWithItems:getCount[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxControlWithItems:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxControlWithItems:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxControlWithItems:getDPIScaleFactor[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxControlWithItems:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxControlWithItems:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxControlWithItems:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxControlWithItems:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxControlWithItems:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxControlWithItems:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxControlWithItems:getHelpText[Arg0, Out].
+
+  getId[Arg0, Out] :- wxControlWithItems:getId[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxControlWithItems:getLabel[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxControlWithItems:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxControlWithItems:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxControlWithItems:getName[Arg0, Out].
+
+  getParent[Arg0, Out] :- wxControlWithItems:getParent[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxControlWithItems:getPosition[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxControlWithItems:getRect[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxControlWithItems:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxControlWithItems:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxControlWithItems:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxControlWithItems:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxControlWithItems:getScrollThumb[Arg0, Arg1, Out].
+
+  getSelection[Arg0, Out] :- wxControlWithItems:getSelection[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxControlWithItems:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxControlWithItems:getSizer[Arg0, Out].
+
+  getString[Arg0, Arg1, Out] :- wxControlWithItems:getString[Arg0, Arg1, Out].
+
+  getStringSelection[Arg0, Out] :- wxControlWithItems:getStringSelection[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxControlWithItems:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxControlWithItems:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxControlWithItems:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxControlWithItems:getUpdateRegion[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxControlWithItems:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxControlWithItems:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxControlWithItems:getWindowVariant[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxControlWithItems:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxControlWithItems:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxControlWithItems:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxControlWithItems:hide[Arg0, Out].
+
+  inheritAttributes[Arg0, Out] :- wxControlWithItems:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxControlWithItems:initDialog[Arg0, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:insert[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Out] :- wxControlWithItems:insert[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insertStrings[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:insertStrings[Arg0, Arg1, Arg2, Out].
+
+  insertStrings[Arg0, Arg1, Arg2, Arg3, Out] :- wxControlWithItems:insertStrings[Arg0, Arg1, Arg2, Arg3, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxControlWithItems:invalidateBestSize[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxControlWithItems:isDoubleBuffered[Arg0, Out].
+
+  isEmpty[Arg0, Out] :- wxControlWithItems:isEmpty[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxControlWithItems:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxControlWithItems:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxControlWithItems:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxControlWithItems:isFrozen[Arg0, Out].
+
+  isRetained[Arg0, Out] :- wxControlWithItems:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxControlWithItems:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxControlWithItems:isShownOnScreen[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxControlWithItems:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxControlWithItems:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxControlWithItems:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxControlWithItems:lineUp[Arg0, Out].
+
+  lower[Arg0, Out] :- wxControlWithItems:lower[Arg0, Out].
+
+  move[Arg0, Arg1, Out] :- wxControlWithItems:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxControlWithItems:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxControlWithItems:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxControlWithItems:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  navigate[Arg0, Out] :- wxControlWithItems:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxControlWithItems:navigate[Arg0, Arg1, Out].
+
+  pageDown[Arg0, Out] :- wxControlWithItems:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxControlWithItems:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxControlWithItems:parent_class[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxControlWithItems:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxControlWithItems:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  raise[Arg0, Out] :- wxControlWithItems:raise[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxControlWithItems:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxControlWithItems:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxControlWithItems:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxControlWithItems:releaseMouse[Arg0, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxControlWithItems:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxControlWithItems:reparent[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxControlWithItems:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxControlWithItems:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxControlWithItems:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxControlWithItems:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxControlWithItems:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  select[Arg0, Arg1, Out] :- wxControlWithItems:select[Arg0, Arg1, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxControlWithItems:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxControlWithItems:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxControlWithItems:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxControlWithItems:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxControlWithItems:setCaret[Arg0, Arg1, Out].
+
+  setClientData[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setClientData[Arg0, Arg1, Arg2, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxControlWithItems:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxControlWithItems:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxControlWithItems:setCursor[Arg0, Arg1, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxControlWithItems:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxControlWithItems:setDropTarget[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxControlWithItems:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxControlWithItems:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxControlWithItems:setFocusFromKbd[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxControlWithItems:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxControlWithItems:setForegroundColour[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxControlWithItems:setHelpText[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxControlWithItems:setId[Arg0, Arg1, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxControlWithItems:setLabel[Arg0, Arg1, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxControlWithItems:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxControlWithItems:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxControlWithItems:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxControlWithItems:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxControlWithItems:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxControlWithItems:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxControlWithItems:setPalette[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxControlWithItems:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxControlWithItems:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxControlWithItems:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSelection[Arg0, Arg1, Out] :- wxControlWithItems:setSelection[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxControlWithItems:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxControlWithItems:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxControlWithItems:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxControlWithItems:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxControlWithItems:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxControlWithItems:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxControlWithItems:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setString[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setString[Arg0, Arg1, Arg2, Out].
+
+  setStringSelection[Arg0, Arg1, Out] :- wxControlWithItems:setStringSelection[Arg0, Arg1, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxControlWithItems:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxControlWithItems:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxControlWithItems:setTransparent[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxControlWithItems:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxControlWithItems:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxControlWithItems:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxControlWithItems:setWindowVariant[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxControlWithItems:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxControlWithItems:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxControlWithItems:show[Arg0, Arg1, Out].
+
+  thaw[Arg0, Out] :- wxControlWithItems:thaw[Arg0, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxControlWithItems:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxControlWithItems:transferDataToWindow[Arg0, Out].
+
+  update[Arg0, Out] :- wxControlWithItems:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxControlWithItems:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxControlWithItems:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxControlWithItems:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxControlWithItems:warpPointer[Arg0, Arg1, Arg2, Out].
+
+}.

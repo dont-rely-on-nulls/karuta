@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[raw_file_io_deflate] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[raw_file_io_deflate, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    callback_mode[_].
+    init[_, _].
+    opened[_, _, _, _].
+    opening[_, _, _, _].
+    terminate[_, _, _, _].
+  }.
+
+  callback_mode[Out] :- raw_file_io_deflate:callback_mode[Out].
+
+  init[Arg0, Out] :- raw_file_io_deflate:init[Arg0, Out].
+
+  opened[Arg0, Arg1, Arg2, Out] :- raw_file_io_deflate:opened[Arg0, Arg1, Arg2, Out].
+
+  opening[Arg0, Arg1, Arg2, Out] :- raw_file_io_deflate:opening[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- raw_file_io_deflate:terminate[Arg0, Arg1, Arg2, Out].
+
+}.

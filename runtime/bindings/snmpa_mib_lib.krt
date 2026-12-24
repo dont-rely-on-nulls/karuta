@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_mib_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_mib_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    gc_tab[_, _, _, _].
+    gc_tab[_, _, _, _, _, _].
+    get_table[_, _, _].
+    print_table[_, _, _, _].
+    print_table[_, _, _, _, _].
+    print_tables[_, _].
+    print_variables[_, _].
+    table_cre_row[_, _, _, _].
+    table_del_row[_, _, _].
+  }.
+
+  gc_tab[Arg0, Arg1, Arg2, Out] :- snmpa_mib_lib:gc_tab[Arg0, Arg1, Arg2, Out].
+
+  gc_tab[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_mib_lib:gc_tab[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  get_table[Arg0, Arg1, Out] :- snmpa_mib_lib:get_table[Arg0, Arg1, Out].
+
+  print_table[Arg0, Arg1, Arg2, Out] :- snmpa_mib_lib:print_table[Arg0, Arg1, Arg2, Out].
+
+  print_table[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_mib_lib:print_table[Arg0, Arg1, Arg2, Arg3, Out].
+
+  print_tables[Arg0, Out] :- snmpa_mib_lib:print_tables[Arg0, Out].
+
+  print_variables[Arg0, Out] :- snmpa_mib_lib:print_variables[Arg0, Out].
+
+  table_cre_row[Arg0, Arg1, Arg2, Out] :- snmpa_mib_lib:table_cre_row[Arg0, Arg1, Arg2, Out].
+
+  table_del_row[Arg0, Arg1, Out] :- snmpa_mib_lib:table_del_row[Arg0, Arg1, Out].
+
+}.

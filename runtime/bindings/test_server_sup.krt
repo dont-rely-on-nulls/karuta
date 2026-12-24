@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[test_server_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[test_server_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    app_test[_, _, _].
+    appup_test[_, _].
+    call_crash[_, _, _, _, _, _].
+    call_trace[_, _].
+    capture_get[_, _].
+    check_new_crash_dumps[_].
+    cleanup_crash_dumps[_].
+    crash_dump_dir[_].
+    format_loc[_, _].
+    framework_call[_, _, _].
+    framework_call[_, _, _, _].
+    framework_call[_, _, _, _, _].
+    get_os_family[_].
+    get_username[_].
+    hostatom[_].
+    hostatom[_, _].
+    hoststr[_].
+    hoststr[_, _].
+    messages_get[_, _].
+    tar_crash_dumps[_].
+    timecall[_, _, _, _].
+    timetrap[_, _, _].
+    timetrap[_, _, _, _].
+    timetrap[_, _, _, _, _].
+    timetrap_cancel[_, _].
+    unique_name[_].
+    util_start[_].
+    util_stop[_].
+  }.
+
+  app_test[Arg0, Arg1, Out] :- test_server_sup:app_test[Arg0, Arg1, Out].
+
+  appup_test[Arg0, Out] :- test_server_sup:appup_test[Arg0, Out].
+
+  call_crash[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- test_server_sup:call_crash[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  call_trace[Arg0, Out] :- test_server_sup:call_trace[Arg0, Out].
+
+  capture_get[Arg0, Out] :- test_server_sup:capture_get[Arg0, Out].
+
+  check_new_crash_dumps[Out] :- test_server_sup:check_new_crash_dumps[Out].
+
+  cleanup_crash_dumps[Out] :- test_server_sup:cleanup_crash_dumps[Out].
+
+  crash_dump_dir[Out] :- test_server_sup:crash_dump_dir[Out].
+
+  format_loc[Arg0, Out] :- test_server_sup:format_loc[Arg0, Out].
+
+  framework_call[Arg0, Arg1, Out] :- test_server_sup:framework_call[Arg0, Arg1, Out].
+
+  framework_call[Arg0, Arg1, Arg2, Out] :- test_server_sup:framework_call[Arg0, Arg1, Arg2, Out].
+
+  framework_call[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_sup:framework_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_os_family[Out] :- test_server_sup:get_os_family[Out].
+
+  get_username[Out] :- test_server_sup:get_username[Out].
+
+  hostatom[Out] :- test_server_sup:hostatom[Out].
+
+  hostatom[Arg0, Out] :- test_server_sup:hostatom[Arg0, Out].
+
+  hoststr[Out] :- test_server_sup:hoststr[Out].
+
+  hoststr[Arg0, Out] :- test_server_sup:hoststr[Arg0, Out].
+
+  messages_get[Arg0, Out] :- test_server_sup:messages_get[Arg0, Out].
+
+  tar_crash_dumps[Out] :- test_server_sup:tar_crash_dumps[Out].
+
+  timecall[Arg0, Arg1, Arg2, Out] :- test_server_sup:timecall[Arg0, Arg1, Arg2, Out].
+
+  timetrap[Arg0, Arg1, Out] :- test_server_sup:timetrap[Arg0, Arg1, Out].
+
+  timetrap[Arg0, Arg1, Arg2, Out] :- test_server_sup:timetrap[Arg0, Arg1, Arg2, Out].
+
+  timetrap[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_sup:timetrap[Arg0, Arg1, Arg2, Arg3, Out].
+
+  timetrap_cancel[Arg0, Out] :- test_server_sup:timetrap_cancel[Arg0, Out].
+
+  unique_name[Out] :- test_server_sup:unique_name[Out].
+
+  util_start[Out] :- test_server_sup:util_start[Out].
+
+  util_stop[Out] :- test_server_sup:util_stop[Out].
+
+}.

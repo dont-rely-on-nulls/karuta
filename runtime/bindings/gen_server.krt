@@ -1,0 +1,138 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gen_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gen_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    abcast[_, _, _].
+    abcast[_, _, _, _].
+    behaviour_info[_, _].
+    call[_, _, _].
+    call[_, _, _, _].
+    cast[_, _, _].
+    check_response[_, _, _].
+    check_response[_, _, _, _].
+    enter_loop[_, _, _, _].
+    enter_loop[_, _, _, _, _].
+    enter_loop[_, _, _, _, _, _].
+    format_log[_, _].
+    format_log[_, _, _].
+    format_status[_, _, _].
+    init_it[_, _, _, _, _, _, _].
+    multi_call[_, _, _].
+    multi_call[_, _, _, _].
+    multi_call[_, _, _, _, _].
+    receive_response[_, _, _].
+    receive_response[_, _, _, _].
+    reply[_, _, _].
+    reqids_add[_, _, _, _].
+    reqids_new[_].
+    reqids_size[_, _].
+    reqids_to_list[_, _].
+    send_request[_, _, _].
+    send_request[_, _, _, _, _].
+    start[_, _, _, _].
+    start[_, _, _, _, _].
+    start_link[_, _, _, _].
+    start_link[_, _, _, _, _].
+    start_monitor[_, _, _, _].
+    start_monitor[_, _, _, _, _].
+    stop[_, _].
+    stop[_, _, _, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_get_state[_, _].
+    system_replace_state[_, _, _].
+    system_terminate[_, _, _, _, _].
+    wait_response[_, _, _].
+    wait_response[_, _, _, _].
+    wake_hib[_, _, _, _, _, _, _].
+  }.
+
+  abcast[Arg0, Arg1, Out] :- gen_server:abcast[Arg0, Arg1, Out].
+
+  abcast[Arg0, Arg1, Arg2, Out] :- gen_server:abcast[Arg0, Arg1, Arg2, Out].
+
+  behaviour_info[Arg0, Out] :- gen_server:behaviour_info[Arg0, Out].
+
+  call[Arg0, Arg1, Out] :- gen_server:call[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- gen_server:call[Arg0, Arg1, Arg2, Out].
+
+  cast[Arg0, Arg1, Out] :- gen_server:cast[Arg0, Arg1, Out].
+
+  check_response[Arg0, Arg1, Out] :- gen_server:check_response[Arg0, Arg1, Out].
+
+  check_response[Arg0, Arg1, Arg2, Out] :- gen_server:check_response[Arg0, Arg1, Arg2, Out].
+
+  enter_loop[Arg0, Arg1, Arg2, Out] :- gen_server:enter_loop[Arg0, Arg1, Arg2, Out].
+
+  enter_loop[Arg0, Arg1, Arg2, Arg3, Out] :- gen_server:enter_loop[Arg0, Arg1, Arg2, Arg3, Out].
+
+  enter_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen_server:enter_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  format_log[Arg0, Out] :- gen_server:format_log[Arg0, Out].
+
+  format_log[Arg0, Arg1, Out] :- gen_server:format_log[Arg0, Arg1, Out].
+
+  format_status[Arg0, Arg1, Out] :- gen_server:format_status[Arg0, Arg1, Out].
+
+  init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gen_server:init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  multi_call[Arg0, Arg1, Out] :- gen_server:multi_call[Arg0, Arg1, Out].
+
+  multi_call[Arg0, Arg1, Arg2, Out] :- gen_server:multi_call[Arg0, Arg1, Arg2, Out].
+
+  multi_call[Arg0, Arg1, Arg2, Arg3, Out] :- gen_server:multi_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  receive_response[Arg0, Arg1, Out] :- gen_server:receive_response[Arg0, Arg1, Out].
+
+  receive_response[Arg0, Arg1, Arg2, Out] :- gen_server:receive_response[Arg0, Arg1, Arg2, Out].
+
+  reply[Arg0, Arg1, Out] :- gen_server:reply[Arg0, Arg1, Out].
+
+  reqids_add[Arg0, Arg1, Arg2, Out] :- gen_server:reqids_add[Arg0, Arg1, Arg2, Out].
+
+  reqids_new[Out] :- gen_server:reqids_new[Out].
+
+  reqids_size[Arg0, Out] :- gen_server:reqids_size[Arg0, Out].
+
+  reqids_to_list[Arg0, Out] :- gen_server:reqids_to_list[Arg0, Out].
+
+  send_request[Arg0, Arg1, Out] :- gen_server:send_request[Arg0, Arg1, Out].
+
+  send_request[Arg0, Arg1, Arg2, Arg3, Out] :- gen_server:send_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- gen_server:start[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- gen_server:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- gen_server:start_link[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- gen_server:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_monitor[Arg0, Arg1, Arg2, Out] :- gen_server:start_monitor[Arg0, Arg1, Arg2, Out].
+
+  start_monitor[Arg0, Arg1, Arg2, Arg3, Out] :- gen_server:start_monitor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Arg0, Out] :- gen_server:stop[Arg0, Out].
+
+  stop[Arg0, Arg1, Arg2, Out] :- gen_server:stop[Arg0, Arg1, Arg2, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- gen_server:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- gen_server:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_get_state[Arg0, Out] :- gen_server:system_get_state[Arg0, Out].
+
+  system_replace_state[Arg0, Arg1, Out] :- gen_server:system_replace_state[Arg0, Arg1, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- gen_server:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  wait_response[Arg0, Arg1, Out] :- gen_server:wait_response[Arg0, Arg1, Out].
+
+  wait_response[Arg0, Arg1, Arg2, Out] :- gen_server:wait_response[Arg0, Arg1, Arg2, Out].
+
+  wake_hib[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gen_server:wake_hib[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+}.

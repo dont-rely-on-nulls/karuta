@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_codec] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_codec, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    collect_avps[_, _].
+    decode[_, _, _].
+    decode[_, _, _, _].
+    decode[_, _, _, _, _].
+    decode_header[_, _].
+    encode[_, _, _].
+    encode[_, _, _, _].
+    hop_by_hop_id[_, _, _].
+    msg_id[_, _].
+    msg_name[_, _, _].
+    pack_avp[_, _, _].
+    pack_data[_, _, _].
+    sequence_numbers[_, _].
+  }.
+
+  collect_avps[Arg0, Out] :- diameter_codec:collect_avps[Arg0, Out].
+
+  decode[Arg0, Arg1, Out] :- diameter_codec:decode[Arg0, Arg1, Out].
+
+  decode[Arg0, Arg1, Arg2, Out] :- diameter_codec:decode[Arg0, Arg1, Arg2, Out].
+
+  decode[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_codec:decode[Arg0, Arg1, Arg2, Arg3, Out].
+
+  decode_header[Arg0, Out] :- diameter_codec:decode_header[Arg0, Out].
+
+  encode[Arg0, Arg1, Out] :- diameter_codec:encode[Arg0, Arg1, Out].
+
+  encode[Arg0, Arg1, Arg2, Out] :- diameter_codec:encode[Arg0, Arg1, Arg2, Out].
+
+  hop_by_hop_id[Arg0, Arg1, Out] :- diameter_codec:hop_by_hop_id[Arg0, Arg1, Out].
+
+  msg_id[Arg0, Out] :- diameter_codec:msg_id[Arg0, Out].
+
+  msg_name[Arg0, Arg1, Out] :- diameter_codec:msg_name[Arg0, Arg1, Out].
+
+  pack_avp[Arg0, Arg1, Out] :- diameter_codec:pack_avp[Arg0, Arg1, Out].
+
+  pack_data[Arg0, Arg1, Out] :- diameter_codec:pack_data[Arg0, Arg1, Out].
+
+  sequence_numbers[Arg0, Out] :- diameter_codec:sequence_numbers[Arg0, Out].
+
+}.

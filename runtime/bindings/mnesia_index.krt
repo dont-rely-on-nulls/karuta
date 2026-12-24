@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_index] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_index, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    add_index[_, _, _, _, _, _, _].
+    clear_index[_, _, _, _, _].
+    db_get[_, _, _].
+    db_match_erase[_, _, _].
+    db_put[_, _, _].
+    del_index_table[_, _, _, _].
+    del_object_index[_, _, _, _, _, _].
+    del_transient[_, _, _].
+    del_transient[_, _, _, _].
+    delete_index[_, _, _, _, _].
+    dirty_match_object[_, _, _, _].
+    dirty_read[_, _, _, _].
+    dirty_read2[_, _, _, _].
+    dirty_select[_, _, _, _].
+    ext_index_instances[_, _].
+    get_index_table[_, _, _].
+    get_index_table[_, _, _, _].
+    index_info[_, _, _].
+    index_vals_f[_, _, _, _].
+    init_indecies[_, _, _, _].
+    init_index[_, _, _].
+    read[_, _, _, _, _, _].
+    tab2filename[_, _, _].
+  }.
+
+  add_index[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_index:add_index[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  clear_index[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_index:clear_index[Arg0, Arg1, Arg2, Arg3, Out].
+
+  db_get[Arg0, Arg1, Out] :- mnesia_index:db_get[Arg0, Arg1, Out].
+
+  db_match_erase[Arg0, Arg1, Out] :- mnesia_index:db_match_erase[Arg0, Arg1, Out].
+
+  db_put[Arg0, Arg1, Out] :- mnesia_index:db_put[Arg0, Arg1, Out].
+
+  del_index_table[Arg0, Arg1, Arg2, Out] :- mnesia_index:del_index_table[Arg0, Arg1, Arg2, Out].
+
+  del_object_index[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_index:del_object_index[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  del_transient[Arg0, Arg1, Out] :- mnesia_index:del_transient[Arg0, Arg1, Out].
+
+  del_transient[Arg0, Arg1, Arg2, Out] :- mnesia_index:del_transient[Arg0, Arg1, Arg2, Out].
+
+  delete_index[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_index:delete_index[Arg0, Arg1, Arg2, Arg3, Out].
+
+  dirty_match_object[Arg0, Arg1, Arg2, Out] :- mnesia_index:dirty_match_object[Arg0, Arg1, Arg2, Out].
+
+  dirty_read[Arg0, Arg1, Arg2, Out] :- mnesia_index:dirty_read[Arg0, Arg1, Arg2, Out].
+
+  dirty_read2[Arg0, Arg1, Arg2, Out] :- mnesia_index:dirty_read2[Arg0, Arg1, Arg2, Out].
+
+  dirty_select[Arg0, Arg1, Arg2, Out] :- mnesia_index:dirty_select[Arg0, Arg1, Arg2, Out].
+
+  ext_index_instances[Arg0, Out] :- mnesia_index:ext_index_instances[Arg0, Out].
+
+  get_index_table[Arg0, Arg1, Out] :- mnesia_index:get_index_table[Arg0, Arg1, Out].
+
+  get_index_table[Arg0, Arg1, Arg2, Out] :- mnesia_index:get_index_table[Arg0, Arg1, Arg2, Out].
+
+  index_info[Arg0, Arg1, Out] :- mnesia_index:index_info[Arg0, Arg1, Out].
+
+  index_vals_f[Arg0, Arg1, Arg2, Out] :- mnesia_index:index_vals_f[Arg0, Arg1, Arg2, Out].
+
+  init_indecies[Arg0, Arg1, Arg2, Out] :- mnesia_index:init_indecies[Arg0, Arg1, Arg2, Out].
+
+  init_index[Arg0, Arg1, Out] :- mnesia_index:init_index[Arg0, Arg1, Out].
+
+  read[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_index:read[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  tab2filename[Arg0, Arg1, Out] :- mnesia_index:tab2filename[Arg0, Arg1, Out].
+
+}.

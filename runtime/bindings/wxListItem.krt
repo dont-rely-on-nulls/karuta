@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxListItem] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxListItem, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    clear[_, _].
+    destroy[_, _].
+    getAlign[_, _].
+    getBackgroundColour[_, _].
+    getColumn[_, _].
+    getFont[_, _].
+    getId[_, _].
+    getImage[_, _].
+    getMask[_, _].
+    getState[_, _].
+    getText[_, _].
+    getTextColour[_, _].
+    getWidth[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setAlign[_, _, _].
+    setBackgroundColour[_, _, _].
+    setColumn[_, _, _].
+    setFont[_, _, _].
+    setId[_, _, _].
+    setImage[_, _, _].
+    setMask[_, _, _].
+    setState[_, _, _].
+    setStateMask[_, _, _].
+    setText[_, _, _].
+    setTextColour[_, _, _].
+    setWidth[_, _, _].
+  }.
+
+  clear[Arg0, Out] :- wxListItem:clear[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxListItem:destroy[Arg0, Out].
+
+  getAlign[Arg0, Out] :- wxListItem:getAlign[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxListItem:getBackgroundColour[Arg0, Out].
+
+  getColumn[Arg0, Out] :- wxListItem:getColumn[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxListItem:getFont[Arg0, Out].
+
+  getId[Arg0, Out] :- wxListItem:getId[Arg0, Out].
+
+  getImage[Arg0, Out] :- wxListItem:getImage[Arg0, Out].
+
+  getMask[Arg0, Out] :- wxListItem:getMask[Arg0, Out].
+
+  getState[Arg0, Out] :- wxListItem:getState[Arg0, Out].
+
+  getText[Arg0, Out] :- wxListItem:getText[Arg0, Out].
+
+  getTextColour[Arg0, Out] :- wxListItem:getTextColour[Arg0, Out].
+
+  getWidth[Arg0, Out] :- wxListItem:getWidth[Arg0, Out].
+
+  new[Out] :- wxListItem:new[Out].
+
+  new[Arg0, Out] :- wxListItem:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxListItem:parent_class[Arg0, Out].
+
+  setAlign[Arg0, Arg1, Out] :- wxListItem:setAlign[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxListItem:setBackgroundColour[Arg0, Arg1, Out].
+
+  setColumn[Arg0, Arg1, Out] :- wxListItem:setColumn[Arg0, Arg1, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxListItem:setFont[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxListItem:setId[Arg0, Arg1, Out].
+
+  setImage[Arg0, Arg1, Out] :- wxListItem:setImage[Arg0, Arg1, Out].
+
+  setMask[Arg0, Arg1, Out] :- wxListItem:setMask[Arg0, Arg1, Out].
+
+  setState[Arg0, Arg1, Out] :- wxListItem:setState[Arg0, Arg1, Out].
+
+  setStateMask[Arg0, Arg1, Out] :- wxListItem:setStateMask[Arg0, Arg1, Out].
+
+  setText[Arg0, Arg1, Out] :- wxListItem:setText[Arg0, Arg1, Out].
+
+  setTextColour[Arg0, Arg1, Out] :- wxListItem:setTextColour[Arg0, Arg1, Out].
+
+  setWidth[Arg0, Arg1, Out] :- wxListItem:setWidth[Arg0, Arg1, Out].
+
+}.

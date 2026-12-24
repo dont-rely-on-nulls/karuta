@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cte_track] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cte_track, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- cte_track:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Out] :- cte_track:handle_call[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- cte_track:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- cte_track:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- cte_track:init[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- cte_track:terminate[Arg0, Arg1, Out].
+
+}.

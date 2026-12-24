@@ -1,0 +1,87 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_dbg] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_dbg, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    children[_].
+    diameter_config[_].
+    diameter_peer[_].
+    diameter_reg[_].
+    diameter_request[_].
+    diameter_sequence[_].
+    diameter_service[_].
+    diameter_stats[_].
+    fields[_, _].
+    modules[_].
+    nl[_].
+    p[_].
+    p[_, _].
+    pp[_, _].
+    procs[_].
+    sizes[_].
+    stop[_].
+    subscriptions[_].
+    table[_, _].
+    tables[_].
+    tp[_, _].
+    tpl[_, _].
+    tracer[_].
+    tracer[_, _].
+    version_info[_].
+    versions[_].
+  }.
+
+  children[Out] :- diameter_dbg:children[Out].
+
+  diameter_config[Out] :- diameter_dbg:diameter_config[Out].
+
+  diameter_peer[Out] :- diameter_dbg:diameter_peer[Out].
+
+  diameter_reg[Out] :- diameter_dbg:diameter_reg[Out].
+
+  diameter_request[Out] :- diameter_dbg:diameter_request[Out].
+
+  diameter_sequence[Out] :- diameter_dbg:diameter_sequence[Out].
+
+  diameter_service[Out] :- diameter_dbg:diameter_service[Out].
+
+  diameter_stats[Out] :- diameter_dbg:diameter_stats[Out].
+
+  fields[Arg0, Out] :- diameter_dbg:fields[Arg0, Out].
+
+  modules[Out] :- diameter_dbg:modules[Out].
+
+  nl[Out] :- diameter_dbg:nl[Out].
+
+  p[Out] :- diameter_dbg:p[Out].
+
+  p[Arg0, Out] :- diameter_dbg:p[Arg0, Out].
+
+  pp[Arg0, Out] :- diameter_dbg:pp[Arg0, Out].
+
+  procs[Out] :- diameter_dbg:procs[Out].
+
+  sizes[Out] :- diameter_dbg:sizes[Out].
+
+  stop[Out] :- diameter_dbg:stop[Out].
+
+  subscriptions[Out] :- diameter_dbg:subscriptions[Out].
+
+  table[Arg0, Out] :- diameter_dbg:table[Arg0, Out].
+
+  tables[Out] :- diameter_dbg:tables[Out].
+
+  tp[Arg0, Out] :- diameter_dbg:tp[Arg0, Out].
+
+  tpl[Arg0, Out] :- diameter_dbg:tpl[Arg0, Out].
+
+  tracer[Out] :- diameter_dbg:tracer[Out].
+
+  tracer[Arg0, Out] :- diameter_dbg:tracer[Arg0, Out].
+
+  version_info[Out] :- diameter_dbg:version_info[Out].
+
+  versions[Out] :- diameter_dbg:versions[Out].
+
+}.

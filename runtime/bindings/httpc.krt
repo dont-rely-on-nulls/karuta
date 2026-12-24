@@ -1,0 +1,120 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    cancel_request[_, _].
+    cancel_request[_, _, _].
+    cookie_header[_, _].
+    cookie_header[_, _, _].
+    cookie_header[_, _, _, _].
+    default_profile[_].
+    get_option[_, _].
+    get_option[_, _, _].
+    get_options[_, _].
+    get_options[_, _, _].
+    info[_].
+    info[_, _].
+    profile_name[_, _].
+    profile_name[_, _, _].
+    request[_, _].
+    request[_, _, _].
+    request[_, _, _, _, _].
+    request[_, _, _, _, _, _].
+    reset_cookies[_].
+    reset_cookies[_, _].
+    service_info[_, _].
+    services[_].
+    set_option[_, _, _].
+    set_option[_, _, _, _].
+    set_options[_, _].
+    set_options[_, _, _].
+    ssl_verify_host_options[_, _].
+    start_service[_, _].
+    start_standalone[_, _].
+    stop_service[_, _].
+    store_cookies[_, _, _].
+    store_cookies[_, _, _, _].
+    stream_next[_, _].
+    which_cookies[_].
+    which_cookies[_, _].
+    which_sessions[_].
+    which_sessions[_, _].
+  }.
+
+  cancel_request[Arg0, Out] :- httpc:cancel_request[Arg0, Out].
+
+  cancel_request[Arg0, Arg1, Out] :- httpc:cancel_request[Arg0, Arg1, Out].
+
+  cookie_header[Arg0, Out] :- httpc:cookie_header[Arg0, Out].
+
+  cookie_header[Arg0, Arg1, Out] :- httpc:cookie_header[Arg0, Arg1, Out].
+
+  cookie_header[Arg0, Arg1, Arg2, Out] :- httpc:cookie_header[Arg0, Arg1, Arg2, Out].
+
+  default_profile[Out] :- httpc:default_profile[Out].
+
+  get_option[Arg0, Out] :- httpc:get_option[Arg0, Out].
+
+  get_option[Arg0, Arg1, Out] :- httpc:get_option[Arg0, Arg1, Out].
+
+  get_options[Arg0, Out] :- httpc:get_options[Arg0, Out].
+
+  get_options[Arg0, Arg1, Out] :- httpc:get_options[Arg0, Arg1, Out].
+
+  info[Out] :- httpc:info[Out].
+
+  info[Arg0, Out] :- httpc:info[Arg0, Out].
+
+  profile_name[Arg0, Out] :- httpc:profile_name[Arg0, Out].
+
+  profile_name[Arg0, Arg1, Out] :- httpc:profile_name[Arg0, Arg1, Out].
+
+  request[Arg0, Out] :- httpc:request[Arg0, Out].
+
+  request[Arg0, Arg1, Out] :- httpc:request[Arg0, Arg1, Out].
+
+  request[Arg0, Arg1, Arg2, Arg3, Out] :- httpc:request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  request[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- httpc:request[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  reset_cookies[Out] :- httpc:reset_cookies[Out].
+
+  reset_cookies[Arg0, Out] :- httpc:reset_cookies[Arg0, Out].
+
+  service_info[Arg0, Out] :- httpc:service_info[Arg0, Out].
+
+  services[Out] :- httpc:services[Out].
+
+  set_option[Arg0, Arg1, Out] :- httpc:set_option[Arg0, Arg1, Out].
+
+  set_option[Arg0, Arg1, Arg2, Out] :- httpc:set_option[Arg0, Arg1, Arg2, Out].
+
+  set_options[Arg0, Out] :- httpc:set_options[Arg0, Out].
+
+  set_options[Arg0, Arg1, Out] :- httpc:set_options[Arg0, Arg1, Out].
+
+  ssl_verify_host_options[Arg0, Out] :- httpc:ssl_verify_host_options[Arg0, Out].
+
+  start_service[Arg0, Out] :- httpc:start_service[Arg0, Out].
+
+  start_standalone[Arg0, Out] :- httpc:start_standalone[Arg0, Out].
+
+  stop_service[Arg0, Out] :- httpc:stop_service[Arg0, Out].
+
+  store_cookies[Arg0, Arg1, Out] :- httpc:store_cookies[Arg0, Arg1, Out].
+
+  store_cookies[Arg0, Arg1, Arg2, Out] :- httpc:store_cookies[Arg0, Arg1, Arg2, Out].
+
+  stream_next[Arg0, Out] :- httpc:stream_next[Arg0, Out].
+
+  which_cookies[Out] :- httpc:which_cookies[Out].
+
+  which_cookies[Arg0, Out] :- httpc:which_cookies[Arg0, Out].
+
+  which_sessions[Out] :- httpc:which_sessions[Out].
+
+  which_sessions[Arg0, Out] :- httpc:which_sessions[Arg0, Out].
+
+}.

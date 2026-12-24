@@ -1,0 +1,156 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[prim_socket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[prim_socket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    accept[_, _, _].
+    bind[_, _, _].
+    bind[_, _, _, _].
+    cancel[_, _, _, _].
+    close[_, _].
+    connect[_, _].
+    connect[_, _, _, _].
+    debug[_, _].
+    enc_sockaddr[_, _].
+    finalize_close[_, _].
+    getopt[_, _, _].
+    getopt_native[_, _, _, _].
+    info[_].
+    info[_, _].
+    init[_].
+    ioctl[_, _, _].
+    ioctl[_, _, _, _].
+    ioctl[_, _, _, _, _].
+    is_supported[_, _].
+    is_supported[_, _, _].
+    listen[_, _, _].
+    on_load[_].
+    on_load[_, _].
+    open[_, _, _].
+    open[_, _, _, _, _].
+    p_get[_, _].
+    peername[_, _].
+    recv[_, _, _, _, _].
+    recvfrom[_, _, _, _, _].
+    recvmsg[_, _, _, _, _, _].
+    rest_iov[_, _, _].
+    send[_, _, _, _, _].
+    sendfile[_, _, _, _, _].
+    sendfile[_, _, _, _, _, _].
+    sendfile_deferred_close[_, _].
+    sendmsg[_, _, _, _, _].
+    sendmsg[_, _, _, _, _, _].
+    sendto[_, _, _, _, _].
+    sendto[_, _, _, _, _, _].
+    sendv[_, _, _, _].
+    setopt[_, _, _, _].
+    setopt_native[_, _, _, _].
+    shutdown[_, _, _].
+    socket_debug[_, _].
+    sockname[_, _].
+    supports[_].
+    supports[_, _].
+    supports[_, _, _].
+    use_registry[_, _].
+  }.
+
+  accept[Arg0, Arg1, Out] :- prim_socket:accept[Arg0, Arg1, Out].
+
+  bind[Arg0, Arg1, Out] :- prim_socket:bind[Arg0, Arg1, Out].
+
+  bind[Arg0, Arg1, Arg2, Out] :- prim_socket:bind[Arg0, Arg1, Arg2, Out].
+
+  cancel[Arg0, Arg1, Arg2, Out] :- prim_socket:cancel[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- prim_socket:close[Arg0, Out].
+
+  connect[Arg0, Out] :- prim_socket:connect[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- prim_socket:connect[Arg0, Arg1, Arg2, Out].
+
+  debug[Arg0, Out] :- prim_socket:debug[Arg0, Out].
+
+  enc_sockaddr[Arg0, Out] :- prim_socket:enc_sockaddr[Arg0, Out].
+
+  finalize_close[Arg0, Out] :- prim_socket:finalize_close[Arg0, Out].
+
+  getopt[Arg0, Arg1, Out] :- prim_socket:getopt[Arg0, Arg1, Out].
+
+  getopt_native[Arg0, Arg1, Arg2, Out] :- prim_socket:getopt_native[Arg0, Arg1, Arg2, Out].
+
+  info[Out] :- prim_socket:info[Out].
+
+  info[Arg0, Out] :- prim_socket:info[Arg0, Out].
+
+  init[Out] :- prim_socket:init[Out].
+
+  ioctl[Arg0, Arg1, Out] :- prim_socket:ioctl[Arg0, Arg1, Out].
+
+  ioctl[Arg0, Arg1, Arg2, Out] :- prim_socket:ioctl[Arg0, Arg1, Arg2, Out].
+
+  ioctl[Arg0, Arg1, Arg2, Arg3, Out] :- prim_socket:ioctl[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_supported[Arg0, Out] :- prim_socket:is_supported[Arg0, Out].
+
+  is_supported[Arg0, Arg1, Out] :- prim_socket:is_supported[Arg0, Arg1, Out].
+
+  listen[Arg0, Arg1, Out] :- prim_socket:listen[Arg0, Arg1, Out].
+
+  on_load[Out] :- prim_socket:on_load[Out].
+
+  on_load[Arg0, Out] :- prim_socket:on_load[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- prim_socket:open[Arg0, Arg1, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Out] :- prim_socket:open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  p_get[Arg0, Out] :- prim_socket:p_get[Arg0, Out].
+
+  peername[Arg0, Out] :- prim_socket:peername[Arg0, Out].
+
+  recv[Arg0, Arg1, Arg2, Arg3, Out] :- prim_socket:recv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  recvfrom[Arg0, Arg1, Arg2, Arg3, Out] :- prim_socket:recvfrom[Arg0, Arg1, Arg2, Arg3, Out].
+
+  recvmsg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- prim_socket:recvmsg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  rest_iov[Arg0, Arg1, Out] :- prim_socket:rest_iov[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Out] :- prim_socket:send[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Out] :- prim_socket:sendfile[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- prim_socket:sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  sendfile_deferred_close[Arg0, Out] :- prim_socket:sendfile_deferred_close[Arg0, Out].
+
+  sendmsg[Arg0, Arg1, Arg2, Arg3, Out] :- prim_socket:sendmsg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendmsg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- prim_socket:sendmsg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  sendto[Arg0, Arg1, Arg2, Arg3, Out] :- prim_socket:sendto[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendto[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- prim_socket:sendto[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  sendv[Arg0, Arg1, Arg2, Out] :- prim_socket:sendv[Arg0, Arg1, Arg2, Out].
+
+  setopt[Arg0, Arg1, Arg2, Out] :- prim_socket:setopt[Arg0, Arg1, Arg2, Out].
+
+  setopt_native[Arg0, Arg1, Arg2, Out] :- prim_socket:setopt_native[Arg0, Arg1, Arg2, Out].
+
+  shutdown[Arg0, Arg1, Out] :- prim_socket:shutdown[Arg0, Arg1, Out].
+
+  socket_debug[Arg0, Out] :- prim_socket:socket_debug[Arg0, Out].
+
+  sockname[Arg0, Out] :- prim_socket:sockname[Arg0, Out].
+
+  supports[Out] :- prim_socket:supports[Out].
+
+  supports[Arg0, Out] :- prim_socket:supports[Arg0, Out].
+
+  supports[Arg0, Arg1, Out] :- prim_socket:supports[Arg0, Arg1, Out].
+
+  use_registry[Arg0, Out] :- prim_socket:use_registry[Arg0, Out].
+
+}.

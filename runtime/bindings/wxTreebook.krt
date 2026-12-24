@@ -1,0 +1,666 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxTreebook] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxTreebook, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    addPage[_, _, _, _].
+    addPage[_, _, _, _, _].
+    advanceSelection[_, _].
+    advanceSelection[_, _, _].
+    assignImageList[_, _, _].
+    cacheBestSize[_, _, _].
+    canSetTransparent[_, _].
+    captureMouse[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    changeSelection[_, _, _].
+    clearBackground[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    create[_, _, _, _].
+    create[_, _, _, _, _].
+    deleteAllPages[_, _].
+    deletePage[_, _, _].
+    destroy[_, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    dragAcceptFiles[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    expandNode[_, _, _].
+    expandNode[_, _, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getCaret[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientSize[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCurrentPage[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getId[_, _].
+    getImageList[_, _].
+    getLabel[_, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getPage[_, _, _].
+    getPageCount[_, _].
+    getPageImage[_, _, _].
+    getPageText[_, _, _].
+    getParent[_, _].
+    getPosition[_, _].
+    getRect[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSelection[_, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    hitTest[_, _, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    insertPage[_, _, _, _, _].
+    insertPage[_, _, _, _, _, _].
+    insertSubPage[_, _, _, _, _].
+    insertSubPage[_, _, _, _, _, _].
+    invalidateBestSize[_, _].
+    isDoubleBuffered[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isNodeExpanded[_, _, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    lower[_, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    new[_].
+    new[_, _, _].
+    new[_, _, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    raise[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    releaseMouse[_, _].
+    removeChild[_, _, _].
+    removePage[_, _, _].
+    reparent[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    setAcceleratorTable[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setCaret[_, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHelpText[_, _, _].
+    setId[_, _, _].
+    setImageList[_, _, _].
+    setLabel[_, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPageImage[_, _, _, _].
+    setPageSize[_, _, _].
+    setPageText[_, _, _, _].
+    setPalette[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setSelection[_, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    thaw[_, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+  }.
+
+  addPage[Arg0, Arg1, Arg2, Out] :- wxTreebook:addPage[Arg0, Arg1, Arg2, Out].
+
+  addPage[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:addPage[Arg0, Arg1, Arg2, Arg3, Out].
+
+  advanceSelection[Arg0, Out] :- wxTreebook:advanceSelection[Arg0, Out].
+
+  advanceSelection[Arg0, Arg1, Out] :- wxTreebook:advanceSelection[Arg0, Arg1, Out].
+
+  assignImageList[Arg0, Arg1, Out] :- wxTreebook:assignImageList[Arg0, Arg1, Out].
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxTreebook:cacheBestSize[Arg0, Arg1, Out].
+
+  canSetTransparent[Arg0, Out] :- wxTreebook:canSetTransparent[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxTreebook:captureMouse[Arg0, Out].
+
+  center[Arg0, Out] :- wxTreebook:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxTreebook:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxTreebook:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxTreebook:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxTreebook:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxTreebook:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxTreebook:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxTreebook:centreOnParent[Arg0, Arg1, Out].
+
+  changeSelection[Arg0, Arg1, Out] :- wxTreebook:changeSelection[Arg0, Arg1, Out].
+
+  clearBackground[Arg0, Out] :- wxTreebook:clearBackground[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxTreebook:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxTreebook:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxTreebook:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxTreebook:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxTreebook:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxTreebook:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxTreebook:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxTreebook:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- wxTreebook:create[Arg0, Arg1, Arg2, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  deleteAllPages[Arg0, Out] :- wxTreebook:deleteAllPages[Arg0, Out].
+
+  deletePage[Arg0, Arg1, Out] :- wxTreebook:deletePage[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxTreebook:destroy[Arg0, Out].
+
+  destroyChildren[Arg0, Out] :- wxTreebook:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxTreebook:disable[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxTreebook:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxTreebook:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxTreebook:disconnect[Arg0, Arg1, Arg2, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxTreebook:dragAcceptFiles[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxTreebook:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxTreebook:enable[Arg0, Arg1, Out].
+
+  expandNode[Arg0, Arg1, Out] :- wxTreebook:expandNode[Arg0, Arg1, Out].
+
+  expandNode[Arg0, Arg1, Arg2, Out] :- wxTreebook:expandNode[Arg0, Arg1, Arg2, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxTreebook:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxTreebook:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxTreebook:fitInside[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxTreebook:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxTreebook:getAcceleratorTable[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxTreebook:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxTreebook:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxTreebook:getBestSize[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxTreebook:getCaret[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxTreebook:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxTreebook:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxTreebook:getChildren[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxTreebook:getClientSize[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxTreebook:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxTreebook:getContentScaleFactor[Arg0, Out].
+
+  getCurrentPage[Arg0, Out] :- wxTreebook:getCurrentPage[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxTreebook:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxTreebook:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxTreebook:getDPIScaleFactor[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxTreebook:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxTreebook:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxTreebook:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxTreebook:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxTreebook:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxTreebook:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxTreebook:getHelpText[Arg0, Out].
+
+  getId[Arg0, Out] :- wxTreebook:getId[Arg0, Out].
+
+  getImageList[Arg0, Out] :- wxTreebook:getImageList[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxTreebook:getLabel[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxTreebook:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxTreebook:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxTreebook:getName[Arg0, Out].
+
+  getPage[Arg0, Arg1, Out] :- wxTreebook:getPage[Arg0, Arg1, Out].
+
+  getPageCount[Arg0, Out] :- wxTreebook:getPageCount[Arg0, Out].
+
+  getPageImage[Arg0, Arg1, Out] :- wxTreebook:getPageImage[Arg0, Arg1, Out].
+
+  getPageText[Arg0, Arg1, Out] :- wxTreebook:getPageText[Arg0, Arg1, Out].
+
+  getParent[Arg0, Out] :- wxTreebook:getParent[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxTreebook:getPosition[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxTreebook:getRect[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxTreebook:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxTreebook:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxTreebook:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxTreebook:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxTreebook:getScrollThumb[Arg0, Arg1, Out].
+
+  getSelection[Arg0, Out] :- wxTreebook:getSelection[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxTreebook:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxTreebook:getSizer[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxTreebook:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxTreebook:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxTreebook:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxTreebook:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxTreebook:getUpdateRegion[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxTreebook:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxTreebook:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxTreebook:getWindowVariant[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxTreebook:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxTreebook:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxTreebook:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxTreebook:hide[Arg0, Out].
+
+  hitTest[Arg0, Arg1, Out] :- wxTreebook:hitTest[Arg0, Arg1, Out].
+
+  inheritAttributes[Arg0, Out] :- wxTreebook:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxTreebook:initDialog[Arg0, Out].
+
+  insertPage[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:insertPage[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insertPage[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxTreebook:insertPage[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  insertSubPage[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:insertSubPage[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insertSubPage[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxTreebook:insertSubPage[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxTreebook:invalidateBestSize[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxTreebook:isDoubleBuffered[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxTreebook:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxTreebook:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxTreebook:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxTreebook:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxTreebook:isFrozen[Arg0, Out].
+
+  isNodeExpanded[Arg0, Arg1, Out] :- wxTreebook:isNodeExpanded[Arg0, Arg1, Out].
+
+  isRetained[Arg0, Out] :- wxTreebook:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxTreebook:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxTreebook:isShownOnScreen[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxTreebook:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxTreebook:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxTreebook:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxTreebook:lineUp[Arg0, Out].
+
+  lower[Arg0, Out] :- wxTreebook:lower[Arg0, Out].
+
+  move[Arg0, Arg1, Out] :- wxTreebook:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxTreebook:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxTreebook:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxTreebook:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  navigate[Arg0, Out] :- wxTreebook:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxTreebook:navigate[Arg0, Arg1, Out].
+
+  new[Out] :- wxTreebook:new[Out].
+
+  new[Arg0, Arg1, Out] :- wxTreebook:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxTreebook:new[Arg0, Arg1, Arg2, Out].
+
+  pageDown[Arg0, Out] :- wxTreebook:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxTreebook:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxTreebook:parent_class[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxTreebook:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxTreebook:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  raise[Arg0, Out] :- wxTreebook:raise[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxTreebook:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxTreebook:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxTreebook:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxTreebook:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxTreebook:releaseMouse[Arg0, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxTreebook:removeChild[Arg0, Arg1, Out].
+
+  removePage[Arg0, Arg1, Out] :- wxTreebook:removePage[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxTreebook:reparent[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxTreebook:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxTreebook:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxTreebook:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxTreebook:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxTreebook:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxTreebook:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxTreebook:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxTreebook:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxTreebook:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxTreebook:setCaret[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxTreebook:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxTreebook:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxTreebook:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxTreebook:setCursor[Arg0, Arg1, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxTreebook:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxTreebook:setDropTarget[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxTreebook:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxTreebook:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxTreebook:setFocusFromKbd[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxTreebook:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxTreebook:setForegroundColour[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxTreebook:setHelpText[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxTreebook:setId[Arg0, Arg1, Out].
+
+  setImageList[Arg0, Arg1, Out] :- wxTreebook:setImageList[Arg0, Arg1, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxTreebook:setLabel[Arg0, Arg1, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxTreebook:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxTreebook:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxTreebook:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxTreebook:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxTreebook:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxTreebook:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPageImage[Arg0, Arg1, Arg2, Out] :- wxTreebook:setPageImage[Arg0, Arg1, Arg2, Out].
+
+  setPageSize[Arg0, Arg1, Out] :- wxTreebook:setPageSize[Arg0, Arg1, Out].
+
+  setPageText[Arg0, Arg1, Arg2, Out] :- wxTreebook:setPageText[Arg0, Arg1, Arg2, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxTreebook:setPalette[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxTreebook:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxTreebook:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxTreebook:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSelection[Arg0, Arg1, Out] :- wxTreebook:setSelection[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxTreebook:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxTreebook:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxTreebook:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxTreebook:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxTreebook:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxTreebook:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxTreebook:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxTreebook:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxTreebook:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxTreebook:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxTreebook:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxTreebook:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxTreebook:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxTreebook:setTransparent[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxTreebook:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxTreebook:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxTreebook:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxTreebook:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxTreebook:setWindowVariant[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxTreebook:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxTreebook:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxTreebook:show[Arg0, Arg1, Out].
+
+  thaw[Arg0, Out] :- wxTreebook:thaw[Arg0, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxTreebook:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxTreebook:transferDataToWindow[Arg0, Out].
+
+  update[Arg0, Out] :- wxTreebook:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxTreebook:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxTreebook:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxTreebook:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxTreebook:warpPointer[Arg0, Arg1, Arg2, Out].
+
+}.

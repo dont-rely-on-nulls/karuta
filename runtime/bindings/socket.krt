@@ -1,0 +1,282 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[socket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[socket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    accept[_, _].
+    accept[_, _, _].
+    bind[_, _, _].
+    bind[_, _, _, _].
+    cancel[_, _, _].
+    cancel_monitor[_, _].
+    close[_, _].
+    connect[_, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    debug[_, _].
+    getopt[_, _, _].
+    getopt[_, _, _, _].
+    getopt_native[_, _, _, _].
+    i[_].
+    i[_, _].
+    i[_, _, _].
+    info[_].
+    info[_, _].
+    ioctl[_, _, _].
+    ioctl[_, _, _, _].
+    ioctl[_, _, _, _, _].
+    is_supported[_, _].
+    is_supported[_, _, _].
+    is_supported[_, _, _, _].
+    listen[_, _].
+    listen[_, _, _].
+    monitor[_, _].
+    monitored_by[_, _].
+    number_of[_].
+    number_of_monitors[_].
+    number_of_monitors[_, _].
+    open[_, _].
+    open[_, _, _].
+    open[_, _, _, _].
+    open[_, _, _, _, _].
+    option[_, _].
+    option[_, _, _].
+    options[_].
+    options[_, _].
+    options[_, _, _].
+    peername[_, _].
+    protocol[_, _].
+    protocols[_].
+    recv[_, _].
+    recv[_, _, _].
+    recv[_, _, _, _].
+    recv[_, _, _, _, _].
+    recvfrom[_, _].
+    recvfrom[_, _, _].
+    recvfrom[_, _, _, _].
+    recvfrom[_, _, _, _, _].
+    recvmsg[_, _].
+    recvmsg[_, _, _].
+    recvmsg[_, _, _, _].
+    recvmsg[_, _, _, _, _].
+    recvmsg[_, _, _, _, _, _].
+    rest_iov[_, _, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    send[_, _, _, _, _].
+    sendfile[_, _, _].
+    sendfile[_, _, _, _].
+    sendfile[_, _, _, _, _].
+    sendfile[_, _, _, _, _, _].
+    sendmsg[_, _, _].
+    sendmsg[_, _, _, _].
+    sendmsg[_, _, _, _, _].
+    sendto[_, _, _, _].
+    sendto[_, _, _, _, _].
+    sendto[_, _, _, _, _, _].
+    sendv[_, _, _].
+    sendv[_, _, _, _].
+    sendv[_, _, _, _, _].
+    setopt[_, _, _, _].
+    setopt[_, _, _, _, _].
+    setopt_native[_, _, _, _].
+    shutdown[_, _, _].
+    socket_debug[_, _].
+    sockname[_, _].
+    supports[_].
+    supports[_, _].
+    supports[_, _, _].
+    table[_, _].
+    tables[_].
+    to_list[_, _].
+    use_registry[_, _].
+    which_monitors[_, _].
+    which_socket_kind[_, _].
+    which_sockets[_].
+    which_sockets[_, _].
+  }.
+
+  accept[Arg0, Out] :- socket:accept[Arg0, Out].
+
+  accept[Arg0, Arg1, Out] :- socket:accept[Arg0, Arg1, Out].
+
+  bind[Arg0, Arg1, Out] :- socket:bind[Arg0, Arg1, Out].
+
+  bind[Arg0, Arg1, Arg2, Out] :- socket:bind[Arg0, Arg1, Arg2, Out].
+
+  cancel[Arg0, Arg1, Out] :- socket:cancel[Arg0, Arg1, Out].
+
+  cancel_monitor[Arg0, Out] :- socket:cancel_monitor[Arg0, Out].
+
+  close[Arg0, Out] :- socket:close[Arg0, Out].
+
+  connect[Arg0, Out] :- socket:connect[Arg0, Out].
+
+  connect[Arg0, Arg1, Out] :- socket:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- socket:connect[Arg0, Arg1, Arg2, Out].
+
+  debug[Arg0, Out] :- socket:debug[Arg0, Out].
+
+  getopt[Arg0, Arg1, Out] :- socket:getopt[Arg0, Arg1, Out].
+
+  getopt[Arg0, Arg1, Arg2, Out] :- socket:getopt[Arg0, Arg1, Arg2, Out].
+
+  getopt_native[Arg0, Arg1, Arg2, Out] :- socket:getopt_native[Arg0, Arg1, Arg2, Out].
+
+  i[Out] :- socket:i[Out].
+
+  i[Arg0, Out] :- socket:i[Arg0, Out].
+
+  i[Arg0, Arg1, Out] :- socket:i[Arg0, Arg1, Out].
+
+  info[Out] :- socket:info[Out].
+
+  info[Arg0, Out] :- socket:info[Arg0, Out].
+
+  ioctl[Arg0, Arg1, Out] :- socket:ioctl[Arg0, Arg1, Out].
+
+  ioctl[Arg0, Arg1, Arg2, Out] :- socket:ioctl[Arg0, Arg1, Arg2, Out].
+
+  ioctl[Arg0, Arg1, Arg2, Arg3, Out] :- socket:ioctl[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_supported[Arg0, Out] :- socket:is_supported[Arg0, Out].
+
+  is_supported[Arg0, Arg1, Out] :- socket:is_supported[Arg0, Arg1, Out].
+
+  is_supported[Arg0, Arg1, Arg2, Out] :- socket:is_supported[Arg0, Arg1, Arg2, Out].
+
+  listen[Arg0, Out] :- socket:listen[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- socket:listen[Arg0, Arg1, Out].
+
+  monitor[Arg0, Out] :- socket:monitor[Arg0, Out].
+
+  monitored_by[Arg0, Out] :- socket:monitored_by[Arg0, Out].
+
+  number_of[Out] :- socket:number_of[Out].
+
+  number_of_monitors[Out] :- socket:number_of_monitors[Out].
+
+  number_of_monitors[Arg0, Out] :- socket:number_of_monitors[Arg0, Out].
+
+  open[Arg0, Out] :- socket:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- socket:open[Arg0, Arg1, Out].
+
+  open[Arg0, Arg1, Arg2, Out] :- socket:open[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Out] :- socket:open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  option[Arg0, Out] :- socket:option[Arg0, Out].
+
+  option[Arg0, Arg1, Out] :- socket:option[Arg0, Arg1, Out].
+
+  options[Out] :- socket:options[Out].
+
+  options[Arg0, Out] :- socket:options[Arg0, Out].
+
+  options[Arg0, Arg1, Out] :- socket:options[Arg0, Arg1, Out].
+
+  peername[Arg0, Out] :- socket:peername[Arg0, Out].
+
+  protocol[Arg0, Out] :- socket:protocol[Arg0, Out].
+
+  protocols[Out] :- socket:protocols[Out].
+
+  recv[Arg0, Out] :- socket:recv[Arg0, Out].
+
+  recv[Arg0, Arg1, Out] :- socket:recv[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- socket:recv[Arg0, Arg1, Arg2, Out].
+
+  recv[Arg0, Arg1, Arg2, Arg3, Out] :- socket:recv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  recvfrom[Arg0, Out] :- socket:recvfrom[Arg0, Out].
+
+  recvfrom[Arg0, Arg1, Out] :- socket:recvfrom[Arg0, Arg1, Out].
+
+  recvfrom[Arg0, Arg1, Arg2, Out] :- socket:recvfrom[Arg0, Arg1, Arg2, Out].
+
+  recvfrom[Arg0, Arg1, Arg2, Arg3, Out] :- socket:recvfrom[Arg0, Arg1, Arg2, Arg3, Out].
+
+  recvmsg[Arg0, Out] :- socket:recvmsg[Arg0, Out].
+
+  recvmsg[Arg0, Arg1, Out] :- socket:recvmsg[Arg0, Arg1, Out].
+
+  recvmsg[Arg0, Arg1, Arg2, Out] :- socket:recvmsg[Arg0, Arg1, Arg2, Out].
+
+  recvmsg[Arg0, Arg1, Arg2, Arg3, Out] :- socket:recvmsg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  recvmsg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- socket:recvmsg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  rest_iov[Arg0, Arg1, Out] :- socket:rest_iov[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Out] :- socket:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- socket:send[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Out] :- socket:send[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendfile[Arg0, Arg1, Out] :- socket:sendfile[Arg0, Arg1, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Out] :- socket:sendfile[Arg0, Arg1, Arg2, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Out] :- socket:sendfile[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- socket:sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  sendmsg[Arg0, Arg1, Out] :- socket:sendmsg[Arg0, Arg1, Out].
+
+  sendmsg[Arg0, Arg1, Arg2, Out] :- socket:sendmsg[Arg0, Arg1, Arg2, Out].
+
+  sendmsg[Arg0, Arg1, Arg2, Arg3, Out] :- socket:sendmsg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendto[Arg0, Arg1, Arg2, Out] :- socket:sendto[Arg0, Arg1, Arg2, Out].
+
+  sendto[Arg0, Arg1, Arg2, Arg3, Out] :- socket:sendto[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendto[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- socket:sendto[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  sendv[Arg0, Arg1, Out] :- socket:sendv[Arg0, Arg1, Out].
+
+  sendv[Arg0, Arg1, Arg2, Out] :- socket:sendv[Arg0, Arg1, Arg2, Out].
+
+  sendv[Arg0, Arg1, Arg2, Arg3, Out] :- socket:sendv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setopt[Arg0, Arg1, Arg2, Out] :- socket:setopt[Arg0, Arg1, Arg2, Out].
+
+  setopt[Arg0, Arg1, Arg2, Arg3, Out] :- socket:setopt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setopt_native[Arg0, Arg1, Arg2, Out] :- socket:setopt_native[Arg0, Arg1, Arg2, Out].
+
+  shutdown[Arg0, Arg1, Out] :- socket:shutdown[Arg0, Arg1, Out].
+
+  socket_debug[Arg0, Out] :- socket:socket_debug[Arg0, Out].
+
+  sockname[Arg0, Out] :- socket:sockname[Arg0, Out].
+
+  supports[Out] :- socket:supports[Out].
+
+  supports[Arg0, Out] :- socket:supports[Arg0, Out].
+
+  supports[Arg0, Arg1, Out] :- socket:supports[Arg0, Arg1, Out].
+
+  table[Arg0, Out] :- socket:table[Arg0, Out].
+
+  tables[Out] :- socket:tables[Out].
+
+  to_list[Arg0, Out] :- socket:to_list[Arg0, Out].
+
+  use_registry[Arg0, Out] :- socket:use_registry[Arg0, Out].
+
+  which_monitors[Arg0, Out] :- socket:which_monitors[Arg0, Out].
+
+  which_socket_kind[Arg0, Out] :- socket:which_socket_kind[Arg0, Out].
+
+  which_sockets[Out] :- socket:which_sockets[Out].
+
+  which_sockets[Arg0, Out] :- socket:which_sockets[Arg0, Out].
+
+}.

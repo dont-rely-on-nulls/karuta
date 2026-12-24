@@ -1,0 +1,96 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[error_logger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[error_logger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    add_report_handler[_, _].
+    add_report_handler[_, _, _].
+    adding_handler[_, _].
+    delete_report_handler[_, _].
+    error_info[_, _].
+    error_msg[_, _].
+    error_msg[_, _, _].
+    error_report[_, _].
+    error_report[_, _, _].
+    format[_, _, _].
+    get_format_depth[_].
+    info_msg[_, _].
+    info_msg[_, _, _].
+    info_report[_, _].
+    info_report[_, _, _].
+    limit_term[_, _].
+    log[_, _, _].
+    logfile[_, _].
+    removing_handler[_, _].
+    start[_].
+    start_link[_].
+    stop[_].
+    tty[_, _].
+    warning_map[_].
+    warning_msg[_, _].
+    warning_msg[_, _, _].
+    warning_report[_, _].
+    warning_report[_, _, _].
+    which_report_handlers[_].
+  }.
+
+  add_report_handler[Arg0, Out] :- error_logger:add_report_handler[Arg0, Out].
+
+  add_report_handler[Arg0, Arg1, Out] :- error_logger:add_report_handler[Arg0, Arg1, Out].
+
+  adding_handler[Arg0, Out] :- error_logger:adding_handler[Arg0, Out].
+
+  delete_report_handler[Arg0, Out] :- error_logger:delete_report_handler[Arg0, Out].
+
+  error_info[Arg0, Out] :- error_logger:error_info[Arg0, Out].
+
+  error_msg[Arg0, Out] :- error_logger:error_msg[Arg0, Out].
+
+  error_msg[Arg0, Arg1, Out] :- error_logger:error_msg[Arg0, Arg1, Out].
+
+  error_report[Arg0, Out] :- error_logger:error_report[Arg0, Out].
+
+  error_report[Arg0, Arg1, Out] :- error_logger:error_report[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Out] :- error_logger:format[Arg0, Arg1, Out].
+
+  get_format_depth[Out] :- error_logger:get_format_depth[Out].
+
+  info_msg[Arg0, Out] :- error_logger:info_msg[Arg0, Out].
+
+  info_msg[Arg0, Arg1, Out] :- error_logger:info_msg[Arg0, Arg1, Out].
+
+  info_report[Arg0, Out] :- error_logger:info_report[Arg0, Out].
+
+  info_report[Arg0, Arg1, Out] :- error_logger:info_report[Arg0, Arg1, Out].
+
+  limit_term[Arg0, Out] :- error_logger:limit_term[Arg0, Out].
+
+  log[Arg0, Arg1, Out] :- error_logger:log[Arg0, Arg1, Out].
+
+  logfile[Arg0, Out] :- error_logger:logfile[Arg0, Out].
+
+  removing_handler[Arg0, Out] :- error_logger:removing_handler[Arg0, Out].
+
+  start[Out] :- error_logger:start[Out].
+
+  start_link[Out] :- error_logger:start_link[Out].
+
+  stop[Out] :- error_logger:stop[Out].
+
+  tty[Arg0, Out] :- error_logger:tty[Arg0, Out].
+
+  warning_map[Out] :- error_logger:warning_map[Out].
+
+  warning_msg[Arg0, Out] :- error_logger:warning_msg[Arg0, Out].
+
+  warning_msg[Arg0, Arg1, Out] :- error_logger:warning_msg[Arg0, Arg1, Out].
+
+  warning_report[Arg0, Out] :- error_logger:warning_report[Arg0, Out].
+
+  warning_report[Arg0, Arg1, Out] :- error_logger:warning_report[Arg0, Arg1, Out].
+
+  which_report_handlers[Out] :- error_logger:which_report_handlers[Out].
+
+}.

@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_internal] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_internal, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    add_predefined_functions[_, _].
+    arith_op[_, _, _].
+    bif[_, _, _].
+    bif[_, _, _, _].
+    bool_op[_, _, _].
+    comp_op[_, _, _].
+    guard_bif[_, _, _].
+    is_type[_, _, _].
+    list_op[_, _, _].
+    new_type_test[_, _, _].
+    old_bif[_, _, _].
+    old_type_test[_, _, _].
+    op_type[_, _, _].
+    send_op[_, _, _].
+    type_test[_, _, _].
+  }.
+
+  add_predefined_functions[Arg0, Out] :- erl_internal:add_predefined_functions[Arg0, Out].
+
+  arith_op[Arg0, Arg1, Out] :- erl_internal:arith_op[Arg0, Arg1, Out].
+
+  bif[Arg0, Arg1, Out] :- erl_internal:bif[Arg0, Arg1, Out].
+
+  bif[Arg0, Arg1, Arg2, Out] :- erl_internal:bif[Arg0, Arg1, Arg2, Out].
+
+  bool_op[Arg0, Arg1, Out] :- erl_internal:bool_op[Arg0, Arg1, Out].
+
+  comp_op[Arg0, Arg1, Out] :- erl_internal:comp_op[Arg0, Arg1, Out].
+
+  guard_bif[Arg0, Arg1, Out] :- erl_internal:guard_bif[Arg0, Arg1, Out].
+
+  is_type[Arg0, Arg1, Out] :- erl_internal:is_type[Arg0, Arg1, Out].
+
+  list_op[Arg0, Arg1, Out] :- erl_internal:list_op[Arg0, Arg1, Out].
+
+  new_type_test[Arg0, Arg1, Out] :- erl_internal:new_type_test[Arg0, Arg1, Out].
+
+  old_bif[Arg0, Arg1, Out] :- erl_internal:old_bif[Arg0, Arg1, Out].
+
+  old_type_test[Arg0, Arg1, Out] :- erl_internal:old_type_test[Arg0, Arg1, Out].
+
+  op_type[Arg0, Arg1, Out] :- erl_internal:op_type[Arg0, Arg1, Out].
+
+  send_op[Arg0, Arg1, Out] :- erl_internal:send_op[Arg0, Arg1, Out].
+
+  type_test[Arg0, Arg1, Out] :- erl_internal:type_test[Arg0, Arg1, Out].
+
+}.

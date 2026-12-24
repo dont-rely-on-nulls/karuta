@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[supervisor] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[supervisor, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    behaviour_info[_, _].
+    check_childspecs[_, _].
+    check_childspecs[_, _, _].
+    code_change[_, _, _, _].
+    count_children[_, _].
+    delete_child[_, _, _].
+    format_log[_, _].
+    format_log[_, _, _].
+    get_callback_module[_, _].
+    get_childspec[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    restart_child[_, _, _].
+    start_child[_, _, _].
+    start_link[_, _, _].
+    start_link[_, _, _, _].
+    terminate[_, _, _].
+    terminate_child[_, _, _].
+    which_children[_, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- supervisor:behaviour_info[Arg0, Out].
+
+  check_childspecs[Arg0, Out] :- supervisor:check_childspecs[Arg0, Out].
+
+  check_childspecs[Arg0, Arg1, Out] :- supervisor:check_childspecs[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- supervisor:code_change[Arg0, Arg1, Arg2, Out].
+
+  count_children[Arg0, Out] :- supervisor:count_children[Arg0, Out].
+
+  delete_child[Arg0, Arg1, Out] :- supervisor:delete_child[Arg0, Arg1, Out].
+
+  format_log[Arg0, Out] :- supervisor:format_log[Arg0, Out].
+
+  format_log[Arg0, Arg1, Out] :- supervisor:format_log[Arg0, Arg1, Out].
+
+  get_callback_module[Arg0, Out] :- supervisor:get_callback_module[Arg0, Out].
+
+  get_childspec[Arg0, Arg1, Out] :- supervisor:get_childspec[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- supervisor:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- supervisor:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- supervisor:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- supervisor:init[Arg0, Out].
+
+  restart_child[Arg0, Arg1, Out] :- supervisor:restart_child[Arg0, Arg1, Out].
+
+  start_child[Arg0, Arg1, Out] :- supervisor:start_child[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Out] :- supervisor:start_link[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- supervisor:start_link[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Out] :- supervisor:terminate[Arg0, Arg1, Out].
+
+  terminate_child[Arg0, Arg1, Out] :- supervisor:terminate_child[Arg0, Arg1, Out].
+
+  which_children[Arg0, Out] :- supervisor:which_children[Arg0, Out].
+
+}.

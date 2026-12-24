@@ -1,0 +1,96 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_frag] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_frag, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    all_keys[_, _, _, _, _].
+    change_table_frag[_, _, _].
+    clear_table[_, _, _, _, _].
+    delete[_, _, _, _, _, _].
+    delete_object[_, _, _, _, _, _].
+    expand_cstruct[_, _].
+    first[_, _, _, _].
+    foldl[_, _, _, _, _, _, _].
+    foldr[_, _, _, _, _, _, _].
+    frag_names[_, _].
+    index_match_object[_, _, _, _, _, _, _].
+    index_read[_, _, _, _, _, _, _].
+    last[_, _, _, _].
+    local_select[_, _, _, _, _].
+    lock[_, _, _, _, _].
+    lookup_foreigners[_, _].
+    lookup_frag_hash[_, _].
+    match_object[_, _, _, _, _, _].
+    next[_, _, _, _, _].
+    prev[_, _, _, _, _].
+    read[_, _, _, _, _, _].
+    remote_select[_, _, _, _, _].
+    remove_node[_, _, _].
+    select[_, _, _, _, _, _].
+    select[_, _, _, _, _, _, _].
+    select_cont[_, _, _, _].
+    set_frag_hash[_, _, _].
+    table_info[_, _, _, _, _].
+    write[_, _, _, _, _, _].
+  }.
+
+  all_keys[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_frag:all_keys[Arg0, Arg1, Arg2, Arg3, Out].
+
+  change_table_frag[Arg0, Arg1, Out] :- mnesia_frag:change_table_frag[Arg0, Arg1, Out].
+
+  clear_table[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_frag:clear_table[Arg0, Arg1, Arg2, Arg3, Out].
+
+  delete[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_frag:delete[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  delete_object[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_frag:delete_object[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  expand_cstruct[Arg0, Out] :- mnesia_frag:expand_cstruct[Arg0, Out].
+
+  first[Arg0, Arg1, Arg2, Out] :- mnesia_frag:first[Arg0, Arg1, Arg2, Out].
+
+  foldl[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_frag:foldl[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  foldr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_frag:foldr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  frag_names[Arg0, Out] :- mnesia_frag:frag_names[Arg0, Out].
+
+  index_match_object[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_frag:index_match_object[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  index_read[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_frag:index_read[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  last[Arg0, Arg1, Arg2, Out] :- mnesia_frag:last[Arg0, Arg1, Arg2, Out].
+
+  local_select[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_frag:local_select[Arg0, Arg1, Arg2, Arg3, Out].
+
+  lock[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_frag:lock[Arg0, Arg1, Arg2, Arg3, Out].
+
+  lookup_foreigners[Arg0, Out] :- mnesia_frag:lookup_foreigners[Arg0, Out].
+
+  lookup_frag_hash[Arg0, Out] :- mnesia_frag:lookup_frag_hash[Arg0, Out].
+
+  match_object[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_frag:match_object[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  next[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_frag:next[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prev[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_frag:prev[Arg0, Arg1, Arg2, Arg3, Out].
+
+  read[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_frag:read[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  remote_select[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_frag:remote_select[Arg0, Arg1, Arg2, Arg3, Out].
+
+  remove_node[Arg0, Arg1, Out] :- mnesia_frag:remove_node[Arg0, Arg1, Out].
+
+  select[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_frag:select[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  select[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_frag:select[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  select_cont[Arg0, Arg1, Arg2, Out] :- mnesia_frag:select_cont[Arg0, Arg1, Arg2, Out].
+
+  set_frag_hash[Arg0, Arg1, Out] :- mnesia_frag:set_frag_hash[Arg0, Arg1, Out].
+
+  table_info[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_frag:table_info[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_frag:write[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[rb] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[rb, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    code_change[_, _, _, _].
+    filter[_, _].
+    filter[_, _, _].
+    grep[_, _].
+    h[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    help[_].
+    init[_, _].
+    list[_].
+    list[_, _].
+    log_list[_].
+    log_list[_, _].
+    rescan[_].
+    rescan[_, _].
+    show[_].
+    show[_, _].
+    start[_].
+    start[_, _].
+    start_link[_, _].
+    start_log[_, _].
+    stop[_].
+    stop_log[_].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- rb:code_change[Arg0, Arg1, Arg2, Out].
+
+  filter[Arg0, Out] :- rb:filter[Arg0, Out].
+
+  filter[Arg0, Arg1, Out] :- rb:filter[Arg0, Arg1, Out].
+
+  grep[Arg0, Out] :- rb:grep[Arg0, Out].
+
+  h[Out] :- rb:h[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- rb:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- rb:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- rb:handle_info[Arg0, Arg1, Out].
+
+  help[Out] :- rb:help[Out].
+
+  init[Arg0, Out] :- rb:init[Arg0, Out].
+
+  list[Out] :- rb:list[Out].
+
+  list[Arg0, Out] :- rb:list[Arg0, Out].
+
+  log_list[Out] :- rb:log_list[Out].
+
+  log_list[Arg0, Out] :- rb:log_list[Arg0, Out].
+
+  rescan[Out] :- rb:rescan[Out].
+
+  rescan[Arg0, Out] :- rb:rescan[Arg0, Out].
+
+  show[Out] :- rb:show[Out].
+
+  show[Arg0, Out] :- rb:show[Arg0, Out].
+
+  start[Out] :- rb:start[Out].
+
+  start[Arg0, Out] :- rb:start[Arg0, Out].
+
+  start_link[Arg0, Out] :- rb:start_link[Arg0, Out].
+
+  start_log[Arg0, Out] :- rb:start_log[Arg0, Out].
+
+  stop[Out] :- rb:stop[Out].
+
+  stop_log[Out] :- rb:stop_log[Out].
+
+  terminate[Arg0, Arg1, Out] :- rb:terminate[Arg0, Arg1, Out].
+
+}.

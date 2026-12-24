@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wx] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wx, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    batch[_, _].
+    create_memory[_, _].
+    debug[_, _].
+    demo[_].
+    destroy[_].
+    equal[_, _, _].
+    foldl[_, _, _, _].
+    foldr[_, _, _, _].
+    foreach[_, _, _].
+    getObjectType[_, _].
+    get_env[_].
+    get_memory_bin[_, _].
+    is_null[_, _].
+    map[_, _, _].
+    new[_].
+    new[_, _].
+    null[_].
+    parent_class[_, _].
+    release_memory[_, _].
+    retain_memory[_, _].
+    set_env[_, _].
+    subscribe_events[_].
+    typeCast[_, _, _].
+  }.
+
+  batch[Arg0, Out] :- wx:batch[Arg0, Out].
+
+  create_memory[Arg0, Out] :- wx:create_memory[Arg0, Out].
+
+  debug[Arg0, Out] :- wx:debug[Arg0, Out].
+
+  demo[Out] :- wx:demo[Out].
+
+  destroy[Out] :- wx:destroy[Out].
+
+  equal[Arg0, Arg1, Out] :- wx:equal[Arg0, Arg1, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- wx:foldl[Arg0, Arg1, Arg2, Out].
+
+  foldr[Arg0, Arg1, Arg2, Out] :- wx:foldr[Arg0, Arg1, Arg2, Out].
+
+  foreach[Arg0, Arg1, Out] :- wx:foreach[Arg0, Arg1, Out].
+
+  getObjectType[Arg0, Out] :- wx:getObjectType[Arg0, Out].
+
+  get_env[Out] :- wx:get_env[Out].
+
+  get_memory_bin[Arg0, Out] :- wx:get_memory_bin[Arg0, Out].
+
+  is_null[Arg0, Out] :- wx:is_null[Arg0, Out].
+
+  map[Arg0, Arg1, Out] :- wx:map[Arg0, Arg1, Out].
+
+  new[Out] :- wx:new[Out].
+
+  new[Arg0, Out] :- wx:new[Arg0, Out].
+
+  null[Out] :- wx:null[Out].
+
+  parent_class[Arg0, Out] :- wx:parent_class[Arg0, Out].
+
+  release_memory[Arg0, Out] :- wx:release_memory[Arg0, Out].
+
+  retain_memory[Arg0, Out] :- wx:retain_memory[Arg0, Out].
+
+  set_env[Arg0, Out] :- wx:set_env[Arg0, Out].
+
+  subscribe_events[Out] :- wx:subscribe_events[Out].
+
+  typeCast[Arg0, Arg1, Out] :- wx:typeCast[Arg0, Arg1, Out].
+
+}.

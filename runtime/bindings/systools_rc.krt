@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[systools_rc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[systools_rc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    format_error[_, _].
+    translate_scripts[_, _, _, _].
+    translate_scripts[_, _, _, _, _].
+  }.
+
+  format_error[Arg0, Out] :- systools_rc:format_error[Arg0, Out].
+
+  translate_scripts[Arg0, Arg1, Arg2, Out] :- systools_rc:translate_scripts[Arg0, Arg1, Arg2, Out].
+
+  translate_scripts[Arg0, Arg1, Arg2, Arg3, Out] :- systools_rc:translate_scripts[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

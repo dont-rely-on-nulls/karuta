@@ -1,0 +1,174 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxMouseEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxMouseEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    altDown[_, _].
+    aux1DClick[_, _].
+    aux1Down[_, _].
+    aux1Up[_, _].
+    aux2DClick[_, _].
+    aux2Down[_, _].
+    aux2Up[_, _].
+    button[_, _, _].
+    buttonDClick[_, _].
+    buttonDClick[_, _, _].
+    buttonDown[_, _].
+    buttonDown[_, _, _].
+    buttonUp[_, _].
+    buttonUp[_, _, _].
+    cmdDown[_, _].
+    controlDown[_, _].
+    dragging[_, _].
+    entering[_, _].
+    getButton[_, _].
+    getId[_, _].
+    getLinesPerAction[_, _].
+    getLogicalPosition[_, _, _].
+    getPosition[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    getWheelAxis[_, _].
+    getWheelDelta[_, _].
+    getWheelRotation[_, _].
+    getX[_, _].
+    getY[_, _].
+    isButton[_, _].
+    isCommandEvent[_, _].
+    isPageScroll[_, _].
+    leaving[_, _].
+    leftDClick[_, _].
+    leftDown[_, _].
+    leftIsDown[_, _].
+    leftUp[_, _].
+    metaDown[_, _].
+    middleDClick[_, _].
+    middleDown[_, _].
+    middleIsDown[_, _].
+    middleUp[_, _].
+    moving[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    rightDClick[_, _].
+    rightDown[_, _].
+    rightIsDown[_, _].
+    rightUp[_, _].
+    shiftDown[_, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  altDown[Arg0, Out] :- wxMouseEvent:altDown[Arg0, Out].
+
+  aux1DClick[Arg0, Out] :- wxMouseEvent:aux1DClick[Arg0, Out].
+
+  aux1Down[Arg0, Out] :- wxMouseEvent:aux1Down[Arg0, Out].
+
+  aux1Up[Arg0, Out] :- wxMouseEvent:aux1Up[Arg0, Out].
+
+  aux2DClick[Arg0, Out] :- wxMouseEvent:aux2DClick[Arg0, Out].
+
+  aux2Down[Arg0, Out] :- wxMouseEvent:aux2Down[Arg0, Out].
+
+  aux2Up[Arg0, Out] :- wxMouseEvent:aux2Up[Arg0, Out].
+
+  button[Arg0, Arg1, Out] :- wxMouseEvent:button[Arg0, Arg1, Out].
+
+  buttonDClick[Arg0, Out] :- wxMouseEvent:buttonDClick[Arg0, Out].
+
+  buttonDClick[Arg0, Arg1, Out] :- wxMouseEvent:buttonDClick[Arg0, Arg1, Out].
+
+  buttonDown[Arg0, Out] :- wxMouseEvent:buttonDown[Arg0, Out].
+
+  buttonDown[Arg0, Arg1, Out] :- wxMouseEvent:buttonDown[Arg0, Arg1, Out].
+
+  buttonUp[Arg0, Out] :- wxMouseEvent:buttonUp[Arg0, Out].
+
+  buttonUp[Arg0, Arg1, Out] :- wxMouseEvent:buttonUp[Arg0, Arg1, Out].
+
+  cmdDown[Arg0, Out] :- wxMouseEvent:cmdDown[Arg0, Out].
+
+  controlDown[Arg0, Out] :- wxMouseEvent:controlDown[Arg0, Out].
+
+  dragging[Arg0, Out] :- wxMouseEvent:dragging[Arg0, Out].
+
+  entering[Arg0, Out] :- wxMouseEvent:entering[Arg0, Out].
+
+  getButton[Arg0, Out] :- wxMouseEvent:getButton[Arg0, Out].
+
+  getId[Arg0, Out] :- wxMouseEvent:getId[Arg0, Out].
+
+  getLinesPerAction[Arg0, Out] :- wxMouseEvent:getLinesPerAction[Arg0, Out].
+
+  getLogicalPosition[Arg0, Arg1, Out] :- wxMouseEvent:getLogicalPosition[Arg0, Arg1, Out].
+
+  getPosition[Arg0, Out] :- wxMouseEvent:getPosition[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxMouseEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxMouseEvent:getTimestamp[Arg0, Out].
+
+  getWheelAxis[Arg0, Out] :- wxMouseEvent:getWheelAxis[Arg0, Out].
+
+  getWheelDelta[Arg0, Out] :- wxMouseEvent:getWheelDelta[Arg0, Out].
+
+  getWheelRotation[Arg0, Out] :- wxMouseEvent:getWheelRotation[Arg0, Out].
+
+  getX[Arg0, Out] :- wxMouseEvent:getX[Arg0, Out].
+
+  getY[Arg0, Out] :- wxMouseEvent:getY[Arg0, Out].
+
+  isButton[Arg0, Out] :- wxMouseEvent:isButton[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxMouseEvent:isCommandEvent[Arg0, Out].
+
+  isPageScroll[Arg0, Out] :- wxMouseEvent:isPageScroll[Arg0, Out].
+
+  leaving[Arg0, Out] :- wxMouseEvent:leaving[Arg0, Out].
+
+  leftDClick[Arg0, Out] :- wxMouseEvent:leftDClick[Arg0, Out].
+
+  leftDown[Arg0, Out] :- wxMouseEvent:leftDown[Arg0, Out].
+
+  leftIsDown[Arg0, Out] :- wxMouseEvent:leftIsDown[Arg0, Out].
+
+  leftUp[Arg0, Out] :- wxMouseEvent:leftUp[Arg0, Out].
+
+  metaDown[Arg0, Out] :- wxMouseEvent:metaDown[Arg0, Out].
+
+  middleDClick[Arg0, Out] :- wxMouseEvent:middleDClick[Arg0, Out].
+
+  middleDown[Arg0, Out] :- wxMouseEvent:middleDown[Arg0, Out].
+
+  middleIsDown[Arg0, Out] :- wxMouseEvent:middleIsDown[Arg0, Out].
+
+  middleUp[Arg0, Out] :- wxMouseEvent:middleUp[Arg0, Out].
+
+  moving[Arg0, Out] :- wxMouseEvent:moving[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxMouseEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxMouseEvent:resumePropagation[Arg0, Arg1, Out].
+
+  rightDClick[Arg0, Out] :- wxMouseEvent:rightDClick[Arg0, Out].
+
+  rightDown[Arg0, Out] :- wxMouseEvent:rightDown[Arg0, Out].
+
+  rightIsDown[Arg0, Out] :- wxMouseEvent:rightIsDown[Arg0, Out].
+
+  rightUp[Arg0, Out] :- wxMouseEvent:rightUp[Arg0, Out].
+
+  shiftDown[Arg0, Out] :- wxMouseEvent:shiftDown[Arg0, Out].
+
+  shouldPropagate[Arg0, Out] :- wxMouseEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxMouseEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxMouseEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxMouseEvent:stopPropagation[Arg0, Out].
+
+}.

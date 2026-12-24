@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pubkey_policy_tree] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pubkey_policy_tree, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    add_leaf_siblings[_, _, _].
+    add_leaves[_, _, _].
+    all_leaves[_, _].
+    any_leaves[_, _].
+    collect_qualifiers[_, _, _].
+    constrained_policy_node_set[_, _].
+    empty[_].
+    in_set[_, _, _].
+    is_empty[_, _].
+    map_leaves[_, _, _].
+    policy_node[_, _, _, _].
+    prune_invalid_nodes[_, _, _].
+    prune_leaves[_, _, _].
+    prune_tree[_, _].
+    root[_].
+    valid_policy_node_set[_, _].
+  }.
+
+  add_leaf_siblings[Arg0, Arg1, Out] :- pubkey_policy_tree:add_leaf_siblings[Arg0, Arg1, Out].
+
+  add_leaves[Arg0, Arg1, Out] :- pubkey_policy_tree:add_leaves[Arg0, Arg1, Out].
+
+  all_leaves[Arg0, Out] :- pubkey_policy_tree:all_leaves[Arg0, Out].
+
+  any_leaves[Arg0, Out] :- pubkey_policy_tree:any_leaves[Arg0, Out].
+
+  collect_qualifiers[Arg0, Arg1, Out] :- pubkey_policy_tree:collect_qualifiers[Arg0, Arg1, Out].
+
+  constrained_policy_node_set[Arg0, Out] :- pubkey_policy_tree:constrained_policy_node_set[Arg0, Out].
+
+  empty[Out] :- pubkey_policy_tree:empty[Out].
+
+  in_set[Arg0, Arg1, Out] :- pubkey_policy_tree:in_set[Arg0, Arg1, Out].
+
+  is_empty[Arg0, Out] :- pubkey_policy_tree:is_empty[Arg0, Out].
+
+  map_leaves[Arg0, Arg1, Out] :- pubkey_policy_tree:map_leaves[Arg0, Arg1, Out].
+
+  policy_node[Arg0, Arg1, Arg2, Out] :- pubkey_policy_tree:policy_node[Arg0, Arg1, Arg2, Out].
+
+  prune_invalid_nodes[Arg0, Arg1, Out] :- pubkey_policy_tree:prune_invalid_nodes[Arg0, Arg1, Out].
+
+  prune_leaves[Arg0, Arg1, Out] :- pubkey_policy_tree:prune_leaves[Arg0, Arg1, Out].
+
+  prune_tree[Arg0, Out] :- pubkey_policy_tree:prune_tree[Arg0, Out].
+
+  root[Out] :- pubkey_policy_tree:root[Out].
+
+  valid_policy_node_set[Arg0, Out] :- pubkey_policy_tree:valid_policy_node_set[Arg0, Out].
+
+}.

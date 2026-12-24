@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_res] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_res, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    dns_msg[_, _].
+    getbyname[_, _, _].
+    getbyname[_, _, _, _].
+    getbyname_tm[_, _, _, _].
+    gethostbyaddr[_, _].
+    gethostbyaddr[_, _, _].
+    gethostbyaddr_tm[_, _, _].
+    gethostbyname[_, _].
+    gethostbyname[_, _, _].
+    gethostbyname[_, _, _, _].
+    gethostbyname_tm[_, _, _, _].
+    lookup[_, _, _, _].
+    lookup[_, _, _, _, _].
+    lookup[_, _, _, _, _, _].
+    nnslookup[_, _, _, _, _].
+    nnslookup[_, _, _, _, _, _].
+    nslookup[_, _, _, _].
+    nslookup[_, _, _, _, _].
+    resolve[_, _, _, _].
+    resolve[_, _, _, _, _].
+    resolve[_, _, _, _, _, _].
+  }.
+
+  dns_msg[Arg0, Out] :- inet_res:dns_msg[Arg0, Out].
+
+  getbyname[Arg0, Arg1, Out] :- inet_res:getbyname[Arg0, Arg1, Out].
+
+  getbyname[Arg0, Arg1, Arg2, Out] :- inet_res:getbyname[Arg0, Arg1, Arg2, Out].
+
+  getbyname_tm[Arg0, Arg1, Arg2, Out] :- inet_res:getbyname_tm[Arg0, Arg1, Arg2, Out].
+
+  gethostbyaddr[Arg0, Out] :- inet_res:gethostbyaddr[Arg0, Out].
+
+  gethostbyaddr[Arg0, Arg1, Out] :- inet_res:gethostbyaddr[Arg0, Arg1, Out].
+
+  gethostbyaddr_tm[Arg0, Arg1, Out] :- inet_res:gethostbyaddr_tm[Arg0, Arg1, Out].
+
+  gethostbyname[Arg0, Out] :- inet_res:gethostbyname[Arg0, Out].
+
+  gethostbyname[Arg0, Arg1, Out] :- inet_res:gethostbyname[Arg0, Arg1, Out].
+
+  gethostbyname[Arg0, Arg1, Arg2, Out] :- inet_res:gethostbyname[Arg0, Arg1, Arg2, Out].
+
+  gethostbyname_tm[Arg0, Arg1, Arg2, Out] :- inet_res:gethostbyname_tm[Arg0, Arg1, Arg2, Out].
+
+  lookup[Arg0, Arg1, Arg2, Out] :- inet_res:lookup[Arg0, Arg1, Arg2, Out].
+
+  lookup[Arg0, Arg1, Arg2, Arg3, Out] :- inet_res:lookup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  lookup[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_res:lookup[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  nnslookup[Arg0, Arg1, Arg2, Arg3, Out] :- inet_res:nnslookup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  nnslookup[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_res:nnslookup[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  nslookup[Arg0, Arg1, Arg2, Out] :- inet_res:nslookup[Arg0, Arg1, Arg2, Out].
+
+  nslookup[Arg0, Arg1, Arg2, Arg3, Out] :- inet_res:nslookup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  resolve[Arg0, Arg1, Arg2, Out] :- inet_res:resolve[Arg0, Arg1, Arg2, Out].
+
+  resolve[Arg0, Arg1, Arg2, Arg3, Out] :- inet_res:resolve[Arg0, Arg1, Arg2, Arg3, Out].
+
+  resolve[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_res:resolve[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

@@ -1,0 +1,774 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cerl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cerl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    abstract[_, _].
+    add_ann[_, _, _].
+    alias_pat[_, _].
+    alias_var[_, _].
+    ann_abstract[_, _, _].
+    ann_c_alias[_, _, _, _].
+    ann_c_apply[_, _, _, _].
+    ann_c_atom[_, _, _].
+    ann_c_binary[_, _, _].
+    ann_c_bitstr[_, _, _, _, _, _].
+    ann_c_bitstr[_, _, _, _, _, _, _].
+    ann_c_call[_, _, _, _, _].
+    ann_c_case[_, _, _, _].
+    ann_c_catch[_, _, _].
+    ann_c_char[_, _, _].
+    ann_c_clause[_, _, _, _].
+    ann_c_clause[_, _, _, _, _].
+    ann_c_cons[_, _, _, _].
+    ann_c_cons_skel[_, _, _, _].
+    ann_c_float[_, _, _].
+    ann_c_fname[_, _, _, _].
+    ann_c_fun[_, _, _, _].
+    ann_c_int[_, _, _].
+    ann_c_let[_, _, _, _, _].
+    ann_c_letrec[_, _, _, _].
+    ann_c_map[_, _, _].
+    ann_c_map[_, _, _, _].
+    ann_c_map_pair[_, _, _, _, _].
+    ann_c_map_pattern[_, _, _].
+    ann_c_module[_, _, _, _, _].
+    ann_c_module[_, _, _, _, _, _].
+    ann_c_nil[_, _].
+    ann_c_primop[_, _, _, _].
+    ann_c_receive[_, _, _].
+    ann_c_receive[_, _, _, _, _].
+    ann_c_seq[_, _, _, _].
+    ann_c_string[_, _, _].
+    ann_c_try[_, _, _, _, _, _, _].
+    ann_c_tuple[_, _, _].
+    ann_c_tuple_skel[_, _, _].
+    ann_c_values[_, _, _].
+    ann_c_var[_, _, _].
+    ann_make_data[_, _, _, _].
+    ann_make_data_skel[_, _, _, _].
+    ann_make_list[_, _, _].
+    ann_make_list[_, _, _, _].
+    ann_make_tree[_, _, _, _].
+    apply_args[_, _].
+    apply_arity[_, _].
+    apply_op[_, _].
+    atom_lit[_, _].
+    atom_name[_, _].
+    atom_val[_, _].
+    binary_segments[_, _].
+    bitstr_bitsize[_, _].
+    bitstr_flags[_, _].
+    bitstr_size[_, _].
+    bitstr_type[_, _].
+    bitstr_unit[_, _].
+    bitstr_val[_, _].
+    c_alias[_, _, _].
+    c_apply[_, _, _].
+    c_atom[_, _].
+    c_binary[_, _].
+    c_bitstr[_, _, _, _].
+    c_bitstr[_, _, _, _, _].
+    c_bitstr[_, _, _, _, _, _].
+    c_call[_, _, _, _].
+    c_case[_, _, _].
+    c_catch[_, _].
+    c_char[_, _].
+    c_clause[_, _, _].
+    c_clause[_, _, _, _].
+    c_cons[_, _, _].
+    c_cons_skel[_, _, _].
+    c_float[_, _].
+    c_fname[_, _, _].
+    c_fun[_, _, _].
+    c_int[_, _].
+    c_let[_, _, _, _].
+    c_letrec[_, _, _].
+    c_map[_, _].
+    c_map[_, _, _].
+    c_map_pair[_, _, _].
+    c_map_pair_exact[_, _, _].
+    c_map_pattern[_, _].
+    c_module[_, _, _, _].
+    c_module[_, _, _, _, _].
+    c_nil[_].
+    c_primop[_, _, _].
+    c_receive[_, _].
+    c_receive[_, _, _, _].
+    c_seq[_, _, _].
+    c_string[_, _].
+    c_try[_, _, _, _, _, _].
+    c_tuple[_, _].
+    c_tuple_skel[_, _].
+    c_values[_, _].
+    c_var[_, _].
+    call_args[_, _].
+    call_arity[_, _].
+    call_module[_, _].
+    call_name[_, _].
+    case_arg[_, _].
+    case_arity[_, _].
+    case_clauses[_, _].
+    catch_body[_, _].
+    char_lit[_, _].
+    char_val[_, _].
+    clause_arity[_, _].
+    clause_body[_, _].
+    clause_guard[_, _].
+    clause_pats[_, _].
+    clause_vars[_, _].
+    concrete[_, _].
+    cons_hd[_, _].
+    cons_tl[_, _].
+    copy_ann[_, _, _].
+    data_arity[_, _].
+    data_es[_, _].
+    data_type[_, _].
+    float_lit[_, _].
+    float_val[_, _].
+    fname_arity[_, _].
+    fname_id[_, _].
+    fold_literal[_, _].
+    from_records[_, _].
+    fun_arity[_, _].
+    fun_body[_, _].
+    fun_vars[_, _].
+    get_ann[_, _].
+    int_lit[_, _].
+    int_val[_, _].
+    is_c_alias[_, _].
+    is_c_apply[_, _].
+    is_c_atom[_, _].
+    is_c_binary[_, _].
+    is_c_bitstr[_, _].
+    is_c_call[_, _].
+    is_c_case[_, _].
+    is_c_catch[_, _].
+    is_c_char[_, _].
+    is_c_clause[_, _].
+    is_c_cons[_, _].
+    is_c_float[_, _].
+    is_c_fname[_, _].
+    is_c_fun[_, _].
+    is_c_int[_, _].
+    is_c_let[_, _].
+    is_c_letrec[_, _].
+    is_c_list[_, _].
+    is_c_map[_, _].
+    is_c_map_empty[_, _].
+    is_c_map_pattern[_, _].
+    is_c_module[_, _].
+    is_c_nil[_, _].
+    is_c_primop[_, _].
+    is_c_receive[_, _].
+    is_c_seq[_, _].
+    is_c_string[_, _].
+    is_c_try[_, _].
+    is_c_tuple[_, _].
+    is_c_values[_, _].
+    is_c_var[_, _].
+    is_data[_, _].
+    is_leaf[_, _].
+    is_literal[_, _].
+    is_literal_term[_, _].
+    is_print_char[_, _].
+    is_print_string[_, _].
+    let_arg[_, _].
+    let_arity[_, _].
+    let_body[_, _].
+    let_vars[_, _].
+    letrec_body[_, _].
+    letrec_defs[_, _].
+    letrec_vars[_, _].
+    list_elements[_, _].
+    list_length[_, _].
+    make_data[_, _, _].
+    make_data_skel[_, _, _].
+    make_list[_, _].
+    make_list[_, _, _].
+    make_tree[_, _, _].
+    map_arg[_, _].
+    map_es[_, _].
+    map_pair_key[_, _].
+    map_pair_op[_, _].
+    map_pair_val[_, _].
+    meta[_, _].
+    module_attrs[_, _].
+    module_defs[_, _].
+    module_exports[_, _].
+    module_name[_, _].
+    module_vars[_, _].
+    pat_list_vars[_, _].
+    pat_vars[_, _].
+    primop_args[_, _].
+    primop_arity[_, _].
+    primop_name[_, _].
+    receive_action[_, _].
+    receive_clauses[_, _].
+    receive_timeout[_, _].
+    seq_arg[_, _].
+    seq_body[_, _].
+    set_ann[_, _, _].
+    string_lit[_, _].
+    string_val[_, _].
+    subtrees[_, _].
+    to_records[_, _].
+    try_arg[_, _].
+    try_body[_, _].
+    try_evars[_, _].
+    try_handler[_, _].
+    try_vars[_, _].
+    tuple_arity[_, _].
+    tuple_es[_, _].
+    type[_, _].
+    unfold_literal[_, _].
+    update_c_alias[_, _, _, _].
+    update_c_apply[_, _, _, _].
+    update_c_binary[_, _, _].
+    update_c_bitstr[_, _, _, _, _, _].
+    update_c_bitstr[_, _, _, _, _, _, _].
+    update_c_call[_, _, _, _, _].
+    update_c_case[_, _, _, _].
+    update_c_catch[_, _, _].
+    update_c_clause[_, _, _, _, _].
+    update_c_cons[_, _, _, _].
+    update_c_cons_skel[_, _, _, _].
+    update_c_fname[_, _, _].
+    update_c_fname[_, _, _, _].
+    update_c_fun[_, _, _, _].
+    update_c_let[_, _, _, _, _].
+    update_c_letrec[_, _, _, _].
+    update_c_map[_, _, _, _].
+    update_c_map_pair[_, _, _, _, _].
+    update_c_module[_, _, _, _, _, _].
+    update_c_primop[_, _, _, _].
+    update_c_receive[_, _, _, _, _].
+    update_c_seq[_, _, _, _].
+    update_c_try[_, _, _, _, _, _, _].
+    update_c_tuple[_, _, _].
+    update_c_tuple_skel[_, _, _].
+    update_c_values[_, _, _].
+    update_c_var[_, _, _].
+    update_data[_, _, _, _].
+    update_data_skel[_, _, _, _].
+    update_list[_, _, _].
+    update_list[_, _, _, _].
+    update_tree[_, _, _].
+    update_tree[_, _, _, _].
+    values_arity[_, _].
+    values_es[_, _].
+    var_name[_, _].
+  }.
+
+  abstract[Arg0, Out] :- cerl:abstract[Arg0, Out].
+
+  add_ann[Arg0, Arg1, Out] :- cerl:add_ann[Arg0, Arg1, Out].
+
+  alias_pat[Arg0, Out] :- cerl:alias_pat[Arg0, Out].
+
+  alias_var[Arg0, Out] :- cerl:alias_var[Arg0, Out].
+
+  ann_abstract[Arg0, Arg1, Out] :- cerl:ann_abstract[Arg0, Arg1, Out].
+
+  ann_c_alias[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_alias[Arg0, Arg1, Arg2, Out].
+
+  ann_c_apply[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_apply[Arg0, Arg1, Arg2, Out].
+
+  ann_c_atom[Arg0, Arg1, Out] :- cerl:ann_c_atom[Arg0, Arg1, Out].
+
+  ann_c_binary[Arg0, Arg1, Out] :- cerl:ann_c_binary[Arg0, Arg1, Out].
+
+  ann_c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cerl:ann_c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  ann_c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- cerl:ann_c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  ann_c_call[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:ann_c_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ann_c_case[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_case[Arg0, Arg1, Arg2, Out].
+
+  ann_c_catch[Arg0, Arg1, Out] :- cerl:ann_c_catch[Arg0, Arg1, Out].
+
+  ann_c_char[Arg0, Arg1, Out] :- cerl:ann_c_char[Arg0, Arg1, Out].
+
+  ann_c_clause[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_clause[Arg0, Arg1, Arg2, Out].
+
+  ann_c_clause[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:ann_c_clause[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ann_c_cons[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_cons[Arg0, Arg1, Arg2, Out].
+
+  ann_c_cons_skel[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_cons_skel[Arg0, Arg1, Arg2, Out].
+
+  ann_c_float[Arg0, Arg1, Out] :- cerl:ann_c_float[Arg0, Arg1, Out].
+
+  ann_c_fname[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_fname[Arg0, Arg1, Arg2, Out].
+
+  ann_c_fun[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_fun[Arg0, Arg1, Arg2, Out].
+
+  ann_c_int[Arg0, Arg1, Out] :- cerl:ann_c_int[Arg0, Arg1, Out].
+
+  ann_c_let[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:ann_c_let[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ann_c_letrec[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_letrec[Arg0, Arg1, Arg2, Out].
+
+  ann_c_map[Arg0, Arg1, Out] :- cerl:ann_c_map[Arg0, Arg1, Out].
+
+  ann_c_map[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_map[Arg0, Arg1, Arg2, Out].
+
+  ann_c_map_pair[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:ann_c_map_pair[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ann_c_map_pattern[Arg0, Arg1, Out] :- cerl:ann_c_map_pattern[Arg0, Arg1, Out].
+
+  ann_c_module[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:ann_c_module[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ann_c_module[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cerl:ann_c_module[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  ann_c_nil[Arg0, Out] :- cerl:ann_c_nil[Arg0, Out].
+
+  ann_c_primop[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_primop[Arg0, Arg1, Arg2, Out].
+
+  ann_c_receive[Arg0, Arg1, Out] :- cerl:ann_c_receive[Arg0, Arg1, Out].
+
+  ann_c_receive[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:ann_c_receive[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ann_c_seq[Arg0, Arg1, Arg2, Out] :- cerl:ann_c_seq[Arg0, Arg1, Arg2, Out].
+
+  ann_c_string[Arg0, Arg1, Out] :- cerl:ann_c_string[Arg0, Arg1, Out].
+
+  ann_c_try[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- cerl:ann_c_try[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  ann_c_tuple[Arg0, Arg1, Out] :- cerl:ann_c_tuple[Arg0, Arg1, Out].
+
+  ann_c_tuple_skel[Arg0, Arg1, Out] :- cerl:ann_c_tuple_skel[Arg0, Arg1, Out].
+
+  ann_c_values[Arg0, Arg1, Out] :- cerl:ann_c_values[Arg0, Arg1, Out].
+
+  ann_c_var[Arg0, Arg1, Out] :- cerl:ann_c_var[Arg0, Arg1, Out].
+
+  ann_make_data[Arg0, Arg1, Arg2, Out] :- cerl:ann_make_data[Arg0, Arg1, Arg2, Out].
+
+  ann_make_data_skel[Arg0, Arg1, Arg2, Out] :- cerl:ann_make_data_skel[Arg0, Arg1, Arg2, Out].
+
+  ann_make_list[Arg0, Arg1, Out] :- cerl:ann_make_list[Arg0, Arg1, Out].
+
+  ann_make_list[Arg0, Arg1, Arg2, Out] :- cerl:ann_make_list[Arg0, Arg1, Arg2, Out].
+
+  ann_make_tree[Arg0, Arg1, Arg2, Out] :- cerl:ann_make_tree[Arg0, Arg1, Arg2, Out].
+
+  apply_args[Arg0, Out] :- cerl:apply_args[Arg0, Out].
+
+  apply_arity[Arg0, Out] :- cerl:apply_arity[Arg0, Out].
+
+  apply_op[Arg0, Out] :- cerl:apply_op[Arg0, Out].
+
+  atom_lit[Arg0, Out] :- cerl:atom_lit[Arg0, Out].
+
+  atom_name[Arg0, Out] :- cerl:atom_name[Arg0, Out].
+
+  atom_val[Arg0, Out] :- cerl:atom_val[Arg0, Out].
+
+  binary_segments[Arg0, Out] :- cerl:binary_segments[Arg0, Out].
+
+  bitstr_bitsize[Arg0, Out] :- cerl:bitstr_bitsize[Arg0, Out].
+
+  bitstr_flags[Arg0, Out] :- cerl:bitstr_flags[Arg0, Out].
+
+  bitstr_size[Arg0, Out] :- cerl:bitstr_size[Arg0, Out].
+
+  bitstr_type[Arg0, Out] :- cerl:bitstr_type[Arg0, Out].
+
+  bitstr_unit[Arg0, Out] :- cerl:bitstr_unit[Arg0, Out].
+
+  bitstr_val[Arg0, Out] :- cerl:bitstr_val[Arg0, Out].
+
+  c_alias[Arg0, Arg1, Out] :- cerl:c_alias[Arg0, Arg1, Out].
+
+  c_apply[Arg0, Arg1, Out] :- cerl:c_apply[Arg0, Arg1, Out].
+
+  c_atom[Arg0, Out] :- cerl:c_atom[Arg0, Out].
+
+  c_binary[Arg0, Out] :- cerl:c_binary[Arg0, Out].
+
+  c_bitstr[Arg0, Arg1, Arg2, Out] :- cerl:c_bitstr[Arg0, Arg1, Arg2, Out].
+
+  c_bitstr[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:c_bitstr[Arg0, Arg1, Arg2, Arg3, Out].
+
+  c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cerl:c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  c_call[Arg0, Arg1, Arg2, Out] :- cerl:c_call[Arg0, Arg1, Arg2, Out].
+
+  c_case[Arg0, Arg1, Out] :- cerl:c_case[Arg0, Arg1, Out].
+
+  c_catch[Arg0, Out] :- cerl:c_catch[Arg0, Out].
+
+  c_char[Arg0, Out] :- cerl:c_char[Arg0, Out].
+
+  c_clause[Arg0, Arg1, Out] :- cerl:c_clause[Arg0, Arg1, Out].
+
+  c_clause[Arg0, Arg1, Arg2, Out] :- cerl:c_clause[Arg0, Arg1, Arg2, Out].
+
+  c_cons[Arg0, Arg1, Out] :- cerl:c_cons[Arg0, Arg1, Out].
+
+  c_cons_skel[Arg0, Arg1, Out] :- cerl:c_cons_skel[Arg0, Arg1, Out].
+
+  c_float[Arg0, Out] :- cerl:c_float[Arg0, Out].
+
+  c_fname[Arg0, Arg1, Out] :- cerl:c_fname[Arg0, Arg1, Out].
+
+  c_fun[Arg0, Arg1, Out] :- cerl:c_fun[Arg0, Arg1, Out].
+
+  c_int[Arg0, Out] :- cerl:c_int[Arg0, Out].
+
+  c_let[Arg0, Arg1, Arg2, Out] :- cerl:c_let[Arg0, Arg1, Arg2, Out].
+
+  c_letrec[Arg0, Arg1, Out] :- cerl:c_letrec[Arg0, Arg1, Out].
+
+  c_map[Arg0, Out] :- cerl:c_map[Arg0, Out].
+
+  c_map[Arg0, Arg1, Out] :- cerl:c_map[Arg0, Arg1, Out].
+
+  c_map_pair[Arg0, Arg1, Out] :- cerl:c_map_pair[Arg0, Arg1, Out].
+
+  c_map_pair_exact[Arg0, Arg1, Out] :- cerl:c_map_pair_exact[Arg0, Arg1, Out].
+
+  c_map_pattern[Arg0, Out] :- cerl:c_map_pattern[Arg0, Out].
+
+  c_module[Arg0, Arg1, Arg2, Out] :- cerl:c_module[Arg0, Arg1, Arg2, Out].
+
+  c_module[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:c_module[Arg0, Arg1, Arg2, Arg3, Out].
+
+  c_nil[Out] :- cerl:c_nil[Out].
+
+  c_primop[Arg0, Arg1, Out] :- cerl:c_primop[Arg0, Arg1, Out].
+
+  c_receive[Arg0, Out] :- cerl:c_receive[Arg0, Out].
+
+  c_receive[Arg0, Arg1, Arg2, Out] :- cerl:c_receive[Arg0, Arg1, Arg2, Out].
+
+  c_seq[Arg0, Arg1, Out] :- cerl:c_seq[Arg0, Arg1, Out].
+
+  c_string[Arg0, Out] :- cerl:c_string[Arg0, Out].
+
+  c_try[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cerl:c_try[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  c_tuple[Arg0, Out] :- cerl:c_tuple[Arg0, Out].
+
+  c_tuple_skel[Arg0, Out] :- cerl:c_tuple_skel[Arg0, Out].
+
+  c_values[Arg0, Out] :- cerl:c_values[Arg0, Out].
+
+  c_var[Arg0, Out] :- cerl:c_var[Arg0, Out].
+
+  call_args[Arg0, Out] :- cerl:call_args[Arg0, Out].
+
+  call_arity[Arg0, Out] :- cerl:call_arity[Arg0, Out].
+
+  call_module[Arg0, Out] :- cerl:call_module[Arg0, Out].
+
+  call_name[Arg0, Out] :- cerl:call_name[Arg0, Out].
+
+  case_arg[Arg0, Out] :- cerl:case_arg[Arg0, Out].
+
+  case_arity[Arg0, Out] :- cerl:case_arity[Arg0, Out].
+
+  case_clauses[Arg0, Out] :- cerl:case_clauses[Arg0, Out].
+
+  catch_body[Arg0, Out] :- cerl:catch_body[Arg0, Out].
+
+  char_lit[Arg0, Out] :- cerl:char_lit[Arg0, Out].
+
+  char_val[Arg0, Out] :- cerl:char_val[Arg0, Out].
+
+  clause_arity[Arg0, Out] :- cerl:clause_arity[Arg0, Out].
+
+  clause_body[Arg0, Out] :- cerl:clause_body[Arg0, Out].
+
+  clause_guard[Arg0, Out] :- cerl:clause_guard[Arg0, Out].
+
+  clause_pats[Arg0, Out] :- cerl:clause_pats[Arg0, Out].
+
+  clause_vars[Arg0, Out] :- cerl:clause_vars[Arg0, Out].
+
+  concrete[Arg0, Out] :- cerl:concrete[Arg0, Out].
+
+  cons_hd[Arg0, Out] :- cerl:cons_hd[Arg0, Out].
+
+  cons_tl[Arg0, Out] :- cerl:cons_tl[Arg0, Out].
+
+  copy_ann[Arg0, Arg1, Out] :- cerl:copy_ann[Arg0, Arg1, Out].
+
+  data_arity[Arg0, Out] :- cerl:data_arity[Arg0, Out].
+
+  data_es[Arg0, Out] :- cerl:data_es[Arg0, Out].
+
+  data_type[Arg0, Out] :- cerl:data_type[Arg0, Out].
+
+  float_lit[Arg0, Out] :- cerl:float_lit[Arg0, Out].
+
+  float_val[Arg0, Out] :- cerl:float_val[Arg0, Out].
+
+  fname_arity[Arg0, Out] :- cerl:fname_arity[Arg0, Out].
+
+  fname_id[Arg0, Out] :- cerl:fname_id[Arg0, Out].
+
+  fold_literal[Arg0, Out] :- cerl:fold_literal[Arg0, Out].
+
+  from_records[Arg0, Out] :- cerl:from_records[Arg0, Out].
+
+  fun_arity[Arg0, Out] :- cerl:fun_arity[Arg0, Out].
+
+  fun_body[Arg0, Out] :- cerl:fun_body[Arg0, Out].
+
+  fun_vars[Arg0, Out] :- cerl:fun_vars[Arg0, Out].
+
+  get_ann[Arg0, Out] :- cerl:get_ann[Arg0, Out].
+
+  int_lit[Arg0, Out] :- cerl:int_lit[Arg0, Out].
+
+  int_val[Arg0, Out] :- cerl:int_val[Arg0, Out].
+
+  is_c_alias[Arg0, Out] :- cerl:is_c_alias[Arg0, Out].
+
+  is_c_apply[Arg0, Out] :- cerl:is_c_apply[Arg0, Out].
+
+  is_c_atom[Arg0, Out] :- cerl:is_c_atom[Arg0, Out].
+
+  is_c_binary[Arg0, Out] :- cerl:is_c_binary[Arg0, Out].
+
+  is_c_bitstr[Arg0, Out] :- cerl:is_c_bitstr[Arg0, Out].
+
+  is_c_call[Arg0, Out] :- cerl:is_c_call[Arg0, Out].
+
+  is_c_case[Arg0, Out] :- cerl:is_c_case[Arg0, Out].
+
+  is_c_catch[Arg0, Out] :- cerl:is_c_catch[Arg0, Out].
+
+  is_c_char[Arg0, Out] :- cerl:is_c_char[Arg0, Out].
+
+  is_c_clause[Arg0, Out] :- cerl:is_c_clause[Arg0, Out].
+
+  is_c_cons[Arg0, Out] :- cerl:is_c_cons[Arg0, Out].
+
+  is_c_float[Arg0, Out] :- cerl:is_c_float[Arg0, Out].
+
+  is_c_fname[Arg0, Out] :- cerl:is_c_fname[Arg0, Out].
+
+  is_c_fun[Arg0, Out] :- cerl:is_c_fun[Arg0, Out].
+
+  is_c_int[Arg0, Out] :- cerl:is_c_int[Arg0, Out].
+
+  is_c_let[Arg0, Out] :- cerl:is_c_let[Arg0, Out].
+
+  is_c_letrec[Arg0, Out] :- cerl:is_c_letrec[Arg0, Out].
+
+  is_c_list[Arg0, Out] :- cerl:is_c_list[Arg0, Out].
+
+  is_c_map[Arg0, Out] :- cerl:is_c_map[Arg0, Out].
+
+  is_c_map_empty[Arg0, Out] :- cerl:is_c_map_empty[Arg0, Out].
+
+  is_c_map_pattern[Arg0, Out] :- cerl:is_c_map_pattern[Arg0, Out].
+
+  is_c_module[Arg0, Out] :- cerl:is_c_module[Arg0, Out].
+
+  is_c_nil[Arg0, Out] :- cerl:is_c_nil[Arg0, Out].
+
+  is_c_primop[Arg0, Out] :- cerl:is_c_primop[Arg0, Out].
+
+  is_c_receive[Arg0, Out] :- cerl:is_c_receive[Arg0, Out].
+
+  is_c_seq[Arg0, Out] :- cerl:is_c_seq[Arg0, Out].
+
+  is_c_string[Arg0, Out] :- cerl:is_c_string[Arg0, Out].
+
+  is_c_try[Arg0, Out] :- cerl:is_c_try[Arg0, Out].
+
+  is_c_tuple[Arg0, Out] :- cerl:is_c_tuple[Arg0, Out].
+
+  is_c_values[Arg0, Out] :- cerl:is_c_values[Arg0, Out].
+
+  is_c_var[Arg0, Out] :- cerl:is_c_var[Arg0, Out].
+
+  is_data[Arg0, Out] :- cerl:is_data[Arg0, Out].
+
+  is_leaf[Arg0, Out] :- cerl:is_leaf[Arg0, Out].
+
+  is_literal[Arg0, Out] :- cerl:is_literal[Arg0, Out].
+
+  is_literal_term[Arg0, Out] :- cerl:is_literal_term[Arg0, Out].
+
+  is_print_char[Arg0, Out] :- cerl:is_print_char[Arg0, Out].
+
+  is_print_string[Arg0, Out] :- cerl:is_print_string[Arg0, Out].
+
+  let_arg[Arg0, Out] :- cerl:let_arg[Arg0, Out].
+
+  let_arity[Arg0, Out] :- cerl:let_arity[Arg0, Out].
+
+  let_body[Arg0, Out] :- cerl:let_body[Arg0, Out].
+
+  let_vars[Arg0, Out] :- cerl:let_vars[Arg0, Out].
+
+  letrec_body[Arg0, Out] :- cerl:letrec_body[Arg0, Out].
+
+  letrec_defs[Arg0, Out] :- cerl:letrec_defs[Arg0, Out].
+
+  letrec_vars[Arg0, Out] :- cerl:letrec_vars[Arg0, Out].
+
+  list_elements[Arg0, Out] :- cerl:list_elements[Arg0, Out].
+
+  list_length[Arg0, Out] :- cerl:list_length[Arg0, Out].
+
+  make_data[Arg0, Arg1, Out] :- cerl:make_data[Arg0, Arg1, Out].
+
+  make_data_skel[Arg0, Arg1, Out] :- cerl:make_data_skel[Arg0, Arg1, Out].
+
+  make_list[Arg0, Out] :- cerl:make_list[Arg0, Out].
+
+  make_list[Arg0, Arg1, Out] :- cerl:make_list[Arg0, Arg1, Out].
+
+  make_tree[Arg0, Arg1, Out] :- cerl:make_tree[Arg0, Arg1, Out].
+
+  map_arg[Arg0, Out] :- cerl:map_arg[Arg0, Out].
+
+  map_es[Arg0, Out] :- cerl:map_es[Arg0, Out].
+
+  map_pair_key[Arg0, Out] :- cerl:map_pair_key[Arg0, Out].
+
+  map_pair_op[Arg0, Out] :- cerl:map_pair_op[Arg0, Out].
+
+  map_pair_val[Arg0, Out] :- cerl:map_pair_val[Arg0, Out].
+
+  meta[Arg0, Out] :- cerl:meta[Arg0, Out].
+
+  module_attrs[Arg0, Out] :- cerl:module_attrs[Arg0, Out].
+
+  module_defs[Arg0, Out] :- cerl:module_defs[Arg0, Out].
+
+  module_exports[Arg0, Out] :- cerl:module_exports[Arg0, Out].
+
+  module_name[Arg0, Out] :- cerl:module_name[Arg0, Out].
+
+  module_vars[Arg0, Out] :- cerl:module_vars[Arg0, Out].
+
+  pat_list_vars[Arg0, Out] :- cerl:pat_list_vars[Arg0, Out].
+
+  pat_vars[Arg0, Out] :- cerl:pat_vars[Arg0, Out].
+
+  primop_args[Arg0, Out] :- cerl:primop_args[Arg0, Out].
+
+  primop_arity[Arg0, Out] :- cerl:primop_arity[Arg0, Out].
+
+  primop_name[Arg0, Out] :- cerl:primop_name[Arg0, Out].
+
+  receive_action[Arg0, Out] :- cerl:receive_action[Arg0, Out].
+
+  receive_clauses[Arg0, Out] :- cerl:receive_clauses[Arg0, Out].
+
+  receive_timeout[Arg0, Out] :- cerl:receive_timeout[Arg0, Out].
+
+  seq_arg[Arg0, Out] :- cerl:seq_arg[Arg0, Out].
+
+  seq_body[Arg0, Out] :- cerl:seq_body[Arg0, Out].
+
+  set_ann[Arg0, Arg1, Out] :- cerl:set_ann[Arg0, Arg1, Out].
+
+  string_lit[Arg0, Out] :- cerl:string_lit[Arg0, Out].
+
+  string_val[Arg0, Out] :- cerl:string_val[Arg0, Out].
+
+  subtrees[Arg0, Out] :- cerl:subtrees[Arg0, Out].
+
+  to_records[Arg0, Out] :- cerl:to_records[Arg0, Out].
+
+  try_arg[Arg0, Out] :- cerl:try_arg[Arg0, Out].
+
+  try_body[Arg0, Out] :- cerl:try_body[Arg0, Out].
+
+  try_evars[Arg0, Out] :- cerl:try_evars[Arg0, Out].
+
+  try_handler[Arg0, Out] :- cerl:try_handler[Arg0, Out].
+
+  try_vars[Arg0, Out] :- cerl:try_vars[Arg0, Out].
+
+  tuple_arity[Arg0, Out] :- cerl:tuple_arity[Arg0, Out].
+
+  tuple_es[Arg0, Out] :- cerl:tuple_es[Arg0, Out].
+
+  type[Arg0, Out] :- cerl:type[Arg0, Out].
+
+  unfold_literal[Arg0, Out] :- cerl:unfold_literal[Arg0, Out].
+
+  update_c_alias[Arg0, Arg1, Arg2, Out] :- cerl:update_c_alias[Arg0, Arg1, Arg2, Out].
+
+  update_c_apply[Arg0, Arg1, Arg2, Out] :- cerl:update_c_apply[Arg0, Arg1, Arg2, Out].
+
+  update_c_binary[Arg0, Arg1, Out] :- cerl:update_c_binary[Arg0, Arg1, Out].
+
+  update_c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cerl:update_c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  update_c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- cerl:update_c_bitstr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  update_c_call[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:update_c_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  update_c_case[Arg0, Arg1, Arg2, Out] :- cerl:update_c_case[Arg0, Arg1, Arg2, Out].
+
+  update_c_catch[Arg0, Arg1, Out] :- cerl:update_c_catch[Arg0, Arg1, Out].
+
+  update_c_clause[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:update_c_clause[Arg0, Arg1, Arg2, Arg3, Out].
+
+  update_c_cons[Arg0, Arg1, Arg2, Out] :- cerl:update_c_cons[Arg0, Arg1, Arg2, Out].
+
+  update_c_cons_skel[Arg0, Arg1, Arg2, Out] :- cerl:update_c_cons_skel[Arg0, Arg1, Arg2, Out].
+
+  update_c_fname[Arg0, Arg1, Out] :- cerl:update_c_fname[Arg0, Arg1, Out].
+
+  update_c_fname[Arg0, Arg1, Arg2, Out] :- cerl:update_c_fname[Arg0, Arg1, Arg2, Out].
+
+  update_c_fun[Arg0, Arg1, Arg2, Out] :- cerl:update_c_fun[Arg0, Arg1, Arg2, Out].
+
+  update_c_let[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:update_c_let[Arg0, Arg1, Arg2, Arg3, Out].
+
+  update_c_letrec[Arg0, Arg1, Arg2, Out] :- cerl:update_c_letrec[Arg0, Arg1, Arg2, Out].
+
+  update_c_map[Arg0, Arg1, Arg2, Out] :- cerl:update_c_map[Arg0, Arg1, Arg2, Out].
+
+  update_c_map_pair[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:update_c_map_pair[Arg0, Arg1, Arg2, Arg3, Out].
+
+  update_c_module[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cerl:update_c_module[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  update_c_primop[Arg0, Arg1, Arg2, Out] :- cerl:update_c_primop[Arg0, Arg1, Arg2, Out].
+
+  update_c_receive[Arg0, Arg1, Arg2, Arg3, Out] :- cerl:update_c_receive[Arg0, Arg1, Arg2, Arg3, Out].
+
+  update_c_seq[Arg0, Arg1, Arg2, Out] :- cerl:update_c_seq[Arg0, Arg1, Arg2, Out].
+
+  update_c_try[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- cerl:update_c_try[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  update_c_tuple[Arg0, Arg1, Out] :- cerl:update_c_tuple[Arg0, Arg1, Out].
+
+  update_c_tuple_skel[Arg0, Arg1, Out] :- cerl:update_c_tuple_skel[Arg0, Arg1, Out].
+
+  update_c_values[Arg0, Arg1, Out] :- cerl:update_c_values[Arg0, Arg1, Out].
+
+  update_c_var[Arg0, Arg1, Out] :- cerl:update_c_var[Arg0, Arg1, Out].
+
+  update_data[Arg0, Arg1, Arg2, Out] :- cerl:update_data[Arg0, Arg1, Arg2, Out].
+
+  update_data_skel[Arg0, Arg1, Arg2, Out] :- cerl:update_data_skel[Arg0, Arg1, Arg2, Out].
+
+  update_list[Arg0, Arg1, Out] :- cerl:update_list[Arg0, Arg1, Out].
+
+  update_list[Arg0, Arg1, Arg2, Out] :- cerl:update_list[Arg0, Arg1, Arg2, Out].
+
+  update_tree[Arg0, Arg1, Out] :- cerl:update_tree[Arg0, Arg1, Out].
+
+  update_tree[Arg0, Arg1, Arg2, Out] :- cerl:update_tree[Arg0, Arg1, Arg2, Out].
+
+  values_arity[Arg0, Out] :- cerl:values_arity[Arg0, Out].
+
+  values_es[Arg0, Out] :- cerl:values_es[Arg0, Out].
+
+  var_name[Arg0, Out] :- cerl:var_name[Arg0, Out].
+
+}.

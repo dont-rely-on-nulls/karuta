@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[reltool] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[reltool, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/reltool-1.0.1/ebin"]] {
+    create_target[_, _, _].
+    debug[_].
+    eval_target_spec[_, _, _, _].
+    get_config[_, _].
+    get_config[_, _, _, _].
+    get_rel[_, _, _].
+    get_script[_, _, _].
+    get_server[_, _].
+    get_status[_, _].
+    get_target_spec[_, _].
+    install[_, _, _].
+    start[_].
+    start[_, _].
+    start_link[_, _].
+    start_server[_, _].
+    stop[_, _].
+  }.
+
+  create_target[Arg0, Arg1, Out] :- reltool:create_target[Arg0, Arg1, Out].
+
+  debug[Out] :- reltool:debug[Out].
+
+  eval_target_spec[Arg0, Arg1, Arg2, Out] :- reltool:eval_target_spec[Arg0, Arg1, Arg2, Out].
+
+  get_config[Arg0, Out] :- reltool:get_config[Arg0, Out].
+
+  get_config[Arg0, Arg1, Arg2, Out] :- reltool:get_config[Arg0, Arg1, Arg2, Out].
+
+  get_rel[Arg0, Arg1, Out] :- reltool:get_rel[Arg0, Arg1, Out].
+
+  get_script[Arg0, Arg1, Out] :- reltool:get_script[Arg0, Arg1, Out].
+
+  get_server[Arg0, Out] :- reltool:get_server[Arg0, Out].
+
+  get_status[Arg0, Out] :- reltool:get_status[Arg0, Out].
+
+  get_target_spec[Arg0, Out] :- reltool:get_target_spec[Arg0, Out].
+
+  install[Arg0, Arg1, Out] :- reltool:install[Arg0, Arg1, Out].
+
+  start[Out] :- reltool:start[Out].
+
+  start[Arg0, Out] :- reltool:start[Arg0, Out].
+
+  start_link[Arg0, Out] :- reltool:start_link[Arg0, Out].
+
+  start_server[Arg0, Out] :- reltool:start_server[Arg0, Out].
+
+  stop[Arg0, Out] :- reltool:stop[Arg0, Out].
+
+}.

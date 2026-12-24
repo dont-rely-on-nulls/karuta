@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[auth] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[auth, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    code_change[_, _, _, _].
+    cookie[_].
+    cookie[_, _].
+    get_cookie[_].
+    get_cookie[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    is_auth[_, _].
+    node_cookie[_, _].
+    node_cookie[_, _, _].
+    print[_, _, _, _].
+    set_cookie[_, _].
+    set_cookie[_, _, _].
+    start_link[_].
+    sync_cookie[_].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- auth:code_change[Arg0, Arg1, Arg2, Out].
+
+  cookie[Out] :- auth:cookie[Out].
+
+  cookie[Arg0, Out] :- auth:cookie[Arg0, Out].
+
+  get_cookie[Out] :- auth:get_cookie[Out].
+
+  get_cookie[Arg0, Out] :- auth:get_cookie[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- auth:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- auth:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- auth:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- auth:init[Arg0, Out].
+
+  is_auth[Arg0, Out] :- auth:is_auth[Arg0, Out].
+
+  node_cookie[Arg0, Out] :- auth:node_cookie[Arg0, Out].
+
+  node_cookie[Arg0, Arg1, Out] :- auth:node_cookie[Arg0, Arg1, Out].
+
+  print[Arg0, Arg1, Arg2, Out] :- auth:print[Arg0, Arg1, Arg2, Out].
+
+  set_cookie[Arg0, Out] :- auth:set_cookie[Arg0, Out].
+
+  set_cookie[Arg0, Arg1, Out] :- auth:set_cookie[Arg0, Arg1, Out].
+
+  start_link[Out] :- auth:start_link[Out].
+
+  sync_cookie[Out] :- auth:sync_cookie[Out].
+
+  terminate[Arg0, Arg1, Out] :- auth:terminate[Arg0, Arg1, Out].
+
+}.

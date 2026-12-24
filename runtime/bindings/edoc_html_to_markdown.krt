@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_html_to_markdown] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_html_to_markdown, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    convert_html[_, _, _].
+    convert_html[_, _, _, _].
+    convert_xml[_, _, _].
+    convert_xml[_, _, _, _].
+  }.
+
+  convert_html[Arg0, Arg1, Out] :- edoc_html_to_markdown:convert_html[Arg0, Arg1, Out].
+
+  convert_html[Arg0, Arg1, Arg2, Out] :- edoc_html_to_markdown:convert_html[Arg0, Arg1, Arg2, Out].
+
+  convert_xml[Arg0, Arg1, Out] :- edoc_html_to_markdown:convert_xml[Arg0, Arg1, Out].
+
+  convert_xml[Arg0, Arg1, Arg2, Out] :- edoc_html_to_markdown:convert_xml[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,201 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dets] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dets, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    add_user[_, _, _, _].
+    all[_].
+    bchunk[_, _, _].
+    close[_, _].
+    delete[_, _, _].
+    delete_all_objects[_, _].
+    delete_object[_, _, _].
+    file_info[_, _].
+    first[_, _].
+    foldl[_, _, _, _].
+    foldr[_, _, _, _].
+    from_ets[_, _, _].
+    fsck[_, _].
+    fsck[_, _, _].
+    get_head_field[_, _, _].
+    info[_, _].
+    info[_, _, _].
+    init[_, _, _].
+    init_table[_, _, _].
+    init_table[_, _, _, _].
+    insert[_, _, _].
+    insert_new[_, _, _].
+    internal_close[_, _].
+    internal_open[_, _, _, _].
+    is_compatible_bchunk_format[_, _, _].
+    is_dets_file[_, _].
+    istart_link[_, _].
+    lookup[_, _, _].
+    lookup_keys[_, _, _].
+    match[_, _].
+    match[_, _, _].
+    match[_, _, _, _].
+    match_delete[_, _, _].
+    match_object[_, _].
+    match_object[_, _, _].
+    match_object[_, _, _, _].
+    member[_, _, _].
+    next[_, _, _].
+    open_file[_, _].
+    open_file[_, _, _].
+    pid2name[_, _].
+    remove_user[_, _, _].
+    repair_continuation[_, _, _].
+    safe_fixtable[_, _, _].
+    select[_, _].
+    select[_, _, _].
+    select[_, _, _, _].
+    select_delete[_, _, _].
+    slot[_, _, _].
+    start[_].
+    stop[_].
+    sync[_, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    table[_, _].
+    table[_, _, _].
+    to_ets[_, _, _].
+    traverse[_, _, _].
+    update_counter[_, _, _, _].
+    verbose[_].
+    verbose[_, _].
+    view[_, _].
+    where[_, _, _].
+  }.
+
+  add_user[Arg0, Arg1, Arg2, Out] :- dets:add_user[Arg0, Arg1, Arg2, Out].
+
+  all[Out] :- dets:all[Out].
+
+  bchunk[Arg0, Arg1, Out] :- dets:bchunk[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- dets:close[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- dets:delete[Arg0, Arg1, Out].
+
+  delete_all_objects[Arg0, Out] :- dets:delete_all_objects[Arg0, Out].
+
+  delete_object[Arg0, Arg1, Out] :- dets:delete_object[Arg0, Arg1, Out].
+
+  file_info[Arg0, Out] :- dets:file_info[Arg0, Out].
+
+  first[Arg0, Out] :- dets:first[Arg0, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- dets:foldl[Arg0, Arg1, Arg2, Out].
+
+  foldr[Arg0, Arg1, Arg2, Out] :- dets:foldr[Arg0, Arg1, Arg2, Out].
+
+  from_ets[Arg0, Arg1, Out] :- dets:from_ets[Arg0, Arg1, Out].
+
+  fsck[Arg0, Out] :- dets:fsck[Arg0, Out].
+
+  fsck[Arg0, Arg1, Out] :- dets:fsck[Arg0, Arg1, Out].
+
+  get_head_field[Arg0, Arg1, Out] :- dets:get_head_field[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- dets:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- dets:info[Arg0, Arg1, Out].
+
+  init[Arg0, Arg1, Out] :- dets:init[Arg0, Arg1, Out].
+
+  init_table[Arg0, Arg1, Out] :- dets:init_table[Arg0, Arg1, Out].
+
+  init_table[Arg0, Arg1, Arg2, Out] :- dets:init_table[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Out] :- dets:insert[Arg0, Arg1, Out].
+
+  insert_new[Arg0, Arg1, Out] :- dets:insert_new[Arg0, Arg1, Out].
+
+  internal_close[Arg0, Out] :- dets:internal_close[Arg0, Out].
+
+  internal_open[Arg0, Arg1, Arg2, Out] :- dets:internal_open[Arg0, Arg1, Arg2, Out].
+
+  is_compatible_bchunk_format[Arg0, Arg1, Out] :- dets:is_compatible_bchunk_format[Arg0, Arg1, Out].
+
+  is_dets_file[Arg0, Out] :- dets:is_dets_file[Arg0, Out].
+
+  istart_link[Arg0, Out] :- dets:istart_link[Arg0, Out].
+
+  lookup[Arg0, Arg1, Out] :- dets:lookup[Arg0, Arg1, Out].
+
+  lookup_keys[Arg0, Arg1, Out] :- dets:lookup_keys[Arg0, Arg1, Out].
+
+  match[Arg0, Out] :- dets:match[Arg0, Out].
+
+  match[Arg0, Arg1, Out] :- dets:match[Arg0, Arg1, Out].
+
+  match[Arg0, Arg1, Arg2, Out] :- dets:match[Arg0, Arg1, Arg2, Out].
+
+  match_delete[Arg0, Arg1, Out] :- dets:match_delete[Arg0, Arg1, Out].
+
+  match_object[Arg0, Out] :- dets:match_object[Arg0, Out].
+
+  match_object[Arg0, Arg1, Out] :- dets:match_object[Arg0, Arg1, Out].
+
+  match_object[Arg0, Arg1, Arg2, Out] :- dets:match_object[Arg0, Arg1, Arg2, Out].
+
+  member[Arg0, Arg1, Out] :- dets:member[Arg0, Arg1, Out].
+
+  next[Arg0, Arg1, Out] :- dets:next[Arg0, Arg1, Out].
+
+  open_file[Arg0, Out] :- dets:open_file[Arg0, Out].
+
+  open_file[Arg0, Arg1, Out] :- dets:open_file[Arg0, Arg1, Out].
+
+  pid2name[Arg0, Out] :- dets:pid2name[Arg0, Out].
+
+  remove_user[Arg0, Arg1, Out] :- dets:remove_user[Arg0, Arg1, Out].
+
+  repair_continuation[Arg0, Arg1, Out] :- dets:repair_continuation[Arg0, Arg1, Out].
+
+  safe_fixtable[Arg0, Arg1, Out] :- dets:safe_fixtable[Arg0, Arg1, Out].
+
+  select[Arg0, Out] :- dets:select[Arg0, Out].
+
+  select[Arg0, Arg1, Out] :- dets:select[Arg0, Arg1, Out].
+
+  select[Arg0, Arg1, Arg2, Out] :- dets:select[Arg0, Arg1, Arg2, Out].
+
+  select_delete[Arg0, Arg1, Out] :- dets:select_delete[Arg0, Arg1, Out].
+
+  slot[Arg0, Arg1, Out] :- dets:slot[Arg0, Arg1, Out].
+
+  start[Out] :- dets:start[Out].
+
+  stop[Out] :- dets:stop[Out].
+
+  sync[Arg0, Out] :- dets:sync[Arg0, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- dets:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- dets:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- dets:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table[Arg0, Out] :- dets:table[Arg0, Out].
+
+  table[Arg0, Arg1, Out] :- dets:table[Arg0, Arg1, Out].
+
+  to_ets[Arg0, Arg1, Out] :- dets:to_ets[Arg0, Arg1, Out].
+
+  traverse[Arg0, Arg1, Out] :- dets:traverse[Arg0, Arg1, Out].
+
+  update_counter[Arg0, Arg1, Arg2, Out] :- dets:update_counter[Arg0, Arg1, Arg2, Out].
+
+  verbose[Out] :- dets:verbose[Out].
+
+  verbose[Arg0, Out] :- dets:verbose[Arg0, Out].
+
+  view[Arg0, Out] :- dets:view[Arg0, Out].
+
+  where[Arg0, Arg1, Out] :- dets:where[Arg0, Arg1, Out].
+
+}.

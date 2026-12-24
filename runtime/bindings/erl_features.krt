@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_features] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_features, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    all[_].
+    configurable[_].
+    enabled[_].
+    format_error[_, _].
+    format_error[_, _, _].
+    info[_, _].
+    keyword_fun[_, _, _].
+    keyword_fun[_, _, _, _, _].
+    keywords[_].
+    keywords[_, _].
+    long[_, _].
+    short[_, _].
+    used[_, _].
+  }.
+
+  all[Out] :- erl_features:all[Out].
+
+  configurable[Out] :- erl_features:configurable[Out].
+
+  enabled[Out] :- erl_features:enabled[Out].
+
+  format_error[Arg0, Out] :- erl_features:format_error[Arg0, Out].
+
+  format_error[Arg0, Arg1, Out] :- erl_features:format_error[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- erl_features:info[Arg0, Out].
+
+  keyword_fun[Arg0, Arg1, Out] :- erl_features:keyword_fun[Arg0, Arg1, Out].
+
+  keyword_fun[Arg0, Arg1, Arg2, Arg3, Out] :- erl_features:keyword_fun[Arg0, Arg1, Arg2, Arg3, Out].
+
+  keywords[Out] :- erl_features:keywords[Out].
+
+  keywords[Arg0, Out] :- erl_features:keywords[Arg0, Out].
+
+  long[Arg0, Out] :- erl_features:long[Arg0, Out].
+
+  short[Arg0, Out] :- erl_features:short[Arg0, Out].
+
+  used[Arg0, Out] :- erl_features:used[Arg0, Out].
+
+}.

@@ -1,0 +1,159 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGraphicsContext] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGraphicsContext, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    clip[_, _, _].
+    clip[_, _, _, _, _, _].
+    concatTransform[_, _, _].
+    create[_].
+    create[_, _].
+    createBrush[_, _, _].
+    createFont[_, _, _].
+    createFont[_, _, _, _].
+    createFont[_, _, _, _, _].
+    createLinearGradientBrush[_, _, _, _, _, _, _].
+    createLinearGradientBrush[_, _, _, _, _, _, _, _].
+    createMatrix[_, _].
+    createMatrix[_, _, _].
+    createPath[_, _].
+    createPen[_, _, _].
+    createRadialGradientBrush[_, _, _, _, _, _, _, _].
+    createRadialGradientBrush[_, _, _, _, _, _, _, _, _].
+    destroy[_, _].
+    drawBitmap[_, _, _, _, _, _, _].
+    drawEllipse[_, _, _, _, _, _].
+    drawIcon[_, _, _, _, _, _, _].
+    drawLines[_, _, _].
+    drawLines[_, _, _, _].
+    drawPath[_, _, _].
+    drawPath[_, _, _, _].
+    drawRectangle[_, _, _, _, _, _].
+    drawRoundedRectangle[_, _, _, _, _, _, _].
+    drawText[_, _, _, _, _].
+    drawText[_, _, _, _, _, _].
+    drawText[_, _, _, _, _, _, _].
+    fillPath[_, _, _].
+    fillPath[_, _, _, _].
+    getPartialTextExtents[_, _, _].
+    getRenderer[_, _].
+    getTextExtent[_, _, _].
+    getTransform[_, _].
+    isNull[_, _].
+    parent_class[_, _].
+    resetClip[_, _].
+    rotate[_, _, _].
+    scale[_, _, _, _].
+    setBrush[_, _, _].
+    setFont[_, _, _].
+    setFont[_, _, _, _].
+    setPen[_, _, _].
+    setTransform[_, _, _].
+    strokeLine[_, _, _, _, _, _].
+    strokeLines[_, _, _].
+    strokePath[_, _, _].
+    translate[_, _, _, _].
+  }.
+
+  clip[Arg0, Arg1, Out] :- wxGraphicsContext:clip[Arg0, Arg1, Out].
+
+  clip[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGraphicsContext:clip[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  concatTransform[Arg0, Arg1, Out] :- wxGraphicsContext:concatTransform[Arg0, Arg1, Out].
+
+  create[Out] :- wxGraphicsContext:create[Out].
+
+  create[Arg0, Out] :- wxGraphicsContext:create[Arg0, Out].
+
+  createBrush[Arg0, Arg1, Out] :- wxGraphicsContext:createBrush[Arg0, Arg1, Out].
+
+  createFont[Arg0, Arg1, Out] :- wxGraphicsContext:createFont[Arg0, Arg1, Out].
+
+  createFont[Arg0, Arg1, Arg2, Out] :- wxGraphicsContext:createFont[Arg0, Arg1, Arg2, Out].
+
+  createFont[Arg0, Arg1, Arg2, Arg3, Out] :- wxGraphicsContext:createFont[Arg0, Arg1, Arg2, Arg3, Out].
+
+  createLinearGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsContext:createLinearGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  createLinearGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- wxGraphicsContext:createLinearGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  createMatrix[Arg0, Out] :- wxGraphicsContext:createMatrix[Arg0, Out].
+
+  createMatrix[Arg0, Arg1, Out] :- wxGraphicsContext:createMatrix[Arg0, Arg1, Out].
+
+  createPath[Arg0, Out] :- wxGraphicsContext:createPath[Arg0, Out].
+
+  createPen[Arg0, Arg1, Out] :- wxGraphicsContext:createPen[Arg0, Arg1, Out].
+
+  createRadialGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- wxGraphicsContext:createRadialGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  createRadialGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- wxGraphicsContext:createRadialGradientBrush[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  destroy[Arg0, Out] :- wxGraphicsContext:destroy[Arg0, Out].
+
+  drawBitmap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsContext:drawBitmap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  drawEllipse[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGraphicsContext:drawEllipse[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawIcon[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsContext:drawIcon[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  drawLines[Arg0, Arg1, Out] :- wxGraphicsContext:drawLines[Arg0, Arg1, Out].
+
+  drawLines[Arg0, Arg1, Arg2, Out] :- wxGraphicsContext:drawLines[Arg0, Arg1, Arg2, Out].
+
+  drawPath[Arg0, Arg1, Out] :- wxGraphicsContext:drawPath[Arg0, Arg1, Out].
+
+  drawPath[Arg0, Arg1, Arg2, Out] :- wxGraphicsContext:drawPath[Arg0, Arg1, Arg2, Out].
+
+  drawRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGraphicsContext:drawRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsContext:drawRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  drawText[Arg0, Arg1, Arg2, Arg3, Out] :- wxGraphicsContext:drawText[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawText[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGraphicsContext:drawText[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawText[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsContext:drawText[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  fillPath[Arg0, Arg1, Out] :- wxGraphicsContext:fillPath[Arg0, Arg1, Out].
+
+  fillPath[Arg0, Arg1, Arg2, Out] :- wxGraphicsContext:fillPath[Arg0, Arg1, Arg2, Out].
+
+  getPartialTextExtents[Arg0, Arg1, Out] :- wxGraphicsContext:getPartialTextExtents[Arg0, Arg1, Out].
+
+  getRenderer[Arg0, Out] :- wxGraphicsContext:getRenderer[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxGraphicsContext:getTextExtent[Arg0, Arg1, Out].
+
+  getTransform[Arg0, Out] :- wxGraphicsContext:getTransform[Arg0, Out].
+
+  isNull[Arg0, Out] :- wxGraphicsContext:isNull[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGraphicsContext:parent_class[Arg0, Out].
+
+  resetClip[Arg0, Out] :- wxGraphicsContext:resetClip[Arg0, Out].
+
+  rotate[Arg0, Arg1, Out] :- wxGraphicsContext:rotate[Arg0, Arg1, Out].
+
+  scale[Arg0, Arg1, Arg2, Out] :- wxGraphicsContext:scale[Arg0, Arg1, Arg2, Out].
+
+  setBrush[Arg0, Arg1, Out] :- wxGraphicsContext:setBrush[Arg0, Arg1, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxGraphicsContext:setFont[Arg0, Arg1, Out].
+
+  setFont[Arg0, Arg1, Arg2, Out] :- wxGraphicsContext:setFont[Arg0, Arg1, Arg2, Out].
+
+  setPen[Arg0, Arg1, Out] :- wxGraphicsContext:setPen[Arg0, Arg1, Out].
+
+  setTransform[Arg0, Arg1, Out] :- wxGraphicsContext:setTransform[Arg0, Arg1, Out].
+
+  strokeLine[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGraphicsContext:strokeLine[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  strokeLines[Arg0, Arg1, Out] :- wxGraphicsContext:strokeLines[Arg0, Arg1, Out].
+
+  strokePath[Arg0, Arg1, Out] :- wxGraphicsContext:strokePath[Arg0, Arg1, Out].
+
+  translate[Arg0, Arg1, Arg2, Out] :- wxGraphicsContext:translate[Arg0, Arg1, Arg2, Out].
+
+}.

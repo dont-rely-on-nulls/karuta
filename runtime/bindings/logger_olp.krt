@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_olp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_olp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    call[_, _, _].
+    cast[_, _, _].
+    code_change[_, _, _, _].
+    get_default_opts[_].
+    get_opts[_, _].
+    get_pid[_, _].
+    get_ref[_].
+    get_ref[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_, _].
+    init[_, _].
+    load[_, _, _].
+    reset[_, _].
+    restart[_, _].
+    set_opts[_, _, _].
+    start_link[_, _, _, _, _].
+    stop[_, _].
+    terminate[_, _, _].
+  }.
+
+  call[Arg0, Arg1, Out] :- logger_olp:call[Arg0, Arg1, Out].
+
+  cast[Arg0, Arg1, Out] :- logger_olp:cast[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- logger_olp:code_change[Arg0, Arg1, Arg2, Out].
+
+  get_default_opts[Out] :- logger_olp:get_default_opts[Out].
+
+  get_opts[Arg0, Out] :- logger_olp:get_opts[Arg0, Out].
+
+  get_pid[Arg0, Out] :- logger_olp:get_pid[Arg0, Out].
+
+  get_ref[Out] :- logger_olp:get_ref[Out].
+
+  get_ref[Arg0, Out] :- logger_olp:get_ref[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- logger_olp:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- logger_olp:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- logger_olp:handle_info[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- logger_olp:info[Arg0, Out].
+
+  init[Arg0, Out] :- logger_olp:init[Arg0, Out].
+
+  load[Arg0, Arg1, Out] :- logger_olp:load[Arg0, Arg1, Out].
+
+  reset[Arg0, Out] :- logger_olp:reset[Arg0, Out].
+
+  restart[Arg0, Out] :- logger_olp:restart[Arg0, Out].
+
+  set_opts[Arg0, Arg1, Out] :- logger_olp:set_opts[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- logger_olp:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Arg0, Out] :- logger_olp:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- logger_olp:terminate[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,90 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpc_manager] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpc_manager, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    cancel_request[_, _, _].
+    code_change[_, _, _, _].
+    delete_session[_, _, _].
+    get_options[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_, _].
+    init[_, _].
+    insert_session[_, _, _].
+    lookup_session[_, _, _].
+    redirect_request[_, _, _].
+    request[_, _, _].
+    request_done[_, _, _].
+    reset_cookies[_, _].
+    retry_request[_, _, _].
+    session_type[_, _].
+    set_options[_, _, _].
+    start_link[_, _, _, _].
+    store_cookies[_, _, _, _].
+    terminate[_, _, _].
+    update_session[_, _, _, _, _].
+    which_cookies[_, _].
+    which_cookies[_, _, _].
+    which_cookies[_, _, _, _].
+    which_session_info[_, _].
+    which_sessions[_, _].
+  }.
+
+  cancel_request[Arg0, Arg1, Out] :- httpc_manager:cancel_request[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- httpc_manager:code_change[Arg0, Arg1, Arg2, Out].
+
+  delete_session[Arg0, Arg1, Out] :- httpc_manager:delete_session[Arg0, Arg1, Out].
+
+  get_options[Arg0, Arg1, Out] :- httpc_manager:get_options[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- httpc_manager:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- httpc_manager:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- httpc_manager:handle_info[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- httpc_manager:info[Arg0, Out].
+
+  init[Arg0, Out] :- httpc_manager:init[Arg0, Out].
+
+  insert_session[Arg0, Arg1, Out] :- httpc_manager:insert_session[Arg0, Arg1, Out].
+
+  lookup_session[Arg0, Arg1, Out] :- httpc_manager:lookup_session[Arg0, Arg1, Out].
+
+  redirect_request[Arg0, Arg1, Out] :- httpc_manager:redirect_request[Arg0, Arg1, Out].
+
+  request[Arg0, Arg1, Out] :- httpc_manager:request[Arg0, Arg1, Out].
+
+  request_done[Arg0, Arg1, Out] :- httpc_manager:request_done[Arg0, Arg1, Out].
+
+  reset_cookies[Arg0, Out] :- httpc_manager:reset_cookies[Arg0, Out].
+
+  retry_request[Arg0, Arg1, Out] :- httpc_manager:retry_request[Arg0, Arg1, Out].
+
+  session_type[Arg0, Out] :- httpc_manager:session_type[Arg0, Out].
+
+  set_options[Arg0, Arg1, Out] :- httpc_manager:set_options[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- httpc_manager:start_link[Arg0, Arg1, Arg2, Out].
+
+  store_cookies[Arg0, Arg1, Arg2, Out] :- httpc_manager:store_cookies[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Out] :- httpc_manager:terminate[Arg0, Arg1, Out].
+
+  update_session[Arg0, Arg1, Arg2, Arg3, Out] :- httpc_manager:update_session[Arg0, Arg1, Arg2, Arg3, Out].
+
+  which_cookies[Arg0, Out] :- httpc_manager:which_cookies[Arg0, Out].
+
+  which_cookies[Arg0, Arg1, Out] :- httpc_manager:which_cookies[Arg0, Arg1, Out].
+
+  which_cookies[Arg0, Arg1, Arg2, Out] :- httpc_manager:which_cookies[Arg0, Arg1, Arg2, Out].
+
+  which_session_info[Arg0, Out] :- httpc_manager:which_session_info[Arg0, Out].
+
+  which_sessions[Arg0, Out] :- httpc_manager:which_sessions[Arg0, Out].
+
+}.

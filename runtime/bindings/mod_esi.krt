@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mod_esi] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mod_esi, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    behaviour_info[_, _].
+    deliver[_, _, _].
+    do[_, _].
+    store[_, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- mod_esi:behaviour_info[Arg0, Out].
+
+  deliver[Arg0, Arg1, Out] :- mod_esi:deliver[Arg0, Arg1, Out].
+
+  do[Arg0, Out] :- mod_esi:do[Arg0, Out].
+
+  store[Arg0, Arg1, Out] :- mod_esi:store[Arg0, Arg1, Out].
+
+}.

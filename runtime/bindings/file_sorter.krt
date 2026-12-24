@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[file_sorter] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[file_sorter, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    check[_, _].
+    check[_, _, _].
+    keycheck[_, _, _].
+    keycheck[_, _, _, _].
+    keymerge[_, _, _, _].
+    keymerge[_, _, _, _, _].
+    keysort[_, _, _].
+    keysort[_, _, _, _].
+    keysort[_, _, _, _, _].
+    merge[_, _, _].
+    merge[_, _, _, _].
+    sort[_, _].
+    sort[_, _, _].
+    sort[_, _, _, _].
+  }.
+
+  check[Arg0, Out] :- file_sorter:check[Arg0, Out].
+
+  check[Arg0, Arg1, Out] :- file_sorter:check[Arg0, Arg1, Out].
+
+  keycheck[Arg0, Arg1, Out] :- file_sorter:keycheck[Arg0, Arg1, Out].
+
+  keycheck[Arg0, Arg1, Arg2, Out] :- file_sorter:keycheck[Arg0, Arg1, Arg2, Out].
+
+  keymerge[Arg0, Arg1, Arg2, Out] :- file_sorter:keymerge[Arg0, Arg1, Arg2, Out].
+
+  keymerge[Arg0, Arg1, Arg2, Arg3, Out] :- file_sorter:keymerge[Arg0, Arg1, Arg2, Arg3, Out].
+
+  keysort[Arg0, Arg1, Out] :- file_sorter:keysort[Arg0, Arg1, Out].
+
+  keysort[Arg0, Arg1, Arg2, Out] :- file_sorter:keysort[Arg0, Arg1, Arg2, Out].
+
+  keysort[Arg0, Arg1, Arg2, Arg3, Out] :- file_sorter:keysort[Arg0, Arg1, Arg2, Arg3, Out].
+
+  merge[Arg0, Arg1, Out] :- file_sorter:merge[Arg0, Arg1, Out].
+
+  merge[Arg0, Arg1, Arg2, Out] :- file_sorter:merge[Arg0, Arg1, Arg2, Out].
+
+  sort[Arg0, Out] :- file_sorter:sort[Arg0, Out].
+
+  sort[Arg0, Arg1, Out] :- file_sorter:sort[Arg0, Arg1, Out].
+
+  sort[Arg0, Arg1, Arg2, Out] :- file_sorter:sort[Arg0, Arg1, Arg2, Out].
+
+}.

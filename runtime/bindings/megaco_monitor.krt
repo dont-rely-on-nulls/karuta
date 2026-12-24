@@ -1,0 +1,111 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_monitor] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_monitor, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    apply_after[_, _, _, _, _].
+    apply_after[_, _, _, _, _, _].
+    apply_at_exit[_, _, _, _, _].
+    cancel_apply_after[_, _].
+    cancel_apply_at_exit[_, _].
+    code_change[_, _, _, _].
+    delete_reply[_, _].
+    delete_request[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    insert_reply[_, _].
+    insert_reply_new[_, _].
+    insert_request[_, _].
+    lookup_reply[_, _].
+    lookup_reply_field[_, _, _].
+    lookup_request[_, _].
+    lookup_request_field[_, _, _].
+    match_replies[_, _].
+    match_requests[_, _].
+    request_lockcnt_cre[_, _].
+    request_lockcnt_dec[_, _].
+    request_lockcnt_del[_, _].
+    request_lockcnt_inc[_, _].
+    start_link[_].
+    stop[_].
+    terminate[_, _, _].
+    update_reply_field[_, _, _, _].
+    update_reply_fields[_, _, _].
+    update_request_field[_, _, _, _].
+    update_request_fields[_, _, _].
+    which_replies[_, _].
+    which_requests[_, _].
+  }.
+
+  apply_after[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_monitor:apply_after[Arg0, Arg1, Arg2, Arg3, Out].
+
+  apply_after[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_monitor:apply_after[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  apply_at_exit[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_monitor:apply_at_exit[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cancel_apply_after[Arg0, Out] :- megaco_monitor:cancel_apply_after[Arg0, Out].
+
+  cancel_apply_at_exit[Arg0, Out] :- megaco_monitor:cancel_apply_at_exit[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- megaco_monitor:code_change[Arg0, Arg1, Arg2, Out].
+
+  delete_reply[Arg0, Out] :- megaco_monitor:delete_reply[Arg0, Out].
+
+  delete_request[Arg0, Out] :- megaco_monitor:delete_request[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- megaco_monitor:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- megaco_monitor:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- megaco_monitor:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- megaco_monitor:init[Arg0, Out].
+
+  insert_reply[Arg0, Out] :- megaco_monitor:insert_reply[Arg0, Out].
+
+  insert_reply_new[Arg0, Out] :- megaco_monitor:insert_reply_new[Arg0, Out].
+
+  insert_request[Arg0, Out] :- megaco_monitor:insert_request[Arg0, Out].
+
+  lookup_reply[Arg0, Out] :- megaco_monitor:lookup_reply[Arg0, Out].
+
+  lookup_reply_field[Arg0, Arg1, Out] :- megaco_monitor:lookup_reply_field[Arg0, Arg1, Out].
+
+  lookup_request[Arg0, Out] :- megaco_monitor:lookup_request[Arg0, Out].
+
+  lookup_request_field[Arg0, Arg1, Out] :- megaco_monitor:lookup_request_field[Arg0, Arg1, Out].
+
+  match_replies[Arg0, Out] :- megaco_monitor:match_replies[Arg0, Out].
+
+  match_requests[Arg0, Out] :- megaco_monitor:match_requests[Arg0, Out].
+
+  request_lockcnt_cre[Arg0, Out] :- megaco_monitor:request_lockcnt_cre[Arg0, Out].
+
+  request_lockcnt_dec[Arg0, Out] :- megaco_monitor:request_lockcnt_dec[Arg0, Out].
+
+  request_lockcnt_del[Arg0, Out] :- megaco_monitor:request_lockcnt_del[Arg0, Out].
+
+  request_lockcnt_inc[Arg0, Out] :- megaco_monitor:request_lockcnt_inc[Arg0, Out].
+
+  start_link[Out] :- megaco_monitor:start_link[Out].
+
+  stop[Out] :- megaco_monitor:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- megaco_monitor:terminate[Arg0, Arg1, Out].
+
+  update_reply_field[Arg0, Arg1, Arg2, Out] :- megaco_monitor:update_reply_field[Arg0, Arg1, Arg2, Out].
+
+  update_reply_fields[Arg0, Arg1, Out] :- megaco_monitor:update_reply_fields[Arg0, Arg1, Out].
+
+  update_request_field[Arg0, Arg1, Arg2, Out] :- megaco_monitor:update_request_field[Arg0, Arg1, Arg2, Out].
+
+  update_request_fields[Arg0, Arg1, Out] :- megaco_monitor:update_request_fields[Arg0, Arg1, Out].
+
+  which_replies[Arg0, Out] :- megaco_monitor:which_replies[Arg0, Out].
+
+  which_requests[Arg0, Out] :- megaco_monitor:which_requests[Arg0, Out].
+
+}.

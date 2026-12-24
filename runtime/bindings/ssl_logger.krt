@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_logger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_logger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    debug[_, _, _, _, _].
+    format[_, _].
+    format[_, _, _].
+    keylog[_, _, _, _].
+    keylog_early_data[_, _, _, _].
+    keylog_hs[_, _, _, _, _].
+    keylog_traffic_1_3[_, _, _, _, _, _].
+    keylog_traffic_pre_1_3[_, _, _].
+    log[_, _, _, _, _].
+  }.
+
+  debug[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_logger:debug[Arg0, Arg1, Arg2, Arg3, Out].
+
+  format[Arg0, Out] :- ssl_logger:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- ssl_logger:format[Arg0, Arg1, Out].
+
+  keylog[Arg0, Arg1, Arg2, Out] :- ssl_logger:keylog[Arg0, Arg1, Arg2, Out].
+
+  keylog_early_data[Arg0, Arg1, Arg2, Out] :- ssl_logger:keylog_early_data[Arg0, Arg1, Arg2, Out].
+
+  keylog_hs[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_logger:keylog_hs[Arg0, Arg1, Arg2, Arg3, Out].
+
+  keylog_traffic_1_3[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_logger:keylog_traffic_1_3[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  keylog_traffic_pre_1_3[Arg0, Arg1, Out] :- ssl_logger:keylog_traffic_pre_1_3[Arg0, Arg1, Out].
+
+  log[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_logger:log[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

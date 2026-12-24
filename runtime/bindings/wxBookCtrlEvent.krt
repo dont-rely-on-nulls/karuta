@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxBookCtrlEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxBookCtrlEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    allow[_, _].
+    getClientData[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getOldSelection[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    isAllowed[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setOldSelection[_, _, _].
+    setSelection[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+    veto[_, _].
+  }.
+
+  allow[Arg0, Out] :- wxBookCtrlEvent:allow[Arg0, Out].
+
+  getClientData[Arg0, Out] :- wxBookCtrlEvent:getClientData[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxBookCtrlEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxBookCtrlEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxBookCtrlEvent:getInt[Arg0, Out].
+
+  getOldSelection[Arg0, Out] :- wxBookCtrlEvent:getOldSelection[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxBookCtrlEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxBookCtrlEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxBookCtrlEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxBookCtrlEvent:getTimestamp[Arg0, Out].
+
+  isAllowed[Arg0, Out] :- wxBookCtrlEvent:isAllowed[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxBookCtrlEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxBookCtrlEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxBookCtrlEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxBookCtrlEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxBookCtrlEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxBookCtrlEvent:setInt[Arg0, Arg1, Out].
+
+  setOldSelection[Arg0, Arg1, Out] :- wxBookCtrlEvent:setOldSelection[Arg0, Arg1, Out].
+
+  setSelection[Arg0, Arg1, Out] :- wxBookCtrlEvent:setSelection[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxBookCtrlEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxBookCtrlEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxBookCtrlEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxBookCtrlEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxBookCtrlEvent:stopPropagation[Arg0, Out].
+
+  veto[Arg0, Out] :- wxBookCtrlEvent:veto[Arg0, Out].
+
+}.

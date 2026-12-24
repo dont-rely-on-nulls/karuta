@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGraphicsPen] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGraphicsPen, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getRenderer[_, _].
+    isNull[_, _].
+    parent_class[_, _].
+  }.
+
+  getRenderer[Arg0, Out] :- wxGraphicsPen:getRenderer[Arg0, Out].
+
+  isNull[Arg0, Out] :- wxGraphicsPen:isNull[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGraphicsPen:parent_class[Arg0, Out].
+
+}.

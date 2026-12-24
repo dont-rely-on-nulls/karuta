@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[net_adm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[net_adm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    dns_hostname[_, _].
+    host_file[_].
+    localhost[_].
+    names[_].
+    names[_, _].
+    ping[_, _].
+    ping_list[_, _].
+    world[_].
+    world[_, _].
+    world_list[_, _].
+    world_list[_, _, _].
+  }.
+
+  dns_hostname[Arg0, Out] :- net_adm:dns_hostname[Arg0, Out].
+
+  host_file[Out] :- net_adm:host_file[Out].
+
+  localhost[Out] :- net_adm:localhost[Out].
+
+  names[Out] :- net_adm:names[Out].
+
+  names[Arg0, Out] :- net_adm:names[Arg0, Out].
+
+  ping[Arg0, Out] :- net_adm:ping[Arg0, Out].
+
+  ping_list[Arg0, Out] :- net_adm:ping_list[Arg0, Out].
+
+  world[Out] :- net_adm:world[Out].
+
+  world[Arg0, Out] :- net_adm:world[Arg0, Out].
+
+  world_list[Arg0, Out] :- net_adm:world_list[Arg0, Out].
+
+  world_list[Arg0, Arg1, Out] :- net_adm:world_list[Arg0, Arg1, Out].
+
+}.

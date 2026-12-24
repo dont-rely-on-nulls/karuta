@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxJoystickEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxJoystickEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    buttonDown[_, _].
+    buttonDown[_, _, _].
+    buttonIsDown[_, _].
+    buttonIsDown[_, _, _].
+    buttonUp[_, _].
+    buttonUp[_, _, _].
+    getButtonChange[_, _].
+    getButtonState[_, _].
+    getId[_, _].
+    getJoystick[_, _].
+    getPosition[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    getZPosition[_, _].
+    isButton[_, _].
+    isCommandEvent[_, _].
+    isMove[_, _].
+    isZMove[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  buttonDown[Arg0, Out] :- wxJoystickEvent:buttonDown[Arg0, Out].
+
+  buttonDown[Arg0, Arg1, Out] :- wxJoystickEvent:buttonDown[Arg0, Arg1, Out].
+
+  buttonIsDown[Arg0, Out] :- wxJoystickEvent:buttonIsDown[Arg0, Out].
+
+  buttonIsDown[Arg0, Arg1, Out] :- wxJoystickEvent:buttonIsDown[Arg0, Arg1, Out].
+
+  buttonUp[Arg0, Out] :- wxJoystickEvent:buttonUp[Arg0, Out].
+
+  buttonUp[Arg0, Arg1, Out] :- wxJoystickEvent:buttonUp[Arg0, Arg1, Out].
+
+  getButtonChange[Arg0, Out] :- wxJoystickEvent:getButtonChange[Arg0, Out].
+
+  getButtonState[Arg0, Out] :- wxJoystickEvent:getButtonState[Arg0, Out].
+
+  getId[Arg0, Out] :- wxJoystickEvent:getId[Arg0, Out].
+
+  getJoystick[Arg0, Out] :- wxJoystickEvent:getJoystick[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxJoystickEvent:getPosition[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxJoystickEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxJoystickEvent:getTimestamp[Arg0, Out].
+
+  getZPosition[Arg0, Out] :- wxJoystickEvent:getZPosition[Arg0, Out].
+
+  isButton[Arg0, Out] :- wxJoystickEvent:isButton[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxJoystickEvent:isCommandEvent[Arg0, Out].
+
+  isMove[Arg0, Out] :- wxJoystickEvent:isMove[Arg0, Out].
+
+  isZMove[Arg0, Out] :- wxJoystickEvent:isZMove[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxJoystickEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxJoystickEvent:resumePropagation[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxJoystickEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxJoystickEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxJoystickEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxJoystickEvent:stopPropagation[Arg0, Out].
+
+}.

@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[user_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[user_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    init[_, _].
+    relay[_, _].
+    start[_].
+    terminate[_, _, _].
+  }.
+
+  init[Arg0, Out] :- user_sup:init[Arg0, Out].
+
+  relay[Arg0, Out] :- user_sup:relay[Arg0, Out].
+
+  start[Out] :- user_sup:start[Out].
+
+  terminate[Arg0, Arg1, Out] :- user_sup:terminate[Arg0, Arg1, Out].
+
+}.

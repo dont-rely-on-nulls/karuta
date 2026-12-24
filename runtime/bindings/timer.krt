@@ -1,0 +1,117 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[timer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[timer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    apply_after[_, _, _].
+    apply_after[_, _, _, _].
+    apply_after[_, _, _, _, _].
+    apply_interval[_, _, _].
+    apply_interval[_, _, _, _].
+    apply_interval[_, _, _, _, _].
+    apply_repeatedly[_, _, _].
+    apply_repeatedly[_, _, _, _].
+    apply_repeatedly[_, _, _, _, _].
+    cancel[_, _].
+    code_change[_, _, _, _].
+    exit_after[_, _, _].
+    exit_after[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    hms[_, _, _, _].
+    hours[_, _].
+    init[_, _].
+    kill_after[_, _].
+    kill_after[_, _, _].
+    minutes[_, _].
+    now_diff[_, _, _].
+    seconds[_, _].
+    send_after[_, _, _].
+    send_after[_, _, _, _].
+    send_interval[_, _, _].
+    send_interval[_, _, _, _].
+    sleep[_, _].
+    start[_].
+    start_link[_].
+    tc[_, _].
+    tc[_, _, _].
+    tc[_, _, _, _].
+    tc[_, _, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  apply_after[Arg0, Arg1, Out] :- timer:apply_after[Arg0, Arg1, Out].
+
+  apply_after[Arg0, Arg1, Arg2, Out] :- timer:apply_after[Arg0, Arg1, Arg2, Out].
+
+  apply_after[Arg0, Arg1, Arg2, Arg3, Out] :- timer:apply_after[Arg0, Arg1, Arg2, Arg3, Out].
+
+  apply_interval[Arg0, Arg1, Out] :- timer:apply_interval[Arg0, Arg1, Out].
+
+  apply_interval[Arg0, Arg1, Arg2, Out] :- timer:apply_interval[Arg0, Arg1, Arg2, Out].
+
+  apply_interval[Arg0, Arg1, Arg2, Arg3, Out] :- timer:apply_interval[Arg0, Arg1, Arg2, Arg3, Out].
+
+  apply_repeatedly[Arg0, Arg1, Out] :- timer:apply_repeatedly[Arg0, Arg1, Out].
+
+  apply_repeatedly[Arg0, Arg1, Arg2, Out] :- timer:apply_repeatedly[Arg0, Arg1, Arg2, Out].
+
+  apply_repeatedly[Arg0, Arg1, Arg2, Arg3, Out] :- timer:apply_repeatedly[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cancel[Arg0, Out] :- timer:cancel[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- timer:code_change[Arg0, Arg1, Arg2, Out].
+
+  exit_after[Arg0, Arg1, Out] :- timer:exit_after[Arg0, Arg1, Out].
+
+  exit_after[Arg0, Arg1, Arg2, Out] :- timer:exit_after[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- timer:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- timer:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- timer:handle_info[Arg0, Arg1, Out].
+
+  hms[Arg0, Arg1, Arg2, Out] :- timer:hms[Arg0, Arg1, Arg2, Out].
+
+  hours[Arg0, Out] :- timer:hours[Arg0, Out].
+
+  init[Arg0, Out] :- timer:init[Arg0, Out].
+
+  kill_after[Arg0, Out] :- timer:kill_after[Arg0, Out].
+
+  kill_after[Arg0, Arg1, Out] :- timer:kill_after[Arg0, Arg1, Out].
+
+  minutes[Arg0, Out] :- timer:minutes[Arg0, Out].
+
+  now_diff[Arg0, Arg1, Out] :- timer:now_diff[Arg0, Arg1, Out].
+
+  seconds[Arg0, Out] :- timer:seconds[Arg0, Out].
+
+  send_after[Arg0, Arg1, Out] :- timer:send_after[Arg0, Arg1, Out].
+
+  send_after[Arg0, Arg1, Arg2, Out] :- timer:send_after[Arg0, Arg1, Arg2, Out].
+
+  send_interval[Arg0, Arg1, Out] :- timer:send_interval[Arg0, Arg1, Out].
+
+  send_interval[Arg0, Arg1, Arg2, Out] :- timer:send_interval[Arg0, Arg1, Arg2, Out].
+
+  sleep[Arg0, Out] :- timer:sleep[Arg0, Out].
+
+  start[Out] :- timer:start[Out].
+
+  start_link[Out] :- timer:start_link[Out].
+
+  tc[Arg0, Out] :- timer:tc[Arg0, Out].
+
+  tc[Arg0, Arg1, Out] :- timer:tc[Arg0, Arg1, Out].
+
+  tc[Arg0, Arg1, Arg2, Out] :- timer:tc[Arg0, Arg1, Arg2, Out].
+
+  tc[Arg0, Arg1, Arg2, Arg3, Out] :- timer:tc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Arg1, Out] :- timer:terminate[Arg0, Arg1, Out].
+
+}.

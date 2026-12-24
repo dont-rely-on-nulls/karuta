@@ -1,0 +1,663 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_types] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_types, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    any_none[_, _].
+    any_none_or_unit[_, _].
+    atom_to_string[_, _].
+    cache__new[_].
+    is_erl_type[_, _].
+    is_opaque_type[_, _, _].
+    lift_list_to_pos_empty[_, _].
+    lift_list_to_pos_empty[_, _, _].
+    lookup_record[_, _, _, _].
+    max[_, _, _].
+    min[_, _, _].
+    module_type_deps_of_type_defs[_, _].
+    number_max[_, _].
+    number_max[_, _, _].
+    number_min[_, _].
+    number_min[_, _, _].
+    record_field_diffs_to_string[_, _, _].
+    subst_all_vars_to_any[_, _].
+    t_abstract_records[_, _, _].
+    t_any[_].
+    t_arity[_].
+    t_atom[_].
+    t_atom[_, _].
+    t_atom_vals[_, _].
+    t_atom_vals[_, _, _].
+    t_atoms[_, _].
+    t_binary[_].
+    t_bitstr[_].
+    t_bitstr[_, _, _].
+    t_bitstr_base[_, _].
+    t_bitstr_concat[_, _].
+    t_bitstr_concat[_, _, _].
+    t_bitstr_match[_, _, _].
+    t_bitstr_unit[_, _].
+    t_bitstrlist[_].
+    t_boolean[_].
+    t_byte[_].
+    t_char[_].
+    t_check_record_fields[_, _, _, _, _, _, _].
+    t_collect_var_names[_, _].
+    t_cons[_].
+    t_cons[_, _, _].
+    t_cons_hd[_, _].
+    t_cons_hd[_, _, _].
+    t_cons_tl[_, _].
+    t_cons_tl[_, _, _].
+    t_contains_opaque[_, _].
+    t_contains_opaque[_, _, _].
+    t_decorate_with_opaque[_, _, _, _].
+    t_elements[_, _].
+    t_elements[_, _, _].
+    t_find_opaque_mismatch[_, _, _, _].
+    t_find_unknown_opaque[_, _, _, _].
+    t_fixnum[_].
+    t_float[_].
+    t_form_to_string[_, _].
+    t_from_form[_, _, _, _, _, _, _].
+    t_from_form_check_remote[_, _, _, _, _].
+    t_from_form_without_remote[_, _, _, _].
+    t_from_range[_, _, _].
+    t_from_term[_, _].
+    t_fun[_].
+    t_fun[_, _].
+    t_fun[_, _, _].
+    t_fun_args[_, _].
+    t_fun_args[_, _, _].
+    t_fun_arity[_, _].
+    t_fun_arity[_, _, _].
+    t_fun_range[_, _].
+    t_fun_range[_, _, _].
+    t_has_opaque_subtype[_, _, _].
+    t_has_var[_, _].
+    t_identifier[_].
+    t_inf[_, _].
+    t_inf[_, _, _].
+    t_inf[_, _, _, _].
+    t_inf_lists[_, _, _].
+    t_inf_lists[_, _, _, _].
+    t_integer[_].
+    t_integer[_, _].
+    t_integers[_, _].
+    t_iodata[_].
+    t_iolist[_].
+    t_is_any[_, _].
+    t_is_any_atom[_, _, _].
+    t_is_any_atom[_, _, _, _].
+    t_is_atom[_, _].
+    t_is_atom[_, _, _].
+    t_is_binary[_, _].
+    t_is_binary[_, _, _].
+    t_is_bitstr[_, _].
+    t_is_bitstr[_, _, _].
+    t_is_boolean[_, _].
+    t_is_boolean[_, _, _].
+    t_is_byte[_, _].
+    t_is_char[_, _].
+    t_is_cons[_, _].
+    t_is_cons[_, _, _].
+    t_is_equal[_, _, _].
+    t_is_float[_, _].
+    t_is_float[_, _, _].
+    t_is_fun[_, _].
+    t_is_fun[_, _, _].
+    t_is_identifier[_, _].
+    t_is_impossible[_, _].
+    t_is_instance[_, _, _].
+    t_is_integer[_, _].
+    t_is_integer[_, _, _].
+    t_is_list[_, _].
+    t_is_map[_, _].
+    t_is_map[_, _, _].
+    t_is_maybe_improper_list[_, _].
+    t_is_maybe_improper_list[_, _, _].
+    t_is_nil[_, _].
+    t_is_nil[_, _, _].
+    t_is_non_neg_integer[_, _].
+    t_is_none[_, _].
+    t_is_none_or_unit[_, _].
+    t_is_number[_, _].
+    t_is_number[_, _, _].
+    t_is_opaque[_, _].
+    t_is_opaque[_, _, _].
+    t_is_pid[_, _].
+    t_is_pid[_, _, _].
+    t_is_port[_, _].
+    t_is_port[_, _, _].
+    t_is_reference[_, _].
+    t_is_reference[_, _, _].
+    t_is_singleton[_, _].
+    t_is_singleton[_, _, _].
+    t_is_string[_, _].
+    t_is_subtype[_, _, _].
+    t_is_tuple[_, _].
+    t_is_tuple[_, _, _].
+    t_is_unit[_, _].
+    t_is_var[_, _].
+    t_limit[_, _, _].
+    t_list[_].
+    t_list[_, _].
+    t_list_elements[_, _].
+    t_list_elements[_, _, _].
+    t_list_termination[_, _].
+    t_list_termination[_, _, _].
+    t_map[_].
+    t_map[_, _].
+    t_map[_, _, _, _].
+    t_map_def_key[_, _].
+    t_map_def_key[_, _, _].
+    t_map_def_val[_, _].
+    t_map_def_val[_, _, _].
+    t_map_entries[_, _].
+    t_map_entries[_, _, _].
+    t_map_get[_, _, _].
+    t_map_get[_, _, _, _].
+    t_map_is_key[_, _, _].
+    t_map_is_key[_, _, _, _].
+    t_map_pairwise_merge[_, _, _, _, _].
+    t_map_put[_, _, _].
+    t_map_put[_, _, _, _].
+    t_map_remove[_, _, _, _].
+    t_map_update[_, _, _].
+    t_map_update[_, _, _, _].
+    t_maybe_improper_list[_].
+    t_mfa[_].
+    t_module[_].
+    t_neg_integer[_].
+    t_nil[_].
+    t_node[_].
+    t_non_neg_fixnum[_].
+    t_non_neg_integer[_].
+    t_none[_].
+    t_nonempty_binary[_].
+    t_nonempty_bitstring[_].
+    t_nonempty_list[_].
+    t_nonempty_list[_, _].
+    t_nonempty_string[_].
+    t_number[_].
+    t_number[_, _].
+    t_number_vals[_, _].
+    t_number_vals[_, _, _].
+    t_opaque_from_records[_, _].
+    t_opaque_structure[_, _].
+    t_pid[_].
+    t_port[_].
+    t_pos_fixnum[_].
+    t_pos_integer[_].
+    t_product[_, _].
+    t_reference[_].
+    t_string[_].
+    t_subst[_, _, _].
+    t_subtract[_, _, _].
+    t_subtract_list[_, _, _].
+    t_sup[_, _].
+    t_sup[_, _, _].
+    t_timeout[_].
+    t_to_string[_, _].
+    t_to_string[_, _, _].
+    t_to_tlist[_, _].
+    t_tuple[_].
+    t_tuple[_, _].
+    t_tuple_args[_, _].
+    t_tuple_args[_, _, _].
+    t_tuple_size[_, _].
+    t_tuple_size[_, _, _].
+    t_tuple_sizes[_, _].
+    t_tuple_subtypes[_, _].
+    t_tuple_subtypes[_, _, _].
+    t_unify_table_only[_, _, _].
+    t_unit[_].
+    t_unopaque[_, _].
+    t_unopaque[_, _, _].
+    t_var[_, _].
+    t_var_name[_, _].
+    t_var_names[_, _].
+    t_widen_to_number[_, _].
+    type_form_to_remote_modules[_, _].
+    type_is_defined[_, _, _, _, _].
+    var_table__new[_].
+  }.
+
+  any_none[Arg0, Out] :- erl_types:any_none[Arg0, Out].
+
+  any_none_or_unit[Arg0, Out] :- erl_types:any_none_or_unit[Arg0, Out].
+
+  atom_to_string[Arg0, Out] :- erl_types:atom_to_string[Arg0, Out].
+
+  cache__new[Out] :- erl_types:cache__new[Out].
+
+  is_erl_type[Arg0, Out] :- erl_types:is_erl_type[Arg0, Out].
+
+  is_opaque_type[Arg0, Arg1, Out] :- erl_types:is_opaque_type[Arg0, Arg1, Out].
+
+  lift_list_to_pos_empty[Arg0, Out] :- erl_types:lift_list_to_pos_empty[Arg0, Out].
+
+  lift_list_to_pos_empty[Arg0, Arg1, Out] :- erl_types:lift_list_to_pos_empty[Arg0, Arg1, Out].
+
+  lookup_record[Arg0, Arg1, Arg2, Out] :- erl_types:lookup_record[Arg0, Arg1, Arg2, Out].
+
+  max[Arg0, Arg1, Out] :- erl_types:max[Arg0, Arg1, Out].
+
+  min[Arg0, Arg1, Out] :- erl_types:min[Arg0, Arg1, Out].
+
+  module_type_deps_of_type_defs[Arg0, Out] :- erl_types:module_type_deps_of_type_defs[Arg0, Out].
+
+  number_max[Arg0, Out] :- erl_types:number_max[Arg0, Out].
+
+  number_max[Arg0, Arg1, Out] :- erl_types:number_max[Arg0, Arg1, Out].
+
+  number_min[Arg0, Out] :- erl_types:number_min[Arg0, Out].
+
+  number_min[Arg0, Arg1, Out] :- erl_types:number_min[Arg0, Arg1, Out].
+
+  record_field_diffs_to_string[Arg0, Arg1, Out] :- erl_types:record_field_diffs_to_string[Arg0, Arg1, Out].
+
+  subst_all_vars_to_any[Arg0, Out] :- erl_types:subst_all_vars_to_any[Arg0, Out].
+
+  t_abstract_records[Arg0, Arg1, Out] :- erl_types:t_abstract_records[Arg0, Arg1, Out].
+
+  t_any[Out] :- erl_types:t_any[Out].
+
+  t_arity[Out] :- erl_types:t_arity[Out].
+
+  t_atom[Out] :- erl_types:t_atom[Out].
+
+  t_atom[Arg0, Out] :- erl_types:t_atom[Arg0, Out].
+
+  t_atom_vals[Arg0, Out] :- erl_types:t_atom_vals[Arg0, Out].
+
+  t_atom_vals[Arg0, Arg1, Out] :- erl_types:t_atom_vals[Arg0, Arg1, Out].
+
+  t_atoms[Arg0, Out] :- erl_types:t_atoms[Arg0, Out].
+
+  t_binary[Out] :- erl_types:t_binary[Out].
+
+  t_bitstr[Out] :- erl_types:t_bitstr[Out].
+
+  t_bitstr[Arg0, Arg1, Out] :- erl_types:t_bitstr[Arg0, Arg1, Out].
+
+  t_bitstr_base[Arg0, Out] :- erl_types:t_bitstr_base[Arg0, Out].
+
+  t_bitstr_concat[Arg0, Out] :- erl_types:t_bitstr_concat[Arg0, Out].
+
+  t_bitstr_concat[Arg0, Arg1, Out] :- erl_types:t_bitstr_concat[Arg0, Arg1, Out].
+
+  t_bitstr_match[Arg0, Arg1, Out] :- erl_types:t_bitstr_match[Arg0, Arg1, Out].
+
+  t_bitstr_unit[Arg0, Out] :- erl_types:t_bitstr_unit[Arg0, Out].
+
+  t_bitstrlist[Out] :- erl_types:t_bitstrlist[Out].
+
+  t_boolean[Out] :- erl_types:t_boolean[Out].
+
+  t_byte[Out] :- erl_types:t_byte[Out].
+
+  t_char[Out] :- erl_types:t_char[Out].
+
+  t_check_record_fields[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- erl_types:t_check_record_fields[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  t_collect_var_names[Arg0, Out] :- erl_types:t_collect_var_names[Arg0, Out].
+
+  t_cons[Out] :- erl_types:t_cons[Out].
+
+  t_cons[Arg0, Arg1, Out] :- erl_types:t_cons[Arg0, Arg1, Out].
+
+  t_cons_hd[Arg0, Out] :- erl_types:t_cons_hd[Arg0, Out].
+
+  t_cons_hd[Arg0, Arg1, Out] :- erl_types:t_cons_hd[Arg0, Arg1, Out].
+
+  t_cons_tl[Arg0, Out] :- erl_types:t_cons_tl[Arg0, Out].
+
+  t_cons_tl[Arg0, Arg1, Out] :- erl_types:t_cons_tl[Arg0, Arg1, Out].
+
+  t_contains_opaque[Arg0, Out] :- erl_types:t_contains_opaque[Arg0, Out].
+
+  t_contains_opaque[Arg0, Arg1, Out] :- erl_types:t_contains_opaque[Arg0, Arg1, Out].
+
+  t_decorate_with_opaque[Arg0, Arg1, Arg2, Out] :- erl_types:t_decorate_with_opaque[Arg0, Arg1, Arg2, Out].
+
+  t_elements[Arg0, Out] :- erl_types:t_elements[Arg0, Out].
+
+  t_elements[Arg0, Arg1, Out] :- erl_types:t_elements[Arg0, Arg1, Out].
+
+  t_find_opaque_mismatch[Arg0, Arg1, Arg2, Out] :- erl_types:t_find_opaque_mismatch[Arg0, Arg1, Arg2, Out].
+
+  t_find_unknown_opaque[Arg0, Arg1, Arg2, Out] :- erl_types:t_find_unknown_opaque[Arg0, Arg1, Arg2, Out].
+
+  t_fixnum[Out] :- erl_types:t_fixnum[Out].
+
+  t_float[Out] :- erl_types:t_float[Out].
+
+  t_form_to_string[Arg0, Out] :- erl_types:t_form_to_string[Arg0, Out].
+
+  t_from_form[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- erl_types:t_from_form[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  t_from_form_check_remote[Arg0, Arg1, Arg2, Arg3, Out] :- erl_types:t_from_form_check_remote[Arg0, Arg1, Arg2, Arg3, Out].
+
+  t_from_form_without_remote[Arg0, Arg1, Arg2, Out] :- erl_types:t_from_form_without_remote[Arg0, Arg1, Arg2, Out].
+
+  t_from_range[Arg0, Arg1, Out] :- erl_types:t_from_range[Arg0, Arg1, Out].
+
+  t_from_term[Arg0, Out] :- erl_types:t_from_term[Arg0, Out].
+
+  t_fun[Out] :- erl_types:t_fun[Out].
+
+  t_fun[Arg0, Out] :- erl_types:t_fun[Arg0, Out].
+
+  t_fun[Arg0, Arg1, Out] :- erl_types:t_fun[Arg0, Arg1, Out].
+
+  t_fun_args[Arg0, Out] :- erl_types:t_fun_args[Arg0, Out].
+
+  t_fun_args[Arg0, Arg1, Out] :- erl_types:t_fun_args[Arg0, Arg1, Out].
+
+  t_fun_arity[Arg0, Out] :- erl_types:t_fun_arity[Arg0, Out].
+
+  t_fun_arity[Arg0, Arg1, Out] :- erl_types:t_fun_arity[Arg0, Arg1, Out].
+
+  t_fun_range[Arg0, Out] :- erl_types:t_fun_range[Arg0, Out].
+
+  t_fun_range[Arg0, Arg1, Out] :- erl_types:t_fun_range[Arg0, Arg1, Out].
+
+  t_has_opaque_subtype[Arg0, Arg1, Out] :- erl_types:t_has_opaque_subtype[Arg0, Arg1, Out].
+
+  t_has_var[Arg0, Out] :- erl_types:t_has_var[Arg0, Out].
+
+  t_identifier[Out] :- erl_types:t_identifier[Out].
+
+  t_inf[Arg0, Out] :- erl_types:t_inf[Arg0, Out].
+
+  t_inf[Arg0, Arg1, Out] :- erl_types:t_inf[Arg0, Arg1, Out].
+
+  t_inf[Arg0, Arg1, Arg2, Out] :- erl_types:t_inf[Arg0, Arg1, Arg2, Out].
+
+  t_inf_lists[Arg0, Arg1, Out] :- erl_types:t_inf_lists[Arg0, Arg1, Out].
+
+  t_inf_lists[Arg0, Arg1, Arg2, Out] :- erl_types:t_inf_lists[Arg0, Arg1, Arg2, Out].
+
+  t_integer[Out] :- erl_types:t_integer[Out].
+
+  t_integer[Arg0, Out] :- erl_types:t_integer[Arg0, Out].
+
+  t_integers[Arg0, Out] :- erl_types:t_integers[Arg0, Out].
+
+  t_iodata[Out] :- erl_types:t_iodata[Out].
+
+  t_iolist[Out] :- erl_types:t_iolist[Out].
+
+  t_is_any[Arg0, Out] :- erl_types:t_is_any[Arg0, Out].
+
+  t_is_any_atom[Arg0, Arg1, Out] :- erl_types:t_is_any_atom[Arg0, Arg1, Out].
+
+  t_is_any_atom[Arg0, Arg1, Arg2, Out] :- erl_types:t_is_any_atom[Arg0, Arg1, Arg2, Out].
+
+  t_is_atom[Arg0, Out] :- erl_types:t_is_atom[Arg0, Out].
+
+  t_is_atom[Arg0, Arg1, Out] :- erl_types:t_is_atom[Arg0, Arg1, Out].
+
+  t_is_binary[Arg0, Out] :- erl_types:t_is_binary[Arg0, Out].
+
+  t_is_binary[Arg0, Arg1, Out] :- erl_types:t_is_binary[Arg0, Arg1, Out].
+
+  t_is_bitstr[Arg0, Out] :- erl_types:t_is_bitstr[Arg0, Out].
+
+  t_is_bitstr[Arg0, Arg1, Out] :- erl_types:t_is_bitstr[Arg0, Arg1, Out].
+
+  t_is_boolean[Arg0, Out] :- erl_types:t_is_boolean[Arg0, Out].
+
+  t_is_boolean[Arg0, Arg1, Out] :- erl_types:t_is_boolean[Arg0, Arg1, Out].
+
+  t_is_byte[Arg0, Out] :- erl_types:t_is_byte[Arg0, Out].
+
+  t_is_char[Arg0, Out] :- erl_types:t_is_char[Arg0, Out].
+
+  t_is_cons[Arg0, Out] :- erl_types:t_is_cons[Arg0, Out].
+
+  t_is_cons[Arg0, Arg1, Out] :- erl_types:t_is_cons[Arg0, Arg1, Out].
+
+  t_is_equal[Arg0, Arg1, Out] :- erl_types:t_is_equal[Arg0, Arg1, Out].
+
+  t_is_float[Arg0, Out] :- erl_types:t_is_float[Arg0, Out].
+
+  t_is_float[Arg0, Arg1, Out] :- erl_types:t_is_float[Arg0, Arg1, Out].
+
+  t_is_fun[Arg0, Out] :- erl_types:t_is_fun[Arg0, Out].
+
+  t_is_fun[Arg0, Arg1, Out] :- erl_types:t_is_fun[Arg0, Arg1, Out].
+
+  t_is_identifier[Arg0, Out] :- erl_types:t_is_identifier[Arg0, Out].
+
+  t_is_impossible[Arg0, Out] :- erl_types:t_is_impossible[Arg0, Out].
+
+  t_is_instance[Arg0, Arg1, Out] :- erl_types:t_is_instance[Arg0, Arg1, Out].
+
+  t_is_integer[Arg0, Out] :- erl_types:t_is_integer[Arg0, Out].
+
+  t_is_integer[Arg0, Arg1, Out] :- erl_types:t_is_integer[Arg0, Arg1, Out].
+
+  t_is_list[Arg0, Out] :- erl_types:t_is_list[Arg0, Out].
+
+  t_is_map[Arg0, Out] :- erl_types:t_is_map[Arg0, Out].
+
+  t_is_map[Arg0, Arg1, Out] :- erl_types:t_is_map[Arg0, Arg1, Out].
+
+  t_is_maybe_improper_list[Arg0, Out] :- erl_types:t_is_maybe_improper_list[Arg0, Out].
+
+  t_is_maybe_improper_list[Arg0, Arg1, Out] :- erl_types:t_is_maybe_improper_list[Arg0, Arg1, Out].
+
+  t_is_nil[Arg0, Out] :- erl_types:t_is_nil[Arg0, Out].
+
+  t_is_nil[Arg0, Arg1, Out] :- erl_types:t_is_nil[Arg0, Arg1, Out].
+
+  t_is_non_neg_integer[Arg0, Out] :- erl_types:t_is_non_neg_integer[Arg0, Out].
+
+  t_is_none[Arg0, Out] :- erl_types:t_is_none[Arg0, Out].
+
+  t_is_none_or_unit[Arg0, Out] :- erl_types:t_is_none_or_unit[Arg0, Out].
+
+  t_is_number[Arg0, Out] :- erl_types:t_is_number[Arg0, Out].
+
+  t_is_number[Arg0, Arg1, Out] :- erl_types:t_is_number[Arg0, Arg1, Out].
+
+  t_is_opaque[Arg0, Out] :- erl_types:t_is_opaque[Arg0, Out].
+
+  t_is_opaque[Arg0, Arg1, Out] :- erl_types:t_is_opaque[Arg0, Arg1, Out].
+
+  t_is_pid[Arg0, Out] :- erl_types:t_is_pid[Arg0, Out].
+
+  t_is_pid[Arg0, Arg1, Out] :- erl_types:t_is_pid[Arg0, Arg1, Out].
+
+  t_is_port[Arg0, Out] :- erl_types:t_is_port[Arg0, Out].
+
+  t_is_port[Arg0, Arg1, Out] :- erl_types:t_is_port[Arg0, Arg1, Out].
+
+  t_is_reference[Arg0, Out] :- erl_types:t_is_reference[Arg0, Out].
+
+  t_is_reference[Arg0, Arg1, Out] :- erl_types:t_is_reference[Arg0, Arg1, Out].
+
+  t_is_singleton[Arg0, Out] :- erl_types:t_is_singleton[Arg0, Out].
+
+  t_is_singleton[Arg0, Arg1, Out] :- erl_types:t_is_singleton[Arg0, Arg1, Out].
+
+  t_is_string[Arg0, Out] :- erl_types:t_is_string[Arg0, Out].
+
+  t_is_subtype[Arg0, Arg1, Out] :- erl_types:t_is_subtype[Arg0, Arg1, Out].
+
+  t_is_tuple[Arg0, Out] :- erl_types:t_is_tuple[Arg0, Out].
+
+  t_is_tuple[Arg0, Arg1, Out] :- erl_types:t_is_tuple[Arg0, Arg1, Out].
+
+  t_is_unit[Arg0, Out] :- erl_types:t_is_unit[Arg0, Out].
+
+  t_is_var[Arg0, Out] :- erl_types:t_is_var[Arg0, Out].
+
+  t_limit[Arg0, Arg1, Out] :- erl_types:t_limit[Arg0, Arg1, Out].
+
+  t_list[Out] :- erl_types:t_list[Out].
+
+  t_list[Arg0, Out] :- erl_types:t_list[Arg0, Out].
+
+  t_list_elements[Arg0, Out] :- erl_types:t_list_elements[Arg0, Out].
+
+  t_list_elements[Arg0, Arg1, Out] :- erl_types:t_list_elements[Arg0, Arg1, Out].
+
+  t_list_termination[Arg0, Out] :- erl_types:t_list_termination[Arg0, Out].
+
+  t_list_termination[Arg0, Arg1, Out] :- erl_types:t_list_termination[Arg0, Arg1, Out].
+
+  t_map[Out] :- erl_types:t_map[Out].
+
+  t_map[Arg0, Out] :- erl_types:t_map[Arg0, Out].
+
+  t_map[Arg0, Arg1, Arg2, Out] :- erl_types:t_map[Arg0, Arg1, Arg2, Out].
+
+  t_map_def_key[Arg0, Out] :- erl_types:t_map_def_key[Arg0, Out].
+
+  t_map_def_key[Arg0, Arg1, Out] :- erl_types:t_map_def_key[Arg0, Arg1, Out].
+
+  t_map_def_val[Arg0, Out] :- erl_types:t_map_def_val[Arg0, Out].
+
+  t_map_def_val[Arg0, Arg1, Out] :- erl_types:t_map_def_val[Arg0, Arg1, Out].
+
+  t_map_entries[Arg0, Out] :- erl_types:t_map_entries[Arg0, Out].
+
+  t_map_entries[Arg0, Arg1, Out] :- erl_types:t_map_entries[Arg0, Arg1, Out].
+
+  t_map_get[Arg0, Arg1, Out] :- erl_types:t_map_get[Arg0, Arg1, Out].
+
+  t_map_get[Arg0, Arg1, Arg2, Out] :- erl_types:t_map_get[Arg0, Arg1, Arg2, Out].
+
+  t_map_is_key[Arg0, Arg1, Out] :- erl_types:t_map_is_key[Arg0, Arg1, Out].
+
+  t_map_is_key[Arg0, Arg1, Arg2, Out] :- erl_types:t_map_is_key[Arg0, Arg1, Arg2, Out].
+
+  t_map_pairwise_merge[Arg0, Arg1, Arg2, Arg3, Out] :- erl_types:t_map_pairwise_merge[Arg0, Arg1, Arg2, Arg3, Out].
+
+  t_map_put[Arg0, Arg1, Out] :- erl_types:t_map_put[Arg0, Arg1, Out].
+
+  t_map_put[Arg0, Arg1, Arg2, Out] :- erl_types:t_map_put[Arg0, Arg1, Arg2, Out].
+
+  t_map_remove[Arg0, Arg1, Arg2, Out] :- erl_types:t_map_remove[Arg0, Arg1, Arg2, Out].
+
+  t_map_update[Arg0, Arg1, Out] :- erl_types:t_map_update[Arg0, Arg1, Out].
+
+  t_map_update[Arg0, Arg1, Arg2, Out] :- erl_types:t_map_update[Arg0, Arg1, Arg2, Out].
+
+  t_maybe_improper_list[Out] :- erl_types:t_maybe_improper_list[Out].
+
+  t_mfa[Out] :- erl_types:t_mfa[Out].
+
+  t_module[Out] :- erl_types:t_module[Out].
+
+  t_neg_integer[Out] :- erl_types:t_neg_integer[Out].
+
+  t_nil[Out] :- erl_types:t_nil[Out].
+
+  t_node[Out] :- erl_types:t_node[Out].
+
+  t_non_neg_fixnum[Out] :- erl_types:t_non_neg_fixnum[Out].
+
+  t_non_neg_integer[Out] :- erl_types:t_non_neg_integer[Out].
+
+  t_none[Out] :- erl_types:t_none[Out].
+
+  t_nonempty_binary[Out] :- erl_types:t_nonempty_binary[Out].
+
+  t_nonempty_bitstring[Out] :- erl_types:t_nonempty_bitstring[Out].
+
+  t_nonempty_list[Out] :- erl_types:t_nonempty_list[Out].
+
+  t_nonempty_list[Arg0, Out] :- erl_types:t_nonempty_list[Arg0, Out].
+
+  t_nonempty_string[Out] :- erl_types:t_nonempty_string[Out].
+
+  t_number[Out] :- erl_types:t_number[Out].
+
+  t_number[Arg0, Out] :- erl_types:t_number[Arg0, Out].
+
+  t_number_vals[Arg0, Out] :- erl_types:t_number_vals[Arg0, Out].
+
+  t_number_vals[Arg0, Arg1, Out] :- erl_types:t_number_vals[Arg0, Arg1, Out].
+
+  t_opaque_from_records[Arg0, Out] :- erl_types:t_opaque_from_records[Arg0, Out].
+
+  t_opaque_structure[Arg0, Out] :- erl_types:t_opaque_structure[Arg0, Out].
+
+  t_pid[Out] :- erl_types:t_pid[Out].
+
+  t_port[Out] :- erl_types:t_port[Out].
+
+  t_pos_fixnum[Out] :- erl_types:t_pos_fixnum[Out].
+
+  t_pos_integer[Out] :- erl_types:t_pos_integer[Out].
+
+  t_product[Arg0, Out] :- erl_types:t_product[Arg0, Out].
+
+  t_reference[Out] :- erl_types:t_reference[Out].
+
+  t_string[Out] :- erl_types:t_string[Out].
+
+  t_subst[Arg0, Arg1, Out] :- erl_types:t_subst[Arg0, Arg1, Out].
+
+  t_subtract[Arg0, Arg1, Out] :- erl_types:t_subtract[Arg0, Arg1, Out].
+
+  t_subtract_list[Arg0, Arg1, Out] :- erl_types:t_subtract_list[Arg0, Arg1, Out].
+
+  t_sup[Arg0, Out] :- erl_types:t_sup[Arg0, Out].
+
+  t_sup[Arg0, Arg1, Out] :- erl_types:t_sup[Arg0, Arg1, Out].
+
+  t_timeout[Out] :- erl_types:t_timeout[Out].
+
+  t_to_string[Arg0, Out] :- erl_types:t_to_string[Arg0, Out].
+
+  t_to_string[Arg0, Arg1, Out] :- erl_types:t_to_string[Arg0, Arg1, Out].
+
+  t_to_tlist[Arg0, Out] :- erl_types:t_to_tlist[Arg0, Out].
+
+  t_tuple[Out] :- erl_types:t_tuple[Out].
+
+  t_tuple[Arg0, Out] :- erl_types:t_tuple[Arg0, Out].
+
+  t_tuple_args[Arg0, Out] :- erl_types:t_tuple_args[Arg0, Out].
+
+  t_tuple_args[Arg0, Arg1, Out] :- erl_types:t_tuple_args[Arg0, Arg1, Out].
+
+  t_tuple_size[Arg0, Out] :- erl_types:t_tuple_size[Arg0, Out].
+
+  t_tuple_size[Arg0, Arg1, Out] :- erl_types:t_tuple_size[Arg0, Arg1, Out].
+
+  t_tuple_sizes[Arg0, Out] :- erl_types:t_tuple_sizes[Arg0, Out].
+
+  t_tuple_subtypes[Arg0, Out] :- erl_types:t_tuple_subtypes[Arg0, Out].
+
+  t_tuple_subtypes[Arg0, Arg1, Out] :- erl_types:t_tuple_subtypes[Arg0, Arg1, Out].
+
+  t_unify_table_only[Arg0, Arg1, Out] :- erl_types:t_unify_table_only[Arg0, Arg1, Out].
+
+  t_unit[Out] :- erl_types:t_unit[Out].
+
+  t_unopaque[Arg0, Out] :- erl_types:t_unopaque[Arg0, Out].
+
+  t_unopaque[Arg0, Arg1, Out] :- erl_types:t_unopaque[Arg0, Arg1, Out].
+
+  t_var[Arg0, Out] :- erl_types:t_var[Arg0, Out].
+
+  t_var_name[Arg0, Out] :- erl_types:t_var_name[Arg0, Out].
+
+  t_var_names[Arg0, Out] :- erl_types:t_var_names[Arg0, Out].
+
+  t_widen_to_number[Arg0, Out] :- erl_types:t_widen_to_number[Arg0, Out].
+
+  type_form_to_remote_modules[Arg0, Out] :- erl_types:type_form_to_remote_modules[Arg0, Out].
+
+  type_is_defined[Arg0, Arg1, Arg2, Arg3, Out] :- erl_types:type_is_defined[Arg0, Arg1, Arg2, Arg3, Out].
+
+  var_table__new[Out] :- erl_types:var_table__new[Out].
+
+}.

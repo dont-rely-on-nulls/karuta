@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxMouseCaptureChangedEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxMouseCaptureChangedEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getCapturedWindow[_, _].
+    getId[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    isCommandEvent[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getCapturedWindow[Arg0, Out] :- wxMouseCaptureChangedEvent:getCapturedWindow[Arg0, Out].
+
+  getId[Arg0, Out] :- wxMouseCaptureChangedEvent:getId[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxMouseCaptureChangedEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxMouseCaptureChangedEvent:getTimestamp[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxMouseCaptureChangedEvent:isCommandEvent[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxMouseCaptureChangedEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxMouseCaptureChangedEvent:resumePropagation[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxMouseCaptureChangedEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxMouseCaptureChangedEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxMouseCaptureChangedEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxMouseCaptureChangedEvent:stopPropagation[Arg0, Out].
+
+}.

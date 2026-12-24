@@ -1,0 +1,90 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_gen_relay] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_gen_relay, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    '#get-'[_, _].
+    '#get-'[_, _, _].
+    '#info-'[_, _].
+    '#info-'[_, _, _].
+    '#new-'[_, _].
+    '#new-'[_, _, _].
+    '#set-'[_, _, _].
+    avp[_, _, _, _, _].
+    avp_arity[_, _].
+    avp_arity[_, _, _].
+    avp_header[_, _].
+    avp_name[_, _, _].
+    decode_avps[_, _, _, _].
+    dict[_].
+    empty_value[_, _, _].
+    encode_avps[_, _, _, _].
+    enumerated_avp[_, _, _, _].
+    grouped_avp[_, _, _, _, _].
+    id[_].
+    msg2rec[_, _].
+    msg_header[_, _].
+    msg_name[_, _, _].
+    name[_].
+    name2rec[_, _].
+    rec2msg[_, _].
+    vendor_id[_].
+    vendor_name[_].
+  }.
+
+  '#get-'[Arg0, Out] :- diameter_gen_relay:'#get-'[Arg0, Out].
+
+  '#get-'[Arg0, Arg1, Out] :- diameter_gen_relay:'#get-'[Arg0, Arg1, Out].
+
+  '#info-'[Arg0, Out] :- diameter_gen_relay:'#info-'[Arg0, Out].
+
+  '#info-'[Arg0, Arg1, Out] :- diameter_gen_relay:'#info-'[Arg0, Arg1, Out].
+
+  '#new-'[Arg0, Out] :- diameter_gen_relay:'#new-'[Arg0, Out].
+
+  '#new-'[Arg0, Arg1, Out] :- diameter_gen_relay:'#new-'[Arg0, Arg1, Out].
+
+  '#set-'[Arg0, Arg1, Out] :- diameter_gen_relay:'#set-'[Arg0, Arg1, Out].
+
+  avp[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_gen_relay:avp[Arg0, Arg1, Arg2, Arg3, Out].
+
+  avp_arity[Arg0, Out] :- diameter_gen_relay:avp_arity[Arg0, Out].
+
+  avp_arity[Arg0, Arg1, Out] :- diameter_gen_relay:avp_arity[Arg0, Arg1, Out].
+
+  avp_header[Arg0, Out] :- diameter_gen_relay:avp_header[Arg0, Out].
+
+  avp_name[Arg0, Arg1, Out] :- diameter_gen_relay:avp_name[Arg0, Arg1, Out].
+
+  decode_avps[Arg0, Arg1, Arg2, Out] :- diameter_gen_relay:decode_avps[Arg0, Arg1, Arg2, Out].
+
+  dict[Out] :- diameter_gen_relay:dict[Out].
+
+  empty_value[Arg0, Arg1, Out] :- diameter_gen_relay:empty_value[Arg0, Arg1, Out].
+
+  encode_avps[Arg0, Arg1, Arg2, Out] :- diameter_gen_relay:encode_avps[Arg0, Arg1, Arg2, Out].
+
+  enumerated_avp[Arg0, Arg1, Arg2, Out] :- diameter_gen_relay:enumerated_avp[Arg0, Arg1, Arg2, Out].
+
+  grouped_avp[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_gen_relay:grouped_avp[Arg0, Arg1, Arg2, Arg3, Out].
+
+  id[Out] :- diameter_gen_relay:id[Out].
+
+  msg2rec[Arg0, Out] :- diameter_gen_relay:msg2rec[Arg0, Out].
+
+  msg_header[Arg0, Out] :- diameter_gen_relay:msg_header[Arg0, Out].
+
+  msg_name[Arg0, Arg1, Out] :- diameter_gen_relay:msg_name[Arg0, Arg1, Out].
+
+  name[Out] :- diameter_gen_relay:name[Out].
+
+  name2rec[Arg0, Out] :- diameter_gen_relay:name2rec[Arg0, Out].
+
+  rec2msg[Arg0, Out] :- diameter_gen_relay:rec2msg[Arg0, Out].
+
+  vendor_id[Out] :- diameter_gen_relay:vendor_id[Out].
+
+  vendor_name[Out] :- diameter_gen_relay:vendor_name[Out].
+
+}.

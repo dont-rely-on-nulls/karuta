@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_wiki] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_wiki, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    expand_text[_, _, _].
+    parse_xml[_, _, _].
+  }.
+
+  expand_text[Arg0, Arg1, Out] :- edoc_wiki:expand_text[Arg0, Arg1, Out].
+
+  parse_xml[Arg0, Arg1, Out] :- edoc_wiki:parse_xml[Arg0, Arg1, Out].
+
+}.

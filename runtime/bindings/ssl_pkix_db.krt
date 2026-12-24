@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_pkix_db] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_pkix_db, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    add_crls[_, _, _, _].
+    add_trusted_certs[_, _, _, _].
+    clear[_, _].
+    create[_, _].
+    create_pem_cache[_, _].
+    db_size[_, _].
+    decode_pem_file[_, _].
+    extract_trusted_certs[_, _].
+    foldl[_, _, _, _].
+    insert[_, _, _, _].
+    lookup[_, _, _].
+    lookup_trusted_cert[_, _, _, _, _].
+    ref_count[_, _, _, _].
+    refresh_trusted_certs[_, _, _].
+    refresh_trusted_certs[_, _, _, _].
+    remove[_, _].
+    remove[_, _, _].
+    remove_crls[_, _, _].
+    remove_trusted_certs[_, _, _].
+    select_certentries_by_ref[_, _, _].
+    select_certs_by_ref[_, _, _].
+  }.
+
+  add_crls[Arg0, Arg1, Arg2, Out] :- ssl_pkix_db:add_crls[Arg0, Arg1, Arg2, Out].
+
+  add_trusted_certs[Arg0, Arg1, Arg2, Out] :- ssl_pkix_db:add_trusted_certs[Arg0, Arg1, Arg2, Out].
+
+  clear[Arg0, Out] :- ssl_pkix_db:clear[Arg0, Out].
+
+  create[Arg0, Out] :- ssl_pkix_db:create[Arg0, Out].
+
+  create_pem_cache[Arg0, Out] :- ssl_pkix_db:create_pem_cache[Arg0, Out].
+
+  db_size[Arg0, Out] :- ssl_pkix_db:db_size[Arg0, Out].
+
+  decode_pem_file[Arg0, Out] :- ssl_pkix_db:decode_pem_file[Arg0, Out].
+
+  extract_trusted_certs[Arg0, Out] :- ssl_pkix_db:extract_trusted_certs[Arg0, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- ssl_pkix_db:foldl[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- ssl_pkix_db:insert[Arg0, Arg1, Arg2, Out].
+
+  lookup[Arg0, Arg1, Out] :- ssl_pkix_db:lookup[Arg0, Arg1, Out].
+
+  lookup_trusted_cert[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_pkix_db:lookup_trusted_cert[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ref_count[Arg0, Arg1, Arg2, Out] :- ssl_pkix_db:ref_count[Arg0, Arg1, Arg2, Out].
+
+  refresh_trusted_certs[Arg0, Arg1, Out] :- ssl_pkix_db:refresh_trusted_certs[Arg0, Arg1, Out].
+
+  refresh_trusted_certs[Arg0, Arg1, Arg2, Out] :- ssl_pkix_db:refresh_trusted_certs[Arg0, Arg1, Arg2, Out].
+
+  remove[Arg0, Out] :- ssl_pkix_db:remove[Arg0, Out].
+
+  remove[Arg0, Arg1, Out] :- ssl_pkix_db:remove[Arg0, Arg1, Out].
+
+  remove_crls[Arg0, Arg1, Out] :- ssl_pkix_db:remove_crls[Arg0, Arg1, Out].
+
+  remove_trusted_certs[Arg0, Arg1, Out] :- ssl_pkix_db:remove_trusted_certs[Arg0, Arg1, Out].
+
+  select_certentries_by_ref[Arg0, Arg1, Out] :- ssl_pkix_db:select_certentries_by_ref[Arg0, Arg1, Out].
+
+  select_certs_by_ref[Arg0, Arg1, Out] :- ssl_pkix_db:select_certs_by_ref[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,288 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erts_internal] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erts_internal, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    '@flush_monitor_messages_refopt'[_].
+    abort_pending_connection[_, _, _].
+    atomics_new[_, _, _].
+    await_microstate_accounting_modifications[_, _, _, _].
+    await_port_send_result[_, _, _, _].
+    await_result[_, _].
+    await_sched_wall_time_modifications[_, _, _].
+    beamfile_chunk[_, _, _].
+    beamfile_module_md5[_, _].
+    binary_to_integer[_, _, _].
+    check_dirty_process_code[_, _, _].
+    check_process_code[_, _].
+    check_process_code[_, _, _, _].
+    cmp_term[_, _, _].
+    counters_add[_, _, _, _].
+    counters_get[_, _, _].
+    counters_info[_, _].
+    counters_new[_, _].
+    counters_put[_, _, _, _].
+    crasher[_, _, _, _, _, _, _].
+    create_dist_channel[_, _, _, _].
+    dirty_process_handle_signals[_, _].
+    dist_ctrl_put_data[_, _, _].
+    dist_spawn_init[_, _].
+    dist_spawn_request[_, _, _, _, _].
+    dynamic_node_name[_].
+    dynamic_node_name[_, _].
+    erase_persistent_terms[_].
+    ets_info_binary[_, _].
+    ets_lookup_binary_info[_, _, _].
+    ets_raw_first[_, _].
+    ets_raw_next[_, _, _].
+    ets_super_user[_, _].
+    flush_monitor_messages[_, _, _, _].
+    garbage_collect[_, _].
+    gather_alloc_histograms[_, _].
+    gather_carrier_info[_, _].
+    gather_io_bytes[_, _, _].
+    gather_microstate_accounting_result[_, _, _].
+    gather_sched_wall_time_result[_, _].
+    gather_system_check_result[_, _].
+    get_creation[_].
+    get_dflags[_].
+    get_internal_state_blocked[_, _].
+    group_leader[_, _, _].
+    group_leader[_, _, _, _].
+    is_process_alive[_, _].
+    is_process_alive[_, _, _].
+    is_process_executing_dirty[_, _].
+    is_system_process[_, _].
+    list_to_integer[_, _, _].
+    map_hashmap_children[_, _].
+    map_next[_, _, _, _].
+    map_to_tuple_keys[_, _].
+    mc_iterator[_, _].
+    mc_refill[_, _].
+    new_connection[_, _].
+    no_aux_work_threads[_].
+    open_port[_, _, _].
+    perf_counter_unit[_].
+    port_call[_, _, _, _].
+    port_close[_, _].
+    port_command[_, _, _, _].
+    port_connect[_, _, _].
+    port_control[_, _, _, _].
+    port_info[_, _].
+    port_info[_, _, _].
+    prepare_loading[_, _, _].
+    process_display[_, _, _].
+    process_flag[_, _, _, _].
+    purge_module[_, _, _].
+    request_system_task[_, _, _, _].
+    request_system_task[_, _, _, _, _].
+    scheduler_wall_time[_, _].
+    set_code_and_literal_cleaner_prio[_, _].
+    spawn_init[_, _].
+    spawn_request[_, _, _, _, _].
+    spawn_system_process[_, _, _, _].
+    suspend_process[_, _, _].
+    system_check[_, _].
+    system_flag_scheduler_wall_time[_, _].
+    term_to_string[_, _].
+    term_to_string[_, _, _].
+    term_type[_, _].
+    time_unit[_].
+    trace[_, _, _, _].
+    trace[_, _, _, _, _].
+    trace_info[_, _, _, _].
+    trace_pattern[_, _, _, _].
+    trace_pattern[_, _, _, _, _].
+    trace_session_create[_, _, _, _].
+    trace_session_destroy[_, _].
+    wait_release_literal_area_switch[_, _].
+  }.
+
+  '@flush_monitor_messages_refopt'[Out] :- erts_internal:'@flush_monitor_messages_refopt'[Out].
+
+  abort_pending_connection[Arg0, Arg1, Out] :- erts_internal:abort_pending_connection[Arg0, Arg1, Out].
+
+  atomics_new[Arg0, Arg1, Out] :- erts_internal:atomics_new[Arg0, Arg1, Out].
+
+  await_microstate_accounting_modifications[Arg0, Arg1, Arg2, Out] :- erts_internal:await_microstate_accounting_modifications[Arg0, Arg1, Arg2, Out].
+
+  await_port_send_result[Arg0, Arg1, Arg2, Out] :- erts_internal:await_port_send_result[Arg0, Arg1, Arg2, Out].
+
+  await_result[Arg0, Out] :- erts_internal:await_result[Arg0, Out].
+
+  await_sched_wall_time_modifications[Arg0, Arg1, Out] :- erts_internal:await_sched_wall_time_modifications[Arg0, Arg1, Out].
+
+  beamfile_chunk[Arg0, Arg1, Out] :- erts_internal:beamfile_chunk[Arg0, Arg1, Out].
+
+  beamfile_module_md5[Arg0, Out] :- erts_internal:beamfile_module_md5[Arg0, Out].
+
+  binary_to_integer[Arg0, Arg1, Out] :- erts_internal:binary_to_integer[Arg0, Arg1, Out].
+
+  check_dirty_process_code[Arg0, Arg1, Out] :- erts_internal:check_dirty_process_code[Arg0, Arg1, Out].
+
+  check_process_code[Arg0, Out] :- erts_internal:check_process_code[Arg0, Out].
+
+  check_process_code[Arg0, Arg1, Arg2, Out] :- erts_internal:check_process_code[Arg0, Arg1, Arg2, Out].
+
+  cmp_term[Arg0, Arg1, Out] :- erts_internal:cmp_term[Arg0, Arg1, Out].
+
+  counters_add[Arg0, Arg1, Arg2, Out] :- erts_internal:counters_add[Arg0, Arg1, Arg2, Out].
+
+  counters_get[Arg0, Arg1, Out] :- erts_internal:counters_get[Arg0, Arg1, Out].
+
+  counters_info[Arg0, Out] :- erts_internal:counters_info[Arg0, Out].
+
+  counters_new[Arg0, Out] :- erts_internal:counters_new[Arg0, Out].
+
+  counters_put[Arg0, Arg1, Arg2, Out] :- erts_internal:counters_put[Arg0, Arg1, Arg2, Out].
+
+  crasher[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- erts_internal:crasher[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  create_dist_channel[Arg0, Arg1, Arg2, Out] :- erts_internal:create_dist_channel[Arg0, Arg1, Arg2, Out].
+
+  dirty_process_handle_signals[Arg0, Out] :- erts_internal:dirty_process_handle_signals[Arg0, Out].
+
+  dist_ctrl_put_data[Arg0, Arg1, Out] :- erts_internal:dist_ctrl_put_data[Arg0, Arg1, Out].
+
+  dist_spawn_init[Arg0, Out] :- erts_internal:dist_spawn_init[Arg0, Out].
+
+  dist_spawn_request[Arg0, Arg1, Arg2, Arg3, Out] :- erts_internal:dist_spawn_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  dynamic_node_name[Out] :- erts_internal:dynamic_node_name[Out].
+
+  dynamic_node_name[Arg0, Out] :- erts_internal:dynamic_node_name[Arg0, Out].
+
+  erase_persistent_terms[Out] :- erts_internal:erase_persistent_terms[Out].
+
+  ets_info_binary[Arg0, Out] :- erts_internal:ets_info_binary[Arg0, Out].
+
+  ets_lookup_binary_info[Arg0, Arg1, Out] :- erts_internal:ets_lookup_binary_info[Arg0, Arg1, Out].
+
+  ets_raw_first[Arg0, Out] :- erts_internal:ets_raw_first[Arg0, Out].
+
+  ets_raw_next[Arg0, Arg1, Out] :- erts_internal:ets_raw_next[Arg0, Arg1, Out].
+
+  ets_super_user[Arg0, Out] :- erts_internal:ets_super_user[Arg0, Out].
+
+  flush_monitor_messages[Arg0, Arg1, Arg2, Out] :- erts_internal:flush_monitor_messages[Arg0, Arg1, Arg2, Out].
+
+  garbage_collect[Arg0, Out] :- erts_internal:garbage_collect[Arg0, Out].
+
+  gather_alloc_histograms[Arg0, Out] :- erts_internal:gather_alloc_histograms[Arg0, Out].
+
+  gather_carrier_info[Arg0, Out] :- erts_internal:gather_carrier_info[Arg0, Out].
+
+  gather_io_bytes[Arg0, Arg1, Out] :- erts_internal:gather_io_bytes[Arg0, Arg1, Out].
+
+  gather_microstate_accounting_result[Arg0, Arg1, Out] :- erts_internal:gather_microstate_accounting_result[Arg0, Arg1, Out].
+
+  gather_sched_wall_time_result[Arg0, Out] :- erts_internal:gather_sched_wall_time_result[Arg0, Out].
+
+  gather_system_check_result[Arg0, Out] :- erts_internal:gather_system_check_result[Arg0, Out].
+
+  get_creation[Out] :- erts_internal:get_creation[Out].
+
+  get_dflags[Out] :- erts_internal:get_dflags[Out].
+
+  get_internal_state_blocked[Arg0, Out] :- erts_internal:get_internal_state_blocked[Arg0, Out].
+
+  group_leader[Arg0, Arg1, Out] :- erts_internal:group_leader[Arg0, Arg1, Out].
+
+  group_leader[Arg0, Arg1, Arg2, Out] :- erts_internal:group_leader[Arg0, Arg1, Arg2, Out].
+
+  is_process_alive[Arg0, Out] :- erts_internal:is_process_alive[Arg0, Out].
+
+  is_process_alive[Arg0, Arg1, Out] :- erts_internal:is_process_alive[Arg0, Arg1, Out].
+
+  is_process_executing_dirty[Arg0, Out] :- erts_internal:is_process_executing_dirty[Arg0, Out].
+
+  is_system_process[Arg0, Out] :- erts_internal:is_system_process[Arg0, Out].
+
+  list_to_integer[Arg0, Arg1, Out] :- erts_internal:list_to_integer[Arg0, Arg1, Out].
+
+  map_hashmap_children[Arg0, Out] :- erts_internal:map_hashmap_children[Arg0, Out].
+
+  map_next[Arg0, Arg1, Arg2, Out] :- erts_internal:map_next[Arg0, Arg1, Arg2, Out].
+
+  map_to_tuple_keys[Arg0, Out] :- erts_internal:map_to_tuple_keys[Arg0, Out].
+
+  mc_iterator[Arg0, Out] :- erts_internal:mc_iterator[Arg0, Out].
+
+  mc_refill[Arg0, Out] :- erts_internal:mc_refill[Arg0, Out].
+
+  new_connection[Arg0, Out] :- erts_internal:new_connection[Arg0, Out].
+
+  no_aux_work_threads[Out] :- erts_internal:no_aux_work_threads[Out].
+
+  open_port[Arg0, Arg1, Out] :- erts_internal:open_port[Arg0, Arg1, Out].
+
+  perf_counter_unit[Out] :- erts_internal:perf_counter_unit[Out].
+
+  port_call[Arg0, Arg1, Arg2, Out] :- erts_internal:port_call[Arg0, Arg1, Arg2, Out].
+
+  port_close[Arg0, Out] :- erts_internal:port_close[Arg0, Out].
+
+  port_command[Arg0, Arg1, Arg2, Out] :- erts_internal:port_command[Arg0, Arg1, Arg2, Out].
+
+  port_connect[Arg0, Arg1, Out] :- erts_internal:port_connect[Arg0, Arg1, Out].
+
+  port_control[Arg0, Arg1, Arg2, Out] :- erts_internal:port_control[Arg0, Arg1, Arg2, Out].
+
+  port_info[Arg0, Out] :- erts_internal:port_info[Arg0, Out].
+
+  port_info[Arg0, Arg1, Out] :- erts_internal:port_info[Arg0, Arg1, Out].
+
+  prepare_loading[Arg0, Arg1, Out] :- erts_internal:prepare_loading[Arg0, Arg1, Out].
+
+  process_display[Arg0, Arg1, Out] :- erts_internal:process_display[Arg0, Arg1, Out].
+
+  process_flag[Arg0, Arg1, Arg2, Out] :- erts_internal:process_flag[Arg0, Arg1, Arg2, Out].
+
+  purge_module[Arg0, Arg1, Out] :- erts_internal:purge_module[Arg0, Arg1, Out].
+
+  request_system_task[Arg0, Arg1, Arg2, Out] :- erts_internal:request_system_task[Arg0, Arg1, Arg2, Out].
+
+  request_system_task[Arg0, Arg1, Arg2, Arg3, Out] :- erts_internal:request_system_task[Arg0, Arg1, Arg2, Arg3, Out].
+
+  scheduler_wall_time[Arg0, Out] :- erts_internal:scheduler_wall_time[Arg0, Out].
+
+  set_code_and_literal_cleaner_prio[Arg0, Out] :- erts_internal:set_code_and_literal_cleaner_prio[Arg0, Out].
+
+  spawn_init[Arg0, Out] :- erts_internal:spawn_init[Arg0, Out].
+
+  spawn_request[Arg0, Arg1, Arg2, Arg3, Out] :- erts_internal:spawn_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_system_process[Arg0, Arg1, Arg2, Out] :- erts_internal:spawn_system_process[Arg0, Arg1, Arg2, Out].
+
+  suspend_process[Arg0, Arg1, Out] :- erts_internal:suspend_process[Arg0, Arg1, Out].
+
+  system_check[Arg0, Out] :- erts_internal:system_check[Arg0, Out].
+
+  system_flag_scheduler_wall_time[Arg0, Out] :- erts_internal:system_flag_scheduler_wall_time[Arg0, Out].
+
+  term_to_string[Arg0, Out] :- erts_internal:term_to_string[Arg0, Out].
+
+  term_to_string[Arg0, Arg1, Out] :- erts_internal:term_to_string[Arg0, Arg1, Out].
+
+  term_type[Arg0, Out] :- erts_internal:term_type[Arg0, Out].
+
+  time_unit[Out] :- erts_internal:time_unit[Out].
+
+  trace[Arg0, Arg1, Arg2, Out] :- erts_internal:trace[Arg0, Arg1, Arg2, Out].
+
+  trace[Arg0, Arg1, Arg2, Arg3, Out] :- erts_internal:trace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  trace_info[Arg0, Arg1, Arg2, Out] :- erts_internal:trace_info[Arg0, Arg1, Arg2, Out].
+
+  trace_pattern[Arg0, Arg1, Arg2, Out] :- erts_internal:trace_pattern[Arg0, Arg1, Arg2, Out].
+
+  trace_pattern[Arg0, Arg1, Arg2, Arg3, Out] :- erts_internal:trace_pattern[Arg0, Arg1, Arg2, Arg3, Out].
+
+  trace_session_create[Arg0, Arg1, Arg2, Out] :- erts_internal:trace_session_create[Arg0, Arg1, Arg2, Out].
+
+  trace_session_destroy[Arg0, Out] :- erts_internal:trace_session_destroy[Arg0, Out].
+
+  wait_release_literal_area_switch[Arg0, Out] :- erts_internal:wait_release_literal_area_switch[Arg0, Out].
+
+}.

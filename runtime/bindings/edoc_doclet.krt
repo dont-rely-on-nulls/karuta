@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_doclet] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_doclet, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    behaviour_info[_, _].
+    run[_, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- edoc_doclet:behaviour_info[Arg0, Out].
+
+  run[Arg0, Arg1, Out] :- edoc_doclet:run[Arg0, Arg1, Out].
+
+}.

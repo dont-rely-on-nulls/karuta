@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[argparse] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[argparse, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    format_error[_, _].
+    format_error[_, _, _].
+    help[_, _].
+    help[_, _, _].
+    parse[_, _, _].
+    parse[_, _, _, _].
+    run[_, _, _, _].
+    validate[_, _].
+    validate[_, _, _].
+  }.
+
+  format_error[Arg0, Out] :- argparse:format_error[Arg0, Out].
+
+  format_error[Arg0, Arg1, Out] :- argparse:format_error[Arg0, Arg1, Out].
+
+  help[Arg0, Out] :- argparse:help[Arg0, Out].
+
+  help[Arg0, Arg1, Out] :- argparse:help[Arg0, Arg1, Out].
+
+  parse[Arg0, Arg1, Out] :- argparse:parse[Arg0, Arg1, Out].
+
+  parse[Arg0, Arg1, Arg2, Out] :- argparse:parse[Arg0, Arg1, Arg2, Out].
+
+  run[Arg0, Arg1, Arg2, Out] :- argparse:run[Arg0, Arg1, Arg2, Out].
+
+  validate[Arg0, Out] :- argparse:validate[Arg0, Out].
+
+  validate[Arg0, Arg1, Out] :- argparse:validate[Arg0, Arg1, Out].
+
+}.

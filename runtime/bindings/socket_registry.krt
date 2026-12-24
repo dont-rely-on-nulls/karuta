@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[socket_registry] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[socket_registry, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    cancel_monitor[_, _].
+    monitor[_, _].
+    monitor[_, _, _].
+    monitored_by[_, _].
+    number_of[_].
+    number_of_monitors[_].
+    number_of_monitors[_, _].
+    start[_].
+    which_monitors[_, _].
+    which_sockets[_, _].
+  }.
+
+  cancel_monitor[Arg0, Out] :- socket_registry:cancel_monitor[Arg0, Out].
+
+  monitor[Arg0, Out] :- socket_registry:monitor[Arg0, Out].
+
+  monitor[Arg0, Arg1, Out] :- socket_registry:monitor[Arg0, Arg1, Out].
+
+  monitored_by[Arg0, Out] :- socket_registry:monitored_by[Arg0, Out].
+
+  number_of[Out] :- socket_registry:number_of[Out].
+
+  number_of_monitors[Out] :- socket_registry:number_of_monitors[Out].
+
+  number_of_monitors[Arg0, Out] :- socket_registry:number_of_monitors[Arg0, Out].
+
+  start[Out] :- socket_registry:start[Out].
+
+  which_monitors[Arg0, Out] :- socket_registry:which_monitors[Arg0, Out].
+
+  which_sockets[Arg0, Out] :- socket_registry:which_sockets[Arg0, Out].
+
+}.

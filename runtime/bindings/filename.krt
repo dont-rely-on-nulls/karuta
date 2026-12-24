@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[filename] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[filename, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    absname[_, _].
+    absname[_, _, _].
+    absname_join[_, _, _].
+    append[_, _, _].
+    basedir[_, _, _].
+    basedir[_, _, _, _].
+    basename[_, _].
+    basename[_, _, _].
+    dirname[_, _].
+    extension[_, _].
+    flatten[_, _].
+    join[_, _].
+    join[_, _, _].
+    nativename[_, _].
+    pathtype[_, _].
+    rootname[_, _].
+    rootname[_, _, _].
+    split[_, _].
+    validate[_, _].
+  }.
+
+  absname[Arg0, Out] :- filename:absname[Arg0, Out].
+
+  absname[Arg0, Arg1, Out] :- filename:absname[Arg0, Arg1, Out].
+
+  absname_join[Arg0, Arg1, Out] :- filename:absname_join[Arg0, Arg1, Out].
+
+  append[Arg0, Arg1, Out] :- filename:append[Arg0, Arg1, Out].
+
+  basedir[Arg0, Arg1, Out] :- filename:basedir[Arg0, Arg1, Out].
+
+  basedir[Arg0, Arg1, Arg2, Out] :- filename:basedir[Arg0, Arg1, Arg2, Out].
+
+  basename[Arg0, Out] :- filename:basename[Arg0, Out].
+
+  basename[Arg0, Arg1, Out] :- filename:basename[Arg0, Arg1, Out].
+
+  dirname[Arg0, Out] :- filename:dirname[Arg0, Out].
+
+  extension[Arg0, Out] :- filename:extension[Arg0, Out].
+
+  flatten[Arg0, Out] :- filename:flatten[Arg0, Out].
+
+  join[Arg0, Out] :- filename:join[Arg0, Out].
+
+  join[Arg0, Arg1, Out] :- filename:join[Arg0, Arg1, Out].
+
+  nativename[Arg0, Out] :- filename:nativename[Arg0, Out].
+
+  pathtype[Arg0, Out] :- filename:pathtype[Arg0, Out].
+
+  rootname[Arg0, Out] :- filename:rootname[Arg0, Out].
+
+  rootname[Arg0, Arg1, Out] :- filename:rootname[Arg0, Arg1, Out].
+
+  split[Arg0, Out] :- filename:split[Arg0, Out].
+
+  validate[Arg0, Out] :- filename:validate[Arg0, Out].
+
+}.

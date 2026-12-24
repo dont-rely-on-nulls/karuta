@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pubkey_ocsp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pubkey_ocsp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    decode_response[_, _].
+    find_single_response[_, _, _, _].
+    get_acceptable_response_types_extn[_].
+    get_nonce_extn[_, _].
+    handle_trace[_, _, _, _].
+    status[_, _, _].
+    verify_response[_, _, _, _, _, _].
+  }.
+
+  decode_response[Arg0, Out] :- pubkey_ocsp:decode_response[Arg0, Out].
+
+  find_single_response[Arg0, Arg1, Arg2, Out] :- pubkey_ocsp:find_single_response[Arg0, Arg1, Arg2, Out].
+
+  get_acceptable_response_types_extn[Out] :- pubkey_ocsp:get_acceptable_response_types_extn[Out].
+
+  get_nonce_extn[Arg0, Out] :- pubkey_ocsp:get_nonce_extn[Arg0, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- pubkey_ocsp:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  status[Arg0, Arg1, Out] :- pubkey_ocsp:status[Arg0, Arg1, Out].
+
+  verify_response[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- pubkey_ocsp:verify_response[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[glu] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[glu, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    build1DMipmapLevels[_, _, _, _, _, _, _, _, _, _].
+    build1DMipmaps[_, _, _, _, _, _, _].
+    build2DMipmapLevels[_, _, _, _, _, _, _, _, _, _, _].
+    build2DMipmaps[_, _, _, _, _, _, _, _].
+    build3DMipmapLevels[_, _, _, _, _, _, _, _, _, _, _, _].
+    build3DMipmaps[_, _, _, _, _, _, _, _, _].
+    checkExtension[_, _, _].
+    cylinder[_, _, _, _, _, _, _].
+    deleteQuadric[_, _].
+    disk[_, _, _, _, _, _].
+    errorString[_, _].
+    getString[_, _].
+    lookAt[_, _, _, _, _, _, _, _, _, _].
+    newQuadric[_].
+    ortho2D[_, _, _, _, _].
+    partialDisk[_, _, _, _, _, _, _, _].
+    perspective[_, _, _, _, _].
+    pickMatrix[_, _, _, _, _, _].
+    project[_, _, _, _, _, _, _].
+    quadricDrawStyle[_, _, _].
+    quadricNormals[_, _, _].
+    quadricOrientation[_, _, _].
+    quadricTexture[_, _, _].
+    scaleImage[_, _, _, _, _, _, _, _, _, _].
+    sphere[_, _, _, _, _].
+    tesselate[_, _, _].
+    unProject[_, _, _, _, _, _, _].
+    unProject4[_, _, _, _, _, _, _, _, _, _].
+  }.
+
+  build1DMipmapLevels[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- glu:build1DMipmapLevels[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  build1DMipmaps[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- glu:build1DMipmaps[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  build2DMipmapLevels[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- glu:build2DMipmapLevels[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  build2DMipmaps[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- glu:build2DMipmaps[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  build3DMipmapLevels[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- glu:build3DMipmapLevels[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  build3DMipmaps[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- glu:build3DMipmaps[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  checkExtension[Arg0, Arg1, Out] :- glu:checkExtension[Arg0, Arg1, Out].
+
+  cylinder[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- glu:cylinder[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  deleteQuadric[Arg0, Out] :- glu:deleteQuadric[Arg0, Out].
+
+  disk[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- glu:disk[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  errorString[Arg0, Out] :- glu:errorString[Arg0, Out].
+
+  getString[Arg0, Out] :- glu:getString[Arg0, Out].
+
+  lookAt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- glu:lookAt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  newQuadric[Out] :- glu:newQuadric[Out].
+
+  ortho2D[Arg0, Arg1, Arg2, Arg3, Out] :- glu:ortho2D[Arg0, Arg1, Arg2, Arg3, Out].
+
+  partialDisk[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- glu:partialDisk[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  perspective[Arg0, Arg1, Arg2, Arg3, Out] :- glu:perspective[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pickMatrix[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- glu:pickMatrix[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  project[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- glu:project[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  quadricDrawStyle[Arg0, Arg1, Out] :- glu:quadricDrawStyle[Arg0, Arg1, Out].
+
+  quadricNormals[Arg0, Arg1, Out] :- glu:quadricNormals[Arg0, Arg1, Out].
+
+  quadricOrientation[Arg0, Arg1, Out] :- glu:quadricOrientation[Arg0, Arg1, Out].
+
+  quadricTexture[Arg0, Arg1, Out] :- glu:quadricTexture[Arg0, Arg1, Out].
+
+  scaleImage[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- glu:scaleImage[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  sphere[Arg0, Arg1, Arg2, Arg3, Out] :- glu:sphere[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tesselate[Arg0, Arg1, Out] :- glu:tesselate[Arg0, Arg1, Out].
+
+  unProject[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- glu:unProject[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  unProject4[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- glu:unProject4[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+}.

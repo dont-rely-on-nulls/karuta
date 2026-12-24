@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_cipher_format] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_cipher_format, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    suite_bin_to_map[_, _].
+    suite_legacy[_, _].
+    suite_map_to_bin[_, _].
+    suite_map_to_openssl_str[_, _].
+    suite_map_to_str[_, _].
+    suite_openssl_str_to_map[_, _].
+    suite_str_to_map[_, _].
+  }.
+
+  suite_bin_to_map[Arg0, Out] :- ssl_cipher_format:suite_bin_to_map[Arg0, Out].
+
+  suite_legacy[Arg0, Out] :- ssl_cipher_format:suite_legacy[Arg0, Out].
+
+  suite_map_to_bin[Arg0, Out] :- ssl_cipher_format:suite_map_to_bin[Arg0, Out].
+
+  suite_map_to_openssl_str[Arg0, Out] :- ssl_cipher_format:suite_map_to_openssl_str[Arg0, Out].
+
+  suite_map_to_str[Arg0, Out] :- ssl_cipher_format:suite_map_to_str[Arg0, Out].
+
+  suite_openssl_str_to_map[Arg0, Out] :- ssl_cipher_format:suite_openssl_str_to_map[Arg0, Out].
+
+  suite_str_to_map[Arg0, Out] :- ssl_cipher_format:suite_str_to_map[Arg0, Out].
+
+}.

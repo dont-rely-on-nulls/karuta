@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_parse] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_parse, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    address[_, _].
+    domain[_, _].
+    dots[_, _].
+    host_conf_bsdos[_, _].
+    host_conf_bsdos[_, _, _].
+    host_conf_freebsd[_, _].
+    host_conf_freebsd[_, _, _].
+    host_conf_linux[_, _].
+    host_conf_linux[_, _, _].
+    hosts[_, _].
+    hosts[_, _, _].
+    ipv4_address[_, _].
+    ipv4strict_address[_, _].
+    ipv6_address[_, _].
+    ipv6strict_address[_, _].
+    netmasks[_, _].
+    netmasks[_, _, _].
+    networks[_, _].
+    networks[_, _, _].
+    nsswitch_conf[_, _].
+    nsswitch_conf[_, _, _].
+    ntoa[_, _].
+    protocols[_, _].
+    protocols[_, _, _].
+    resolv[_, _].
+    resolv[_, _, _].
+    rpc[_, _].
+    rpc[_, _, _].
+    services[_, _].
+    services[_, _, _].
+    split_line[_, _].
+    strict_address[_, _].
+    visible_string[_, _].
+  }.
+
+  address[Arg0, Out] :- inet_parse:address[Arg0, Out].
+
+  domain[Arg0, Out] :- inet_parse:domain[Arg0, Out].
+
+  dots[Arg0, Out] :- inet_parse:dots[Arg0, Out].
+
+  host_conf_bsdos[Arg0, Out] :- inet_parse:host_conf_bsdos[Arg0, Out].
+
+  host_conf_bsdos[Arg0, Arg1, Out] :- inet_parse:host_conf_bsdos[Arg0, Arg1, Out].
+
+  host_conf_freebsd[Arg0, Out] :- inet_parse:host_conf_freebsd[Arg0, Out].
+
+  host_conf_freebsd[Arg0, Arg1, Out] :- inet_parse:host_conf_freebsd[Arg0, Arg1, Out].
+
+  host_conf_linux[Arg0, Out] :- inet_parse:host_conf_linux[Arg0, Out].
+
+  host_conf_linux[Arg0, Arg1, Out] :- inet_parse:host_conf_linux[Arg0, Arg1, Out].
+
+  hosts[Arg0, Out] :- inet_parse:hosts[Arg0, Out].
+
+  hosts[Arg0, Arg1, Out] :- inet_parse:hosts[Arg0, Arg1, Out].
+
+  ipv4_address[Arg0, Out] :- inet_parse:ipv4_address[Arg0, Out].
+
+  ipv4strict_address[Arg0, Out] :- inet_parse:ipv4strict_address[Arg0, Out].
+
+  ipv6_address[Arg0, Out] :- inet_parse:ipv6_address[Arg0, Out].
+
+  ipv6strict_address[Arg0, Out] :- inet_parse:ipv6strict_address[Arg0, Out].
+
+  netmasks[Arg0, Out] :- inet_parse:netmasks[Arg0, Out].
+
+  netmasks[Arg0, Arg1, Out] :- inet_parse:netmasks[Arg0, Arg1, Out].
+
+  networks[Arg0, Out] :- inet_parse:networks[Arg0, Out].
+
+  networks[Arg0, Arg1, Out] :- inet_parse:networks[Arg0, Arg1, Out].
+
+  nsswitch_conf[Arg0, Out] :- inet_parse:nsswitch_conf[Arg0, Out].
+
+  nsswitch_conf[Arg0, Arg1, Out] :- inet_parse:nsswitch_conf[Arg0, Arg1, Out].
+
+  ntoa[Arg0, Out] :- inet_parse:ntoa[Arg0, Out].
+
+  protocols[Arg0, Out] :- inet_parse:protocols[Arg0, Out].
+
+  protocols[Arg0, Arg1, Out] :- inet_parse:protocols[Arg0, Arg1, Out].
+
+  resolv[Arg0, Out] :- inet_parse:resolv[Arg0, Out].
+
+  resolv[Arg0, Arg1, Out] :- inet_parse:resolv[Arg0, Arg1, Out].
+
+  rpc[Arg0, Out] :- inet_parse:rpc[Arg0, Out].
+
+  rpc[Arg0, Arg1, Out] :- inet_parse:rpc[Arg0, Arg1, Out].
+
+  services[Arg0, Out] :- inet_parse:services[Arg0, Out].
+
+  services[Arg0, Arg1, Out] :- inet_parse:services[Arg0, Arg1, Out].
+
+  split_line[Arg0, Out] :- inet_parse:split_line[Arg0, Out].
+
+  strict_address[Arg0, Out] :- inet_parse:strict_address[Arg0, Out].
+
+  visible_string[Arg0, Out] :- inet_parse:visible_string[Arg0, Out].
+
+}.

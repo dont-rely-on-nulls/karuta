@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[os_mon_sysinfo] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[os_mon_sysinfo, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/os_mon-2.10.1/ebin"]] {
+    get_disk_info[_].
+    get_disk_info[_, _].
+    get_mem_info[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  get_disk_info[Out] :- os_mon_sysinfo:get_disk_info[Out].
+
+  get_disk_info[Arg0, Out] :- os_mon_sysinfo:get_disk_info[Arg0, Out].
+
+  get_mem_info[Out] :- os_mon_sysinfo:get_mem_info[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- os_mon_sysinfo:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- os_mon_sysinfo:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- os_mon_sysinfo:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- os_mon_sysinfo:init[Arg0, Out].
+
+  start_link[Out] :- os_mon_sysinfo:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- os_mon_sysinfo:terminate[Arg0, Arg1, Out].
+
+}.

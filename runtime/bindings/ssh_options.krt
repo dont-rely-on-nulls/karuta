@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_options] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_options, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    check_preferred_algorithms[_, _].
+    default[_, _].
+    delete_key[_, _, _, _, _, _].
+    get_value[_, _, _, _, _, _].
+    get_value[_, _, _, _, _, _, _].
+    handle_options[_, _, _].
+    initial_default_algorithms[_, _, _].
+    keep_set_options[_, _, _].
+    keep_user_options[_, _, _].
+    merge_options[_, _, _, _].
+    no_sensitive[_, _, _].
+    put_value[_, _, _, _, _, _].
+  }.
+
+  check_preferred_algorithms[Arg0, Out] :- ssh_options:check_preferred_algorithms[Arg0, Out].
+
+  default[Arg0, Out] :- ssh_options:default[Arg0, Out].
+
+  delete_key[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_options:delete_key[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  get_value[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_options:get_value[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  get_value[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssh_options:get_value[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  handle_options[Arg0, Arg1, Out] :- ssh_options:handle_options[Arg0, Arg1, Out].
+
+  initial_default_algorithms[Arg0, Arg1, Out] :- ssh_options:initial_default_algorithms[Arg0, Arg1, Out].
+
+  keep_set_options[Arg0, Arg1, Out] :- ssh_options:keep_set_options[Arg0, Arg1, Out].
+
+  keep_user_options[Arg0, Arg1, Out] :- ssh_options:keep_user_options[Arg0, Arg1, Out].
+
+  merge_options[Arg0, Arg1, Arg2, Out] :- ssh_options:merge_options[Arg0, Arg1, Arg2, Out].
+
+  no_sensitive[Arg0, Arg1, Out] :- ssh_options:no_sensitive[Arg0, Arg1, Out].
+
+  put_value[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_options:put_value[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

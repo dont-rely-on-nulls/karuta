@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxRegion] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxRegion, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    'Xor'[_, _, _].
+    'Xor'[_, _, _, _, _, _].
+    clear[_, _].
+    contains[_, _, _].
+    contains[_, _, _, _].
+    contains[_, _, _, _, _, _].
+    convertToBitmap[_, _].
+    destroy[_, _].
+    getBox[_, _].
+    intersect[_, _, _].
+    intersect[_, _, _, _, _, _].
+    isEmpty[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    new[_, _, _, _, _].
+    offset[_, _, _].
+    offset[_, _, _, _].
+    parent_class[_, _].
+    subtract[_, _, _].
+    union[_, _, _].
+    union[_, _, _, _].
+    union[_, _, _, _, _].
+    union[_, _, _, _, _, _].
+  }.
+
+  'Xor'[Arg0, Arg1, Out] :- wxRegion:'Xor'[Arg0, Arg1, Out].
+
+  'Xor'[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxRegion:'Xor'[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  clear[Arg0, Out] :- wxRegion:clear[Arg0, Out].
+
+  contains[Arg0, Arg1, Out] :- wxRegion:contains[Arg0, Arg1, Out].
+
+  contains[Arg0, Arg1, Arg2, Out] :- wxRegion:contains[Arg0, Arg1, Arg2, Out].
+
+  contains[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxRegion:contains[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  convertToBitmap[Arg0, Out] :- wxRegion:convertToBitmap[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxRegion:destroy[Arg0, Out].
+
+  getBox[Arg0, Out] :- wxRegion:getBox[Arg0, Out].
+
+  intersect[Arg0, Arg1, Out] :- wxRegion:intersect[Arg0, Arg1, Out].
+
+  intersect[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxRegion:intersect[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isEmpty[Arg0, Out] :- wxRegion:isEmpty[Arg0, Out].
+
+  new[Out] :- wxRegion:new[Out].
+
+  new[Arg0, Out] :- wxRegion:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxRegion:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Out] :- wxRegion:new[Arg0, Arg1, Arg2, Arg3, Out].
+
+  offset[Arg0, Arg1, Out] :- wxRegion:offset[Arg0, Arg1, Out].
+
+  offset[Arg0, Arg1, Arg2, Out] :- wxRegion:offset[Arg0, Arg1, Arg2, Out].
+
+  parent_class[Arg0, Out] :- wxRegion:parent_class[Arg0, Out].
+
+  subtract[Arg0, Arg1, Out] :- wxRegion:subtract[Arg0, Arg1, Out].
+
+  union[Arg0, Arg1, Out] :- wxRegion:union[Arg0, Arg1, Out].
+
+  union[Arg0, Arg1, Arg2, Out] :- wxRegion:union[Arg0, Arg1, Arg2, Out].
+
+  union[Arg0, Arg1, Arg2, Arg3, Out] :- wxRegion:union[Arg0, Arg1, Arg2, Arg3, Out].
+
+  union[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxRegion:union[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

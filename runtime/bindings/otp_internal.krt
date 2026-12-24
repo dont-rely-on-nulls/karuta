@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[otp_internal] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[otp_internal, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    obsolete[_, _, _, _].
+    obsolete_callback[_, _, _, _].
+    obsolete_type[_, _, _, _].
+  }.
+
+  obsolete[Arg0, Arg1, Arg2, Out] :- otp_internal:obsolete[Arg0, Arg1, Arg2, Out].
+
+  obsolete_callback[Arg0, Arg1, Arg2, Out] :- otp_internal:obsolete_callback[Arg0, Arg1, Arg2, Out].
+
+  obsolete_type[Arg0, Arg1, Arg2, Out] :- otp_internal:obsolete_type[Arg0, Arg1, Arg2, Out].
+
+}.

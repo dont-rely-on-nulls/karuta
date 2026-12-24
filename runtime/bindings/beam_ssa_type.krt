@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_ssa_type] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_ssa_type, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    opt_continue[_, _, _, _, _].
+    opt_finish[_, _, _, _].
+    opt_ranges[_, _].
+    opt_start[_, _, _].
+  }.
+
+  opt_continue[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa_type:opt_continue[Arg0, Arg1, Arg2, Arg3, Out].
+
+  opt_finish[Arg0, Arg1, Arg2, Out] :- beam_ssa_type:opt_finish[Arg0, Arg1, Arg2, Out].
+
+  opt_ranges[Arg0, Out] :- beam_ssa_type:opt_ranges[Arg0, Out].
+
+  opt_start[Arg0, Arg1, Out] :- beam_ssa_type:opt_start[Arg0, Arg1, Out].
+
+}.

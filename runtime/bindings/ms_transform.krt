@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ms_transform] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ms_transform, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    format_error[_, _].
+    parse_transform[_, _, _].
+    parse_transform_info[_].
+    transform_from_shell[_, _, _, _].
+  }.
+
+  format_error[Arg0, Out] :- ms_transform:format_error[Arg0, Out].
+
+  parse_transform[Arg0, Arg1, Out] :- ms_transform:parse_transform[Arg0, Arg1, Out].
+
+  parse_transform_info[Out] :- ms_transform:parse_transform_info[Out].
+
+  transform_from_shell[Arg0, Arg1, Arg2, Out] :- ms_transform:transform_from_shell[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,117 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    copy_file[_, _, _].
+    count[_, _, _].
+    datestr[_, _].
+    escape_uri[_, _].
+    filename[_, _].
+    find_doc_dirs[_].
+    find_file[_, _, _].
+    find_sources[_, _, _].
+    get_doc_env[_, _].
+    get_doc_env[_, _, _, _].
+    get_first_sentence[_, _].
+    infer_module_app[_, _].
+    is_name[_, _].
+    is_space[_, _].
+    join_uri[_, _, _].
+    lines[_, _].
+    parse_contact[_, _, _].
+    parse_expr[_, _, _].
+    read_encoding[_, _, _].
+    read_info_file[_, _].
+    run_doclet[_, _, _].
+    run_layout[_, _, _].
+    segment[_, _, _].
+    simplify_path[_, _].
+    split_at[_, _, _].
+    split_at_space[_, _].
+    split_at_stop[_, _].
+    strip_space[_, _].
+    timestr[_, _].
+    to_label[_, _].
+    transpose[_, _].
+    try_subdir[_, _, _].
+    unique[_, _].
+    write_file[_, _, _, _].
+    write_file[_, _, _, _, _].
+    write_info_file[_, _, _, _].
+  }.
+
+  copy_file[Arg0, Arg1, Out] :- edoc_lib:copy_file[Arg0, Arg1, Out].
+
+  count[Arg0, Arg1, Out] :- edoc_lib:count[Arg0, Arg1, Out].
+
+  datestr[Arg0, Out] :- edoc_lib:datestr[Arg0, Out].
+
+  escape_uri[Arg0, Out] :- edoc_lib:escape_uri[Arg0, Out].
+
+  filename[Arg0, Out] :- edoc_lib:filename[Arg0, Out].
+
+  find_doc_dirs[Out] :- edoc_lib:find_doc_dirs[Out].
+
+  find_file[Arg0, Arg1, Out] :- edoc_lib:find_file[Arg0, Arg1, Out].
+
+  find_sources[Arg0, Arg1, Out] :- edoc_lib:find_sources[Arg0, Arg1, Out].
+
+  get_doc_env[Arg0, Out] :- edoc_lib:get_doc_env[Arg0, Out].
+
+  get_doc_env[Arg0, Arg1, Arg2, Out] :- edoc_lib:get_doc_env[Arg0, Arg1, Arg2, Out].
+
+  get_first_sentence[Arg0, Out] :- edoc_lib:get_first_sentence[Arg0, Out].
+
+  infer_module_app[Arg0, Out] :- edoc_lib:infer_module_app[Arg0, Out].
+
+  is_name[Arg0, Out] :- edoc_lib:is_name[Arg0, Out].
+
+  is_space[Arg0, Out] :- edoc_lib:is_space[Arg0, Out].
+
+  join_uri[Arg0, Arg1, Out] :- edoc_lib:join_uri[Arg0, Arg1, Out].
+
+  lines[Arg0, Out] :- edoc_lib:lines[Arg0, Out].
+
+  parse_contact[Arg0, Arg1, Out] :- edoc_lib:parse_contact[Arg0, Arg1, Out].
+
+  parse_expr[Arg0, Arg1, Out] :- edoc_lib:parse_expr[Arg0, Arg1, Out].
+
+  read_encoding[Arg0, Arg1, Out] :- edoc_lib:read_encoding[Arg0, Arg1, Out].
+
+  read_info_file[Arg0, Out] :- edoc_lib:read_info_file[Arg0, Out].
+
+  run_doclet[Arg0, Arg1, Out] :- edoc_lib:run_doclet[Arg0, Arg1, Out].
+
+  run_layout[Arg0, Arg1, Out] :- edoc_lib:run_layout[Arg0, Arg1, Out].
+
+  segment[Arg0, Arg1, Out] :- edoc_lib:segment[Arg0, Arg1, Out].
+
+  simplify_path[Arg0, Out] :- edoc_lib:simplify_path[Arg0, Out].
+
+  split_at[Arg0, Arg1, Out] :- edoc_lib:split_at[Arg0, Arg1, Out].
+
+  split_at_space[Arg0, Out] :- edoc_lib:split_at_space[Arg0, Out].
+
+  split_at_stop[Arg0, Out] :- edoc_lib:split_at_stop[Arg0, Out].
+
+  strip_space[Arg0, Out] :- edoc_lib:strip_space[Arg0, Out].
+
+  timestr[Arg0, Out] :- edoc_lib:timestr[Arg0, Out].
+
+  to_label[Arg0, Out] :- edoc_lib:to_label[Arg0, Out].
+
+  transpose[Arg0, Out] :- edoc_lib:transpose[Arg0, Out].
+
+  try_subdir[Arg0, Arg1, Out] :- edoc_lib:try_subdir[Arg0, Arg1, Out].
+
+  unique[Arg0, Out] :- edoc_lib:unique[Arg0, Out].
+
+  write_file[Arg0, Arg1, Arg2, Out] :- edoc_lib:write_file[Arg0, Arg1, Arg2, Out].
+
+  write_file[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_lib:write_file[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_info_file[Arg0, Arg1, Arg2, Out] :- edoc_lib:write_info_file[Arg0, Arg1, Arg2, Out].
+
+}.

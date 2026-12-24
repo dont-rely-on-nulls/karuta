@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_wx_winman] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_wx_winman, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    clear_process[_, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    insert[_, _, _].
+    is_started[_, _].
+    raise[_, _].
+    start[_].
+    terminate[_, _, _].
+    update_windows_menu[_, _, _].
+  }.
+
+  clear_process[Arg0, Out] :- dbg_wx_winman:clear_process[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- dbg_wx_winman:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- dbg_wx_winman:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- dbg_wx_winman:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- dbg_wx_winman:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- dbg_wx_winman:init[Arg0, Out].
+
+  insert[Arg0, Arg1, Out] :- dbg_wx_winman:insert[Arg0, Arg1, Out].
+
+  is_started[Arg0, Out] :- dbg_wx_winman:is_started[Arg0, Out].
+
+  raise[Arg0, Out] :- dbg_wx_winman:raise[Arg0, Out].
+
+  start[Out] :- dbg_wx_winman:start[Out].
+
+  terminate[Arg0, Arg1, Out] :- dbg_wx_winman:terminate[Arg0, Arg1, Out].
+
+  update_windows_menu[Arg0, Arg1, Out] :- dbg_wx_winman:update_windows_menu[Arg0, Arg1, Out].
+
+}.

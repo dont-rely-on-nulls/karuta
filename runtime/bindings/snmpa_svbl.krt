@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_svbl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_svbl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    col_to_orgindex[_, _, _].
+    delete_org_index[_, _].
+    sa_split[_, _].
+    sort_varbindlist[_, _, _].
+    sort_varbinds_rows[_, _].
+  }.
+
+  col_to_orgindex[Arg0, Arg1, Out] :- snmpa_svbl:col_to_orgindex[Arg0, Arg1, Out].
+
+  delete_org_index[Arg0, Out] :- snmpa_svbl:delete_org_index[Arg0, Out].
+
+  sa_split[Arg0, Out] :- snmpa_svbl:sa_split[Arg0, Out].
+
+  sort_varbindlist[Arg0, Arg1, Out] :- snmpa_svbl:sort_varbindlist[Arg0, Arg1, Out].
+
+  sort_varbinds_rows[Arg0, Out] :- snmpa_svbl:sort_varbinds_rows[Arg0, Out].
+
+}.

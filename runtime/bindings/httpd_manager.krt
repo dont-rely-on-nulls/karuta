@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_manager] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_manager, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    block[_, _, _].
+    block[_, _, _, _].
+    code_change[_, _, _, _].
+    config_match[_, _, _, _].
+    config_match[_, _, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    new_connection[_, _].
+    reload[_, _, _].
+    start[_, _, _].
+    start_link[_, _, _].
+    start_link[_, _, _, _].
+    start_link[_, _, _, _, _].
+    stop[_, _].
+    terminate[_, _, _].
+    unblock[_, _].
+  }.
+
+  block[Arg0, Arg1, Out] :- httpd_manager:block[Arg0, Arg1, Out].
+
+  block[Arg0, Arg1, Arg2, Out] :- httpd_manager:block[Arg0, Arg1, Arg2, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- httpd_manager:code_change[Arg0, Arg1, Arg2, Out].
+
+  config_match[Arg0, Arg1, Arg2, Out] :- httpd_manager:config_match[Arg0, Arg1, Arg2, Out].
+
+  config_match[Arg0, Arg1, Arg2, Arg3, Out] :- httpd_manager:config_match[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- httpd_manager:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- httpd_manager:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- httpd_manager:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- httpd_manager:init[Arg0, Out].
+
+  new_connection[Arg0, Out] :- httpd_manager:new_connection[Arg0, Out].
+
+  reload[Arg0, Arg1, Out] :- httpd_manager:reload[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Out] :- httpd_manager:start[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Out] :- httpd_manager:start_link[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- httpd_manager:start_link[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- httpd_manager:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Arg0, Out] :- httpd_manager:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- httpd_manager:terminate[Arg0, Arg1, Out].
+
+  unblock[Arg0, Out] :- httpd_manager:unblock[Arg0, Out].
+
+}.

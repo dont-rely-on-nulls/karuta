@@ -1,0 +1,231 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_sftp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_sftp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    apread[_, _, _, _, _].
+    apwrite[_, _, _, _, _].
+    aread[_, _, _, _].
+    attr_to_info[_, _].
+    awrite[_, _, _, _].
+    close[_, _, _].
+    close[_, _, _, _].
+    code_change[_, _, _, _].
+    del_dir[_, _, _].
+    del_dir[_, _, _, _].
+    delete[_, _, _].
+    delete[_, _, _, _].
+    get_file_info[_, _, _].
+    get_file_info[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_msg[_, _, _].
+    handle_ssh_msg[_, _, _].
+    info_to_attr[_, _].
+    init[_, _].
+    list_dir[_, _, _].
+    list_dir[_, _, _, _].
+    make_dir[_, _, _].
+    make_dir[_, _, _, _].
+    make_symlink[_, _, _, _].
+    make_symlink[_, _, _, _, _].
+    open[_, _, _, _].
+    open[_, _, _, _, _].
+    open_tar[_, _, _, _].
+    open_tar[_, _, _, _, _].
+    opendir[_, _, _].
+    opendir[_, _, _, _].
+    position[_, _, _, _].
+    position[_, _, _, _, _].
+    pread[_, _, _, _, _].
+    pread[_, _, _, _, _, _].
+    pwrite[_, _, _, _, _].
+    pwrite[_, _, _, _, _, _].
+    read[_, _, _, _].
+    read[_, _, _, _, _].
+    read_file[_, _, _].
+    read_file[_, _, _, _].
+    read_file_info[_, _, _].
+    read_file_info[_, _, _, _].
+    read_link[_, _, _].
+    read_link[_, _, _, _].
+    read_link_info[_, _, _].
+    read_link_info[_, _, _, _].
+    readdir[_, _, _].
+    readdir[_, _, _, _].
+    real_path[_, _, _].
+    real_path[_, _, _, _].
+    recv_window[_, _].
+    recv_window[_, _, _].
+    rename[_, _, _, _].
+    rename[_, _, _, _, _].
+    send_window[_, _].
+    send_window[_, _, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+    start_channel[_, _].
+    start_channel[_, _, _].
+    start_channel[_, _, _, _].
+    stop_channel[_, _].
+    terminate[_, _, _].
+    write[_, _, _, _].
+    write[_, _, _, _, _].
+    write_file[_, _, _, _].
+    write_file[_, _, _, _, _].
+    write_file_info[_, _, _, _].
+    write_file_info[_, _, _, _, _].
+  }.
+
+  apread[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:apread[Arg0, Arg1, Arg2, Arg3, Out].
+
+  apwrite[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:apwrite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  aread[Arg0, Arg1, Arg2, Out] :- ssh_sftp:aread[Arg0, Arg1, Arg2, Out].
+
+  attr_to_info[Arg0, Out] :- ssh_sftp:attr_to_info[Arg0, Out].
+
+  awrite[Arg0, Arg1, Arg2, Out] :- ssh_sftp:awrite[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Arg1, Out] :- ssh_sftp:close[Arg0, Arg1, Out].
+
+  close[Arg0, Arg1, Arg2, Out] :- ssh_sftp:close[Arg0, Arg1, Arg2, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- ssh_sftp:code_change[Arg0, Arg1, Arg2, Out].
+
+  del_dir[Arg0, Arg1, Out] :- ssh_sftp:del_dir[Arg0, Arg1, Out].
+
+  del_dir[Arg0, Arg1, Arg2, Out] :- ssh_sftp:del_dir[Arg0, Arg1, Arg2, Out].
+
+  delete[Arg0, Arg1, Out] :- ssh_sftp:delete[Arg0, Arg1, Out].
+
+  delete[Arg0, Arg1, Arg2, Out] :- ssh_sftp:delete[Arg0, Arg1, Arg2, Out].
+
+  get_file_info[Arg0, Arg1, Out] :- ssh_sftp:get_file_info[Arg0, Arg1, Out].
+
+  get_file_info[Arg0, Arg1, Arg2, Out] :- ssh_sftp:get_file_info[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ssh_sftp:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ssh_sftp:handle_cast[Arg0, Arg1, Out].
+
+  handle_msg[Arg0, Arg1, Out] :- ssh_sftp:handle_msg[Arg0, Arg1, Out].
+
+  handle_ssh_msg[Arg0, Arg1, Out] :- ssh_sftp:handle_ssh_msg[Arg0, Arg1, Out].
+
+  info_to_attr[Arg0, Out] :- ssh_sftp:info_to_attr[Arg0, Out].
+
+  init[Arg0, Out] :- ssh_sftp:init[Arg0, Out].
+
+  list_dir[Arg0, Arg1, Out] :- ssh_sftp:list_dir[Arg0, Arg1, Out].
+
+  list_dir[Arg0, Arg1, Arg2, Out] :- ssh_sftp:list_dir[Arg0, Arg1, Arg2, Out].
+
+  make_dir[Arg0, Arg1, Out] :- ssh_sftp:make_dir[Arg0, Arg1, Out].
+
+  make_dir[Arg0, Arg1, Arg2, Out] :- ssh_sftp:make_dir[Arg0, Arg1, Arg2, Out].
+
+  make_symlink[Arg0, Arg1, Arg2, Out] :- ssh_sftp:make_symlink[Arg0, Arg1, Arg2, Out].
+
+  make_symlink[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:make_symlink[Arg0, Arg1, Arg2, Arg3, Out].
+
+  open[Arg0, Arg1, Arg2, Out] :- ssh_sftp:open[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  open_tar[Arg0, Arg1, Arg2, Out] :- ssh_sftp:open_tar[Arg0, Arg1, Arg2, Out].
+
+  open_tar[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:open_tar[Arg0, Arg1, Arg2, Arg3, Out].
+
+  opendir[Arg0, Arg1, Out] :- ssh_sftp:opendir[Arg0, Arg1, Out].
+
+  opendir[Arg0, Arg1, Arg2, Out] :- ssh_sftp:opendir[Arg0, Arg1, Arg2, Out].
+
+  position[Arg0, Arg1, Arg2, Out] :- ssh_sftp:position[Arg0, Arg1, Arg2, Out].
+
+  position[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:position[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pread[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:pread[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pread[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_sftp:pread[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:pwrite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_sftp:pwrite[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  read[Arg0, Arg1, Arg2, Out] :- ssh_sftp:read[Arg0, Arg1, Arg2, Out].
+
+  read[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:read[Arg0, Arg1, Arg2, Arg3, Out].
+
+  read_file[Arg0, Arg1, Out] :- ssh_sftp:read_file[Arg0, Arg1, Out].
+
+  read_file[Arg0, Arg1, Arg2, Out] :- ssh_sftp:read_file[Arg0, Arg1, Arg2, Out].
+
+  read_file_info[Arg0, Arg1, Out] :- ssh_sftp:read_file_info[Arg0, Arg1, Out].
+
+  read_file_info[Arg0, Arg1, Arg2, Out] :- ssh_sftp:read_file_info[Arg0, Arg1, Arg2, Out].
+
+  read_link[Arg0, Arg1, Out] :- ssh_sftp:read_link[Arg0, Arg1, Out].
+
+  read_link[Arg0, Arg1, Arg2, Out] :- ssh_sftp:read_link[Arg0, Arg1, Arg2, Out].
+
+  read_link_info[Arg0, Arg1, Out] :- ssh_sftp:read_link_info[Arg0, Arg1, Out].
+
+  read_link_info[Arg0, Arg1, Arg2, Out] :- ssh_sftp:read_link_info[Arg0, Arg1, Arg2, Out].
+
+  readdir[Arg0, Arg1, Out] :- ssh_sftp:readdir[Arg0, Arg1, Out].
+
+  readdir[Arg0, Arg1, Arg2, Out] :- ssh_sftp:readdir[Arg0, Arg1, Arg2, Out].
+
+  real_path[Arg0, Arg1, Out] :- ssh_sftp:real_path[Arg0, Arg1, Out].
+
+  real_path[Arg0, Arg1, Arg2, Out] :- ssh_sftp:real_path[Arg0, Arg1, Arg2, Out].
+
+  recv_window[Arg0, Out] :- ssh_sftp:recv_window[Arg0, Out].
+
+  recv_window[Arg0, Arg1, Out] :- ssh_sftp:recv_window[Arg0, Arg1, Out].
+
+  rename[Arg0, Arg1, Arg2, Out] :- ssh_sftp:rename[Arg0, Arg1, Arg2, Out].
+
+  rename[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:rename[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send_window[Arg0, Out] :- ssh_sftp:send_window[Arg0, Out].
+
+  send_window[Arg0, Arg1, Out] :- ssh_sftp:send_window[Arg0, Arg1, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh_sftp:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Out] :- ssh_sftp:ssh_dbg_format[Arg0, Arg1, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh_sftp:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh_sftp:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh_sftp:ssh_dbg_trace_points[Out].
+
+  start_channel[Arg0, Out] :- ssh_sftp:start_channel[Arg0, Out].
+
+  start_channel[Arg0, Arg1, Out] :- ssh_sftp:start_channel[Arg0, Arg1, Out].
+
+  start_channel[Arg0, Arg1, Arg2, Out] :- ssh_sftp:start_channel[Arg0, Arg1, Arg2, Out].
+
+  stop_channel[Arg0, Out] :- ssh_sftp:stop_channel[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- ssh_sftp:terminate[Arg0, Arg1, Out].
+
+  write[Arg0, Arg1, Arg2, Out] :- ssh_sftp:write[Arg0, Arg1, Arg2, Out].
+
+  write[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:write[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_file[Arg0, Arg1, Arg2, Out] :- ssh_sftp:write_file[Arg0, Arg1, Arg2, Out].
+
+  write_file[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:write_file[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_file_info[Arg0, Arg1, Arg2, Out] :- ssh_sftp:write_file_info[Arg0, Arg1, Arg2, Out].
+
+  write_file_info[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_sftp:write_file_info[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

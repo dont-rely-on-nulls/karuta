@@ -1,0 +1,231 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_agent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_agent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    backup[_, _, _].
+    code_change[_, _, _, _].
+    db[_, _].
+    disable_mibs_cache[_, _].
+    disable_mibs_cache_autogc[_, _].
+    discovery[_, _, _, _, _, _, _].
+    do_get[_, _, _, _].
+    do_get[_, _, _, _, _].
+    do_send_trap[_, _, _, _, _, _, _, _].
+    do_send_trap[_, _, _, _, _, _, _, _, _].
+    dump_mibs[_, _].
+    dump_mibs[_, _, _].
+    enable_mibs_cache[_, _].
+    enable_mibs_cache_autogc[_, _].
+    gc_mibs_cache[_, _].
+    gc_mibs_cache[_, _, _].
+    gc_mibs_cache[_, _, _, _].
+    get[_, _, _].
+    get[_, _, _, _].
+    get_agent_mib_storage[_].
+    get_log_type[_, _].
+    get_net_if[_, _].
+    get_next[_, _, _].
+    get_next[_, _, _, _].
+    get_request_limit[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    handle_pdu[_, _, _, _, _, _, _, _, _].
+    increment_counter[_, _, _, _].
+    info[_, _].
+    init[_, _].
+    invalidate_ca_cache[_].
+    invalidate_mibs_cache[_, _].
+    is_originating_discovery_enabled[_].
+    is_terminating_discovery_enabled[_].
+    load_mibs[_, _, _, _].
+    make_value_a_correct_value[_, _, _, _].
+    me_of[_, _].
+    me_of[_, _, _].
+    mib_of[_, _].
+    mib_of[_, _, _].
+    register_notification_filter[_, _, _, _, _, _].
+    register_subagent[_, _, _, _].
+    restart_notif_worker[_, _].
+    restart_set_worker[_, _].
+    restart_worker[_, _].
+    send_notification[_, _, _, _].
+    set_log_type[_, _, _].
+    set_request_limit[_, _, _].
+    start_link[_, _, _, _, _].
+    start_link[_, _, _, _, _, _].
+    stop[_, _].
+    subagent_get[_, _, _, _].
+    subagent_get_next[_, _, _, _].
+    subagent_set[_, _, _].
+    terminate[_, _, _].
+    terminating_discovery_stage2[_].
+    terminating_trigger_username[_].
+    tr_var[_, _, _].
+    tr_varbind[_, _].
+    unload_mibs[_, _, _, _].
+    unregister_notification_filter[_, _, _].
+    unregister_subagent[_, _, _].
+    update_mibs_cache_age[_, _, _].
+    update_mibs_cache_gclimit[_, _, _].
+    validate_err[_, _, _, _].
+    verbosity[_, _, _].
+    whereis_mib[_, _, _].
+    which_mibs[_, _].
+    which_mibs_cache_size[_, _].
+    which_notification_filter[_, _].
+    worker[_, _, _, _, _].
+    worker_loop[_, _, _].
+  }.
+
+  backup[Arg0, Arg1, Out] :- snmpa_agent:backup[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- snmpa_agent:code_change[Arg0, Arg1, Arg2, Out].
+
+  db[Arg0, Out] :- snmpa_agent:db[Arg0, Out].
+
+  disable_mibs_cache[Arg0, Out] :- snmpa_agent:disable_mibs_cache[Arg0, Out].
+
+  disable_mibs_cache_autogc[Arg0, Out] :- snmpa_agent:disable_mibs_cache_autogc[Arg0, Out].
+
+  discovery[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_agent:discovery[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  do_get[Arg0, Arg1, Arg2, Out] :- snmpa_agent:do_get[Arg0, Arg1, Arg2, Out].
+
+  do_get[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_agent:do_get[Arg0, Arg1, Arg2, Arg3, Out].
+
+  do_send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa_agent:do_send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  do_send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmpa_agent:do_send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  dump_mibs[Arg0, Out] :- snmpa_agent:dump_mibs[Arg0, Out].
+
+  dump_mibs[Arg0, Arg1, Out] :- snmpa_agent:dump_mibs[Arg0, Arg1, Out].
+
+  enable_mibs_cache[Arg0, Out] :- snmpa_agent:enable_mibs_cache[Arg0, Out].
+
+  enable_mibs_cache_autogc[Arg0, Out] :- snmpa_agent:enable_mibs_cache_autogc[Arg0, Out].
+
+  gc_mibs_cache[Arg0, Out] :- snmpa_agent:gc_mibs_cache[Arg0, Out].
+
+  gc_mibs_cache[Arg0, Arg1, Out] :- snmpa_agent:gc_mibs_cache[Arg0, Arg1, Out].
+
+  gc_mibs_cache[Arg0, Arg1, Arg2, Out] :- snmpa_agent:gc_mibs_cache[Arg0, Arg1, Arg2, Out].
+
+  get[Arg0, Arg1, Out] :- snmpa_agent:get[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- snmpa_agent:get[Arg0, Arg1, Arg2, Out].
+
+  get_agent_mib_storage[Out] :- snmpa_agent:get_agent_mib_storage[Out].
+
+  get_log_type[Arg0, Out] :- snmpa_agent:get_log_type[Arg0, Out].
+
+  get_net_if[Arg0, Out] :- snmpa_agent:get_net_if[Arg0, Out].
+
+  get_next[Arg0, Arg1, Out] :- snmpa_agent:get_next[Arg0, Arg1, Out].
+
+  get_next[Arg0, Arg1, Arg2, Out] :- snmpa_agent:get_next[Arg0, Arg1, Arg2, Out].
+
+  get_request_limit[Arg0, Out] :- snmpa_agent:get_request_limit[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmpa_agent:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- snmpa_agent:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- snmpa_agent:handle_info[Arg0, Arg1, Out].
+
+  handle_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmpa_agent:handle_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  increment_counter[Arg0, Arg1, Arg2, Out] :- snmpa_agent:increment_counter[Arg0, Arg1, Arg2, Out].
+
+  info[Arg0, Out] :- snmpa_agent:info[Arg0, Out].
+
+  init[Arg0, Out] :- snmpa_agent:init[Arg0, Out].
+
+  invalidate_ca_cache[Out] :- snmpa_agent:invalidate_ca_cache[Out].
+
+  invalidate_mibs_cache[Arg0, Out] :- snmpa_agent:invalidate_mibs_cache[Arg0, Out].
+
+  is_originating_discovery_enabled[Out] :- snmpa_agent:is_originating_discovery_enabled[Out].
+
+  is_terminating_discovery_enabled[Out] :- snmpa_agent:is_terminating_discovery_enabled[Out].
+
+  load_mibs[Arg0, Arg1, Arg2, Out] :- snmpa_agent:load_mibs[Arg0, Arg1, Arg2, Out].
+
+  make_value_a_correct_value[Arg0, Arg1, Arg2, Out] :- snmpa_agent:make_value_a_correct_value[Arg0, Arg1, Arg2, Out].
+
+  me_of[Arg0, Out] :- snmpa_agent:me_of[Arg0, Out].
+
+  me_of[Arg0, Arg1, Out] :- snmpa_agent:me_of[Arg0, Arg1, Out].
+
+  mib_of[Arg0, Out] :- snmpa_agent:mib_of[Arg0, Out].
+
+  mib_of[Arg0, Arg1, Out] :- snmpa_agent:mib_of[Arg0, Arg1, Out].
+
+  register_notification_filter[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_agent:register_notification_filter[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  register_subagent[Arg0, Arg1, Arg2, Out] :- snmpa_agent:register_subagent[Arg0, Arg1, Arg2, Out].
+
+  restart_notif_worker[Arg0, Out] :- snmpa_agent:restart_notif_worker[Arg0, Out].
+
+  restart_set_worker[Arg0, Out] :- snmpa_agent:restart_set_worker[Arg0, Out].
+
+  restart_worker[Arg0, Out] :- snmpa_agent:restart_worker[Arg0, Out].
+
+  send_notification[Arg0, Arg1, Arg2, Out] :- snmpa_agent:send_notification[Arg0, Arg1, Arg2, Out].
+
+  set_log_type[Arg0, Arg1, Out] :- snmpa_agent:set_log_type[Arg0, Arg1, Out].
+
+  set_request_limit[Arg0, Arg1, Out] :- snmpa_agent:set_request_limit[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_agent:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_agent:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  stop[Arg0, Out] :- snmpa_agent:stop[Arg0, Out].
+
+  subagent_get[Arg0, Arg1, Arg2, Out] :- snmpa_agent:subagent_get[Arg0, Arg1, Arg2, Out].
+
+  subagent_get_next[Arg0, Arg1, Arg2, Out] :- snmpa_agent:subagent_get_next[Arg0, Arg1, Arg2, Out].
+
+  subagent_set[Arg0, Arg1, Out] :- snmpa_agent:subagent_set[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- snmpa_agent:terminate[Arg0, Arg1, Out].
+
+  terminating_discovery_stage2[Out] :- snmpa_agent:terminating_discovery_stage2[Out].
+
+  terminating_trigger_username[Out] :- snmpa_agent:terminating_trigger_username[Out].
+
+  tr_var[Arg0, Arg1, Out] :- snmpa_agent:tr_var[Arg0, Arg1, Out].
+
+  tr_varbind[Arg0, Out] :- snmpa_agent:tr_varbind[Arg0, Out].
+
+  unload_mibs[Arg0, Arg1, Arg2, Out] :- snmpa_agent:unload_mibs[Arg0, Arg1, Arg2, Out].
+
+  unregister_notification_filter[Arg0, Arg1, Out] :- snmpa_agent:unregister_notification_filter[Arg0, Arg1, Out].
+
+  unregister_subagent[Arg0, Arg1, Out] :- snmpa_agent:unregister_subagent[Arg0, Arg1, Out].
+
+  update_mibs_cache_age[Arg0, Arg1, Out] :- snmpa_agent:update_mibs_cache_age[Arg0, Arg1, Out].
+
+  update_mibs_cache_gclimit[Arg0, Arg1, Out] :- snmpa_agent:update_mibs_cache_gclimit[Arg0, Arg1, Out].
+
+  validate_err[Arg0, Arg1, Arg2, Out] :- snmpa_agent:validate_err[Arg0, Arg1, Arg2, Out].
+
+  verbosity[Arg0, Arg1, Out] :- snmpa_agent:verbosity[Arg0, Arg1, Out].
+
+  whereis_mib[Arg0, Arg1, Out] :- snmpa_agent:whereis_mib[Arg0, Arg1, Out].
+
+  which_mibs[Arg0, Out] :- snmpa_agent:which_mibs[Arg0, Out].
+
+  which_mibs_cache_size[Arg0, Out] :- snmpa_agent:which_mibs_cache_size[Arg0, Out].
+
+  which_notification_filter[Arg0, Out] :- snmpa_agent:which_notification_filter[Arg0, Out].
+
+  worker[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_agent:worker[Arg0, Arg1, Arg2, Arg3, Out].
+
+  worker_loop[Arg0, Arg1, Out] :- snmpa_agent:worker_loop[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_sftpd] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_sftpd, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    handle_msg[_, _, _].
+    handle_ssh_msg[_, _, _].
+    init[_, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+    subsystem_spec[_, _].
+    terminate[_, _, _].
+  }.
+
+  handle_msg[Arg0, Arg1, Out] :- ssh_sftpd:handle_msg[Arg0, Arg1, Out].
+
+  handle_ssh_msg[Arg0, Arg1, Out] :- ssh_sftpd:handle_ssh_msg[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ssh_sftpd:init[Arg0, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh_sftpd:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Out] :- ssh_sftpd:ssh_dbg_format[Arg0, Arg1, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh_sftpd:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh_sftpd:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh_sftpd:ssh_dbg_trace_points[Out].
+
+  subsystem_spec[Arg0, Out] :- ssh_sftpd:subsystem_spec[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- ssh_sftpd:terminate[Arg0, Arg1, Out].
+
+}.

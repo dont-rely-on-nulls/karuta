@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[zip] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[zip, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    create[_, _, _].
+    create[_, _, _, _].
+    extract[_, _].
+    extract[_, _, _].
+    foldl[_, _, _, _].
+    list_dir[_, _].
+    list_dir[_, _, _].
+    t[_, _].
+    table[_, _].
+    table[_, _, _].
+    tt[_, _].
+    unzip[_, _].
+    unzip[_, _, _].
+    zip[_, _, _].
+    zip[_, _, _, _].
+    zip_close[_, _].
+    zip_get[_, _].
+    zip_get[_, _, _].
+    zip_get_crc32[_, _, _].
+    zip_list_dir[_, _].
+    zip_open[_, _].
+    zip_open[_, _, _].
+  }.
+
+  create[Arg0, Arg1, Out] :- zip:create[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- zip:create[Arg0, Arg1, Arg2, Out].
+
+  extract[Arg0, Out] :- zip:extract[Arg0, Out].
+
+  extract[Arg0, Arg1, Out] :- zip:extract[Arg0, Arg1, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- zip:foldl[Arg0, Arg1, Arg2, Out].
+
+  list_dir[Arg0, Out] :- zip:list_dir[Arg0, Out].
+
+  list_dir[Arg0, Arg1, Out] :- zip:list_dir[Arg0, Arg1, Out].
+
+  t[Arg0, Out] :- zip:t[Arg0, Out].
+
+  table[Arg0, Out] :- zip:table[Arg0, Out].
+
+  table[Arg0, Arg1, Out] :- zip:table[Arg0, Arg1, Out].
+
+  tt[Arg0, Out] :- zip:tt[Arg0, Out].
+
+  unzip[Arg0, Out] :- zip:unzip[Arg0, Out].
+
+  unzip[Arg0, Arg1, Out] :- zip:unzip[Arg0, Arg1, Out].
+
+  zip[Arg0, Arg1, Out] :- zip:zip[Arg0, Arg1, Out].
+
+  zip[Arg0, Arg1, Arg2, Out] :- zip:zip[Arg0, Arg1, Arg2, Out].
+
+  zip_close[Arg0, Out] :- zip:zip_close[Arg0, Out].
+
+  zip_get[Arg0, Out] :- zip:zip_get[Arg0, Out].
+
+  zip_get[Arg0, Arg1, Out] :- zip:zip_get[Arg0, Arg1, Out].
+
+  zip_get_crc32[Arg0, Arg1, Out] :- zip:zip_get_crc32[Arg0, Arg1, Out].
+
+  zip_list_dir[Arg0, Out] :- zip:zip_list_dir[Arg0, Out].
+
+  zip_open[Arg0, Out] :- zip:zip_open[Arg0, Out].
+
+  zip_open[Arg0, Arg1, Out] :- zip:zip_open[Arg0, Arg1, Out].
+
+}.

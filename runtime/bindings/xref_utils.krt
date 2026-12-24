@@ -1,0 +1,105 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xref_utils] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xref_utils, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    application_filename[_, _].
+    application_filename[_, _, _].
+    call[_, _, _].
+    closure[_, _].
+    components[_, _].
+    condensation[_, _].
+    fa_to_mfa[_, _, _].
+    file_info[_, _].
+    filename_to_application[_, _].
+    find_beam[_, _].
+    format_error[_, _].
+    is_abstract_module[_, _].
+    is_builtin[_, _, _, _].
+    is_directory[_, _].
+    is_funfun[_, _, _, _].
+    is_path[_, _].
+    is_static_function[_, _, _].
+    is_string[_, _, _].
+    list_path[_, _, _].
+    module_filename[_, _, _].
+    options[_, _, _].
+    path[_, _, _].
+    predefined_functions[_].
+    regexpr[_, _, _].
+    relation_to_graph[_, _].
+    release_directory[_, _, _, _].
+    scan_directory[_, _, _, _, _].
+    select_application_directories[_, _, _].
+    select_last_application_version[_, _].
+    split_filename[_, _, _].
+    use[_, _, _].
+    xset[_, _, _].
+  }.
+
+  application_filename[Arg0, Out] :- xref_utils:application_filename[Arg0, Out].
+
+  application_filename[Arg0, Arg1, Out] :- xref_utils:application_filename[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Out] :- xref_utils:call[Arg0, Arg1, Out].
+
+  closure[Arg0, Out] :- xref_utils:closure[Arg0, Out].
+
+  components[Arg0, Out] :- xref_utils:components[Arg0, Out].
+
+  condensation[Arg0, Out] :- xref_utils:condensation[Arg0, Out].
+
+  fa_to_mfa[Arg0, Arg1, Out] :- xref_utils:fa_to_mfa[Arg0, Arg1, Out].
+
+  file_info[Arg0, Out] :- xref_utils:file_info[Arg0, Out].
+
+  filename_to_application[Arg0, Out] :- xref_utils:filename_to_application[Arg0, Out].
+
+  find_beam[Arg0, Out] :- xref_utils:find_beam[Arg0, Out].
+
+  format_error[Arg0, Out] :- xref_utils:format_error[Arg0, Out].
+
+  is_abstract_module[Arg0, Out] :- xref_utils:is_abstract_module[Arg0, Out].
+
+  is_builtin[Arg0, Arg1, Arg2, Out] :- xref_utils:is_builtin[Arg0, Arg1, Arg2, Out].
+
+  is_directory[Arg0, Out] :- xref_utils:is_directory[Arg0, Out].
+
+  is_funfun[Arg0, Arg1, Arg2, Out] :- xref_utils:is_funfun[Arg0, Arg1, Arg2, Out].
+
+  is_path[Arg0, Out] :- xref_utils:is_path[Arg0, Out].
+
+  is_static_function[Arg0, Arg1, Out] :- xref_utils:is_static_function[Arg0, Arg1, Out].
+
+  is_string[Arg0, Arg1, Out] :- xref_utils:is_string[Arg0, Arg1, Out].
+
+  list_path[Arg0, Arg1, Out] :- xref_utils:list_path[Arg0, Arg1, Out].
+
+  module_filename[Arg0, Arg1, Out] :- xref_utils:module_filename[Arg0, Arg1, Out].
+
+  options[Arg0, Arg1, Out] :- xref_utils:options[Arg0, Arg1, Out].
+
+  path[Arg0, Arg1, Out] :- xref_utils:path[Arg0, Arg1, Out].
+
+  predefined_functions[Out] :- xref_utils:predefined_functions[Out].
+
+  regexpr[Arg0, Arg1, Out] :- xref_utils:regexpr[Arg0, Arg1, Out].
+
+  relation_to_graph[Arg0, Out] :- xref_utils:relation_to_graph[Arg0, Out].
+
+  release_directory[Arg0, Arg1, Arg2, Out] :- xref_utils:release_directory[Arg0, Arg1, Arg2, Out].
+
+  scan_directory[Arg0, Arg1, Arg2, Arg3, Out] :- xref_utils:scan_directory[Arg0, Arg1, Arg2, Arg3, Out].
+
+  select_application_directories[Arg0, Arg1, Out] :- xref_utils:select_application_directories[Arg0, Arg1, Out].
+
+  select_last_application_version[Arg0, Out] :- xref_utils:select_last_application_version[Arg0, Out].
+
+  split_filename[Arg0, Arg1, Out] :- xref_utils:split_filename[Arg0, Arg1, Out].
+
+  use[Arg0, Arg1, Out] :- xref_utils:use[Arg0, Arg1, Out].
+
+  xset[Arg0, Arg1, Out] :- xref_utils:xset[Arg0, Arg1, Out].
+
+}.

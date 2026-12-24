@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[systools_make] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[systools_make, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    format_error[_, _].
+    format_warning[_, _].
+    get_release[_, _, _].
+    get_release[_, _, _, _].
+    make_hybrid_boot[_, _, _, _, _].
+    make_script[_, _].
+    make_script[_, _, _].
+    make_script[_, _, _, _].
+    make_tar[_, _].
+    make_tar[_, _, _].
+    pack_app[_, _].
+    preloaded[_].
+    read_application[_, _, _, _, _].
+    read_release[_, _, _].
+  }.
+
+  format_error[Arg0, Out] :- systools_make:format_error[Arg0, Out].
+
+  format_warning[Arg0, Out] :- systools_make:format_warning[Arg0, Out].
+
+  get_release[Arg0, Arg1, Out] :- systools_make:get_release[Arg0, Arg1, Out].
+
+  get_release[Arg0, Arg1, Arg2, Out] :- systools_make:get_release[Arg0, Arg1, Arg2, Out].
+
+  make_hybrid_boot[Arg0, Arg1, Arg2, Arg3, Out] :- systools_make:make_hybrid_boot[Arg0, Arg1, Arg2, Arg3, Out].
+
+  make_script[Arg0, Out] :- systools_make:make_script[Arg0, Out].
+
+  make_script[Arg0, Arg1, Out] :- systools_make:make_script[Arg0, Arg1, Out].
+
+  make_script[Arg0, Arg1, Arg2, Out] :- systools_make:make_script[Arg0, Arg1, Arg2, Out].
+
+  make_tar[Arg0, Out] :- systools_make:make_tar[Arg0, Out].
+
+  make_tar[Arg0, Arg1, Out] :- systools_make:make_tar[Arg0, Arg1, Out].
+
+  pack_app[Arg0, Out] :- systools_make:pack_app[Arg0, Out].
+
+  preloaded[Out] :- systools_make:preloaded[Out].
+
+  read_application[Arg0, Arg1, Arg2, Arg3, Out] :- systools_make:read_application[Arg0, Arg1, Arg2, Arg3, Out].
+
+  read_release[Arg0, Arg1, Out] :- systools_make:read_release[Arg0, Arg1, Out].
+
+}.

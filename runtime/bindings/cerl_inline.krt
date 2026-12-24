@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cerl_inline] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cerl_inline, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    core_transform[_, _, _].
+    transform[_, _].
+    transform[_, _, _].
+  }.
+
+  core_transform[Arg0, Arg1, Out] :- cerl_inline:core_transform[Arg0, Arg1, Out].
+
+  transform[Arg0, Out] :- cerl_inline:transform[Arg0, Out].
+
+  transform[Arg0, Arg1, Out] :- cerl_inline:transform[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erpc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erpc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    call[_, _, _].
+    call[_, _, _, _].
+    call[_, _, _, _, _].
+    call[_, _, _, _, _, _].
+    call_result[_, _, _, _, _].
+    cast[_, _, _].
+    cast[_, _, _, _, _].
+    check_response[_, _, _].
+    check_response[_, _, _, _].
+    execute_call[_, _, _, _].
+    execute_call[_, _, _, _, _].
+    execute_cast[_, _, _, _].
+    is_arg_error[_, _, _, _, _].
+    multicall[_, _, _].
+    multicall[_, _, _, _].
+    multicall[_, _, _, _, _].
+    multicall[_, _, _, _, _, _].
+    multicast[_, _, _].
+    multicast[_, _, _, _, _].
+    receive_response[_, _].
+    receive_response[_, _, _].
+    receive_response[_, _, _, _].
+    reqids_add[_, _, _, _].
+    reqids_new[_].
+    reqids_size[_, _].
+    reqids_to_list[_, _].
+    send_request[_, _, _].
+    send_request[_, _, _, _, _].
+    send_request[_, _, _, _, _, _, _].
+    trim_stack[_, _, _, _, _].
+    wait_response[_, _].
+    wait_response[_, _, _].
+    wait_response[_, _, _, _].
+  }.
+
+  call[Arg0, Arg1, Out] :- erpc:call[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- erpc:call[Arg0, Arg1, Arg2, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- erpc:call[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  call_result[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:call_result[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cast[Arg0, Arg1, Out] :- erpc:cast[Arg0, Arg1, Out].
+
+  cast[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:cast[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_response[Arg0, Arg1, Out] :- erpc:check_response[Arg0, Arg1, Out].
+
+  check_response[Arg0, Arg1, Arg2, Out] :- erpc:check_response[Arg0, Arg1, Arg2, Out].
+
+  execute_call[Arg0, Arg1, Arg2, Out] :- erpc:execute_call[Arg0, Arg1, Arg2, Out].
+
+  execute_call[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:execute_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  execute_cast[Arg0, Arg1, Arg2, Out] :- erpc:execute_cast[Arg0, Arg1, Arg2, Out].
+
+  is_arg_error[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:is_arg_error[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multicall[Arg0, Arg1, Out] :- erpc:multicall[Arg0, Arg1, Out].
+
+  multicall[Arg0, Arg1, Arg2, Out] :- erpc:multicall[Arg0, Arg1, Arg2, Out].
+
+  multicall[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:multicall[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multicall[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- erpc:multicall[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  multicast[Arg0, Arg1, Out] :- erpc:multicast[Arg0, Arg1, Out].
+
+  multicast[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:multicast[Arg0, Arg1, Arg2, Arg3, Out].
+
+  receive_response[Arg0, Out] :- erpc:receive_response[Arg0, Out].
+
+  receive_response[Arg0, Arg1, Out] :- erpc:receive_response[Arg0, Arg1, Out].
+
+  receive_response[Arg0, Arg1, Arg2, Out] :- erpc:receive_response[Arg0, Arg1, Arg2, Out].
+
+  reqids_add[Arg0, Arg1, Arg2, Out] :- erpc:reqids_add[Arg0, Arg1, Arg2, Out].
+
+  reqids_new[Out] :- erpc:reqids_new[Out].
+
+  reqids_size[Arg0, Out] :- erpc:reqids_size[Arg0, Out].
+
+  reqids_to_list[Arg0, Out] :- erpc:reqids_to_list[Arg0, Out].
+
+  send_request[Arg0, Arg1, Out] :- erpc:send_request[Arg0, Arg1, Out].
+
+  send_request[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:send_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send_request[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- erpc:send_request[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  trim_stack[Arg0, Arg1, Arg2, Arg3, Out] :- erpc:trim_stack[Arg0, Arg1, Arg2, Arg3, Out].
+
+  wait_response[Arg0, Out] :- erpc:wait_response[Arg0, Out].
+
+  wait_response[Arg0, Arg1, Out] :- erpc:wait_response[Arg0, Arg1, Out].
+
+  wait_response[Arg0, Arg1, Arg2, Out] :- erpc:wait_response[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxIdleEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxIdleEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getId[_, _].
+    getMode[_].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    isCommandEvent[_, _].
+    moreRequested[_, _].
+    parent_class[_, _].
+    requestMore[_, _].
+    requestMore[_, _, _].
+    resumePropagation[_, _, _].
+    setMode[_, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getId[Arg0, Out] :- wxIdleEvent:getId[Arg0, Out].
+
+  getMode[Out] :- wxIdleEvent:getMode[Out].
+
+  getSkipped[Arg0, Out] :- wxIdleEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxIdleEvent:getTimestamp[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxIdleEvent:isCommandEvent[Arg0, Out].
+
+  moreRequested[Arg0, Out] :- wxIdleEvent:moreRequested[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxIdleEvent:parent_class[Arg0, Out].
+
+  requestMore[Arg0, Out] :- wxIdleEvent:requestMore[Arg0, Out].
+
+  requestMore[Arg0, Arg1, Out] :- wxIdleEvent:requestMore[Arg0, Arg1, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxIdleEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setMode[Arg0, Out] :- wxIdleEvent:setMode[Arg0, Out].
+
+  shouldPropagate[Arg0, Out] :- wxIdleEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxIdleEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxIdleEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxIdleEvent:stopPropagation[Arg0, Out].
+
+}.

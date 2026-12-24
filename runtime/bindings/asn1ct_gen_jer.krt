@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1ct_gen_jer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1ct_gen_jer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    dialyzer_suppressions[_, _].
+    extaddgroup2sequence[_, _].
+    gen_dec_prim[_, _, _].
+    gen_decode[_, _, _].
+    gen_decode[_, _, _, _].
+    gen_decode_choice[_, _, _, _].
+    gen_decode_selected[_, _, _, _].
+    gen_decode_sequence[_, _, _, _].
+    gen_decode_set[_, _, _, _].
+    gen_decode_sof[_, _, _, _, _].
+    gen_encode[_, _, _].
+    gen_encode[_, _, _, _].
+    gen_encode_choice[_, _, _, _].
+    gen_encode_constructed[_, _, _, _, _].
+    gen_encode_prim[_, _, _, _].
+    gen_encode_sequence[_, _, _, _].
+    gen_encode_set[_, _, _, _].
+    gen_encode_sof[_, _, _, _, _].
+    gen_inc_decode[_, _, _].
+    gen_obj_code[_, _, _, _].
+    gen_objectset_code[_, _, _].
+  }.
+
+  dialyzer_suppressions[Arg0, Out] :- asn1ct_gen_jer:dialyzer_suppressions[Arg0, Out].
+
+  extaddgroup2sequence[Arg0, Out] :- asn1ct_gen_jer:extaddgroup2sequence[Arg0, Out].
+
+  gen_dec_prim[Arg0, Arg1, Out] :- asn1ct_gen_jer:gen_dec_prim[Arg0, Arg1, Out].
+
+  gen_decode[Arg0, Arg1, Out] :- asn1ct_gen_jer:gen_decode[Arg0, Arg1, Out].
+
+  gen_decode[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_decode[Arg0, Arg1, Arg2, Out].
+
+  gen_decode_choice[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_decode_choice[Arg0, Arg1, Arg2, Out].
+
+  gen_decode_selected[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_decode_selected[Arg0, Arg1, Arg2, Out].
+
+  gen_decode_sequence[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_decode_sequence[Arg0, Arg1, Arg2, Out].
+
+  gen_decode_set[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_decode_set[Arg0, Arg1, Arg2, Out].
+
+  gen_decode_sof[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_gen_jer:gen_decode_sof[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gen_encode[Arg0, Arg1, Out] :- asn1ct_gen_jer:gen_encode[Arg0, Arg1, Out].
+
+  gen_encode[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_encode[Arg0, Arg1, Arg2, Out].
+
+  gen_encode_choice[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_encode_choice[Arg0, Arg1, Arg2, Out].
+
+  gen_encode_constructed[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_gen_jer:gen_encode_constructed[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gen_encode_prim[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_encode_prim[Arg0, Arg1, Arg2, Out].
+
+  gen_encode_sequence[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_encode_sequence[Arg0, Arg1, Arg2, Out].
+
+  gen_encode_set[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_encode_set[Arg0, Arg1, Arg2, Out].
+
+  gen_encode_sof[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_gen_jer:gen_encode_sof[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gen_inc_decode[Arg0, Arg1, Out] :- asn1ct_gen_jer:gen_inc_decode[Arg0, Arg1, Out].
+
+  gen_obj_code[Arg0, Arg1, Arg2, Out] :- asn1ct_gen_jer:gen_obj_code[Arg0, Arg1, Arg2, Out].
+
+  gen_objectset_code[Arg0, Arg1, Out] :- asn1ct_gen_jer:gen_objectset_code[Arg0, Arg1, Out].
+
+}.

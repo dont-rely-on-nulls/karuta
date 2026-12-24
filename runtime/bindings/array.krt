@@ -1,0 +1,96 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[array] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[array, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    default[_, _].
+    fix[_, _].
+    foldl[_, _, _, _].
+    foldr[_, _, _, _].
+    from_list[_, _].
+    from_list[_, _, _].
+    from_orddict[_, _].
+    from_orddict[_, _, _].
+    get[_, _, _].
+    is_array[_, _].
+    is_fix[_, _].
+    map[_, _, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    relax[_, _].
+    reset[_, _, _].
+    resize[_, _].
+    resize[_, _, _].
+    set[_, _, _, _].
+    size[_, _].
+    sparse_foldl[_, _, _, _].
+    sparse_foldr[_, _, _, _].
+    sparse_map[_, _, _].
+    sparse_size[_, _].
+    sparse_to_list[_, _].
+    sparse_to_orddict[_, _].
+    to_list[_, _].
+    to_orddict[_, _].
+  }.
+
+  default[Arg0, Out] :- array:default[Arg0, Out].
+
+  fix[Arg0, Out] :- array:fix[Arg0, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- array:foldl[Arg0, Arg1, Arg2, Out].
+
+  foldr[Arg0, Arg1, Arg2, Out] :- array:foldr[Arg0, Arg1, Arg2, Out].
+
+  from_list[Arg0, Out] :- array:from_list[Arg0, Out].
+
+  from_list[Arg0, Arg1, Out] :- array:from_list[Arg0, Arg1, Out].
+
+  from_orddict[Arg0, Out] :- array:from_orddict[Arg0, Out].
+
+  from_orddict[Arg0, Arg1, Out] :- array:from_orddict[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Out] :- array:get[Arg0, Arg1, Out].
+
+  is_array[Arg0, Out] :- array:is_array[Arg0, Out].
+
+  is_fix[Arg0, Out] :- array:is_fix[Arg0, Out].
+
+  map[Arg0, Arg1, Out] :- array:map[Arg0, Arg1, Out].
+
+  new[Out] :- array:new[Out].
+
+  new[Arg0, Out] :- array:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- array:new[Arg0, Arg1, Out].
+
+  relax[Arg0, Out] :- array:relax[Arg0, Out].
+
+  reset[Arg0, Arg1, Out] :- array:reset[Arg0, Arg1, Out].
+
+  resize[Arg0, Out] :- array:resize[Arg0, Out].
+
+  resize[Arg0, Arg1, Out] :- array:resize[Arg0, Arg1, Out].
+
+  set[Arg0, Arg1, Arg2, Out] :- array:set[Arg0, Arg1, Arg2, Out].
+
+  size[Arg0, Out] :- array:size[Arg0, Out].
+
+  sparse_foldl[Arg0, Arg1, Arg2, Out] :- array:sparse_foldl[Arg0, Arg1, Arg2, Out].
+
+  sparse_foldr[Arg0, Arg1, Arg2, Out] :- array:sparse_foldr[Arg0, Arg1, Arg2, Out].
+
+  sparse_map[Arg0, Arg1, Out] :- array:sparse_map[Arg0, Arg1, Out].
+
+  sparse_size[Arg0, Out] :- array:sparse_size[Arg0, Out].
+
+  sparse_to_list[Arg0, Out] :- array:sparse_to_list[Arg0, Out].
+
+  sparse_to_orddict[Arg0, Out] :- array:sparse_to_orddict[Arg0, Out].
+
+  to_list[Arg0, Out] :- array:to_list[Arg0, Out].
+
+  to_orddict[Arg0, Out] :- array:to_orddict[Arg0, Out].
+
+}.

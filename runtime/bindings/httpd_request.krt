@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_request] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_request, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    add_chunk[_, _].
+    body_chunk[_, _, _, _].
+    body_chunk_first[_, _, _, _].
+    body_data[_, _, _].
+    default_version[_].
+    parse[_, _].
+    parse_headers[_, _].
+    parse_method[_, _].
+    parse_uri[_, _].
+    parse_version[_, _].
+    update_mod_data[_, _, _, _, _, _].
+    validate[_, _, _, _].
+    whole_body[_, _].
+    whole_body[_, _, _].
+  }.
+
+  add_chunk[Arg0, Out] :- httpd_request:add_chunk[Arg0, Out].
+
+  body_chunk[Arg0, Arg1, Arg2, Out] :- httpd_request:body_chunk[Arg0, Arg1, Arg2, Out].
+
+  body_chunk_first[Arg0, Arg1, Arg2, Out] :- httpd_request:body_chunk_first[Arg0, Arg1, Arg2, Out].
+
+  body_data[Arg0, Arg1, Out] :- httpd_request:body_data[Arg0, Arg1, Out].
+
+  default_version[Out] :- httpd_request:default_version[Out].
+
+  parse[Arg0, Out] :- httpd_request:parse[Arg0, Out].
+
+  parse_headers[Arg0, Out] :- httpd_request:parse_headers[Arg0, Out].
+
+  parse_method[Arg0, Out] :- httpd_request:parse_method[Arg0, Out].
+
+  parse_uri[Arg0, Out] :- httpd_request:parse_uri[Arg0, Out].
+
+  parse_version[Arg0, Out] :- httpd_request:parse_version[Arg0, Out].
+
+  update_mod_data[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- httpd_request:update_mod_data[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  validate[Arg0, Arg1, Arg2, Out] :- httpd_request:validate[Arg0, Arg1, Arg2, Out].
+
+  whole_body[Arg0, Out] :- httpd_request:whole_body[Arg0, Out].
+
+  whole_body[Arg0, Arg1, Out] :- httpd_request:whole_body[Arg0, Arg1, Out].
+
+}.

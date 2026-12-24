@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_dtls_gen_connection] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_dtls_gen_connection, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    abbreviated[_, _, _, _].
+    calculate_master_secret[_, _, _].
+    calculate_master_secret[_, _, _, _, _, _].
+    certify[_, _, _, _].
+    cipher[_, _, _, _].
+    connection[_, _, _, _].
+    downgrade[_, _, _, _].
+    finalize_handshake[_, _, _, _].
+    handle_peer_cert[_, _, _, _, _, _, _].
+    hello[_, _, _, _].
+    initial_state[_, _, _, _, _, _, _, _, _].
+    internal_renegotiation[_, _, _].
+    is_anonymous[_, _].
+    make_premaster_secret[_, _, _].
+    negotiated_hashsign[_, _, _, _, _].
+    renegotiation[_, _].
+    renegotiation[_, _, _].
+    user_hello[_, _, _, _].
+  }.
+
+  abbreviated[Arg0, Arg1, Arg2, Out] :- tls_dtls_gen_connection:abbreviated[Arg0, Arg1, Arg2, Out].
+
+  calculate_master_secret[Arg0, Arg1, Out] :- tls_dtls_gen_connection:calculate_master_secret[Arg0, Arg1, Out].
+
+  calculate_master_secret[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_dtls_gen_connection:calculate_master_secret[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  certify[Arg0, Arg1, Arg2, Out] :- tls_dtls_gen_connection:certify[Arg0, Arg1, Arg2, Out].
+
+  cipher[Arg0, Arg1, Arg2, Out] :- tls_dtls_gen_connection:cipher[Arg0, Arg1, Arg2, Out].
+
+  connection[Arg0, Arg1, Arg2, Out] :- tls_dtls_gen_connection:connection[Arg0, Arg1, Arg2, Out].
+
+  downgrade[Arg0, Arg1, Arg2, Out] :- tls_dtls_gen_connection:downgrade[Arg0, Arg1, Arg2, Out].
+
+  finalize_handshake[Arg0, Arg1, Arg2, Out] :- tls_dtls_gen_connection:finalize_handshake[Arg0, Arg1, Arg2, Out].
+
+  handle_peer_cert[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- tls_dtls_gen_connection:handle_peer_cert[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  hello[Arg0, Arg1, Arg2, Out] :- tls_dtls_gen_connection:hello[Arg0, Arg1, Arg2, Out].
+
+  initial_state[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- tls_dtls_gen_connection:initial_state[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  internal_renegotiation[Arg0, Arg1, Out] :- tls_dtls_gen_connection:internal_renegotiation[Arg0, Arg1, Out].
+
+  is_anonymous[Arg0, Out] :- tls_dtls_gen_connection:is_anonymous[Arg0, Out].
+
+  make_premaster_secret[Arg0, Arg1, Out] :- tls_dtls_gen_connection:make_premaster_secret[Arg0, Arg1, Out].
+
+  negotiated_hashsign[Arg0, Arg1, Arg2, Arg3, Out] :- tls_dtls_gen_connection:negotiated_hashsign[Arg0, Arg1, Arg2, Arg3, Out].
+
+  renegotiation[Arg0, Out] :- tls_dtls_gen_connection:renegotiation[Arg0, Out].
+
+  renegotiation[Arg0, Arg1, Out] :- tls_dtls_gen_connection:renegotiation[Arg0, Arg1, Out].
+
+  user_hello[Arg0, Arg1, Arg2, Out] :- tls_dtls_gen_connection:user_hello[Arg0, Arg1, Arg2, Out].
+
+}.

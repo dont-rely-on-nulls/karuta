@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_comment_scan] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_comment_scan, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/syntax_tools-3.2.2.2/ebin"]] {
+    file[_, _].
+    join_lines[_, _].
+    scan_lines[_, _].
+    string[_, _].
+  }.
+
+  file[Arg0, Out] :- erl_comment_scan:file[Arg0, Out].
+
+  join_lines[Arg0, Out] :- erl_comment_scan:join_lines[Arg0, Out].
+
+  scan_lines[Arg0, Out] :- erl_comment_scan:scan_lines[Arg0, Out].
+
+  string[Arg0, Out] :- erl_comment_scan:string[Arg0, Out].
+
+}.

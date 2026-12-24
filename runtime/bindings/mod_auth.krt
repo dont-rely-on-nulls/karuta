@@ -1,0 +1,105 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mod_auth] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mod_auth, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    add_group_member[_, _, _, _].
+    add_group_member[_, _, _, _, _].
+    add_group_member[_, _, _, _, _, _].
+    add_user[_, _, _].
+    add_user[_, _, _, _, _, _].
+    add_user[_, _, _, _, _, _, _].
+    delete_group[_, _, _].
+    delete_group[_, _, _, _].
+    delete_group[_, _, _, _, _].
+    delete_group_member[_, _, _, _].
+    delete_group_member[_, _, _, _, _].
+    delete_group_member[_, _, _, _, _, _].
+    delete_user[_, _, _].
+    delete_user[_, _, _, _].
+    delete_user[_, _, _, _, _].
+    do[_, _].
+    get_user[_, _, _].
+    get_user[_, _, _, _].
+    get_user[_, _, _, _, _].
+    list_group_members[_, _, _].
+    list_group_members[_, _, _, _].
+    list_group_members[_, _, _, _, _].
+    list_groups[_, _].
+    list_groups[_, _, _].
+    list_groups[_, _, _, _].
+    list_users[_, _].
+    list_users[_, _, _].
+    list_users[_, _, _, _].
+    remove[_, _].
+    store[_, _, _].
+    update_password[_, _, _, _, _, _].
+    update_password[_, _, _, _, _, _, _].
+  }.
+
+  add_group_member[Arg0, Arg1, Arg2, Out] :- mod_auth:add_group_member[Arg0, Arg1, Arg2, Out].
+
+  add_group_member[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth:add_group_member[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth:add_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  add_user[Arg0, Arg1, Out] :- mod_auth:add_user[Arg0, Arg1, Out].
+
+  add_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth:add_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  add_user[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mod_auth:add_user[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  delete_group[Arg0, Arg1, Out] :- mod_auth:delete_group[Arg0, Arg1, Out].
+
+  delete_group[Arg0, Arg1, Arg2, Out] :- mod_auth:delete_group[Arg0, Arg1, Arg2, Out].
+
+  delete_group[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth:delete_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  delete_group_member[Arg0, Arg1, Arg2, Out] :- mod_auth:delete_group_member[Arg0, Arg1, Arg2, Out].
+
+  delete_group_member[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth:delete_group_member[Arg0, Arg1, Arg2, Arg3, Out].
+
+  delete_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth:delete_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  delete_user[Arg0, Arg1, Out] :- mod_auth:delete_user[Arg0, Arg1, Out].
+
+  delete_user[Arg0, Arg1, Arg2, Out] :- mod_auth:delete_user[Arg0, Arg1, Arg2, Out].
+
+  delete_user[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth:delete_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+  do[Arg0, Out] :- mod_auth:do[Arg0, Out].
+
+  get_user[Arg0, Arg1, Out] :- mod_auth:get_user[Arg0, Arg1, Out].
+
+  get_user[Arg0, Arg1, Arg2, Out] :- mod_auth:get_user[Arg0, Arg1, Arg2, Out].
+
+  get_user[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth:get_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+  list_group_members[Arg0, Arg1, Out] :- mod_auth:list_group_members[Arg0, Arg1, Out].
+
+  list_group_members[Arg0, Arg1, Arg2, Out] :- mod_auth:list_group_members[Arg0, Arg1, Arg2, Out].
+
+  list_group_members[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth:list_group_members[Arg0, Arg1, Arg2, Arg3, Out].
+
+  list_groups[Arg0, Out] :- mod_auth:list_groups[Arg0, Out].
+
+  list_groups[Arg0, Arg1, Out] :- mod_auth:list_groups[Arg0, Arg1, Out].
+
+  list_groups[Arg0, Arg1, Arg2, Out] :- mod_auth:list_groups[Arg0, Arg1, Arg2, Out].
+
+  list_users[Arg0, Out] :- mod_auth:list_users[Arg0, Out].
+
+  list_users[Arg0, Arg1, Out] :- mod_auth:list_users[Arg0, Arg1, Out].
+
+  list_users[Arg0, Arg1, Arg2, Out] :- mod_auth:list_users[Arg0, Arg1, Arg2, Out].
+
+  remove[Arg0, Out] :- mod_auth:remove[Arg0, Out].
+
+  store[Arg0, Arg1, Out] :- mod_auth:store[Arg0, Arg1, Out].
+
+  update_password[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth:update_password[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  update_password[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mod_auth:update_password[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+}.

@@ -1,0 +1,111 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[digraph] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[digraph, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    add_edge[_, _, _, _].
+    add_edge[_, _, _, _, _].
+    add_edge[_, _, _, _, _, _].
+    add_vertex[_, _].
+    add_vertex[_, _, _].
+    add_vertex[_, _, _, _].
+    del_edge[_, _, _].
+    del_edges[_, _, _].
+    del_path[_, _, _, _].
+    del_vertex[_, _, _].
+    del_vertices[_, _, _].
+    delete[_, _].
+    edge[_, _, _].
+    edges[_, _].
+    edges[_, _, _].
+    get_cycle[_, _, _].
+    get_path[_, _, _, _].
+    get_short_cycle[_, _, _].
+    get_short_path[_, _, _, _].
+    in_degree[_, _, _].
+    in_edges[_, _, _].
+    in_neighbours[_, _, _].
+    info[_, _].
+    new[_].
+    new[_, _].
+    no_edges[_, _].
+    no_vertices[_, _].
+    out_degree[_, _, _].
+    out_edges[_, _, _].
+    out_neighbours[_, _, _].
+    sink_vertices[_, _].
+    source_vertices[_, _].
+    vertex[_, _, _].
+    vertices[_, _].
+  }.
+
+  add_edge[Arg0, Arg1, Arg2, Out] :- digraph:add_edge[Arg0, Arg1, Arg2, Out].
+
+  add_edge[Arg0, Arg1, Arg2, Arg3, Out] :- digraph:add_edge[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add_edge[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- digraph:add_edge[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  add_vertex[Arg0, Out] :- digraph:add_vertex[Arg0, Out].
+
+  add_vertex[Arg0, Arg1, Out] :- digraph:add_vertex[Arg0, Arg1, Out].
+
+  add_vertex[Arg0, Arg1, Arg2, Out] :- digraph:add_vertex[Arg0, Arg1, Arg2, Out].
+
+  del_edge[Arg0, Arg1, Out] :- digraph:del_edge[Arg0, Arg1, Out].
+
+  del_edges[Arg0, Arg1, Out] :- digraph:del_edges[Arg0, Arg1, Out].
+
+  del_path[Arg0, Arg1, Arg2, Out] :- digraph:del_path[Arg0, Arg1, Arg2, Out].
+
+  del_vertex[Arg0, Arg1, Out] :- digraph:del_vertex[Arg0, Arg1, Out].
+
+  del_vertices[Arg0, Arg1, Out] :- digraph:del_vertices[Arg0, Arg1, Out].
+
+  delete[Arg0, Out] :- digraph:delete[Arg0, Out].
+
+  edge[Arg0, Arg1, Out] :- digraph:edge[Arg0, Arg1, Out].
+
+  edges[Arg0, Out] :- digraph:edges[Arg0, Out].
+
+  edges[Arg0, Arg1, Out] :- digraph:edges[Arg0, Arg1, Out].
+
+  get_cycle[Arg0, Arg1, Out] :- digraph:get_cycle[Arg0, Arg1, Out].
+
+  get_path[Arg0, Arg1, Arg2, Out] :- digraph:get_path[Arg0, Arg1, Arg2, Out].
+
+  get_short_cycle[Arg0, Arg1, Out] :- digraph:get_short_cycle[Arg0, Arg1, Out].
+
+  get_short_path[Arg0, Arg1, Arg2, Out] :- digraph:get_short_path[Arg0, Arg1, Arg2, Out].
+
+  in_degree[Arg0, Arg1, Out] :- digraph:in_degree[Arg0, Arg1, Out].
+
+  in_edges[Arg0, Arg1, Out] :- digraph:in_edges[Arg0, Arg1, Out].
+
+  in_neighbours[Arg0, Arg1, Out] :- digraph:in_neighbours[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- digraph:info[Arg0, Out].
+
+  new[Out] :- digraph:new[Out].
+
+  new[Arg0, Out] :- digraph:new[Arg0, Out].
+
+  no_edges[Arg0, Out] :- digraph:no_edges[Arg0, Out].
+
+  no_vertices[Arg0, Out] :- digraph:no_vertices[Arg0, Out].
+
+  out_degree[Arg0, Arg1, Out] :- digraph:out_degree[Arg0, Arg1, Out].
+
+  out_edges[Arg0, Arg1, Out] :- digraph:out_edges[Arg0, Arg1, Out].
+
+  out_neighbours[Arg0, Arg1, Out] :- digraph:out_neighbours[Arg0, Arg1, Out].
+
+  sink_vertices[Arg0, Out] :- digraph:sink_vertices[Arg0, Out].
+
+  source_vertices[Arg0, Out] :- digraph:source_vertices[Arg0, Out].
+
+  vertex[Arg0, Arg1, Out] :- digraph:vertex[Arg0, Arg1, Out].
+
+  vertices[Arg0, Out] :- digraph:vertices[Arg0, Out].
+
+}.

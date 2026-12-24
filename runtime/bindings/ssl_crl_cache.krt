@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_crl_cache] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_crl_cache, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    delete[_, _].
+    fresh_crl[_, _, _].
+    insert[_, _].
+    insert[_, _, _].
+    lookup[_, _, _, _].
+    select[_, _, _].
+  }.
+
+  delete[Arg0, Out] :- ssl_crl_cache:delete[Arg0, Out].
+
+  fresh_crl[Arg0, Arg1, Out] :- ssl_crl_cache:fresh_crl[Arg0, Arg1, Out].
+
+  insert[Arg0, Out] :- ssl_crl_cache:insert[Arg0, Out].
+
+  insert[Arg0, Arg1, Out] :- ssl_crl_cache:insert[Arg0, Arg1, Out].
+
+  lookup[Arg0, Arg1, Arg2, Out] :- ssl_crl_cache:lookup[Arg0, Arg1, Arg2, Out].
+
+  select[Arg0, Arg1, Out] :- ssl_crl_cache:select[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pubkey_pem] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pubkey_pem, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    cipher[_, _, _, _].
+    decipher[_, _, _].
+    decode[_, _].
+    encode[_, _].
+  }.
+
+  cipher[Arg0, Arg1, Arg2, Out] :- pubkey_pem:cipher[Arg0, Arg1, Arg2, Out].
+
+  decipher[Arg0, Arg1, Out] :- pubkey_pem:decipher[Arg0, Arg1, Out].
+
+  decode[Arg0, Out] :- pubkey_pem:decode[Arg0, Out].
+
+  encode[Arg0, Out] :- pubkey_pem:encode[Arg0, Out].
+
+}.

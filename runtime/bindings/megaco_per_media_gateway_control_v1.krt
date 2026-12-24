@@ -1,0 +1,669 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_per_media_gateway_control_v1] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_per_media_gateway_control_v1, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    bit_string_format[_].
+    dec_ActionReply[_, _].
+    dec_ActionRequest[_, _].
+    dec_AmmDescriptor[_, _].
+    dec_AmmRequest[_, _].
+    dec_AmmsReply[_, _].
+    dec_AuditDescriptor[_, _].
+    dec_AuditReply[_, _].
+    dec_AuditRequest[_, _].
+    dec_AuditResult[_, _].
+    dec_AuditReturnParameter[_, _].
+    dec_AuthData[_, _].
+    dec_AuthenticationHeader[_, _].
+    dec_Command[_, _].
+    dec_CommandReply[_, _].
+    dec_CommandRequest[_, _].
+    dec_ContextAttrAuditRequest[_, _].
+    dec_ContextID[_, _].
+    dec_ContextRequest[_, _].
+    dec_DigitMapDescriptor[_, _].
+    dec_DigitMapName[_, _].
+    dec_DigitMapValue[_, _].
+    dec_DomainName[_, _].
+    dec_ErrorCode[_, _].
+    dec_ErrorDescriptor[_, _].
+    dec_ErrorText[_, _].
+    dec_EventBufferControl[_, _].
+    dec_EventBufferDescriptor[_, _].
+    dec_EventDM[_, _].
+    dec_EventName[_, _].
+    dec_EventParameter[_, _].
+    dec_EventSpec[_, _].
+    dec_EventsDescriptor[_, _].
+    dec_H221NonStandard[_, _].
+    dec_IP4Address[_, _].
+    dec_IP6Address[_, _].
+    dec_LocalControlDescriptor[_, _].
+    dec_LocalRemoteDescriptor[_, _].
+    dec_MId[_, _].
+    dec_MediaDescriptor[_, _].
+    dec_MegacoMessage[_, _].
+    dec_Message[_, _].
+    dec_ModemDescriptor[_, _].
+    dec_ModemType[_, _].
+    dec_MuxDescriptor[_, _].
+    dec_MuxType[_, _].
+    dec_Name[_, _].
+    dec_NonStandardData[_, _].
+    dec_NonStandardIdentifier[_, _].
+    dec_NotifyCompletion[_, _].
+    dec_NotifyReply[_, _].
+    dec_NotifyRequest[_, _].
+    dec_ObservedEvent[_, _].
+    dec_ObservedEventsDescriptor[_, _].
+    dec_PackagesDescriptor[_, _].
+    dec_PackagesItem[_, _].
+    dec_PathName[_, _].
+    dec_PkgdName[_, _].
+    dec_PropertyGroup[_, _].
+    dec_PropertyParm[_, _].
+    dec_Relation[_, _].
+    dec_RequestID[_, _].
+    dec_RequestedActions[_, _].
+    dec_RequestedEvent[_, _].
+    dec_SecondEventsDescriptor[_, _].
+    dec_SecondRequestedActions[_, _].
+    dec_SecondRequestedEvent[_, _].
+    dec_SecurityParmIndex[_, _].
+    dec_SeqSigList[_, _].
+    dec_SequenceNum[_, _].
+    dec_ServiceChangeAddress[_, _].
+    dec_ServiceChangeMethod[_, _].
+    dec_ServiceChangeParm[_, _].
+    dec_ServiceChangeProfile[_, _].
+    dec_ServiceChangeReply[_, _].
+    dec_ServiceChangeRequest[_, _].
+    dec_ServiceChangeResParm[_, _].
+    dec_ServiceChangeResult[_, _].
+    dec_ServiceState[_, _].
+    dec_SigParameter[_, _].
+    dec_Signal[_, _].
+    dec_SignalName[_, _].
+    dec_SignalRequest[_, _].
+    dec_SignalType[_, _].
+    dec_SignalsDescriptor[_, _].
+    dec_StatisticsDescriptor[_, _].
+    dec_StatisticsParameter[_, _].
+    dec_StreamDescriptor[_, _].
+    dec_StreamID[_, _].
+    dec_StreamMode[_, _].
+    dec_StreamParms[_, _].
+    dec_SubtractRequest[_, _].
+    dec_TerminationAudit[_, _].
+    dec_TerminationID[_, _].
+    dec_TerminationIDList[_, _].
+    dec_TerminationStateDescriptor[_, _].
+    dec_TimeNotation[_, _].
+    dec_TopologyRequest[_, _].
+    dec_Transaction[_, _].
+    dec_TransactionAck[_, _].
+    dec_TransactionId[_, _].
+    dec_TransactionPending[_, _].
+    dec_TransactionReply[_, _].
+    dec_TransactionRequest[_, _].
+    dec_TransactionResponseAck[_, _].
+    dec_Value[_, _].
+    dec_WildcardField[_, _].
+    decode[_, _, _].
+    'dialyzer-suppressions'[_, _].
+    enc_ActionReply[_, _].
+    enc_ActionRequest[_, _].
+    enc_AmmDescriptor[_, _].
+    enc_AmmRequest[_, _].
+    enc_AmmsReply[_, _].
+    enc_AuditDescriptor[_, _].
+    enc_AuditReply[_, _].
+    enc_AuditRequest[_, _].
+    enc_AuditResult[_, _].
+    enc_AuditReturnParameter[_, _].
+    enc_AuthData[_, _].
+    enc_AuthenticationHeader[_, _].
+    enc_Command[_, _].
+    enc_CommandReply[_, _].
+    enc_CommandRequest[_, _].
+    enc_ContextAttrAuditRequest[_, _].
+    enc_ContextID[_, _].
+    enc_ContextRequest[_, _].
+    enc_DigitMapDescriptor[_, _].
+    enc_DigitMapName[_, _].
+    enc_DigitMapValue[_, _].
+    enc_DomainName[_, _].
+    enc_ErrorCode[_, _].
+    enc_ErrorDescriptor[_, _].
+    enc_ErrorText[_, _].
+    enc_EventBufferControl[_, _].
+    enc_EventBufferDescriptor[_, _].
+    enc_EventDM[_, _].
+    enc_EventName[_, _].
+    enc_EventParameter[_, _].
+    enc_EventSpec[_, _].
+    enc_EventsDescriptor[_, _].
+    enc_H221NonStandard[_, _].
+    enc_IP4Address[_, _].
+    enc_IP6Address[_, _].
+    enc_LocalControlDescriptor[_, _].
+    enc_LocalRemoteDescriptor[_, _].
+    enc_MId[_, _].
+    enc_MediaDescriptor[_, _].
+    enc_MegacoMessage[_, _].
+    enc_Message[_, _].
+    enc_ModemDescriptor[_, _].
+    enc_ModemType[_, _].
+    enc_MuxDescriptor[_, _].
+    enc_MuxType[_, _].
+    enc_Name[_, _].
+    enc_NonStandardData[_, _].
+    enc_NonStandardIdentifier[_, _].
+    enc_NotifyCompletion[_, _].
+    enc_NotifyReply[_, _].
+    enc_NotifyRequest[_, _].
+    enc_ObservedEvent[_, _].
+    enc_ObservedEventsDescriptor[_, _].
+    enc_PackagesDescriptor[_, _].
+    enc_PackagesItem[_, _].
+    enc_PathName[_, _].
+    enc_PkgdName[_, _].
+    enc_PropertyGroup[_, _].
+    enc_PropertyParm[_, _].
+    enc_Relation[_, _].
+    enc_RequestID[_, _].
+    enc_RequestedActions[_, _].
+    enc_RequestedEvent[_, _].
+    enc_SecondEventsDescriptor[_, _].
+    enc_SecondRequestedActions[_, _].
+    enc_SecondRequestedEvent[_, _].
+    enc_SecurityParmIndex[_, _].
+    enc_SeqSigList[_, _].
+    enc_SequenceNum[_, _].
+    enc_ServiceChangeAddress[_, _].
+    enc_ServiceChangeMethod[_, _].
+    enc_ServiceChangeParm[_, _].
+    enc_ServiceChangeProfile[_, _].
+    enc_ServiceChangeReply[_, _].
+    enc_ServiceChangeRequest[_, _].
+    enc_ServiceChangeResParm[_, _].
+    enc_ServiceChangeResult[_, _].
+    enc_ServiceState[_, _].
+    enc_SigParameter[_, _].
+    enc_Signal[_, _].
+    enc_SignalName[_, _].
+    enc_SignalRequest[_, _].
+    enc_SignalType[_, _].
+    enc_SignalsDescriptor[_, _].
+    enc_StatisticsDescriptor[_, _].
+    enc_StatisticsParameter[_, _].
+    enc_StreamDescriptor[_, _].
+    enc_StreamID[_, _].
+    enc_StreamMode[_, _].
+    enc_StreamParms[_, _].
+    enc_SubtractRequest[_, _].
+    enc_TerminationAudit[_, _].
+    enc_TerminationID[_, _].
+    enc_TerminationIDList[_, _].
+    enc_TerminationStateDescriptor[_, _].
+    enc_TimeNotation[_, _].
+    enc_TopologyRequest[_, _].
+    enc_Transaction[_, _].
+    enc_TransactionAck[_, _].
+    enc_TransactionId[_, _].
+    enc_TransactionPending[_, _].
+    enc_TransactionReply[_, _].
+    enc_TransactionRequest[_, _].
+    enc_TransactionResponseAck[_, _].
+    enc_Value[_, _].
+    enc_WildcardField[_, _].
+    encode[_, _, _].
+    encoding_rule[_].
+    info[_].
+    legacy_erlang_types[_].
+    maps[_].
+  }.
+
+  bit_string_format[Out] :- megaco_per_media_gateway_control_v1:bit_string_format[Out].
+
+  dec_ActionReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ActionReply[Arg0, Out].
+
+  dec_ActionRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ActionRequest[Arg0, Out].
+
+  dec_AmmDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AmmDescriptor[Arg0, Out].
+
+  dec_AmmRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AmmRequest[Arg0, Out].
+
+  dec_AmmsReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AmmsReply[Arg0, Out].
+
+  dec_AuditDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AuditDescriptor[Arg0, Out].
+
+  dec_AuditReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AuditReply[Arg0, Out].
+
+  dec_AuditRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AuditRequest[Arg0, Out].
+
+  dec_AuditResult[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AuditResult[Arg0, Out].
+
+  dec_AuditReturnParameter[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AuditReturnParameter[Arg0, Out].
+
+  dec_AuthData[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AuthData[Arg0, Out].
+
+  dec_AuthenticationHeader[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_AuthenticationHeader[Arg0, Out].
+
+  dec_Command[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_Command[Arg0, Out].
+
+  dec_CommandReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_CommandReply[Arg0, Out].
+
+  dec_CommandRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_CommandRequest[Arg0, Out].
+
+  dec_ContextAttrAuditRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ContextAttrAuditRequest[Arg0, Out].
+
+  dec_ContextID[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ContextID[Arg0, Out].
+
+  dec_ContextRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ContextRequest[Arg0, Out].
+
+  dec_DigitMapDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_DigitMapDescriptor[Arg0, Out].
+
+  dec_DigitMapName[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_DigitMapName[Arg0, Out].
+
+  dec_DigitMapValue[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_DigitMapValue[Arg0, Out].
+
+  dec_DomainName[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_DomainName[Arg0, Out].
+
+  dec_ErrorCode[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ErrorCode[Arg0, Out].
+
+  dec_ErrorDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ErrorDescriptor[Arg0, Out].
+
+  dec_ErrorText[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ErrorText[Arg0, Out].
+
+  dec_EventBufferControl[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_EventBufferControl[Arg0, Out].
+
+  dec_EventBufferDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_EventBufferDescriptor[Arg0, Out].
+
+  dec_EventDM[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_EventDM[Arg0, Out].
+
+  dec_EventName[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_EventName[Arg0, Out].
+
+  dec_EventParameter[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_EventParameter[Arg0, Out].
+
+  dec_EventSpec[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_EventSpec[Arg0, Out].
+
+  dec_EventsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_EventsDescriptor[Arg0, Out].
+
+  dec_H221NonStandard[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_H221NonStandard[Arg0, Out].
+
+  dec_IP4Address[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_IP4Address[Arg0, Out].
+
+  dec_IP6Address[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_IP6Address[Arg0, Out].
+
+  dec_LocalControlDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_LocalControlDescriptor[Arg0, Out].
+
+  dec_LocalRemoteDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_LocalRemoteDescriptor[Arg0, Out].
+
+  dec_MId[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_MId[Arg0, Out].
+
+  dec_MediaDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_MediaDescriptor[Arg0, Out].
+
+  dec_MegacoMessage[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_MegacoMessage[Arg0, Out].
+
+  dec_Message[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_Message[Arg0, Out].
+
+  dec_ModemDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ModemDescriptor[Arg0, Out].
+
+  dec_ModemType[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ModemType[Arg0, Out].
+
+  dec_MuxDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_MuxDescriptor[Arg0, Out].
+
+  dec_MuxType[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_MuxType[Arg0, Out].
+
+  dec_Name[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_Name[Arg0, Out].
+
+  dec_NonStandardData[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_NonStandardData[Arg0, Out].
+
+  dec_NonStandardIdentifier[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_NonStandardIdentifier[Arg0, Out].
+
+  dec_NotifyCompletion[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_NotifyCompletion[Arg0, Out].
+
+  dec_NotifyReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_NotifyReply[Arg0, Out].
+
+  dec_NotifyRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_NotifyRequest[Arg0, Out].
+
+  dec_ObservedEvent[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ObservedEvent[Arg0, Out].
+
+  dec_ObservedEventsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ObservedEventsDescriptor[Arg0, Out].
+
+  dec_PackagesDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_PackagesDescriptor[Arg0, Out].
+
+  dec_PackagesItem[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_PackagesItem[Arg0, Out].
+
+  dec_PathName[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_PathName[Arg0, Out].
+
+  dec_PkgdName[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_PkgdName[Arg0, Out].
+
+  dec_PropertyGroup[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_PropertyGroup[Arg0, Out].
+
+  dec_PropertyParm[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_PropertyParm[Arg0, Out].
+
+  dec_Relation[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_Relation[Arg0, Out].
+
+  dec_RequestID[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_RequestID[Arg0, Out].
+
+  dec_RequestedActions[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_RequestedActions[Arg0, Out].
+
+  dec_RequestedEvent[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_RequestedEvent[Arg0, Out].
+
+  dec_SecondEventsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SecondEventsDescriptor[Arg0, Out].
+
+  dec_SecondRequestedActions[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SecondRequestedActions[Arg0, Out].
+
+  dec_SecondRequestedEvent[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SecondRequestedEvent[Arg0, Out].
+
+  dec_SecurityParmIndex[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SecurityParmIndex[Arg0, Out].
+
+  dec_SeqSigList[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SeqSigList[Arg0, Out].
+
+  dec_SequenceNum[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SequenceNum[Arg0, Out].
+
+  dec_ServiceChangeAddress[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceChangeAddress[Arg0, Out].
+
+  dec_ServiceChangeMethod[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceChangeMethod[Arg0, Out].
+
+  dec_ServiceChangeParm[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceChangeParm[Arg0, Out].
+
+  dec_ServiceChangeProfile[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceChangeProfile[Arg0, Out].
+
+  dec_ServiceChangeReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceChangeReply[Arg0, Out].
+
+  dec_ServiceChangeRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceChangeRequest[Arg0, Out].
+
+  dec_ServiceChangeResParm[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceChangeResParm[Arg0, Out].
+
+  dec_ServiceChangeResult[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceChangeResult[Arg0, Out].
+
+  dec_ServiceState[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_ServiceState[Arg0, Out].
+
+  dec_SigParameter[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SigParameter[Arg0, Out].
+
+  dec_Signal[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_Signal[Arg0, Out].
+
+  dec_SignalName[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SignalName[Arg0, Out].
+
+  dec_SignalRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SignalRequest[Arg0, Out].
+
+  dec_SignalType[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SignalType[Arg0, Out].
+
+  dec_SignalsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SignalsDescriptor[Arg0, Out].
+
+  dec_StatisticsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_StatisticsDescriptor[Arg0, Out].
+
+  dec_StatisticsParameter[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_StatisticsParameter[Arg0, Out].
+
+  dec_StreamDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_StreamDescriptor[Arg0, Out].
+
+  dec_StreamID[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_StreamID[Arg0, Out].
+
+  dec_StreamMode[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_StreamMode[Arg0, Out].
+
+  dec_StreamParms[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_StreamParms[Arg0, Out].
+
+  dec_SubtractRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_SubtractRequest[Arg0, Out].
+
+  dec_TerminationAudit[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TerminationAudit[Arg0, Out].
+
+  dec_TerminationID[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TerminationID[Arg0, Out].
+
+  dec_TerminationIDList[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TerminationIDList[Arg0, Out].
+
+  dec_TerminationStateDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TerminationStateDescriptor[Arg0, Out].
+
+  dec_TimeNotation[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TimeNotation[Arg0, Out].
+
+  dec_TopologyRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TopologyRequest[Arg0, Out].
+
+  dec_Transaction[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_Transaction[Arg0, Out].
+
+  dec_TransactionAck[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TransactionAck[Arg0, Out].
+
+  dec_TransactionId[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TransactionId[Arg0, Out].
+
+  dec_TransactionPending[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TransactionPending[Arg0, Out].
+
+  dec_TransactionReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TransactionReply[Arg0, Out].
+
+  dec_TransactionRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TransactionRequest[Arg0, Out].
+
+  dec_TransactionResponseAck[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_TransactionResponseAck[Arg0, Out].
+
+  dec_Value[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_Value[Arg0, Out].
+
+  dec_WildcardField[Arg0, Out] :- megaco_per_media_gateway_control_v1:dec_WildcardField[Arg0, Out].
+
+  decode[Arg0, Arg1, Out] :- megaco_per_media_gateway_control_v1:decode[Arg0, Arg1, Out].
+
+  'dialyzer-suppressions'[Arg0, Out] :- megaco_per_media_gateway_control_v1:'dialyzer-suppressions'[Arg0, Out].
+
+  enc_ActionReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ActionReply[Arg0, Out].
+
+  enc_ActionRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ActionRequest[Arg0, Out].
+
+  enc_AmmDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AmmDescriptor[Arg0, Out].
+
+  enc_AmmRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AmmRequest[Arg0, Out].
+
+  enc_AmmsReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AmmsReply[Arg0, Out].
+
+  enc_AuditDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AuditDescriptor[Arg0, Out].
+
+  enc_AuditReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AuditReply[Arg0, Out].
+
+  enc_AuditRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AuditRequest[Arg0, Out].
+
+  enc_AuditResult[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AuditResult[Arg0, Out].
+
+  enc_AuditReturnParameter[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AuditReturnParameter[Arg0, Out].
+
+  enc_AuthData[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AuthData[Arg0, Out].
+
+  enc_AuthenticationHeader[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_AuthenticationHeader[Arg0, Out].
+
+  enc_Command[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_Command[Arg0, Out].
+
+  enc_CommandReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_CommandReply[Arg0, Out].
+
+  enc_CommandRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_CommandRequest[Arg0, Out].
+
+  enc_ContextAttrAuditRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ContextAttrAuditRequest[Arg0, Out].
+
+  enc_ContextID[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ContextID[Arg0, Out].
+
+  enc_ContextRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ContextRequest[Arg0, Out].
+
+  enc_DigitMapDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_DigitMapDescriptor[Arg0, Out].
+
+  enc_DigitMapName[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_DigitMapName[Arg0, Out].
+
+  enc_DigitMapValue[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_DigitMapValue[Arg0, Out].
+
+  enc_DomainName[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_DomainName[Arg0, Out].
+
+  enc_ErrorCode[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ErrorCode[Arg0, Out].
+
+  enc_ErrorDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ErrorDescriptor[Arg0, Out].
+
+  enc_ErrorText[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ErrorText[Arg0, Out].
+
+  enc_EventBufferControl[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_EventBufferControl[Arg0, Out].
+
+  enc_EventBufferDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_EventBufferDescriptor[Arg0, Out].
+
+  enc_EventDM[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_EventDM[Arg0, Out].
+
+  enc_EventName[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_EventName[Arg0, Out].
+
+  enc_EventParameter[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_EventParameter[Arg0, Out].
+
+  enc_EventSpec[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_EventSpec[Arg0, Out].
+
+  enc_EventsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_EventsDescriptor[Arg0, Out].
+
+  enc_H221NonStandard[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_H221NonStandard[Arg0, Out].
+
+  enc_IP4Address[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_IP4Address[Arg0, Out].
+
+  enc_IP6Address[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_IP6Address[Arg0, Out].
+
+  enc_LocalControlDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_LocalControlDescriptor[Arg0, Out].
+
+  enc_LocalRemoteDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_LocalRemoteDescriptor[Arg0, Out].
+
+  enc_MId[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_MId[Arg0, Out].
+
+  enc_MediaDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_MediaDescriptor[Arg0, Out].
+
+  enc_MegacoMessage[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_MegacoMessage[Arg0, Out].
+
+  enc_Message[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_Message[Arg0, Out].
+
+  enc_ModemDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ModemDescriptor[Arg0, Out].
+
+  enc_ModemType[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ModemType[Arg0, Out].
+
+  enc_MuxDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_MuxDescriptor[Arg0, Out].
+
+  enc_MuxType[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_MuxType[Arg0, Out].
+
+  enc_Name[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_Name[Arg0, Out].
+
+  enc_NonStandardData[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_NonStandardData[Arg0, Out].
+
+  enc_NonStandardIdentifier[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_NonStandardIdentifier[Arg0, Out].
+
+  enc_NotifyCompletion[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_NotifyCompletion[Arg0, Out].
+
+  enc_NotifyReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_NotifyReply[Arg0, Out].
+
+  enc_NotifyRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_NotifyRequest[Arg0, Out].
+
+  enc_ObservedEvent[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ObservedEvent[Arg0, Out].
+
+  enc_ObservedEventsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ObservedEventsDescriptor[Arg0, Out].
+
+  enc_PackagesDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_PackagesDescriptor[Arg0, Out].
+
+  enc_PackagesItem[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_PackagesItem[Arg0, Out].
+
+  enc_PathName[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_PathName[Arg0, Out].
+
+  enc_PkgdName[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_PkgdName[Arg0, Out].
+
+  enc_PropertyGroup[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_PropertyGroup[Arg0, Out].
+
+  enc_PropertyParm[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_PropertyParm[Arg0, Out].
+
+  enc_Relation[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_Relation[Arg0, Out].
+
+  enc_RequestID[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_RequestID[Arg0, Out].
+
+  enc_RequestedActions[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_RequestedActions[Arg0, Out].
+
+  enc_RequestedEvent[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_RequestedEvent[Arg0, Out].
+
+  enc_SecondEventsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SecondEventsDescriptor[Arg0, Out].
+
+  enc_SecondRequestedActions[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SecondRequestedActions[Arg0, Out].
+
+  enc_SecondRequestedEvent[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SecondRequestedEvent[Arg0, Out].
+
+  enc_SecurityParmIndex[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SecurityParmIndex[Arg0, Out].
+
+  enc_SeqSigList[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SeqSigList[Arg0, Out].
+
+  enc_SequenceNum[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SequenceNum[Arg0, Out].
+
+  enc_ServiceChangeAddress[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceChangeAddress[Arg0, Out].
+
+  enc_ServiceChangeMethod[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceChangeMethod[Arg0, Out].
+
+  enc_ServiceChangeParm[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceChangeParm[Arg0, Out].
+
+  enc_ServiceChangeProfile[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceChangeProfile[Arg0, Out].
+
+  enc_ServiceChangeReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceChangeReply[Arg0, Out].
+
+  enc_ServiceChangeRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceChangeRequest[Arg0, Out].
+
+  enc_ServiceChangeResParm[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceChangeResParm[Arg0, Out].
+
+  enc_ServiceChangeResult[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceChangeResult[Arg0, Out].
+
+  enc_ServiceState[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_ServiceState[Arg0, Out].
+
+  enc_SigParameter[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SigParameter[Arg0, Out].
+
+  enc_Signal[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_Signal[Arg0, Out].
+
+  enc_SignalName[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SignalName[Arg0, Out].
+
+  enc_SignalRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SignalRequest[Arg0, Out].
+
+  enc_SignalType[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SignalType[Arg0, Out].
+
+  enc_SignalsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SignalsDescriptor[Arg0, Out].
+
+  enc_StatisticsDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_StatisticsDescriptor[Arg0, Out].
+
+  enc_StatisticsParameter[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_StatisticsParameter[Arg0, Out].
+
+  enc_StreamDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_StreamDescriptor[Arg0, Out].
+
+  enc_StreamID[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_StreamID[Arg0, Out].
+
+  enc_StreamMode[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_StreamMode[Arg0, Out].
+
+  enc_StreamParms[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_StreamParms[Arg0, Out].
+
+  enc_SubtractRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_SubtractRequest[Arg0, Out].
+
+  enc_TerminationAudit[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TerminationAudit[Arg0, Out].
+
+  enc_TerminationID[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TerminationID[Arg0, Out].
+
+  enc_TerminationIDList[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TerminationIDList[Arg0, Out].
+
+  enc_TerminationStateDescriptor[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TerminationStateDescriptor[Arg0, Out].
+
+  enc_TimeNotation[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TimeNotation[Arg0, Out].
+
+  enc_TopologyRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TopologyRequest[Arg0, Out].
+
+  enc_Transaction[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_Transaction[Arg0, Out].
+
+  enc_TransactionAck[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TransactionAck[Arg0, Out].
+
+  enc_TransactionId[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TransactionId[Arg0, Out].
+
+  enc_TransactionPending[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TransactionPending[Arg0, Out].
+
+  enc_TransactionReply[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TransactionReply[Arg0, Out].
+
+  enc_TransactionRequest[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TransactionRequest[Arg0, Out].
+
+  enc_TransactionResponseAck[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_TransactionResponseAck[Arg0, Out].
+
+  enc_Value[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_Value[Arg0, Out].
+
+  enc_WildcardField[Arg0, Out] :- megaco_per_media_gateway_control_v1:enc_WildcardField[Arg0, Out].
+
+  encode[Arg0, Arg1, Out] :- megaco_per_media_gateway_control_v1:encode[Arg0, Arg1, Out].
+
+  encoding_rule[Out] :- megaco_per_media_gateway_control_v1:encoding_rule[Out].
+
+  info[Out] :- megaco_per_media_gateway_control_v1:info[Out].
+
+  legacy_erlang_types[Out] :- megaco_per_media_gateway_control_v1:legacy_erlang_types[Out].
+
+  maps[Out] :- megaco_per_media_gateway_control_v1:maps[Out].
+
+}.

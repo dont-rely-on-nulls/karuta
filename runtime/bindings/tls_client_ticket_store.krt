@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_client_ticket_store] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_client_ticket_store, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    code_change[_, _, _, _].
+    find_ticket[_, _, _, _, _, _].
+    format_status[_, _, _].
+    get_tickets[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    lock_tickets[_, _, _].
+    remove_tickets[_, _].
+    start_link[_, _, _].
+    store_ticket[_, _, _, _, _].
+    terminate[_, _, _].
+    unlock_tickets[_, _, _].
+    update_ticket[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- tls_client_ticket_store:code_change[Arg0, Arg1, Arg2, Out].
+
+  find_ticket[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_client_ticket_store:find_ticket[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  format_status[Arg0, Arg1, Out] :- tls_client_ticket_store:format_status[Arg0, Arg1, Out].
+
+  get_tickets[Arg0, Arg1, Out] :- tls_client_ticket_store:get_tickets[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- tls_client_ticket_store:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- tls_client_ticket_store:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- tls_client_ticket_store:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- tls_client_ticket_store:init[Arg0, Out].
+
+  lock_tickets[Arg0, Arg1, Out] :- tls_client_ticket_store:lock_tickets[Arg0, Arg1, Out].
+
+  remove_tickets[Arg0, Out] :- tls_client_ticket_store:remove_tickets[Arg0, Out].
+
+  start_link[Arg0, Arg1, Out] :- tls_client_ticket_store:start_link[Arg0, Arg1, Out].
+
+  store_ticket[Arg0, Arg1, Arg2, Arg3, Out] :- tls_client_ticket_store:store_ticket[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Arg1, Out] :- tls_client_ticket_store:terminate[Arg0, Arg1, Out].
+
+  unlock_tickets[Arg0, Arg1, Out] :- tls_client_ticket_store:unlock_tickets[Arg0, Arg1, Out].
+
+  update_ticket[Arg0, Arg1, Out] :- tls_client_ticket_store:update_ticket[Arg0, Arg1, Out].
+
+}.

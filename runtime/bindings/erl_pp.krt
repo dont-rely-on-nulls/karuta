@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_pp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_pp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    attribute[_, _].
+    attribute[_, _, _].
+    expr[_, _].
+    expr[_, _, _].
+    expr[_, _, _, _].
+    expr[_, _, _, _, _].
+    exprs[_, _].
+    exprs[_, _, _].
+    exprs[_, _, _, _].
+    form[_, _].
+    form[_, _, _].
+    function[_, _].
+    function[_, _, _].
+    guard[_, _].
+    guard[_, _, _].
+    legalize_vars[_, _].
+  }.
+
+  attribute[Arg0, Out] :- erl_pp:attribute[Arg0, Out].
+
+  attribute[Arg0, Arg1, Out] :- erl_pp:attribute[Arg0, Arg1, Out].
+
+  expr[Arg0, Out] :- erl_pp:expr[Arg0, Out].
+
+  expr[Arg0, Arg1, Out] :- erl_pp:expr[Arg0, Arg1, Out].
+
+  expr[Arg0, Arg1, Arg2, Out] :- erl_pp:expr[Arg0, Arg1, Arg2, Out].
+
+  expr[Arg0, Arg1, Arg2, Arg3, Out] :- erl_pp:expr[Arg0, Arg1, Arg2, Arg3, Out].
+
+  exprs[Arg0, Out] :- erl_pp:exprs[Arg0, Out].
+
+  exprs[Arg0, Arg1, Out] :- erl_pp:exprs[Arg0, Arg1, Out].
+
+  exprs[Arg0, Arg1, Arg2, Out] :- erl_pp:exprs[Arg0, Arg1, Arg2, Out].
+
+  form[Arg0, Out] :- erl_pp:form[Arg0, Out].
+
+  form[Arg0, Arg1, Out] :- erl_pp:form[Arg0, Arg1, Out].
+
+  function[Arg0, Out] :- erl_pp:function[Arg0, Out].
+
+  function[Arg0, Arg1, Out] :- erl_pp:function[Arg0, Arg1, Out].
+
+  guard[Arg0, Out] :- erl_pp:guard[Arg0, Out].
+
+  guard[Arg0, Arg1, Out] :- erl_pp:guard[Arg0, Arg1, Out].
+
+  legalize_vars[Arg0, Out] :- erl_pp:legalize_vars[Arg0, Out].
+
+}.

@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_logger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_logger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    error_report[_, _, _, _, _].
+    format[_, _].
+    log[_, _, _, _].
+  }.
+
+  error_report[Arg0, Arg1, Arg2, Arg3, Out] :- httpd_logger:error_report[Arg0, Arg1, Arg2, Arg3, Out].
+
+  format[Arg0, Out] :- httpd_logger:format[Arg0, Out].
+
+  log[Arg0, Arg1, Arg2, Out] :- httpd_logger:log[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,159 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[io_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[io_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    build_text[_, _].
+    build_text[_, _, _].
+    char_list[_, _].
+    chars_length[_, _].
+    collect_chars[_, _, _, _].
+    collect_chars[_, _, _, _, _].
+    collect_line[_, _, _, _].
+    collect_line[_, _, _, _, _].
+    deep_char_list[_, _].
+    deep_latin1_char_list[_, _].
+    deep_unicode_char_list[_, _].
+    format[_, _, _].
+    format[_, _, _, _].
+    format_prompt[_, _].
+    format_prompt[_, _, _].
+    fread[_, _, _].
+    fread[_, _, _, _].
+    fwrite[_, _, _].
+    fwrite[_, _, _, _].
+    get_until[_, _, _, _].
+    get_until[_, _, _, _, _].
+    indentation[_, _, _].
+    latin1_char_list[_, _].
+    limit_term[_, _, _].
+    nl[_].
+    print[_, _].
+    print[_, _, _, _, _].
+    printable_latin1_list[_, _].
+    printable_list[_, _].
+    printable_unicode_list[_, _].
+    quote_atom[_, _, _].
+    scan_format[_, _, _].
+    unscan_format[_, _].
+    write[_, _].
+    write[_, _, _].
+    write[_, _, _, _].
+    write_atom[_, _].
+    write_atom_as_latin1[_, _].
+    write_binary[_, _, _, _].
+    write_char[_, _].
+    write_char_as_latin1[_, _].
+    write_latin1_char[_, _].
+    write_latin1_string[_, _].
+    write_latin1_string[_, _, _].
+    write_string[_, _].
+    write_string[_, _, _].
+    write_string_as_latin1[_, _].
+    write_string_as_latin1[_, _, _].
+    write_unicode_char[_, _].
+    write_unicode_string[_, _].
+  }.
+
+  build_text[Arg0, Out] :- io_lib:build_text[Arg0, Out].
+
+  build_text[Arg0, Arg1, Out] :- io_lib:build_text[Arg0, Arg1, Out].
+
+  char_list[Arg0, Out] :- io_lib:char_list[Arg0, Out].
+
+  chars_length[Arg0, Out] :- io_lib:chars_length[Arg0, Out].
+
+  collect_chars[Arg0, Arg1, Arg2, Out] :- io_lib:collect_chars[Arg0, Arg1, Arg2, Out].
+
+  collect_chars[Arg0, Arg1, Arg2, Arg3, Out] :- io_lib:collect_chars[Arg0, Arg1, Arg2, Arg3, Out].
+
+  collect_line[Arg0, Arg1, Arg2, Out] :- io_lib:collect_line[Arg0, Arg1, Arg2, Out].
+
+  collect_line[Arg0, Arg1, Arg2, Arg3, Out] :- io_lib:collect_line[Arg0, Arg1, Arg2, Arg3, Out].
+
+  deep_char_list[Arg0, Out] :- io_lib:deep_char_list[Arg0, Out].
+
+  deep_latin1_char_list[Arg0, Out] :- io_lib:deep_latin1_char_list[Arg0, Out].
+
+  deep_unicode_char_list[Arg0, Out] :- io_lib:deep_unicode_char_list[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- io_lib:format[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- io_lib:format[Arg0, Arg1, Arg2, Out].
+
+  format_prompt[Arg0, Out] :- io_lib:format_prompt[Arg0, Out].
+
+  format_prompt[Arg0, Arg1, Out] :- io_lib:format_prompt[Arg0, Arg1, Out].
+
+  fread[Arg0, Arg1, Out] :- io_lib:fread[Arg0, Arg1, Out].
+
+  fread[Arg0, Arg1, Arg2, Out] :- io_lib:fread[Arg0, Arg1, Arg2, Out].
+
+  fwrite[Arg0, Arg1, Out] :- io_lib:fwrite[Arg0, Arg1, Out].
+
+  fwrite[Arg0, Arg1, Arg2, Out] :- io_lib:fwrite[Arg0, Arg1, Arg2, Out].
+
+  get_until[Arg0, Arg1, Arg2, Out] :- io_lib:get_until[Arg0, Arg1, Arg2, Out].
+
+  get_until[Arg0, Arg1, Arg2, Arg3, Out] :- io_lib:get_until[Arg0, Arg1, Arg2, Arg3, Out].
+
+  indentation[Arg0, Arg1, Out] :- io_lib:indentation[Arg0, Arg1, Out].
+
+  latin1_char_list[Arg0, Out] :- io_lib:latin1_char_list[Arg0, Out].
+
+  limit_term[Arg0, Arg1, Out] :- io_lib:limit_term[Arg0, Arg1, Out].
+
+  nl[Out] :- io_lib:nl[Out].
+
+  print[Arg0, Out] :- io_lib:print[Arg0, Out].
+
+  print[Arg0, Arg1, Arg2, Arg3, Out] :- io_lib:print[Arg0, Arg1, Arg2, Arg3, Out].
+
+  printable_latin1_list[Arg0, Out] :- io_lib:printable_latin1_list[Arg0, Out].
+
+  printable_list[Arg0, Out] :- io_lib:printable_list[Arg0, Out].
+
+  printable_unicode_list[Arg0, Out] :- io_lib:printable_unicode_list[Arg0, Out].
+
+  quote_atom[Arg0, Arg1, Out] :- io_lib:quote_atom[Arg0, Arg1, Out].
+
+  scan_format[Arg0, Arg1, Out] :- io_lib:scan_format[Arg0, Arg1, Out].
+
+  unscan_format[Arg0, Out] :- io_lib:unscan_format[Arg0, Out].
+
+  write[Arg0, Out] :- io_lib:write[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- io_lib:write[Arg0, Arg1, Out].
+
+  write[Arg0, Arg1, Arg2, Out] :- io_lib:write[Arg0, Arg1, Arg2, Out].
+
+  write_atom[Arg0, Out] :- io_lib:write_atom[Arg0, Out].
+
+  write_atom_as_latin1[Arg0, Out] :- io_lib:write_atom_as_latin1[Arg0, Out].
+
+  write_binary[Arg0, Arg1, Arg2, Out] :- io_lib:write_binary[Arg0, Arg1, Arg2, Out].
+
+  write_char[Arg0, Out] :- io_lib:write_char[Arg0, Out].
+
+  write_char_as_latin1[Arg0, Out] :- io_lib:write_char_as_latin1[Arg0, Out].
+
+  write_latin1_char[Arg0, Out] :- io_lib:write_latin1_char[Arg0, Out].
+
+  write_latin1_string[Arg0, Out] :- io_lib:write_latin1_string[Arg0, Out].
+
+  write_latin1_string[Arg0, Arg1, Out] :- io_lib:write_latin1_string[Arg0, Arg1, Out].
+
+  write_string[Arg0, Out] :- io_lib:write_string[Arg0, Out].
+
+  write_string[Arg0, Arg1, Out] :- io_lib:write_string[Arg0, Arg1, Out].
+
+  write_string_as_latin1[Arg0, Out] :- io_lib:write_string_as_latin1[Arg0, Out].
+
+  write_string_as_latin1[Arg0, Arg1, Out] :- io_lib:write_string_as_latin1[Arg0, Arg1, Out].
+
+  write_unicode_char[Arg0, Out] :- io_lib:write_unicode_char[Arg0, Out].
+
+  write_unicode_string[Arg0, Out] :- io_lib:write_unicode_string[Arg0, Out].
+
+}.

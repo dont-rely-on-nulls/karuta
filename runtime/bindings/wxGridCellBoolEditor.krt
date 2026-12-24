@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGridCellBoolEditor] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGridCellBoolEditor, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    handleReturn[_, _, _].
+    isCreated[_, _].
+    isTrueValue[_, _].
+    new[_].
+    parent_class[_, _].
+    reset[_, _].
+    setSize[_, _, _].
+    show[_, _, _].
+    show[_, _, _, _].
+    startingClick[_, _].
+    startingKey[_, _, _].
+    useStringValues[_].
+    useStringValues[_, _].
+  }.
+
+  destroy[Arg0, Out] :- wxGridCellBoolEditor:destroy[Arg0, Out].
+
+  handleReturn[Arg0, Arg1, Out] :- wxGridCellBoolEditor:handleReturn[Arg0, Arg1, Out].
+
+  isCreated[Arg0, Out] :- wxGridCellBoolEditor:isCreated[Arg0, Out].
+
+  isTrueValue[Arg0, Out] :- wxGridCellBoolEditor:isTrueValue[Arg0, Out].
+
+  new[Out] :- wxGridCellBoolEditor:new[Out].
+
+  parent_class[Arg0, Out] :- wxGridCellBoolEditor:parent_class[Arg0, Out].
+
+  reset[Arg0, Out] :- wxGridCellBoolEditor:reset[Arg0, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxGridCellBoolEditor:setSize[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Out] :- wxGridCellBoolEditor:show[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Arg2, Out] :- wxGridCellBoolEditor:show[Arg0, Arg1, Arg2, Out].
+
+  startingClick[Arg0, Out] :- wxGridCellBoolEditor:startingClick[Arg0, Out].
+
+  startingKey[Arg0, Arg1, Out] :- wxGridCellBoolEditor:startingKey[Arg0, Arg1, Out].
+
+  useStringValues[Out] :- wxGridCellBoolEditor:useStringValues[Out].
+
+  useStringValues[Arg0, Out] :- wxGridCellBoolEditor:useStringValues[Arg0, Out].
+
+}.

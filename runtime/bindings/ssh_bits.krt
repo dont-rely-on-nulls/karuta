@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_bits] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_bits, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    mpint[_, _].
+    name_list[_, _].
+    random[_, _].
+  }.
+
+  mpint[Arg0, Out] :- ssh_bits:mpint[Arg0, Out].
+
+  name_list[Arg0, Out] :- ssh_bits:name_list[Arg0, Out].
+
+  random[Arg0, Out] :- ssh_bits:random[Arg0, Out].
+
+}.

@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_config_xml] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_config_xml, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    check_parameter[_, _].
+    read_config[_, _].
+  }.
+
+  check_parameter[Arg0, Out] :- ct_config_xml:check_parameter[Arg0, Out].
+
+  read_config[Arg0, Out] :- ct_config_xml:read_config[Arg0, Out].
+
+}.

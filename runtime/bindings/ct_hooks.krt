@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_hooks] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_hooks, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    all[_, _, _].
+    behaviour_info[_, _].
+    end_tc[_, _, _, _, _, _].
+    groups[_, _, _].
+    init[_, _].
+    init_tc[_, _, _, _].
+    on_tc_fail[_, _, _].
+    on_tc_skip[_, _, _].
+    terminate[_, _].
+  }.
+
+  all[Arg0, Arg1, Out] :- ct_hooks:all[Arg0, Arg1, Out].
+
+  behaviour_info[Arg0, Out] :- ct_hooks:behaviour_info[Arg0, Out].
+
+  end_tc[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_hooks:end_tc[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  groups[Arg0, Arg1, Out] :- ct_hooks:groups[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ct_hooks:init[Arg0, Out].
+
+  init_tc[Arg0, Arg1, Arg2, Out] :- ct_hooks:init_tc[Arg0, Arg1, Arg2, Out].
+
+  on_tc_fail[Arg0, Arg1, Out] :- ct_hooks:on_tc_fail[Arg0, Arg1, Out].
+
+  on_tc_skip[Arg0, Arg1, Out] :- ct_hooks:on_tc_skip[Arg0, Arg1, Out].
+
+  terminate[Arg0, Out] :- ct_hooks:terminate[Arg0, Out].
+
+}.

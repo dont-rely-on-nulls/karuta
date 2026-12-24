@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[hdlt_logger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[hdlt_logger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/examples/httpd_load_test"]] {
+    debug[_, _, _].
+    get_level[_].
+    info[_, _, _].
+    log[_, _, _].
+    logger[_, _].
+    set_level[_, _].
+    set_name[_, _].
+    start[_].
+  }.
+
+  debug[Arg0, Arg1, Out] :- hdlt_logger:debug[Arg0, Arg1, Out].
+
+  get_level[Out] :- hdlt_logger:get_level[Out].
+
+  info[Arg0, Arg1, Out] :- hdlt_logger:info[Arg0, Arg1, Out].
+
+  log[Arg0, Arg1, Out] :- hdlt_logger:log[Arg0, Arg1, Out].
+
+  logger[Arg0, Out] :- hdlt_logger:logger[Arg0, Out].
+
+  set_level[Arg0, Out] :- hdlt_logger:set_level[Arg0, Out].
+
+  set_name[Arg0, Out] :- hdlt_logger:set_name[Arg0, Out].
+
+  start[Out] :- hdlt_logger:start[Out].
+
+}.

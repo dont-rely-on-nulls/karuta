@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_dist] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_dist, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    attach[_, _].
+    code_change[_, _, _, _].
+    detach[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    hash[_, _, _].
+    hash[_, _, _, _].
+    init[_, _].
+    route_session[_, _].
+    route_session[_, _, _].
+    spawn_local[_, _].
+    spawn_local[_, _, _].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  attach[Arg0, Out] :- diameter_dist:attach[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- diameter_dist:code_change[Arg0, Arg1, Arg2, Out].
+
+  detach[Arg0, Out] :- diameter_dist:detach[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- diameter_dist:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- diameter_dist:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- diameter_dist:handle_info[Arg0, Arg1, Out].
+
+  hash[Arg0, Arg1, Out] :- diameter_dist:hash[Arg0, Arg1, Out].
+
+  hash[Arg0, Arg1, Arg2, Out] :- diameter_dist:hash[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- diameter_dist:init[Arg0, Out].
+
+  route_session[Arg0, Out] :- diameter_dist:route_session[Arg0, Out].
+
+  route_session[Arg0, Arg1, Out] :- diameter_dist:route_session[Arg0, Arg1, Out].
+
+  spawn_local[Arg0, Out] :- diameter_dist:spawn_local[Arg0, Out].
+
+  spawn_local[Arg0, Arg1, Out] :- diameter_dist:spawn_local[Arg0, Arg1, Out].
+
+  start_link[Out] :- diameter_dist:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- diameter_dist:terminate[Arg0, Arg1, Out].
+
+}.

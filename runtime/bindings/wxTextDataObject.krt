@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxTextDataObject] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxTextDataObject, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getText[_, _].
+    getTextLength[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setText[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxTextDataObject:destroy[Arg0, Out].
+
+  getText[Arg0, Out] :- wxTextDataObject:getText[Arg0, Out].
+
+  getTextLength[Arg0, Out] :- wxTextDataObject:getTextLength[Arg0, Out].
+
+  new[Out] :- wxTextDataObject:new[Out].
+
+  new[Arg0, Out] :- wxTextDataObject:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxTextDataObject:parent_class[Arg0, Out].
+
+  setText[Arg0, Arg1, Out] :- wxTextDataObject:setText[Arg0, Arg1, Out].
+
+}.

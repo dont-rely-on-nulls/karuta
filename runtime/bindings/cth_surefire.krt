@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cth_surefire] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cth_surefire, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    id[_, _].
+    init[_, _].
+    init[_, _, _].
+    on_tc_fail[_, _, _, _, _].
+    on_tc_skip[_, _, _, _, _].
+    post_end_per_group[_, _, _, _, _, _].
+    post_end_per_suite[_, _, _, _, _].
+    post_end_per_testcase[_, _, _, _, _, _].
+    post_init_per_group[_, _, _, _, _, _].
+    post_init_per_suite[_, _, _, _, _].
+    pre_end_per_group[_, _, _, _, _].
+    pre_end_per_suite[_, _, _, _].
+    pre_init_per_group[_, _, _, _, _].
+    pre_init_per_suite[_, _, _, _].
+    pre_init_per_testcase[_, _, _, _, _].
+    terminate[_, _].
+  }.
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- cth_surefire:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- cth_surefire:handle_cast[Arg0, Arg1, Out].
+
+  id[Arg0, Out] :- cth_surefire:id[Arg0, Out].
+
+  init[Arg0, Out] :- cth_surefire:init[Arg0, Out].
+
+  init[Arg0, Arg1, Out] :- cth_surefire:init[Arg0, Arg1, Out].
+
+  on_tc_fail[Arg0, Arg1, Arg2, Arg3, Out] :- cth_surefire:on_tc_fail[Arg0, Arg1, Arg2, Arg3, Out].
+
+  on_tc_skip[Arg0, Arg1, Arg2, Arg3, Out] :- cth_surefire:on_tc_skip[Arg0, Arg1, Arg2, Arg3, Out].
+
+  post_end_per_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cth_surefire:post_end_per_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  post_end_per_suite[Arg0, Arg1, Arg2, Arg3, Out] :- cth_surefire:post_end_per_suite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  post_end_per_testcase[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cth_surefire:post_end_per_testcase[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  post_init_per_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cth_surefire:post_init_per_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  post_init_per_suite[Arg0, Arg1, Arg2, Arg3, Out] :- cth_surefire:post_init_per_suite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pre_end_per_group[Arg0, Arg1, Arg2, Arg3, Out] :- cth_surefire:pre_end_per_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pre_end_per_suite[Arg0, Arg1, Arg2, Out] :- cth_surefire:pre_end_per_suite[Arg0, Arg1, Arg2, Out].
+
+  pre_init_per_group[Arg0, Arg1, Arg2, Arg3, Out] :- cth_surefire:pre_init_per_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pre_init_per_suite[Arg0, Arg1, Arg2, Out] :- cth_surefire:pre_init_per_suite[Arg0, Arg1, Arg2, Out].
+
+  pre_init_per_testcase[Arg0, Arg1, Arg2, Arg3, Out] :- cth_surefire:pre_init_per_testcase[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Out] :- cth_surefire:terminate[Arg0, Out].
+
+}.

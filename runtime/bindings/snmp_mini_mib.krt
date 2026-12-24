@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_mini_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_mini_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    aliasname[_, _, _].
+    create[_, _].
+    delete[_, _].
+    oid[_, _, _].
+    type[_, _, _].
+  }.
+
+  aliasname[Arg0, Arg1, Out] :- snmp_mini_mib:aliasname[Arg0, Arg1, Out].
+
+  create[Arg0, Out] :- snmp_mini_mib:create[Arg0, Out].
+
+  delete[Arg0, Out] :- snmp_mini_mib:delete[Arg0, Out].
+
+  oid[Arg0, Arg1, Out] :- snmp_mini_mib:oid[Arg0, Arg1, Out].
+
+  type[Arg0, Arg1, Out] :- snmp_mini_mib:type[Arg0, Arg1, Out].
+
+}.

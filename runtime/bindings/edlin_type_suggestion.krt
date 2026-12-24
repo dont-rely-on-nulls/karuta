@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edlin_type_suggestion] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edlin_type_suggestion, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    get_arity[_, _, _, _].
+    get_atoms[_, _, _, _].
+    get_function_type[_, _, _, _, _].
+    get_types[_, _, _, _].
+    get_types[_, _, _, _, _].
+    print_type[_, _, _, _].
+    type_tree[_, _, _, _, _].
+  }.
+
+  get_arity[Arg0, Arg1, Arg2, Out] :- edlin_type_suggestion:get_arity[Arg0, Arg1, Arg2, Out].
+
+  get_atoms[Arg0, Arg1, Arg2, Out] :- edlin_type_suggestion:get_atoms[Arg0, Arg1, Arg2, Out].
+
+  get_function_type[Arg0, Arg1, Arg2, Arg3, Out] :- edlin_type_suggestion:get_function_type[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_types[Arg0, Arg1, Arg2, Out] :- edlin_type_suggestion:get_types[Arg0, Arg1, Arg2, Out].
+
+  get_types[Arg0, Arg1, Arg2, Arg3, Out] :- edlin_type_suggestion:get_types[Arg0, Arg1, Arg2, Arg3, Out].
+
+  print_type[Arg0, Arg1, Arg2, Out] :- edlin_type_suggestion:print_type[Arg0, Arg1, Arg2, Out].
+
+  type_tree[Arg0, Arg1, Arg2, Arg3, Out] :- edlin_type_suggestion:type_tree[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

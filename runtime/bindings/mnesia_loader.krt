@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_loader] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_loader, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    disc_load_table[_, _, _, _].
+    net_load_table[_, _, _, _, _].
+    send_table[_, _, _, _, _].
+    spawned_receiver[_, _, _, _, _, _, _, _, _].
+  }.
+
+  disc_load_table[Arg0, Arg1, Arg2, Out] :- mnesia_loader:disc_load_table[Arg0, Arg1, Arg2, Out].
+
+  net_load_table[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_loader:net_load_table[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send_table[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_loader:send_table[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawned_receiver[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- mnesia_loader:spawned_receiver[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+}.

@@ -1,0 +1,729 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxMDIParentFrame] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxMDIParentFrame, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    activateNext[_, _].
+    activatePrevious[_, _].
+    arrangeIcons[_, _].
+    cacheBestSize[_, _, _].
+    canSetTransparent[_, _].
+    captureMouse[_, _].
+    cascade[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centerOnScreen[_, _].
+    centerOnScreen[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    centreOnScreen[_, _].
+    centreOnScreen[_, _, _].
+    clearBackground[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    create[_, _, _, _, _].
+    create[_, _, _, _, _, _].
+    createStatusBar[_, _].
+    createStatusBar[_, _, _].
+    createToolBar[_, _].
+    createToolBar[_, _, _].
+    destroy[_, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    dragAcceptFiles[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getActiveChild[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getCaret[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientAreaOrigin[_, _].
+    getClientSize[_, _].
+    getClientWindow[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getIcon[_, _].
+    getIcons[_, _].
+    getId[_, _].
+    getLabel[_, _].
+    getMaxSize[_, _].
+    getMenuBar[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getParent[_, _].
+    getPosition[_, _].
+    getRect[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getStatusBar[_, _].
+    getStatusBarPane[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getTitle[_, _].
+    getToolBar[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    iconize[_, _].
+    iconize[_, _, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    invalidateBestSize[_, _].
+    isActive[_, _].
+    isDoubleBuffered[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isFullScreen[_, _].
+    isIconized[_, _].
+    isMaximized[_, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    lower[_, _].
+    maximize[_, _].
+    maximize[_, _, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    new[_].
+    new[_, _, _, _].
+    new[_, _, _, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    processCommand[_, _, _].
+    raise[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    releaseMouse[_, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    requestUserAttention[_, _].
+    requestUserAttention[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    sendSizeEvent[_, _].
+    sendSizeEvent[_, _, _].
+    setAcceleratorTable[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setCaret[_, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHelpText[_, _, _].
+    setIcon[_, _, _].
+    setIcons[_, _, _].
+    setId[_, _, _].
+    setLabel[_, _, _].
+    setMaxSize[_, _, _].
+    setMenuBar[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPalette[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setShape[_, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setStatusBar[_, _, _].
+    setStatusBarPane[_, _, _].
+    setStatusText[_, _, _].
+    setStatusText[_, _, _, _].
+    setStatusWidths[_, _, _].
+    setThemeEnabled[_, _, _].
+    setTitle[_, _, _].
+    setToolBar[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    showFullScreen[_, _, _].
+    showFullScreen[_, _, _, _].
+    thaw[_, _].
+    tile[_, _].
+    tile[_, _, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+  }.
+
+  activateNext[Arg0, Out] :- wxMDIParentFrame:activateNext[Arg0, Out].
+
+  activatePrevious[Arg0, Out] :- wxMDIParentFrame:activatePrevious[Arg0, Out].
+
+  arrangeIcons[Arg0, Out] :- wxMDIParentFrame:arrangeIcons[Arg0, Out].
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxMDIParentFrame:cacheBestSize[Arg0, Arg1, Out].
+
+  canSetTransparent[Arg0, Out] :- wxMDIParentFrame:canSetTransparent[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxMDIParentFrame:captureMouse[Arg0, Out].
+
+  cascade[Arg0, Out] :- wxMDIParentFrame:cascade[Arg0, Out].
+
+  center[Arg0, Out] :- wxMDIParentFrame:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxMDIParentFrame:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxMDIParentFrame:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxMDIParentFrame:centerOnParent[Arg0, Arg1, Out].
+
+  centerOnScreen[Arg0, Out] :- wxMDIParentFrame:centerOnScreen[Arg0, Out].
+
+  centerOnScreen[Arg0, Arg1, Out] :- wxMDIParentFrame:centerOnScreen[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxMDIParentFrame:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxMDIParentFrame:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxMDIParentFrame:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxMDIParentFrame:centreOnParent[Arg0, Arg1, Out].
+
+  centreOnScreen[Arg0, Out] :- wxMDIParentFrame:centreOnScreen[Arg0, Out].
+
+  centreOnScreen[Arg0, Arg1, Out] :- wxMDIParentFrame:centreOnScreen[Arg0, Arg1, Out].
+
+  clearBackground[Arg0, Out] :- wxMDIParentFrame:clearBackground[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxMDIParentFrame:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxMDIParentFrame:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxMDIParentFrame:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxMDIParentFrame:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxMDIParentFrame:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxMDIParentFrame:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxMDIParentFrame:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMDIParentFrame:create[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  createStatusBar[Arg0, Out] :- wxMDIParentFrame:createStatusBar[Arg0, Out].
+
+  createStatusBar[Arg0, Arg1, Out] :- wxMDIParentFrame:createStatusBar[Arg0, Arg1, Out].
+
+  createToolBar[Arg0, Out] :- wxMDIParentFrame:createToolBar[Arg0, Out].
+
+  createToolBar[Arg0, Arg1, Out] :- wxMDIParentFrame:createToolBar[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxMDIParentFrame:destroy[Arg0, Out].
+
+  destroyChildren[Arg0, Out] :- wxMDIParentFrame:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxMDIParentFrame:disable[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxMDIParentFrame:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxMDIParentFrame:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:disconnect[Arg0, Arg1, Arg2, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxMDIParentFrame:dragAcceptFiles[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxMDIParentFrame:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxMDIParentFrame:enable[Arg0, Arg1, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxMDIParentFrame:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxMDIParentFrame:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxMDIParentFrame:fitInside[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxMDIParentFrame:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxMDIParentFrame:getAcceleratorTable[Arg0, Out].
+
+  getActiveChild[Arg0, Out] :- wxMDIParentFrame:getActiveChild[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxMDIParentFrame:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxMDIParentFrame:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxMDIParentFrame:getBestSize[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxMDIParentFrame:getCaret[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxMDIParentFrame:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxMDIParentFrame:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxMDIParentFrame:getChildren[Arg0, Out].
+
+  getClientAreaOrigin[Arg0, Out] :- wxMDIParentFrame:getClientAreaOrigin[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxMDIParentFrame:getClientSize[Arg0, Out].
+
+  getClientWindow[Arg0, Out] :- wxMDIParentFrame:getClientWindow[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxMDIParentFrame:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxMDIParentFrame:getContentScaleFactor[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxMDIParentFrame:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxMDIParentFrame:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxMDIParentFrame:getDPIScaleFactor[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxMDIParentFrame:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxMDIParentFrame:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxMDIParentFrame:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxMDIParentFrame:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxMDIParentFrame:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxMDIParentFrame:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxMDIParentFrame:getHelpText[Arg0, Out].
+
+  getIcon[Arg0, Out] :- wxMDIParentFrame:getIcon[Arg0, Out].
+
+  getIcons[Arg0, Out] :- wxMDIParentFrame:getIcons[Arg0, Out].
+
+  getId[Arg0, Out] :- wxMDIParentFrame:getId[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxMDIParentFrame:getLabel[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxMDIParentFrame:getMaxSize[Arg0, Out].
+
+  getMenuBar[Arg0, Out] :- wxMDIParentFrame:getMenuBar[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxMDIParentFrame:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxMDIParentFrame:getName[Arg0, Out].
+
+  getParent[Arg0, Out] :- wxMDIParentFrame:getParent[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxMDIParentFrame:getPosition[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxMDIParentFrame:getRect[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxMDIParentFrame:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxMDIParentFrame:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxMDIParentFrame:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxMDIParentFrame:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxMDIParentFrame:getScrollThumb[Arg0, Arg1, Out].
+
+  getSize[Arg0, Out] :- wxMDIParentFrame:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxMDIParentFrame:getSizer[Arg0, Out].
+
+  getStatusBar[Arg0, Out] :- wxMDIParentFrame:getStatusBar[Arg0, Out].
+
+  getStatusBarPane[Arg0, Out] :- wxMDIParentFrame:getStatusBarPane[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxMDIParentFrame:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxMDIParentFrame:getThemeEnabled[Arg0, Out].
+
+  getTitle[Arg0, Out] :- wxMDIParentFrame:getTitle[Arg0, Out].
+
+  getToolBar[Arg0, Out] :- wxMDIParentFrame:getToolBar[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxMDIParentFrame:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxMDIParentFrame:getUpdateRegion[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxMDIParentFrame:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxMDIParentFrame:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxMDIParentFrame:getWindowVariant[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxMDIParentFrame:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxMDIParentFrame:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxMDIParentFrame:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxMDIParentFrame:hide[Arg0, Out].
+
+  iconize[Arg0, Out] :- wxMDIParentFrame:iconize[Arg0, Out].
+
+  iconize[Arg0, Arg1, Out] :- wxMDIParentFrame:iconize[Arg0, Arg1, Out].
+
+  inheritAttributes[Arg0, Out] :- wxMDIParentFrame:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxMDIParentFrame:initDialog[Arg0, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxMDIParentFrame:invalidateBestSize[Arg0, Out].
+
+  isActive[Arg0, Out] :- wxMDIParentFrame:isActive[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxMDIParentFrame:isDoubleBuffered[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxMDIParentFrame:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxMDIParentFrame:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMDIParentFrame:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxMDIParentFrame:isFrozen[Arg0, Out].
+
+  isFullScreen[Arg0, Out] :- wxMDIParentFrame:isFullScreen[Arg0, Out].
+
+  isIconized[Arg0, Out] :- wxMDIParentFrame:isIconized[Arg0, Out].
+
+  isMaximized[Arg0, Out] :- wxMDIParentFrame:isMaximized[Arg0, Out].
+
+  isRetained[Arg0, Out] :- wxMDIParentFrame:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxMDIParentFrame:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxMDIParentFrame:isShownOnScreen[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxMDIParentFrame:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxMDIParentFrame:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxMDIParentFrame:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxMDIParentFrame:lineUp[Arg0, Out].
+
+  lower[Arg0, Out] :- wxMDIParentFrame:lower[Arg0, Out].
+
+  maximize[Arg0, Out] :- wxMDIParentFrame:maximize[Arg0, Out].
+
+  maximize[Arg0, Arg1, Out] :- wxMDIParentFrame:maximize[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Out] :- wxMDIParentFrame:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxMDIParentFrame:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxMDIParentFrame:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxMDIParentFrame:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  navigate[Arg0, Out] :- wxMDIParentFrame:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxMDIParentFrame:navigate[Arg0, Arg1, Out].
+
+  new[Out] :- wxMDIParentFrame:new[Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:new[Arg0, Arg1, Arg2, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Out] :- wxMDIParentFrame:new[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pageDown[Arg0, Out] :- wxMDIParentFrame:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxMDIParentFrame:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxMDIParentFrame:parent_class[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxMDIParentFrame:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxMDIParentFrame:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  processCommand[Arg0, Arg1, Out] :- wxMDIParentFrame:processCommand[Arg0, Arg1, Out].
+
+  raise[Arg0, Out] :- wxMDIParentFrame:raise[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxMDIParentFrame:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxMDIParentFrame:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxMDIParentFrame:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxMDIParentFrame:releaseMouse[Arg0, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxMDIParentFrame:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxMDIParentFrame:reparent[Arg0, Arg1, Out].
+
+  requestUserAttention[Arg0, Out] :- wxMDIParentFrame:requestUserAttention[Arg0, Out].
+
+  requestUserAttention[Arg0, Arg1, Out] :- wxMDIParentFrame:requestUserAttention[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxMDIParentFrame:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxMDIParentFrame:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxMDIParentFrame:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxMDIParentFrame:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxMDIParentFrame:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendSizeEvent[Arg0, Out] :- wxMDIParentFrame:sendSizeEvent[Arg0, Out].
+
+  sendSizeEvent[Arg0, Arg1, Out] :- wxMDIParentFrame:sendSizeEvent[Arg0, Arg1, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxMDIParentFrame:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxMDIParentFrame:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxMDIParentFrame:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxMDIParentFrame:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxMDIParentFrame:setCaret[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxMDIParentFrame:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxMDIParentFrame:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxMDIParentFrame:setCursor[Arg0, Arg1, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxMDIParentFrame:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxMDIParentFrame:setDropTarget[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxMDIParentFrame:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxMDIParentFrame:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxMDIParentFrame:setFocusFromKbd[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxMDIParentFrame:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxMDIParentFrame:setForegroundColour[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxMDIParentFrame:setHelpText[Arg0, Arg1, Out].
+
+  setIcon[Arg0, Arg1, Out] :- wxMDIParentFrame:setIcon[Arg0, Arg1, Out].
+
+  setIcons[Arg0, Arg1, Out] :- wxMDIParentFrame:setIcons[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxMDIParentFrame:setId[Arg0, Arg1, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxMDIParentFrame:setLabel[Arg0, Arg1, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxMDIParentFrame:setMaxSize[Arg0, Arg1, Out].
+
+  setMenuBar[Arg0, Arg1, Out] :- wxMDIParentFrame:setMenuBar[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxMDIParentFrame:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxMDIParentFrame:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxMDIParentFrame:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxMDIParentFrame:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxMDIParentFrame:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxMDIParentFrame:setPalette[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxMDIParentFrame:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMDIParentFrame:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxMDIParentFrame:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setShape[Arg0, Arg1, Out] :- wxMDIParentFrame:setShape[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxMDIParentFrame:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxMDIParentFrame:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxMDIParentFrame:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxMDIParentFrame:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxMDIParentFrame:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxMDIParentFrame:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxMDIParentFrame:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setStatusBar[Arg0, Arg1, Out] :- wxMDIParentFrame:setStatusBar[Arg0, Arg1, Out].
+
+  setStatusBarPane[Arg0, Arg1, Out] :- wxMDIParentFrame:setStatusBarPane[Arg0, Arg1, Out].
+
+  setStatusText[Arg0, Arg1, Out] :- wxMDIParentFrame:setStatusText[Arg0, Arg1, Out].
+
+  setStatusText[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:setStatusText[Arg0, Arg1, Arg2, Out].
+
+  setStatusWidths[Arg0, Arg1, Out] :- wxMDIParentFrame:setStatusWidths[Arg0, Arg1, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxMDIParentFrame:setThemeEnabled[Arg0, Arg1, Out].
+
+  setTitle[Arg0, Arg1, Out] :- wxMDIParentFrame:setTitle[Arg0, Arg1, Out].
+
+  setToolBar[Arg0, Arg1, Out] :- wxMDIParentFrame:setToolBar[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxMDIParentFrame:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxMDIParentFrame:setTransparent[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxMDIParentFrame:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxMDIParentFrame:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxMDIParentFrame:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxMDIParentFrame:setWindowVariant[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxMDIParentFrame:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxMDIParentFrame:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxMDIParentFrame:show[Arg0, Arg1, Out].
+
+  showFullScreen[Arg0, Arg1, Out] :- wxMDIParentFrame:showFullScreen[Arg0, Arg1, Out].
+
+  showFullScreen[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:showFullScreen[Arg0, Arg1, Arg2, Out].
+
+  thaw[Arg0, Out] :- wxMDIParentFrame:thaw[Arg0, Out].
+
+  tile[Arg0, Out] :- wxMDIParentFrame:tile[Arg0, Out].
+
+  tile[Arg0, Arg1, Out] :- wxMDIParentFrame:tile[Arg0, Arg1, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxMDIParentFrame:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxMDIParentFrame:transferDataToWindow[Arg0, Out].
+
+  update[Arg0, Out] :- wxMDIParentFrame:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxMDIParentFrame:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxMDIParentFrame:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxMDIParentFrame:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxMDIParentFrame:warpPointer[Arg0, Arg1, Arg2, Out].
+
+}.

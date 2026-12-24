@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_bif_types] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_bif_types, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    arg_types[_, _, _, _].
+    infinity_add[_, _, _].
+    is_known[_, _, _, _].
+    opaque_args[_, _, _, _, _, _].
+    type[_, _, _, _].
+    type[_, _, _, _, _].
+    type[_, _, _, _, _, _].
+  }.
+
+  arg_types[Arg0, Arg1, Arg2, Out] :- erl_bif_types:arg_types[Arg0, Arg1, Arg2, Out].
+
+  infinity_add[Arg0, Arg1, Out] :- erl_bif_types:infinity_add[Arg0, Arg1, Out].
+
+  is_known[Arg0, Arg1, Arg2, Out] :- erl_bif_types:is_known[Arg0, Arg1, Arg2, Out].
+
+  opaque_args[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- erl_bif_types:opaque_args[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  type[Arg0, Arg1, Arg2, Out] :- erl_bif_types:type[Arg0, Arg1, Arg2, Out].
+
+  type[Arg0, Arg1, Arg2, Arg3, Out] :- erl_bif_types:type[Arg0, Arg1, Arg2, Arg3, Out].
+
+  type[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- erl_bif_types:type[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

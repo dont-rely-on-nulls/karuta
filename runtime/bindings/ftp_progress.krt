@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ftp_progress] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ftp_progress, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ftp-1.2.3/ebin"]] {
+    init[_, _].
+    report[_, _, _].
+    start_link[_, _].
+    stop[_, _].
+  }.
+
+  init[Arg0, Out] :- ftp_progress:init[Arg0, Out].
+
+  report[Arg0, Arg1, Out] :- ftp_progress:report[Arg0, Arg1, Out].
+
+  start_link[Arg0, Out] :- ftp_progress:start_link[Arg0, Out].
+
+  stop[Arg0, Out] :- ftp_progress:stop[Arg0, Out].
+
+}.

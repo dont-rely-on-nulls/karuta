@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_sax_parser] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_sax_parser, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    default_continuation_cb[_, _].
+    file[_, _, _].
+    stream[_, _, _].
+  }.
+
+  default_continuation_cb[Arg0, Out] :- xmerl_sax_parser:default_continuation_cb[Arg0, Out].
+
+  file[Arg0, Arg1, Out] :- xmerl_sax_parser:file[Arg0, Arg1, Out].
+
+  stream[Arg0, Arg1, Out] :- xmerl_sax_parser:stream[Arg0, Arg1, Out].
+
+}.

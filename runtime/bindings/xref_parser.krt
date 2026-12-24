@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xref_parser] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xref_parser, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    format_error[_, _].
+    parse[_, _].
+    parse_and_scan[_, _].
+    t2s[_, _].
+  }.
+
+  format_error[Arg0, Out] :- xref_parser:format_error[Arg0, Out].
+
+  parse[Arg0, Out] :- xref_parser:parse[Arg0, Out].
+
+  parse_and_scan[Arg0, Out] :- xref_parser:parse_and_scan[Arg0, Out].
+
+  t2s[Arg0, Out] :- xref_parser:t2s[Arg0, Out].
+
+}.

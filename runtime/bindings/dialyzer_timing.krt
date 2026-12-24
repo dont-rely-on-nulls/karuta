@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_timing] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_timing, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    end_stamp[_, _].
+    init[_, _].
+    send_size_info[_, _, _, _].
+    start_stamp[_, _, _].
+    stop[_, _].
+  }.
+
+  end_stamp[Arg0, Out] :- dialyzer_timing:end_stamp[Arg0, Out].
+
+  init[Arg0, Out] :- dialyzer_timing:init[Arg0, Out].
+
+  send_size_info[Arg0, Arg1, Arg2, Out] :- dialyzer_timing:send_size_info[Arg0, Arg1, Arg2, Out].
+
+  start_stamp[Arg0, Arg1, Out] :- dialyzer_timing:start_stamp[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- dialyzer_timing:stop[Arg0, Out].
+
+}.

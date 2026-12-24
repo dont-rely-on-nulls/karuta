@@ -1,0 +1,165 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[c] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[c, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    appcall[_, _, _, _, _].
+    bi[_, _].
+    bt[_, _].
+    c[_, _].
+    c[_, _, _].
+    c[_, _, _, _].
+    cd[_, _].
+    display_info[_, _].
+    erlangrc[_].
+    erlangrc[_, _].
+    flush[_].
+    h[_, _].
+    h[_, _, _].
+    h[_, _, _, _].
+    h1[_, _].
+    h1[_, _, _].
+    h1[_, _, _, _].
+    hcb[_, _].
+    hcb[_, _, _].
+    hcb[_, _, _, _].
+    help[_].
+    ht[_, _].
+    ht[_, _, _].
+    ht[_, _, _, _].
+    i[_].
+    i[_, _].
+    i[_, _, _, _].
+    l[_, _].
+    lc[_, _].
+    lc_batch[_].
+    lc_batch[_, _].
+    lm[_].
+    ls[_].
+    ls[_, _].
+    m[_].
+    m[_, _].
+    memory[_].
+    memory[_, _].
+    mm[_].
+    nc[_, _].
+    nc[_, _, _].
+    ni[_].
+    nl[_, _].
+    nregs[_].
+    pid[_, _, _, _].
+    pwd[_].
+    q[_].
+    regs[_].
+    uptime[_].
+    xm[_, _].
+    y[_, _].
+    y[_, _, _].
+  }.
+
+  appcall[Arg0, Arg1, Arg2, Arg3, Out] :- c:appcall[Arg0, Arg1, Arg2, Arg3, Out].
+
+  bi[Arg0, Out] :- c:bi[Arg0, Out].
+
+  bt[Arg0, Out] :- c:bt[Arg0, Out].
+
+  c[Arg0, Out] :- c:c[Arg0, Out].
+
+  c[Arg0, Arg1, Out] :- c:c[Arg0, Arg1, Out].
+
+  c[Arg0, Arg1, Arg2, Out] :- c:c[Arg0, Arg1, Arg2, Out].
+
+  cd[Arg0, Out] :- c:cd[Arg0, Out].
+
+  display_info[Arg0, Out] :- c:display_info[Arg0, Out].
+
+  erlangrc[Out] :- c:erlangrc[Out].
+
+  erlangrc[Arg0, Out] :- c:erlangrc[Arg0, Out].
+
+  flush[Out] :- c:flush[Out].
+
+  h[Arg0, Out] :- c:h[Arg0, Out].
+
+  h[Arg0, Arg1, Out] :- c:h[Arg0, Arg1, Out].
+
+  h[Arg0, Arg1, Arg2, Out] :- c:h[Arg0, Arg1, Arg2, Out].
+
+  h1[Arg0, Out] :- c:h1[Arg0, Out].
+
+  h1[Arg0, Arg1, Out] :- c:h1[Arg0, Arg1, Out].
+
+  h1[Arg0, Arg1, Arg2, Out] :- c:h1[Arg0, Arg1, Arg2, Out].
+
+  hcb[Arg0, Out] :- c:hcb[Arg0, Out].
+
+  hcb[Arg0, Arg1, Out] :- c:hcb[Arg0, Arg1, Out].
+
+  hcb[Arg0, Arg1, Arg2, Out] :- c:hcb[Arg0, Arg1, Arg2, Out].
+
+  help[Out] :- c:help[Out].
+
+  ht[Arg0, Out] :- c:ht[Arg0, Out].
+
+  ht[Arg0, Arg1, Out] :- c:ht[Arg0, Arg1, Out].
+
+  ht[Arg0, Arg1, Arg2, Out] :- c:ht[Arg0, Arg1, Arg2, Out].
+
+  i[Out] :- c:i[Out].
+
+  i[Arg0, Out] :- c:i[Arg0, Out].
+
+  i[Arg0, Arg1, Arg2, Out] :- c:i[Arg0, Arg1, Arg2, Out].
+
+  l[Arg0, Out] :- c:l[Arg0, Out].
+
+  lc[Arg0, Out] :- c:lc[Arg0, Out].
+
+  lc_batch[Out] :- c:lc_batch[Out].
+
+  lc_batch[Arg0, Out] :- c:lc_batch[Arg0, Out].
+
+  lm[Out] :- c:lm[Out].
+
+  ls[Out] :- c:ls[Out].
+
+  ls[Arg0, Out] :- c:ls[Arg0, Out].
+
+  m[Out] :- c:m[Out].
+
+  m[Arg0, Out] :- c:m[Arg0, Out].
+
+  memory[Out] :- c:memory[Out].
+
+  memory[Arg0, Out] :- c:memory[Arg0, Out].
+
+  mm[Out] :- c:mm[Out].
+
+  nc[Arg0, Out] :- c:nc[Arg0, Out].
+
+  nc[Arg0, Arg1, Out] :- c:nc[Arg0, Arg1, Out].
+
+  ni[Out] :- c:ni[Out].
+
+  nl[Arg0, Out] :- c:nl[Arg0, Out].
+
+  nregs[Out] :- c:nregs[Out].
+
+  pid[Arg0, Arg1, Arg2, Out] :- c:pid[Arg0, Arg1, Arg2, Out].
+
+  pwd[Out] :- c:pwd[Out].
+
+  q[Out] :- c:q[Out].
+
+  regs[Out] :- c:regs[Out].
+
+  uptime[Out] :- c:uptime[Out].
+
+  xm[Arg0, Out] :- c:xm[Arg0, Out].
+
+  y[Arg0, Out] :- c:y[Arg0, Out].
+
+  y[Arg0, Arg1, Out] :- c:y[Arg0, Arg1, Out].
+
+}.

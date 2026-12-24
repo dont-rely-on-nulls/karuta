@@ -1,0 +1,426 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    activate_debug_fun[_, _, _, _, _, _].
+    active_tables[_].
+    add[_, _, _].
+    add_list[_, _, _].
+    add_lsort[_, _, _].
+    all_nodes[_].
+    copy_file[_, _, _].
+    copy_holders[_, _].
+    core_file[_].
+    coredump[_].
+    coredump[_, _].
+    create_counter[_, _].
+    cs_to_nodes[_, _].
+    cs_to_storage_type[_, _, _].
+    db_chunk[_, _, _].
+    db_erase[_, _, _].
+    db_erase[_, _, _, _].
+    db_erase_tab[_, _].
+    db_erase_tab[_, _, _].
+    db_first[_, _].
+    db_first[_, _, _].
+    db_fixtable[_, _, _, _].
+    db_foldl[_, _, _, _].
+    db_foldl[_, _, _, _, _].
+    db_foldl[_, _, _, _, _, _, _].
+    db_get[_, _, _].
+    db_get[_, _, _, _].
+    db_init_chunk[_, _].
+    db_init_chunk[_, _, _].
+    db_init_chunk[_, _, _, _].
+    db_last[_, _].
+    db_last[_, _, _].
+    db_match_erase[_, _, _].
+    db_match_erase[_, _, _, _].
+    db_match_object[_, _, _].
+    db_match_object[_, _, _, _].
+    db_next_key[_, _, _].
+    db_next_key[_, _, _, _].
+    db_prev_key[_, _, _].
+    db_prev_key[_, _, _, _].
+    db_put[_, _, _].
+    db_put[_, _, _, _].
+    db_select[_, _, _].
+    db_select[_, _, _, _].
+    db_select_cont[_, _, _, _].
+    db_select_init[_, _, _, _, _].
+    db_slot[_, _, _].
+    db_slot[_, _, _, _].
+    db_update_counter[_, _, _, _].
+    db_update_counter[_, _, _, _, _].
+    dbg_out[_, _, _].
+    deactivate_debug_fun[_, _, _, _].
+    del[_, _, _].
+    dets_sync_close[_, _].
+    dets_sync_open[_, _, _].
+    dets_sync_open[_, _, _, _].
+    dets_to_ets[_, _, _, _, _, _, _].
+    dir[_].
+    dir[_, _].
+    dir_info[_].
+    dirty_rpc_error_tag[_, _].
+    disk_type[_, _].
+    disk_type[_, _, _].
+    dist_coredump[_].
+    elems[_, _, _].
+    ensure_loaded[_, _].
+    error[_, _, _].
+    error_desc[_, _].
+    etype[_, _].
+    eval_debug_fun[_, _, _, _, _].
+    exists[_, _].
+    fatal[_, _, _].
+    fix_error[_, _].
+    get_node_number[_].
+    have_majority[_, _, _].
+    have_majority[_, _, _, _].
+    important[_, _, _].
+    incr_counter[_, _].
+    incr_counter[_, _, _].
+    intersect[_, _, _].
+    is_debug_compiled[_].
+    is_running[_].
+    is_running[_, _].
+    is_running_remote[_].
+    is_string[_, _].
+    key_search_all[_, _, _, _].
+    key_search_delete[_, _, _, _].
+    last_error[_].
+    local_active_tables[_].
+    lock_table[_, _].
+    mkcore[_, _].
+    not_active_here[_, _].
+    other_val[_, _, _].
+    overload_read[_].
+    overload_read[_, _].
+    overload_set[_, _, _].
+    pad_name[_, _, _, _].
+    random_time[_, _, _].
+    read_counter[_, _].
+    readable_indecies[_, _].
+    remote_copy_holders[_, _].
+    report_fatal[_, _, _].
+    report_system_event[_, _].
+    running_nodes[_].
+    running_nodes[_, _].
+    schema_cs_to_storage_type[_, _, _].
+    scratch_debug_fun[_].
+    search_delete[_, _, _].
+    semantics[_, _, _].
+    set[_, _, _].
+    set_counter[_, _, _].
+    set_local_content_whereabouts[_, _].
+    set_remote_where_to_read[_, _].
+    set_remote_where_to_read[_, _, _].
+    show[_, _].
+    show[_, _, _].
+    sort_commit[_, _].
+    storage_type_at_node[_, _, _].
+    tab2dat[_, _].
+    tab2dcd[_, _].
+    tab2dcl[_, _].
+    tab2dmp[_, _].
+    tab2logtmp[_, _].
+    tab2tmp[_, _].
+    to_list[_, _].
+    union[_, _, _].
+    uniq[_, _].
+    unlock_table[_, _].
+    unset[_, _].
+    val[_, _].
+    validate_key[_, _, _].
+    validate_record[_, _, _].
+    vcore[_].
+    vcore[_, _].
+    verbose[_, _, _].
+    view[_].
+    view[_, _].
+    view[_, _, _].
+    warning[_, _, _].
+  }.
+
+  activate_debug_fun[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_lib:activate_debug_fun[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  active_tables[Out] :- mnesia_lib:active_tables[Out].
+
+  add[Arg0, Arg1, Out] :- mnesia_lib:add[Arg0, Arg1, Out].
+
+  add_list[Arg0, Arg1, Out] :- mnesia_lib:add_list[Arg0, Arg1, Out].
+
+  add_lsort[Arg0, Arg1, Out] :- mnesia_lib:add_lsort[Arg0, Arg1, Out].
+
+  all_nodes[Out] :- mnesia_lib:all_nodes[Out].
+
+  copy_file[Arg0, Arg1, Out] :- mnesia_lib:copy_file[Arg0, Arg1, Out].
+
+  copy_holders[Arg0, Out] :- mnesia_lib:copy_holders[Arg0, Out].
+
+  core_file[Out] :- mnesia_lib:core_file[Out].
+
+  coredump[Out] :- mnesia_lib:coredump[Out].
+
+  coredump[Arg0, Out] :- mnesia_lib:coredump[Arg0, Out].
+
+  create_counter[Arg0, Out] :- mnesia_lib:create_counter[Arg0, Out].
+
+  cs_to_nodes[Arg0, Out] :- mnesia_lib:cs_to_nodes[Arg0, Out].
+
+  cs_to_storage_type[Arg0, Arg1, Out] :- mnesia_lib:cs_to_storage_type[Arg0, Arg1, Out].
+
+  db_chunk[Arg0, Arg1, Out] :- mnesia_lib:db_chunk[Arg0, Arg1, Out].
+
+  db_erase[Arg0, Arg1, Out] :- mnesia_lib:db_erase[Arg0, Arg1, Out].
+
+  db_erase[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_erase[Arg0, Arg1, Arg2, Out].
+
+  db_erase_tab[Arg0, Out] :- mnesia_lib:db_erase_tab[Arg0, Out].
+
+  db_erase_tab[Arg0, Arg1, Out] :- mnesia_lib:db_erase_tab[Arg0, Arg1, Out].
+
+  db_first[Arg0, Out] :- mnesia_lib:db_first[Arg0, Out].
+
+  db_first[Arg0, Arg1, Out] :- mnesia_lib:db_first[Arg0, Arg1, Out].
+
+  db_fixtable[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_fixtable[Arg0, Arg1, Arg2, Out].
+
+  db_foldl[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_foldl[Arg0, Arg1, Arg2, Out].
+
+  db_foldl[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_lib:db_foldl[Arg0, Arg1, Arg2, Arg3, Out].
+
+  db_foldl[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_lib:db_foldl[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  db_get[Arg0, Arg1, Out] :- mnesia_lib:db_get[Arg0, Arg1, Out].
+
+  db_get[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_get[Arg0, Arg1, Arg2, Out].
+
+  db_init_chunk[Arg0, Out] :- mnesia_lib:db_init_chunk[Arg0, Out].
+
+  db_init_chunk[Arg0, Arg1, Out] :- mnesia_lib:db_init_chunk[Arg0, Arg1, Out].
+
+  db_init_chunk[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_init_chunk[Arg0, Arg1, Arg2, Out].
+
+  db_last[Arg0, Out] :- mnesia_lib:db_last[Arg0, Out].
+
+  db_last[Arg0, Arg1, Out] :- mnesia_lib:db_last[Arg0, Arg1, Out].
+
+  db_match_erase[Arg0, Arg1, Out] :- mnesia_lib:db_match_erase[Arg0, Arg1, Out].
+
+  db_match_erase[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_match_erase[Arg0, Arg1, Arg2, Out].
+
+  db_match_object[Arg0, Arg1, Out] :- mnesia_lib:db_match_object[Arg0, Arg1, Out].
+
+  db_match_object[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_match_object[Arg0, Arg1, Arg2, Out].
+
+  db_next_key[Arg0, Arg1, Out] :- mnesia_lib:db_next_key[Arg0, Arg1, Out].
+
+  db_next_key[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_next_key[Arg0, Arg1, Arg2, Out].
+
+  db_prev_key[Arg0, Arg1, Out] :- mnesia_lib:db_prev_key[Arg0, Arg1, Out].
+
+  db_prev_key[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_prev_key[Arg0, Arg1, Arg2, Out].
+
+  db_put[Arg0, Arg1, Out] :- mnesia_lib:db_put[Arg0, Arg1, Out].
+
+  db_put[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_put[Arg0, Arg1, Arg2, Out].
+
+  db_select[Arg0, Arg1, Out] :- mnesia_lib:db_select[Arg0, Arg1, Out].
+
+  db_select[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_select[Arg0, Arg1, Arg2, Out].
+
+  db_select_cont[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_select_cont[Arg0, Arg1, Arg2, Out].
+
+  db_select_init[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_lib:db_select_init[Arg0, Arg1, Arg2, Arg3, Out].
+
+  db_slot[Arg0, Arg1, Out] :- mnesia_lib:db_slot[Arg0, Arg1, Out].
+
+  db_slot[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_slot[Arg0, Arg1, Arg2, Out].
+
+  db_update_counter[Arg0, Arg1, Arg2, Out] :- mnesia_lib:db_update_counter[Arg0, Arg1, Arg2, Out].
+
+  db_update_counter[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_lib:db_update_counter[Arg0, Arg1, Arg2, Arg3, Out].
+
+  dbg_out[Arg0, Arg1, Out] :- mnesia_lib:dbg_out[Arg0, Arg1, Out].
+
+  deactivate_debug_fun[Arg0, Arg1, Arg2, Out] :- mnesia_lib:deactivate_debug_fun[Arg0, Arg1, Arg2, Out].
+
+  del[Arg0, Arg1, Out] :- mnesia_lib:del[Arg0, Arg1, Out].
+
+  dets_sync_close[Arg0, Out] :- mnesia_lib:dets_sync_close[Arg0, Out].
+
+  dets_sync_open[Arg0, Arg1, Out] :- mnesia_lib:dets_sync_open[Arg0, Arg1, Out].
+
+  dets_sync_open[Arg0, Arg1, Arg2, Out] :- mnesia_lib:dets_sync_open[Arg0, Arg1, Arg2, Out].
+
+  dets_to_ets[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_lib:dets_to_ets[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  dir[Out] :- mnesia_lib:dir[Out].
+
+  dir[Arg0, Out] :- mnesia_lib:dir[Arg0, Out].
+
+  dir_info[Out] :- mnesia_lib:dir_info[Out].
+
+  dirty_rpc_error_tag[Arg0, Out] :- mnesia_lib:dirty_rpc_error_tag[Arg0, Out].
+
+  disk_type[Arg0, Out] :- mnesia_lib:disk_type[Arg0, Out].
+
+  disk_type[Arg0, Arg1, Out] :- mnesia_lib:disk_type[Arg0, Arg1, Out].
+
+  dist_coredump[Out] :- mnesia_lib:dist_coredump[Out].
+
+  elems[Arg0, Arg1, Out] :- mnesia_lib:elems[Arg0, Arg1, Out].
+
+  ensure_loaded[Arg0, Out] :- mnesia_lib:ensure_loaded[Arg0, Out].
+
+  error[Arg0, Arg1, Out] :- mnesia_lib:error[Arg0, Arg1, Out].
+
+  error_desc[Arg0, Out] :- mnesia_lib:error_desc[Arg0, Out].
+
+  etype[Arg0, Out] :- mnesia_lib:etype[Arg0, Out].
+
+  eval_debug_fun[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_lib:eval_debug_fun[Arg0, Arg1, Arg2, Arg3, Out].
+
+  exists[Arg0, Out] :- mnesia_lib:exists[Arg0, Out].
+
+  fatal[Arg0, Arg1, Out] :- mnesia_lib:fatal[Arg0, Arg1, Out].
+
+  fix_error[Arg0, Out] :- mnesia_lib:fix_error[Arg0, Out].
+
+  get_node_number[Out] :- mnesia_lib:get_node_number[Out].
+
+  have_majority[Arg0, Arg1, Out] :- mnesia_lib:have_majority[Arg0, Arg1, Out].
+
+  have_majority[Arg0, Arg1, Arg2, Out] :- mnesia_lib:have_majority[Arg0, Arg1, Arg2, Out].
+
+  important[Arg0, Arg1, Out] :- mnesia_lib:important[Arg0, Arg1, Out].
+
+  incr_counter[Arg0, Out] :- mnesia_lib:incr_counter[Arg0, Out].
+
+  incr_counter[Arg0, Arg1, Out] :- mnesia_lib:incr_counter[Arg0, Arg1, Out].
+
+  intersect[Arg0, Arg1, Out] :- mnesia_lib:intersect[Arg0, Arg1, Out].
+
+  is_debug_compiled[Out] :- mnesia_lib:is_debug_compiled[Out].
+
+  is_running[Out] :- mnesia_lib:is_running[Out].
+
+  is_running[Arg0, Out] :- mnesia_lib:is_running[Arg0, Out].
+
+  is_running_remote[Out] :- mnesia_lib:is_running_remote[Out].
+
+  is_string[Arg0, Out] :- mnesia_lib:is_string[Arg0, Out].
+
+  key_search_all[Arg0, Arg1, Arg2, Out] :- mnesia_lib:key_search_all[Arg0, Arg1, Arg2, Out].
+
+  key_search_delete[Arg0, Arg1, Arg2, Out] :- mnesia_lib:key_search_delete[Arg0, Arg1, Arg2, Out].
+
+  last_error[Out] :- mnesia_lib:last_error[Out].
+
+  local_active_tables[Out] :- mnesia_lib:local_active_tables[Out].
+
+  lock_table[Arg0, Out] :- mnesia_lib:lock_table[Arg0, Out].
+
+  mkcore[Arg0, Out] :- mnesia_lib:mkcore[Arg0, Out].
+
+  not_active_here[Arg0, Out] :- mnesia_lib:not_active_here[Arg0, Out].
+
+  other_val[Arg0, Arg1, Out] :- mnesia_lib:other_val[Arg0, Arg1, Out].
+
+  overload_read[Out] :- mnesia_lib:overload_read[Out].
+
+  overload_read[Arg0, Out] :- mnesia_lib:overload_read[Arg0, Out].
+
+  overload_set[Arg0, Arg1, Out] :- mnesia_lib:overload_set[Arg0, Arg1, Out].
+
+  pad_name[Arg0, Arg1, Arg2, Out] :- mnesia_lib:pad_name[Arg0, Arg1, Arg2, Out].
+
+  random_time[Arg0, Arg1, Out] :- mnesia_lib:random_time[Arg0, Arg1, Out].
+
+  read_counter[Arg0, Out] :- mnesia_lib:read_counter[Arg0, Out].
+
+  readable_indecies[Arg0, Out] :- mnesia_lib:readable_indecies[Arg0, Out].
+
+  remote_copy_holders[Arg0, Out] :- mnesia_lib:remote_copy_holders[Arg0, Out].
+
+  report_fatal[Arg0, Arg1, Out] :- mnesia_lib:report_fatal[Arg0, Arg1, Out].
+
+  report_system_event[Arg0, Out] :- mnesia_lib:report_system_event[Arg0, Out].
+
+  running_nodes[Out] :- mnesia_lib:running_nodes[Out].
+
+  running_nodes[Arg0, Out] :- mnesia_lib:running_nodes[Arg0, Out].
+
+  schema_cs_to_storage_type[Arg0, Arg1, Out] :- mnesia_lib:schema_cs_to_storage_type[Arg0, Arg1, Out].
+
+  scratch_debug_fun[Out] :- mnesia_lib:scratch_debug_fun[Out].
+
+  search_delete[Arg0, Arg1, Out] :- mnesia_lib:search_delete[Arg0, Arg1, Out].
+
+  semantics[Arg0, Arg1, Out] :- mnesia_lib:semantics[Arg0, Arg1, Out].
+
+  set[Arg0, Arg1, Out] :- mnesia_lib:set[Arg0, Arg1, Out].
+
+  set_counter[Arg0, Arg1, Out] :- mnesia_lib:set_counter[Arg0, Arg1, Out].
+
+  set_local_content_whereabouts[Arg0, Out] :- mnesia_lib:set_local_content_whereabouts[Arg0, Out].
+
+  set_remote_where_to_read[Arg0, Out] :- mnesia_lib:set_remote_where_to_read[Arg0, Out].
+
+  set_remote_where_to_read[Arg0, Arg1, Out] :- mnesia_lib:set_remote_where_to_read[Arg0, Arg1, Out].
+
+  show[Arg0, Out] :- mnesia_lib:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- mnesia_lib:show[Arg0, Arg1, Out].
+
+  sort_commit[Arg0, Out] :- mnesia_lib:sort_commit[Arg0, Out].
+
+  storage_type_at_node[Arg0, Arg1, Out] :- mnesia_lib:storage_type_at_node[Arg0, Arg1, Out].
+
+  tab2dat[Arg0, Out] :- mnesia_lib:tab2dat[Arg0, Out].
+
+  tab2dcd[Arg0, Out] :- mnesia_lib:tab2dcd[Arg0, Out].
+
+  tab2dcl[Arg0, Out] :- mnesia_lib:tab2dcl[Arg0, Out].
+
+  tab2dmp[Arg0, Out] :- mnesia_lib:tab2dmp[Arg0, Out].
+
+  tab2logtmp[Arg0, Out] :- mnesia_lib:tab2logtmp[Arg0, Out].
+
+  tab2tmp[Arg0, Out] :- mnesia_lib:tab2tmp[Arg0, Out].
+
+  to_list[Arg0, Out] :- mnesia_lib:to_list[Arg0, Out].
+
+  union[Arg0, Arg1, Out] :- mnesia_lib:union[Arg0, Arg1, Out].
+
+  uniq[Arg0, Out] :- mnesia_lib:uniq[Arg0, Out].
+
+  unlock_table[Arg0, Out] :- mnesia_lib:unlock_table[Arg0, Out].
+
+  unset[Arg0, Out] :- mnesia_lib:unset[Arg0, Out].
+
+  val[Arg0, Out] :- mnesia_lib:val[Arg0, Out].
+
+  validate_key[Arg0, Arg1, Out] :- mnesia_lib:validate_key[Arg0, Arg1, Out].
+
+  validate_record[Arg0, Arg1, Out] :- mnesia_lib:validate_record[Arg0, Arg1, Out].
+
+  vcore[Out] :- mnesia_lib:vcore[Out].
+
+  vcore[Arg0, Out] :- mnesia_lib:vcore[Arg0, Out].
+
+  verbose[Arg0, Arg1, Out] :- mnesia_lib:verbose[Arg0, Arg1, Out].
+
+  view[Out] :- mnesia_lib:view[Out].
+
+  view[Arg0, Out] :- mnesia_lib:view[Arg0, Out].
+
+  view[Arg0, Arg1, Out] :- mnesia_lib:view[Arg0, Arg1, Out].
+
+  warning[Arg0, Arg1, Out] :- mnesia_lib:warning[Arg0, Arg1, Out].
+
+}.

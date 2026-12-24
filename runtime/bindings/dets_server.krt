@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dets_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dets_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    all[_].
+    close[_, _].
+    code_change[_, _, _, _].
+    get_pid[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    open_file[_, _].
+    open_file[_, _, _].
+    pid2name[_, _].
+    start[_].
+    start_link[_].
+    stop[_].
+    terminate[_, _, _].
+    users[_, _].
+    verbose[_, _].
+  }.
+
+  all[Out] :- dets_server:all[Out].
+
+  close[Arg0, Out] :- dets_server:close[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- dets_server:code_change[Arg0, Arg1, Arg2, Out].
+
+  get_pid[Arg0, Out] :- dets_server:get_pid[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- dets_server:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- dets_server:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- dets_server:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- dets_server:init[Arg0, Out].
+
+  open_file[Arg0, Out] :- dets_server:open_file[Arg0, Out].
+
+  open_file[Arg0, Arg1, Out] :- dets_server:open_file[Arg0, Arg1, Out].
+
+  pid2name[Arg0, Out] :- dets_server:pid2name[Arg0, Out].
+
+  start[Out] :- dets_server:start[Out].
+
+  start_link[Out] :- dets_server:start_link[Out].
+
+  stop[Out] :- dets_server:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- dets_server:terminate[Arg0, Arg1, Out].
+
+  users[Arg0, Out] :- dets_server:users[Arg0, Out].
+
+  verbose[Arg0, Out] :- dets_server:verbose[Arg0, Out].
+
+}.

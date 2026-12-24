@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_dumper] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_dumper, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    dump_to_logfile[_, _, _].
+    get_log_writes[_].
+    incr_log_writes[_].
+    load_from_logfile[_, _, _, _].
+    needs_dump_ets[_, _].
+    opt_dump_log[_, _].
+    raw_dump_table[_, _, _].
+    raw_named_dump_table[_, _, _].
+    regulator_init[_, _].
+    snapshot_dcd[_, _].
+    start_regulator[_].
+    update[_, _, _, _].
+  }.
+
+  dump_to_logfile[Arg0, Arg1, Out] :- mnesia_dumper:dump_to_logfile[Arg0, Arg1, Out].
+
+  get_log_writes[Out] :- mnesia_dumper:get_log_writes[Out].
+
+  incr_log_writes[Out] :- mnesia_dumper:incr_log_writes[Out].
+
+  load_from_logfile[Arg0, Arg1, Arg2, Out] :- mnesia_dumper:load_from_logfile[Arg0, Arg1, Arg2, Out].
+
+  needs_dump_ets[Arg0, Out] :- mnesia_dumper:needs_dump_ets[Arg0, Out].
+
+  opt_dump_log[Arg0, Out] :- mnesia_dumper:opt_dump_log[Arg0, Out].
+
+  raw_dump_table[Arg0, Arg1, Out] :- mnesia_dumper:raw_dump_table[Arg0, Arg1, Out].
+
+  raw_named_dump_table[Arg0, Arg1, Out] :- mnesia_dumper:raw_named_dump_table[Arg0, Arg1, Out].
+
+  regulator_init[Arg0, Out] :- mnesia_dumper:regulator_init[Arg0, Out].
+
+  snapshot_dcd[Arg0, Out] :- mnesia_dumper:snapshot_dcd[Arg0, Out].
+
+  start_regulator[Out] :- mnesia_dumper:start_regulator[Out].
+
+  update[Arg0, Arg1, Arg2, Out] :- mnesia_dumper:update[Arg0, Arg1, Arg2, Out].
+
+}.

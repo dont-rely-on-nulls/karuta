@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_acceptor_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_acceptor_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    init[_, _].
+    start_link[_, _].
+  }.
+
+  init[Arg0, Out] :- httpd_acceptor_sup:init[Arg0, Out].
+
+  start_link[Arg0, Out] :- httpd_acceptor_sup:start_link[Arg0, Out].
+
+}.

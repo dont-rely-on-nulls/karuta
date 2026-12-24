@@ -1,0 +1,3525 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[''OTP-PUB-KEY''] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[''OTP-PUB-KEY'', ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    aes[_].
+    'ansi-X9-62'[_].
+    anyExtendedKeyUsage[_].
+    anyPolicy[_].
+    bit_string_format[_].
+    brainpoolP160r1[_].
+    brainpoolP160t1[_].
+    brainpoolP192r1[_].
+    brainpoolP192t1[_].
+    brainpoolP224r1[_].
+    brainpoolP224t1[_].
+    brainpoolP256r1[_].
+    brainpoolP256t1[_].
+    brainpoolP320r1[_].
+    brainpoolP320t1[_].
+    brainpoolP384r1[_].
+    brainpoolP384t1[_].
+    brainpoolP512r1[_].
+    brainpoolP512t1[_].
+    'certicom-arc'[_].
+    'characteristic-two-field'[_].
+    'common-name'[_].
+    data[_].
+    dec_AAControls[_, _, _].
+    dec_ACClearAttrs[_, _, _].
+    'dec_AES-IV'[_, _, _].
+    dec_AcceptableResponses[_, _, _].
+    dec_AccessDescription[_, _, _].
+    dec_AdministrationDomainName[_, _, _].
+    dec_AlgorithmIdentifier[_, _, _].
+    dec_AnotherName[_, _, _].
+    dec_Any[_, _, _].
+    dec_ArchiveCutoff[_, _, _].
+    dec_AttCertIssuer[_, _, _].
+    dec_AttCertValidityPeriod[_, _, _].
+    dec_AttCertVersion[_, _, _].
+    dec_AttrSpec[_, _, _].
+    dec_Attribute[_, _, _].
+    dec_AttributeCertificate[_, _, _].
+    dec_AttributeCertificateInfo[_, _, _].
+    dec_AttributeType[_, _, _].
+    dec_AttributeTypeAndValue[_, _, _].
+    dec_AttributeValue[_, _, _].
+    dec_AuthorityInfoAccessSyntax[_, _, _].
+    dec_AuthorityKeyIdentifier[_, _, _].
+    dec_BaseCRLNumber[_, _, _].
+    dec_BaseDistance[_, _, _].
+    dec_BasicConstraints[_, _, _].
+    dec_BasicOCSPResponse[_, _, _].
+    dec_Boolean[_, _, _].
+    dec_BuiltInDomainDefinedAttribute[_, _, _].
+    dec_BuiltInDomainDefinedAttributes[_, _, _].
+    dec_BuiltInStandardAttributes[_, _, _].
+    dec_CPSuri[_, _, _].
+    dec_CRLDistributionPoints[_, _, _].
+    dec_CRLNumber[_, _, _].
+    dec_CRLReason[_, _, _].
+    dec_CRLSequence[_, _, _].
+    dec_CertID[_, _, _].
+    dec_CertPolicyId[_, _, _].
+    dec_CertStatus[_, _, _].
+    dec_Certificate[_, _, _].
+    dec_CertificateIssuer[_, _, _].
+    dec_CertificateList[_, _, _].
+    dec_CertificatePolicies[_, _, _].
+    dec_CertificateRevocationLists[_, _, _].
+    dec_CertificateSerialNumber[_, _, _].
+    dec_Certificates[_, _, _].
+    dec_CertificationRequest[_, _, _].
+    dec_CertificationRequestInfo[_, _, _].
+    'dec_Characteristic-two'[_, _, _].
+    dec_ClassList[_, _, _].
+    dec_Clearance[_, _, _].
+    dec_CommonName[_, _, _].
+    dec_ContentEncryptionAlgorithmIdentifier[_, _, _].
+    dec_ContentInfo[_, _, _].
+    dec_ContentType[_, _, _].
+    dec_CountryName[_, _, _].
+    dec_CrlID[_, _, _].
+    dec_Curve[_, _, _].
+    dec_CurvePrivateKey[_, _, _].
+    dec_CurvePublicKey[_, _, _].
+    dec_DHParameter[_, _, _].
+    dec_DHPublicKey[_, _, _].
+    dec_DSAParams[_, _, _].
+    dec_DSAPrivateKey[_, _, _].
+    dec_DSAPublicKey[_, _, _].
+    dec_Data[_, _, _].
+    dec_Digest[_, _, _].
+    dec_DigestAlgorithm[_, _, _].
+    dec_DigestAlgorithmIdentifier[_, _, _].
+    dec_DigestAlgorithmIdentifiers[_, _, _].
+    dec_DigestEncryptionAlgorithmIdentifier[_, _, _].
+    'dec_DigestInfoPKCS-1'[_, _, _].
+    'dec_DigestInfoPKCS-7'[_, _, _].
+    dec_DigestedData[_, _, _].
+    dec_DirectoryString[_, _, _].
+    dec_DisplayText[_, _, _].
+    dec_DistinguishedName[_, _, _].
+    dec_DistributionPoint[_, _, _].
+    dec_DistributionPointName[_, _, _].
+    dec_DomainComponent[_, _, _].
+    dec_DomainParameters[_, _, _].
+    'dec_Dss-Parms'[_, _, _].
+    'dec_Dss-Sig-Value'[_, _, _].
+    'dec_ECDSA-Sig-Value'[_, _, _].
+    dec_ECPVer[_, _, _].
+    dec_ECParameters[_, _, _].
+    dec_ECPoint[_, _, _].
+    dec_ECPrivateKey[_, _, _].
+    dec_EDIPartyName[_, _, _].
+    dec_EcpkParameters[_, _, _].
+    dec_EmailAddress[_, _, _].
+    dec_EncodingParameters[_, _, _].
+    dec_EncryptedContent[_, _, _].
+    dec_EncryptedContentInfo[_, _, _].
+    dec_EncryptedData[_, _, _].
+    dec_EncryptedDigest[_, _, _].
+    dec_EncryptedKey[_, _, _].
+    dec_EnvelopedData[_, _, _].
+    dec_ExtKeyUsageSyntax[_, _, _].
+    dec_ExtendedCertificate[_, _, _].
+    dec_ExtendedCertificateOrCertificate[_, _, _].
+    dec_ExtendedCertificatesAndCertificates[_, _, _].
+    dec_ExtendedNetworkAddress[_, _, _].
+    dec_Extension[_, _, _].
+    'dec_Extension-Any'[_, _, _].
+    dec_ExtensionAttribute[_, _, _].
+    dec_ExtensionAttributes[_, _, _].
+    dec_ExtensionORAddressComponents[_, _, _].
+    dec_ExtensionPhysicalDeliveryAddressComponents[_, _, _].
+    dec_ExtensionRequest[_, _, _].
+    dec_Extensions[_, _, _].
+    dec_FieldElement[_, _, _].
+    dec_FieldID[_, _, _].
+    dec_FreshestCRL[_, _, _].
+    dec_GeneralName[_, _, _].
+    dec_GeneralNames[_, _, _].
+    dec_GeneralSubtree[_, _, _].
+    dec_GeneralSubtrees[_, _, _].
+    dec_HashAlgorithm[_, _, _].
+    dec_HoldInstructionCode[_, _, _].
+    dec_Holder[_, _, _].
+    dec_IetfAttrSyntax[_, _, _].
+    dec_InhibitAnyPolicy[_, _, _].
+    dec_InvalidityDate[_, _, _].
+    dec_IssuerAltName[_, _, _].
+    dec_IssuerAndSerialNumber[_, _, _].
+    dec_IssuerSerial[_, _, _].
+    dec_IssuingDistributionPoint[_, _, _].
+    'dec_KEA-Parms-Id'[_, _, _].
+    'dec_KEA-PublicKey'[_, _, _].
+    dec_KeyEncryptionAlgorithmIdentifier[_, _, _].
+    dec_KeyHash[_, _, _].
+    dec_KeyIdentifier[_, _, _].
+    dec_KeyPurposeId[_, _, _].
+    dec_KeyUsage[_, _, _].
+    dec_LocalPostalAttributes[_, _, _].
+    dec_MaskGenAlgorithm[_, _, _].
+    dec_MessageDigest[_, _, _].
+    dec_Name[_, _, _].
+    dec_NameConstraints[_, _, _].
+    dec_NetworkAddress[_, _, _].
+    dec_Nonce[_, _, _].
+    dec_NoticeReference[_, _, _].
+    dec_NumericUserIdentifier[_, _, _].
+    dec_OCSPRequest[_, _, _].
+    dec_OCSPResponse[_, _, _].
+    dec_OCSPResponseStatus[_, _, _].
+    dec_ORAddress[_, _, _].
+    'dec_OTP-X520countryname'[_, _, _].
+    'dec_OTP-emailAddress'[_, _, _].
+    dec_OTPAttributeTypeAndValue[_, _, _].
+    dec_OTPCertificate[_, _, _].
+    'dec_OTPCharacteristic-two'[_, _, _].
+    dec_OTPDisplayText[_, _, _].
+    dec_OTPExtension[_, _, _].
+    dec_OTPExtensionAttribute[_, _, _].
+    dec_OTPExtensionAttributes[_, _, _].
+    dec_OTPExtensions[_, _, _].
+    dec_OTPFieldID[_, _, _].
+    dec_OTPNoticeReference[_, _, _].
+    dec_OTPOLDSubjectPublicKeyInfo[_, _, _].
+    dec_OTPSubjectPublicKeyInfo[_, _, _].
+    'dec_OTPSubjectPublicKeyInfo-Any'[_, _, _].
+    dec_OTPTBSCertificate[_, _, _].
+    dec_OTPUserNotice[_, _, _].
+    dec_ObjId[_, _, _].
+    dec_ObjectDigestInfo[_, _, _].
+    dec_OrganizationName[_, _, _].
+    dec_OrganizationalUnitName[_, _, _].
+    dec_OrganizationalUnitNames[_, _, _].
+    dec_OtherPrimeInfo[_, _, _].
+    dec_OtherPrimeInfos[_, _, _].
+    dec_PDSName[_, _, _].
+    dec_PDSParameter[_, _, _].
+    dec_PSourceAlgorithm[_, _, _].
+    dec_Pentanomial[_, _, _].
+    dec_PersonalName[_, _, _].
+    dec_PhysicalDeliveryCountryName[_, _, _].
+    dec_PhysicalDeliveryOfficeName[_, _, _].
+    dec_PhysicalDeliveryOfficeNumber[_, _, _].
+    dec_PhysicalDeliveryOrganizationName[_, _, _].
+    dec_PhysicalDeliveryPersonalName[_, _, _].
+    dec_PolicyConstraints[_, _, _].
+    dec_PolicyInformation[_, _, _].
+    dec_PolicyMappings[_, _, _].
+    dec_PolicyQualifierId[_, _, _].
+    dec_PolicyQualifierInfo[_, _, _].
+    dec_PostOfficeBoxAddress[_, _, _].
+    dec_PostalCode[_, _, _].
+    dec_PosteRestanteAddress[_, _, _].
+    dec_PreferredSignatureAlgorithm[_, _, _].
+    dec_PreferredSignatureAlgorithms[_, _, _].
+    dec_PresentationAddress[_, _, _].
+    'dec_Prime-p'[_, _, _].
+    dec_PrivateDomainName[_, _, _].
+    dec_PrivateKeyUsagePeriod[_, _, _].
+    dec_ProxyInfo[_, _, _].
+    dec_PublicKeyAlgorithm[_, _, _].
+    dec_RDNSequence[_, _, _].
+    'dec_RSAES-AlgorithmIdentifier'[_, _, _].
+    'dec_RSAES-OAEP-params'[_, _, _].
+    dec_RSAPrivateKey[_, _, _].
+    dec_RSAPublicKey[_, _, _].
+    'dec_RSASSA-AlgorithmIdentifier'[_, _, _].
+    'dec_RSASSA-PSS-params'[_, _, _].
+    dec_ReasonFlags[_, _, _].
+    dec_RecipientInfo[_, _, _].
+    dec_RecipientInfos[_, _, _].
+    dec_RelativeDistinguishedName[_, _, _].
+    dec_Request[_, _, _].
+    dec_ResponderID[_, _, _].
+    dec_ResponseBytes[_, _, _].
+    dec_ResponseData[_, _, _].
+    dec_RevokedInfo[_, _, _].
+    dec_RoleSyntax[_, _, _].
+    dec_SHA1Parameters[_, _, _].
+    dec_SecurityCategory[_, _, _].
+    dec_ServiceLocator[_, _, _].
+    dec_Signature[_, _, _].
+    dec_SignatureAlgorithm[_, _, _].
+    'dec_SignatureAlgorithm-Any'[_, _, _].
+    dec_SignedAndEnvelopedData[_, _, _].
+    dec_SignedData[_, _, _].
+    dec_SignerInfo[_, _, _].
+    dec_SignerInfoAuthenticatedAttributes[_, _, _].
+    dec_SignerInfos[_, _, _].
+    dec_SigningTime[_, _, _].
+    dec_SingleResponse[_, _, _].
+    dec_SkipCerts[_, _, _].
+    dec_StreetAddress[_, _, _].
+    dec_SubjectAltName[_, _, _].
+    dec_SubjectDirectoryAttributes[_, _, _].
+    dec_SubjectInfoAccessSyntax[_, _, _].
+    dec_SubjectKeyIdentifier[_, _, _].
+    dec_SubjectPublicKeyInfo[_, _, _].
+    dec_SvceAuthInfo[_, _, _].
+    dec_TBSCertList[_, _, _].
+    dec_TBSCertificate[_, _, _].
+    dec_TBSRequest[_, _, _].
+    dec_Target[_, _, _].
+    dec_TargetCert[_, _, _].
+    dec_Targets[_, _, _].
+    dec_TeletexCommonName[_, _, _].
+    dec_TeletexDomainDefinedAttribute[_, _, _].
+    dec_TeletexDomainDefinedAttributes[_, _, _].
+    dec_TeletexOrganizationName[_, _, _].
+    dec_TeletexOrganizationalUnitName[_, _, _].
+    dec_TeletexOrganizationalUnitNames[_, _, _].
+    dec_TeletexPersonalName[_, _, _].
+    dec_TerminalIdentifier[_, _, _].
+    dec_TerminalType[_, _, _].
+    dec_Time[_, _, _].
+    dec_TrailerField[_, _, _].
+    dec_Trinomial[_, _, _].
+    dec_UnformattedPostalAddress[_, _, _].
+    dec_UniqueIdentifier[_, _, _].
+    dec_UniquePostalName[_, _, _].
+    dec_UnknownInfo[_, _, _].
+    dec_UserNotice[_, _, _].
+    dec_V2Form[_, _, _].
+    dec_ValidationParms[_, _, _].
+    dec_Validity[_, _, _].
+    'dec_VersionOCSP-2013-88'[_, _, _].
+    'dec_VersionPKCS-1'[_, _, _].
+    dec_VersionPKIX1Explicit88[_, _, _].
+    dec_X121Address[_, _, _].
+    dec_X520CommonName[_, _, _].
+    dec_X520LocalityName[_, _, _].
+    dec_X520OrganizationName[_, _, _].
+    dec_X520OrganizationalUnitName[_, _, _].
+    dec_X520Pseudonym[_, _, _].
+    dec_X520SerialNumber[_, _, _].
+    dec_X520StateOrProvinceName[_, _, _].
+    dec_X520Title[_, _, _].
+    dec_X520countryName[_, _, _].
+    dec_X520dnQualifier[_, _, _].
+    dec_X520name[_, _, _].
+    dec_authorityInfoAccess[_, _, _, _].
+    dec_authorityKeyIdentifier[_, _, _, _].
+    dec_basicConstraints[_, _, _, _].
+    dec_cRLDistributionPoints[_, _, _, _].
+    dec_cRLNumber[_, _, _, _].
+    dec_cRLReasons[_, _, _, _].
+    dec_certificateIssuer[_, _, _, _].
+    dec_certificatePolicies[_, _, _, _].
+    dec_challengePassword[_, _, _, _].
+    dec_commonName[_, _, _, _].
+    dec_contentType[_, _, _, _].
+    dec_counterSignature[_, _, _, _].
+    dec_countryName[_, _, _, _].
+    dec_deltaCRLIndicator[_, _, _, _].
+    dec_dh[_, _, _, _].
+    dec_dnQualifier[_, _, _, _].
+    dec_domainComponent[_, _, _, _].
+    dec_dsa[_, _, _, _].
+    'dec_dsa-with-sha1'[_, _, _, _].
+    'dec_dsa-with-sha224'[_, _, _, _].
+    'dec_dsa-with-sha256'[_, _, _, _].
+    dec_dsaWithSHA1[_, _, _, _].
+    'dec_ec-public-key'[_, _, _, _].
+    'dec_ecdsa-with-sha1'[_, _, _, _].
+    'dec_ecdsa-with-sha224'[_, _, _, _].
+    'dec_ecdsa-with-sha256'[_, _, _, _].
+    'dec_ecdsa-with-sha384'[_, _, _, _].
+    'dec_ecdsa-with-sha512'[_, _, _, _].
+    dec_emailAddress[_, _, _, _].
+    dec_extKeyUsage[_, _, _, _].
+    dec_extensionRequest[_, _, _, _].
+    dec_failInfo[_, _, _, _].
+    'dec_field-characteristic-two'[_, _, _, _].
+    'dec_field-prime-field'[_, _, _, _].
+    dec_freshestCRL[_, _, _, _].
+    dec_generationQualifier[_, _, _, _].
+    dec_givenName[_, _, _, _].
+    'dec_gn-basis'[_, _, _, _].
+    dec_holdInstructionCode[_, _, _, _].
+    dec_inhibitAnyPolicy[_, _, _, _].
+    dec_initials[_, _, _, _].
+    dec_invalidityDate[_, _, _, _].
+    dec_issuerAltName[_, _, _, _].
+    dec_issuingDistributionPoint[_, _, _, _].
+    dec_kea[_, _, _, _].
+    dec_keyUsage[_, _, _, _].
+    dec_localityName[_, _, _, _].
+    'dec_md2-with-rsa-encryption'[_, _, _, _].
+    'dec_md5-with-rsa-encryption'[_, _, _, _].
+    dec_messageDigest[_, _, _, _].
+    dec_messageType[_, _, _, _].
+    dec_name[_, _, _, _].
+    dec_nameConstraints[_, _, _, _].
+    dec_organizationName[_, _, _, _].
+    dec_organizationalUnitName[_, _, _, _].
+    dec_pkiStatus[_, _, _, _].
+    dec_policyConstraints[_, _, _, _].
+    dec_policyMappings[_, _, _, _].
+    'dec_pp-basis'[_, _, _, _].
+    dec_privateKeyUsagePeriod[_, _, _, _].
+    dec_pseudonym[_, _, _, _].
+    dec_recipientNonce[_, _, _, _].
+    'dec_rsa-encryption'[_, _, _, _].
+    'dec_rsa-pss'[_, _, _, _].
+    'dec_rsassa-pss'[_, _, _, _].
+    dec_senderNonce[_, _, _, _].
+    dec_serialNumber[_, _, _, _].
+    'dec_sha-1with-rsa-encryption'[_, _, _, _].
+    'dec_sha1-with-rsa-encryption'[_, _, _, _].
+    'dec_sha224-with-rsa-encryption'[_, _, _, _].
+    'dec_sha256-with-rsa-encryption'[_, _, _, _].
+    'dec_sha384-with-rsa-encryption'[_, _, _, _].
+    'dec_sha512-with-rsa-encryption'[_, _, _, _].
+    dec_signingTime[_, _, _, _].
+    dec_stateOrProvinceName[_, _, _, _].
+    dec_subjectAltName[_, _, _, _].
+    dec_subjectDirectoryAttributes[_, _, _, _].
+    dec_subjectInfoAccess[_, _, _, _].
+    dec_subjectKeyIdentifier[_, _, _, _].
+    dec_surname[_, _, _, _].
+    dec_title[_, _, _, _].
+    'dec_tp-basis'[_, _, _, _].
+    dec_transactionID[_, _, _, _].
+    'dec_x400-common-name'[_, _, _, _].
+    'dec_x400-extended-network-address'[_, _, _, _].
+    'dec_x400-extension-OR-address-components'[_, _, _, _].
+    'dec_x400-extension-physical-delivery-address-components'[_, _, _, _].
+    'dec_x400-local-postal-attributes'[_, _, _, _].
+    'dec_x400-pds-name'[_, _, _, _].
+    'dec_x400-physical-delivery-country-name'[_, _, _, _].
+    'dec_x400-physical-delivery-office-name'[_, _, _, _].
+    'dec_x400-physical-delivery-office-number'[_, _, _, _].
+    'dec_x400-physical-delivery-organization-name'[_, _, _, _].
+    'dec_x400-physical-delivery-personal-name'[_, _, _, _].
+    'dec_x400-post-office-box-address'[_, _, _, _].
+    'dec_x400-postal-code'[_, _, _, _].
+    'dec_x400-poste-restante-address'[_, _, _, _].
+    'dec_x400-street-address'[_, _, _, _].
+    'dec_x400-teletex-common-name'[_, _, _, _].
+    'dec_x400-teletex-domain-defined-attributes'[_, _, _, _].
+    'dec_x400-teletex-personal-name'[_, _, _, _].
+    'dec_x400-terminal-type'[_, _, _, _].
+    'dec_x400-unformatted-postal-address'[_, _, _, _].
+    'dec_x400-unique-postal-name'[_, _, _, _].
+    decode[_, _, _].
+    decode_TBSCertList_exclusive[_, _].
+    decode_TBSCert_exclusive[_, _].
+    decode_part[_, _, _].
+    dhKeyAgreement[_].
+    dhpublicnumber[_].
+    'dialyzer-suppressions'[_, _].
+    digestedData[_].
+    ecStdCurvesAndGeneration[_].
+    'ecdsa-with-SHA1'[_].
+    'ecdsa-with-SHA2'[_].
+    'ecdsa-with-SHA224'[_].
+    'ecdsa-with-SHA256'[_].
+    'ecdsa-with-SHA384'[_].
+    'ecdsa-with-SHA512'[_].
+    ellipticCurve[_].
+    ellipticCurveRFC5639[_].
+    emptyString[_].
+    enc_AAControls[_, _, _].
+    enc_ACClearAttrs[_, _, _].
+    'enc_AES-IV'[_, _, _].
+    enc_AcceptableResponses[_, _, _].
+    enc_AccessDescription[_, _, _].
+    enc_AdministrationDomainName[_, _, _].
+    enc_AlgorithmIdentifier[_, _, _].
+    enc_AnotherName[_, _, _].
+    enc_Any[_, _, _].
+    enc_ArchiveCutoff[_, _, _].
+    enc_AttCertIssuer[_, _, _].
+    enc_AttCertValidityPeriod[_, _, _].
+    enc_AttCertVersion[_, _, _].
+    enc_AttrSpec[_, _, _].
+    enc_Attribute[_, _, _].
+    enc_AttributeCertificate[_, _, _].
+    enc_AttributeCertificateInfo[_, _, _].
+    enc_AttributeType[_, _, _].
+    enc_AttributeTypeAndValue[_, _, _].
+    enc_AttributeValue[_, _, _].
+    enc_AuthorityInfoAccessSyntax[_, _, _].
+    enc_AuthorityKeyIdentifier[_, _, _].
+    enc_BaseCRLNumber[_, _, _].
+    enc_BaseDistance[_, _, _].
+    enc_BasicConstraints[_, _, _].
+    enc_BasicOCSPResponse[_, _, _].
+    enc_Boolean[_, _, _].
+    enc_BuiltInDomainDefinedAttribute[_, _, _].
+    enc_BuiltInDomainDefinedAttributes[_, _, _].
+    enc_BuiltInStandardAttributes[_, _, _].
+    enc_CPSuri[_, _, _].
+    enc_CRLDistributionPoints[_, _, _].
+    enc_CRLNumber[_, _, _].
+    enc_CRLReason[_, _, _].
+    enc_CRLSequence[_, _, _].
+    enc_CertID[_, _, _].
+    enc_CertPolicyId[_, _, _].
+    enc_CertStatus[_, _, _].
+    enc_Certificate[_, _, _].
+    enc_CertificateIssuer[_, _, _].
+    enc_CertificateList[_, _, _].
+    enc_CertificatePolicies[_, _, _].
+    enc_CertificateRevocationLists[_, _, _].
+    enc_CertificateSerialNumber[_, _, _].
+    enc_Certificates[_, _, _].
+    enc_CertificationRequest[_, _, _].
+    enc_CertificationRequestInfo[_, _, _].
+    'enc_Characteristic-two'[_, _, _].
+    enc_ClassList[_, _, _].
+    enc_Clearance[_, _, _].
+    enc_CommonName[_, _, _].
+    enc_ContentEncryptionAlgorithmIdentifier[_, _, _].
+    enc_ContentInfo[_, _, _].
+    enc_ContentType[_, _, _].
+    enc_CountryName[_, _, _].
+    enc_CrlID[_, _, _].
+    enc_Curve[_, _, _].
+    enc_CurvePrivateKey[_, _, _].
+    enc_CurvePublicKey[_, _, _].
+    enc_DHParameter[_, _, _].
+    enc_DHPublicKey[_, _, _].
+    enc_DSAParams[_, _, _].
+    enc_DSAPrivateKey[_, _, _].
+    enc_DSAPublicKey[_, _, _].
+    enc_Data[_, _, _].
+    enc_Digest[_, _, _].
+    enc_DigestAlgorithm[_, _, _].
+    enc_DigestAlgorithmIdentifier[_, _, _].
+    enc_DigestAlgorithmIdentifiers[_, _, _].
+    enc_DigestEncryptionAlgorithmIdentifier[_, _, _].
+    'enc_DigestInfoPKCS-1'[_, _, _].
+    'enc_DigestInfoPKCS-7'[_, _, _].
+    enc_DigestedData[_, _, _].
+    enc_DirectoryString[_, _, _].
+    enc_DisplayText[_, _, _].
+    enc_DistinguishedName[_, _, _].
+    enc_DistributionPoint[_, _, _].
+    enc_DistributionPointName[_, _, _].
+    enc_DomainComponent[_, _, _].
+    enc_DomainParameters[_, _, _].
+    'enc_Dss-Parms'[_, _, _].
+    'enc_Dss-Sig-Value'[_, _, _].
+    'enc_ECDSA-Sig-Value'[_, _, _].
+    enc_ECPVer[_, _, _].
+    enc_ECParameters[_, _, _].
+    enc_ECPoint[_, _, _].
+    enc_ECPrivateKey[_, _, _].
+    enc_EDIPartyName[_, _, _].
+    enc_EcpkParameters[_, _, _].
+    enc_EmailAddress[_, _, _].
+    enc_EncodingParameters[_, _, _].
+    enc_EncryptedContent[_, _, _].
+    enc_EncryptedContentInfo[_, _, _].
+    enc_EncryptedData[_, _, _].
+    enc_EncryptedDigest[_, _, _].
+    enc_EncryptedKey[_, _, _].
+    enc_EnvelopedData[_, _, _].
+    enc_ExtKeyUsageSyntax[_, _, _].
+    enc_ExtendedCertificate[_, _, _].
+    enc_ExtendedCertificateOrCertificate[_, _, _].
+    enc_ExtendedCertificatesAndCertificates[_, _, _].
+    enc_ExtendedNetworkAddress[_, _, _].
+    enc_Extension[_, _, _].
+    'enc_Extension-Any'[_, _, _].
+    enc_ExtensionAttribute[_, _, _].
+    enc_ExtensionAttributes[_, _, _].
+    enc_ExtensionORAddressComponents[_, _, _].
+    enc_ExtensionPhysicalDeliveryAddressComponents[_, _, _].
+    enc_ExtensionRequest[_, _, _].
+    enc_Extensions[_, _, _].
+    enc_FieldElement[_, _, _].
+    enc_FieldID[_, _, _].
+    enc_FreshestCRL[_, _, _].
+    enc_GeneralName[_, _, _].
+    enc_GeneralNames[_, _, _].
+    enc_GeneralSubtree[_, _, _].
+    enc_GeneralSubtrees[_, _, _].
+    enc_HashAlgorithm[_, _, _].
+    enc_HoldInstructionCode[_, _, _].
+    enc_Holder[_, _, _].
+    enc_IetfAttrSyntax[_, _, _].
+    enc_InhibitAnyPolicy[_, _, _].
+    enc_InvalidityDate[_, _, _].
+    enc_IssuerAltName[_, _, _].
+    enc_IssuerAndSerialNumber[_, _, _].
+    enc_IssuerSerial[_, _, _].
+    enc_IssuingDistributionPoint[_, _, _].
+    'enc_KEA-Parms-Id'[_, _, _].
+    'enc_KEA-PublicKey'[_, _, _].
+    enc_KeyEncryptionAlgorithmIdentifier[_, _, _].
+    enc_KeyHash[_, _, _].
+    enc_KeyIdentifier[_, _, _].
+    enc_KeyPurposeId[_, _, _].
+    enc_KeyUsage[_, _, _].
+    enc_LocalPostalAttributes[_, _, _].
+    enc_MaskGenAlgorithm[_, _, _].
+    enc_MessageDigest[_, _, _].
+    enc_Name[_, _, _].
+    enc_NameConstraints[_, _, _].
+    enc_NetworkAddress[_, _, _].
+    enc_Nonce[_, _, _].
+    enc_NoticeReference[_, _, _].
+    enc_NumericUserIdentifier[_, _, _].
+    enc_OCSPRequest[_, _, _].
+    enc_OCSPResponse[_, _, _].
+    enc_OCSPResponseStatus[_, _, _].
+    enc_ORAddress[_, _, _].
+    'enc_OTP-X520countryname'[_, _, _].
+    'enc_OTP-emailAddress'[_, _, _].
+    enc_OTPAttributeTypeAndValue[_, _, _].
+    enc_OTPCertificate[_, _, _].
+    'enc_OTPCharacteristic-two'[_, _, _].
+    enc_OTPDisplayText[_, _, _].
+    enc_OTPExtension[_, _, _].
+    enc_OTPExtensionAttribute[_, _, _].
+    enc_OTPExtensionAttributes[_, _, _].
+    enc_OTPExtensions[_, _, _].
+    enc_OTPFieldID[_, _, _].
+    enc_OTPNoticeReference[_, _, _].
+    enc_OTPOLDSubjectPublicKeyInfo[_, _, _].
+    enc_OTPSubjectPublicKeyInfo[_, _, _].
+    'enc_OTPSubjectPublicKeyInfo-Any'[_, _, _].
+    enc_OTPTBSCertificate[_, _, _].
+    enc_OTPUserNotice[_, _, _].
+    enc_ObjId[_, _, _].
+    enc_ObjectDigestInfo[_, _, _].
+    enc_OrganizationName[_, _, _].
+    enc_OrganizationalUnitName[_, _, _].
+    enc_OrganizationalUnitNames[_, _, _].
+    enc_OtherPrimeInfo[_, _, _].
+    enc_OtherPrimeInfos[_, _, _].
+    enc_PDSName[_, _, _].
+    enc_PDSParameter[_, _, _].
+    enc_PSourceAlgorithm[_, _, _].
+    enc_Pentanomial[_, _, _].
+    enc_PersonalName[_, _, _].
+    enc_PhysicalDeliveryCountryName[_, _, _].
+    enc_PhysicalDeliveryOfficeName[_, _, _].
+    enc_PhysicalDeliveryOfficeNumber[_, _, _].
+    enc_PhysicalDeliveryOrganizationName[_, _, _].
+    enc_PhysicalDeliveryPersonalName[_, _, _].
+    enc_PolicyConstraints[_, _, _].
+    enc_PolicyInformation[_, _, _].
+    enc_PolicyMappings[_, _, _].
+    enc_PolicyQualifierId[_, _, _].
+    enc_PolicyQualifierInfo[_, _, _].
+    enc_PostOfficeBoxAddress[_, _, _].
+    enc_PostalCode[_, _, _].
+    enc_PosteRestanteAddress[_, _, _].
+    enc_PreferredSignatureAlgorithm[_, _, _].
+    enc_PreferredSignatureAlgorithms[_, _, _].
+    enc_PresentationAddress[_, _, _].
+    'enc_Prime-p'[_, _, _].
+    enc_PrivateDomainName[_, _, _].
+    enc_PrivateKeyUsagePeriod[_, _, _].
+    enc_ProxyInfo[_, _, _].
+    enc_PublicKeyAlgorithm[_, _, _].
+    enc_RDNSequence[_, _, _].
+    'enc_RSAES-AlgorithmIdentifier'[_, _, _].
+    'enc_RSAES-OAEP-params'[_, _, _].
+    enc_RSAPrivateKey[_, _, _].
+    enc_RSAPublicKey[_, _, _].
+    'enc_RSASSA-AlgorithmIdentifier'[_, _, _].
+    'enc_RSASSA-PSS-params'[_, _, _].
+    enc_ReasonFlags[_, _, _].
+    enc_RecipientInfo[_, _, _].
+    enc_RecipientInfos[_, _, _].
+    enc_RelativeDistinguishedName[_, _, _].
+    enc_Request[_, _, _].
+    enc_ResponderID[_, _, _].
+    enc_ResponseBytes[_, _, _].
+    enc_ResponseData[_, _, _].
+    enc_RevokedInfo[_, _, _].
+    enc_RoleSyntax[_, _, _].
+    enc_SHA1Parameters[_, _, _].
+    enc_SecurityCategory[_, _, _].
+    enc_ServiceLocator[_, _, _].
+    enc_Signature[_, _, _].
+    enc_SignatureAlgorithm[_, _, _].
+    'enc_SignatureAlgorithm-Any'[_, _, _].
+    enc_SignedAndEnvelopedData[_, _, _].
+    enc_SignedData[_, _, _].
+    enc_SignerInfo[_, _, _].
+    enc_SignerInfoAuthenticatedAttributes[_, _, _].
+    enc_SignerInfos[_, _, _].
+    enc_SigningTime[_, _, _].
+    enc_SingleResponse[_, _, _].
+    enc_SkipCerts[_, _, _].
+    enc_StreetAddress[_, _, _].
+    enc_SubjectAltName[_, _, _].
+    enc_SubjectDirectoryAttributes[_, _, _].
+    enc_SubjectInfoAccessSyntax[_, _, _].
+    enc_SubjectKeyIdentifier[_, _, _].
+    enc_SubjectPublicKeyInfo[_, _, _].
+    enc_SvceAuthInfo[_, _, _].
+    enc_TBSCertList[_, _, _].
+    enc_TBSCertificate[_, _, _].
+    enc_TBSRequest[_, _, _].
+    enc_Target[_, _, _].
+    enc_TargetCert[_, _, _].
+    enc_Targets[_, _, _].
+    enc_TeletexCommonName[_, _, _].
+    enc_TeletexDomainDefinedAttribute[_, _, _].
+    enc_TeletexDomainDefinedAttributes[_, _, _].
+    enc_TeletexOrganizationName[_, _, _].
+    enc_TeletexOrganizationalUnitName[_, _, _].
+    enc_TeletexOrganizationalUnitNames[_, _, _].
+    enc_TeletexPersonalName[_, _, _].
+    enc_TerminalIdentifier[_, _, _].
+    enc_TerminalType[_, _, _].
+    enc_Time[_, _, _].
+    enc_TrailerField[_, _, _].
+    enc_Trinomial[_, _, _].
+    enc_UnformattedPostalAddress[_, _, _].
+    enc_UniqueIdentifier[_, _, _].
+    enc_UniquePostalName[_, _, _].
+    enc_UnknownInfo[_, _, _].
+    enc_UserNotice[_, _, _].
+    enc_V2Form[_, _, _].
+    enc_ValidationParms[_, _, _].
+    enc_Validity[_, _, _].
+    'enc_VersionOCSP-2013-88'[_, _, _].
+    'enc_VersionPKCS-1'[_, _, _].
+    enc_VersionPKIX1Explicit88[_, _, _].
+    enc_X121Address[_, _, _].
+    enc_X520CommonName[_, _, _].
+    enc_X520LocalityName[_, _, _].
+    enc_X520OrganizationName[_, _, _].
+    enc_X520OrganizationalUnitName[_, _, _].
+    enc_X520Pseudonym[_, _, _].
+    enc_X520SerialNumber[_, _, _].
+    enc_X520StateOrProvinceName[_, _, _].
+    enc_X520Title[_, _, _].
+    enc_X520countryName[_, _, _].
+    enc_X520dnQualifier[_, _, _].
+    enc_X520name[_, _, _].
+    enc_authorityInfoAccess[_, _, _, _].
+    enc_authorityKeyIdentifier[_, _, _, _].
+    enc_basicConstraints[_, _, _, _].
+    enc_cRLDistributionPoints[_, _, _, _].
+    enc_cRLNumber[_, _, _, _].
+    enc_cRLReasons[_, _, _, _].
+    enc_certificateIssuer[_, _, _, _].
+    enc_certificatePolicies[_, _, _, _].
+    enc_challengePassword[_, _, _, _].
+    enc_commonName[_, _, _, _].
+    enc_contentType[_, _, _, _].
+    enc_counterSignature[_, _, _, _].
+    enc_countryName[_, _, _, _].
+    enc_deltaCRLIndicator[_, _, _, _].
+    enc_dh[_, _, _, _].
+    enc_dnQualifier[_, _, _, _].
+    enc_domainComponent[_, _, _, _].
+    enc_dsa[_, _, _, _].
+    'enc_dsa-with-sha1'[_, _, _, _].
+    'enc_dsa-with-sha224'[_, _, _, _].
+    'enc_dsa-with-sha256'[_, _, _, _].
+    enc_dsaWithSHA1[_, _, _, _].
+    'enc_ec-public-key'[_, _, _, _].
+    'enc_ecdsa-with-sha1'[_, _, _, _].
+    'enc_ecdsa-with-sha224'[_, _, _, _].
+    'enc_ecdsa-with-sha256'[_, _, _, _].
+    'enc_ecdsa-with-sha384'[_, _, _, _].
+    'enc_ecdsa-with-sha512'[_, _, _, _].
+    enc_emailAddress[_, _, _, _].
+    enc_extKeyUsage[_, _, _, _].
+    enc_extensionRequest[_, _, _, _].
+    enc_failInfo[_, _, _, _].
+    'enc_field-characteristic-two'[_, _, _, _].
+    'enc_field-prime-field'[_, _, _, _].
+    enc_freshestCRL[_, _, _, _].
+    enc_generationQualifier[_, _, _, _].
+    enc_givenName[_, _, _, _].
+    'enc_gn-basis'[_, _, _, _].
+    enc_holdInstructionCode[_, _, _, _].
+    enc_inhibitAnyPolicy[_, _, _, _].
+    enc_initials[_, _, _, _].
+    enc_invalidityDate[_, _, _, _].
+    enc_issuerAltName[_, _, _, _].
+    enc_issuingDistributionPoint[_, _, _, _].
+    enc_kea[_, _, _, _].
+    enc_keyUsage[_, _, _, _].
+    enc_localityName[_, _, _, _].
+    'enc_md2-with-rsa-encryption'[_, _, _, _].
+    'enc_md5-with-rsa-encryption'[_, _, _, _].
+    enc_messageDigest[_, _, _, _].
+    enc_messageType[_, _, _, _].
+    enc_name[_, _, _, _].
+    enc_nameConstraints[_, _, _, _].
+    enc_organizationName[_, _, _, _].
+    enc_organizationalUnitName[_, _, _, _].
+    enc_pkiStatus[_, _, _, _].
+    enc_policyConstraints[_, _, _, _].
+    enc_policyMappings[_, _, _, _].
+    'enc_pp-basis'[_, _, _, _].
+    enc_privateKeyUsagePeriod[_, _, _, _].
+    enc_pseudonym[_, _, _, _].
+    enc_recipientNonce[_, _, _, _].
+    'enc_rsa-encryption'[_, _, _, _].
+    'enc_rsa-pss'[_, _, _, _].
+    'enc_rsassa-pss'[_, _, _, _].
+    enc_senderNonce[_, _, _, _].
+    enc_serialNumber[_, _, _, _].
+    'enc_sha-1with-rsa-encryption'[_, _, _, _].
+    'enc_sha1-with-rsa-encryption'[_, _, _, _].
+    'enc_sha224-with-rsa-encryption'[_, _, _, _].
+    'enc_sha256-with-rsa-encryption'[_, _, _, _].
+    'enc_sha384-with-rsa-encryption'[_, _, _, _].
+    'enc_sha512-with-rsa-encryption'[_, _, _, _].
+    enc_signingTime[_, _, _, _].
+    enc_stateOrProvinceName[_, _, _, _].
+    enc_subjectAltName[_, _, _, _].
+    enc_subjectDirectoryAttributes[_, _, _, _].
+    enc_subjectInfoAccess[_, _, _, _].
+    enc_subjectKeyIdentifier[_, _, _, _].
+    enc_surname[_, _, _, _].
+    enc_title[_, _, _, _].
+    'enc_tp-basis'[_, _, _, _].
+    enc_transactionID[_, _, _, _].
+    'enc_x400-common-name'[_, _, _, _].
+    'enc_x400-extended-network-address'[_, _, _, _].
+    'enc_x400-extension-OR-address-components'[_, _, _, _].
+    'enc_x400-extension-physical-delivery-address-components'[_, _, _, _].
+    'enc_x400-local-postal-attributes'[_, _, _, _].
+    'enc_x400-pds-name'[_, _, _, _].
+    'enc_x400-physical-delivery-country-name'[_, _, _, _].
+    'enc_x400-physical-delivery-office-name'[_, _, _, _].
+    'enc_x400-physical-delivery-office-number'[_, _, _, _].
+    'enc_x400-physical-delivery-organization-name'[_, _, _, _].
+    'enc_x400-physical-delivery-personal-name'[_, _, _, _].
+    'enc_x400-post-office-box-address'[_, _, _, _].
+    'enc_x400-postal-code'[_, _, _, _].
+    'enc_x400-poste-restante-address'[_, _, _, _].
+    'enc_x400-street-address'[_, _, _, _].
+    'enc_x400-teletex-common-name'[_, _, _, _].
+    'enc_x400-teletex-domain-defined-attributes'[_, _, _, _].
+    'enc_x400-teletex-personal-name'[_, _, _, _].
+    'enc_x400-terminal-type'[_, _, _, _].
+    'enc_x400-unformatted-postal-address'[_, _, _, _].
+    'enc_x400-unique-postal-name'[_, _, _, _].
+    encode[_, _, _].
+    encoding_rule[_].
+    encryptedData[_].
+    envelopedData[_].
+    'extended-network-address'[_].
+    'extension-OR-address-components'[_].
+    'extension-physical-delivery-address-components'[_].
+    getdec_Authenticated[_, _].
+    getdec_CRIAttributes[_, _].
+    getdec_ContentEncryptionAlgorithms[_, _].
+    getdec_Contents[_, _].
+    getdec_DigestAlgorithms[_, _].
+    getdec_DigestEncryptionAlgorithms[_, _].
+    getdec_KeyEncryptionAlgorithms[_, _].
+    'getdec_OAEP-PSSDigestAlgorithms'[_, _].
+    'getdec_PKCS1-v1-5DigestAlgorithms'[_, _].
+    getdec_PKCS1Algorithms[_, _].
+    getdec_PKCS1MGFAlgorithms[_, _].
+    getdec_PKCS1PSourceAlgorithms[_, _].
+    getdec_PKInfoAlgorithms[_, _].
+    getdec_SignatureAlgorithms[_, _].
+    getdec_SupportedAttributeTypeAndValues[_, _].
+    getdec_SupportedCharacteristicTwos[_, _].
+    getdec_SupportedExtensionAttributes[_, _].
+    getdec_SupportedExtensions[_, _].
+    getdec_SupportedFieldIds[_, _].
+    getdec_SupportedPublicKeyAlgorithms[_, _].
+    getdec_SupportedSignatureAlgorithms[_, _].
+    getdec_Unauthenticated[_, _].
+    getdec_internal_object_set_argument_1[_, _].
+    getdec_internal_object_set_argument_10[_, _].
+    getdec_internal_object_set_argument_11[_, _].
+    getdec_internal_object_set_argument_12[_, _].
+    getdec_internal_object_set_argument_13[_, _].
+    getdec_internal_object_set_argument_14[_, _].
+    getdec_internal_object_set_argument_15[_, _].
+    getdec_internal_object_set_argument_16[_, _].
+    getdec_internal_object_set_argument_17[_, _].
+    getdec_internal_object_set_argument_18[_, _].
+    getdec_internal_object_set_argument_19[_, _].
+    getdec_internal_object_set_argument_2[_, _].
+    getdec_internal_object_set_argument_3[_, _].
+    getdec_internal_object_set_argument_4[_, _].
+    getdec_internal_object_set_argument_5[_, _].
+    getdec_internal_object_set_argument_6[_, _].
+    getdec_internal_object_set_argument_7[_, _].
+    getdec_internal_object_set_argument_8[_, _].
+    getdec_internal_object_set_argument_9[_, _].
+    getenc_Authenticated[_, _].
+    getenc_CRIAttributes[_, _].
+    getenc_ContentEncryptionAlgorithms[_, _].
+    getenc_Contents[_, _].
+    getenc_DigestAlgorithms[_, _].
+    getenc_DigestEncryptionAlgorithms[_, _].
+    getenc_KeyEncryptionAlgorithms[_, _].
+    'getenc_OAEP-PSSDigestAlgorithms'[_, _].
+    'getenc_PKCS1-v1-5DigestAlgorithms'[_, _].
+    getenc_PKCS1Algorithms[_, _].
+    getenc_PKCS1MGFAlgorithms[_, _].
+    getenc_PKCS1PSourceAlgorithms[_, _].
+    getenc_PKInfoAlgorithms[_, _].
+    getenc_SignatureAlgorithms[_, _].
+    getenc_SupportedAttributeTypeAndValues[_, _].
+    getenc_SupportedCharacteristicTwos[_, _].
+    getenc_SupportedExtensionAttributes[_, _].
+    getenc_SupportedExtensions[_, _].
+    getenc_SupportedFieldIds[_, _].
+    getenc_SupportedPublicKeyAlgorithms[_, _].
+    getenc_SupportedSignatureAlgorithms[_, _].
+    getenc_Unauthenticated[_, _].
+    getenc_internal_object_set_argument_1[_, _].
+    getenc_internal_object_set_argument_10[_, _].
+    getenc_internal_object_set_argument_11[_, _].
+    getenc_internal_object_set_argument_12[_, _].
+    getenc_internal_object_set_argument_13[_, _].
+    getenc_internal_object_set_argument_14[_, _].
+    getenc_internal_object_set_argument_15[_, _].
+    getenc_internal_object_set_argument_16[_, _].
+    getenc_internal_object_set_argument_17[_, _].
+    getenc_internal_object_set_argument_18[_, _].
+    getenc_internal_object_set_argument_19[_, _].
+    getenc_internal_object_set_argument_2[_, _].
+    getenc_internal_object_set_argument_3[_, _].
+    getenc_internal_object_set_argument_4[_, _].
+    getenc_internal_object_set_argument_5[_, _].
+    getenc_internal_object_set_argument_6[_, _].
+    getenc_internal_object_set_argument_7[_, _].
+    getenc_internal_object_set_argument_8[_, _].
+    getenc_internal_object_set_argument_9[_, _].
+    gnBasis[_].
+    holdInstruction[_].
+    'id-Ed25519'[_].
+    'id-Ed448'[_].
+    'id-RSAES-OAEP'[_].
+    'id-RSASSA-PSS'[_].
+    'id-VeriSign'[_].
+    'id-X25519'[_].
+    'id-X448'[_].
+    'id-aca'[_].
+    'id-aca-accessIdentity'[_].
+    'id-aca-authenticationInfo'[_].
+    'id-aca-chargingIdentity'[_].
+    'id-aca-encAttrs'[_].
+    'id-aca-group'[_].
+    'id-ad'[_].
+    'id-ad-caIssuers'[_].
+    'id-ad-caRepository'[_].
+    'id-ad-ocsp'[_].
+    'id-ad-timeStamping'[_].
+    'id-aes128-CBC'[_].
+    'id-aes128-wrap'[_].
+    'id-aes192-CBC'[_].
+    'id-aes192-wrap'[_].
+    'id-aes256-CBC'[_].
+    'id-aes256-wrap'[_].
+    'id-at'[_].
+    'id-at-clearance'[_].
+    'id-at-commonName'[_].
+    'id-at-countryName'[_].
+    'id-at-dnQualifier'[_].
+    'id-at-generationQualifier'[_].
+    'id-at-givenName'[_].
+    'id-at-initials'[_].
+    'id-at-localityName'[_].
+    'id-at-name'[_].
+    'id-at-organizationName'[_].
+    'id-at-organizationalUnitName'[_].
+    'id-at-pseudonym'[_].
+    'id-at-role'[_].
+    'id-at-serialNumber'[_].
+    'id-at-stateOrProvinceName'[_].
+    'id-at-surname'[_].
+    'id-at-title'[_].
+    'id-attributes'[_].
+    'id-ce'[_].
+    'id-ce-authorityKeyIdentifier'[_].
+    'id-ce-basicConstraints'[_].
+    'id-ce-cRLDistributionPoints'[_].
+    'id-ce-cRLNumber'[_].
+    'id-ce-cRLReasons'[_].
+    'id-ce-certificateIssuer'[_].
+    'id-ce-certificatePolicies'[_].
+    'id-ce-deltaCRLIndicator'[_].
+    'id-ce-extKeyUsage'[_].
+    'id-ce-freshestCRL'[_].
+    'id-ce-holdInstructionCode'[_].
+    'id-ce-inhibitAnyPolicy'[_].
+    'id-ce-invalidityDate'[_].
+    'id-ce-issuerAltName'[_].
+    'id-ce-issuingDistributionPoint'[_].
+    'id-ce-keyUsage'[_].
+    'id-ce-nameConstraints'[_].
+    'id-ce-policyConstraints'[_].
+    'id-ce-policyMappings'[_].
+    'id-ce-privateKeyUsagePeriod'[_].
+    'id-ce-subjectAltName'[_].
+    'id-ce-subjectDirectoryAttributes'[_].
+    'id-ce-subjectKeyIdentifier'[_].
+    'id-ce-targetInformation'[_].
+    'id-characteristic-two-basis'[_].
+    'id-domainComponent'[_].
+    'id-dsa'[_].
+    'id-dsa-with-sha1'[_].
+    'id-dsa-with-sha224'[_].
+    'id-dsa-with-sha256'[_].
+    'id-dsaWithSHA1'[_].
+    'id-ecPublicKey'[_].
+    'id-ecSigType'[_].
+    'id-edwards-curve-algs'[_].
+    'id-emailAddress'[_].
+    'id-extensionReq'[_].
+    'id-failInfo'[_].
+    'id-fieldType'[_].
+    'id-hmacWithSHA224'[_].
+    'id-hmacWithSHA256'[_].
+    'id-hmacWithSHA384'[_].
+    'id-hmacWithSHA512'[_].
+    'id-holdinstruction-callissuer'[_].
+    'id-holdinstruction-none'[_].
+    'id-holdinstruction-reject'[_].
+    'id-keyExchangeAlgorithm'[_].
+    'id-kp'[_].
+    'id-kp-OCSPSigning'[_].
+    'id-kp-clientAuth'[_].
+    'id-kp-codeSigning'[_].
+    'id-kp-emailProtection'[_].
+    'id-kp-serverAuth'[_].
+    'id-kp-timeStamping'[_].
+    'id-md2'[_].
+    'id-md5'[_].
+    'id-messageType'[_].
+    'id-mgf1'[_].
+    'id-pSpecified'[_].
+    'id-pe'[_].
+    'id-pe-aaControls'[_].
+    'id-pe-ac-auditIdentity'[_].
+    'id-pe-ac-proxying'[_].
+    'id-pe-authorityInfoAccess'[_].
+    'id-pe-subjectInfoAccess'[_].
+    'id-pki'[_].
+    'id-pkiStatus'[_].
+    'id-pkix'[_].
+    'id-pkix-ocsp'[_].
+    'id-pkix-ocsp-archive-cutoff'[_].
+    'id-pkix-ocsp-basic'[_].
+    'id-pkix-ocsp-crl'[_].
+    'id-pkix-ocsp-extended-revoke'[_].
+    'id-pkix-ocsp-nocheck'[_].
+    'id-pkix-ocsp-nonce'[_].
+    'id-pkix-ocsp-pref-sig-algs'[_].
+    'id-pkix-ocsp-response'[_].
+    'id-pkix-ocsp-service-locator'[_].
+    'id-publicKeyType'[_].
+    'id-qt'[_].
+    'id-qt-cps'[_].
+    'id-qt-unotice'[_].
+    'id-recipientNonce'[_].
+    'id-senderNonce'[_].
+    'id-sha1'[_].
+    'id-sha224'[_].
+    'id-sha256'[_].
+    'id-sha384'[_].
+    'id-sha512'[_].
+    'id-transId'[_].
+    info[_].
+    legacy_erlang_types[_].
+    'local-postal-attributes'[_].
+    maps[_].
+    md2WithRSAEncryption[_].
+    md5WithRSAEncryption[_].
+    mgf1SHA1[_].
+    pSpecifiedEmpty[_].
+    'pds-name'[_].
+    'physical-delivery-country-name'[_].
+    'physical-delivery-office-name'[_].
+    'physical-delivery-office-number'[_].
+    'physical-delivery-organization-name'[_].
+    'physical-delivery-personal-name'[_].
+    'pkcs-1'[_].
+    'pkcs-3'[_].
+    'pkcs-7'[_].
+    'pkcs-9'[_].
+    'pkcs-9-at-challengePassword'[_].
+    'pkcs-9-at-contentType'[_].
+    'pkcs-9-at-counterSignature'[_].
+    'pkcs-9-at-extensionRequest'[_].
+    'pkcs-9-at-messageDigest'[_].
+    'pkcs-9-at-signingTime'[_].
+    'post-office-box-address'[_].
+    'postal-code'[_].
+    'poste-restante-address'[_].
+    ppBasis[_].
+    'prime-field'[_].
+    'rSAES-OAEP-Default-Identifier'[_].
+    'rSASSA-PSS-Default-Identifier'[_].
+    rsaEncryption[_].
+    secp112r1[_].
+    secp112r2[_].
+    secp128r1[_].
+    secp128r2[_].
+    secp160k1[_].
+    secp160r1[_].
+    secp160r2[_].
+    secp192k1[_].
+    secp192r1[_].
+    secp224k1[_].
+    secp224r1[_].
+    secp256k1[_].
+    secp256r1[_].
+    secp384r1[_].
+    secp521r1[_].
+    sect113r1[_].
+    sect113r2[_].
+    sect131r1[_].
+    sect131r2[_].
+    sect163k1[_].
+    sect163r1[_].
+    sect163r2[_].
+    sect193r1[_].
+    sect193r2[_].
+    sect233k1[_].
+    sect233r1[_].
+    sect239k1[_].
+    sect283k1[_].
+    sect283r1[_].
+    sect409k1[_].
+    sect409r1[_].
+    sect571k1[_].
+    sect571r1[_].
+    'sha-1WithRSAEncryption'[_].
+    sha1[_].
+    sha1WithRSAEncryption[_].
+    sha224WithRSAEncryption[_].
+    sha256WithRSAEncryption[_].
+    sha384WithRSAEncryption[_].
+    'sha512-224WithRSAEncryption'[_].
+    'sha512-256WithRSAEncryption'[_].
+    sha512WithRSAEncryption[_].
+    signedAndEnvelopedData[_].
+    signedData[_].
+    'street-address'[_].
+    'teletex-common-name'[_].
+    'teletex-domain-defined-attributes'[_].
+    'teletex-organization-name'[_].
+    'teletex-organizational-unit-names'[_].
+    'teletex-personal-name'[_].
+    'terminal-type'[_].
+    tpBasis[_].
+    'ub-common-name'[_].
+    'ub-common-name-printable'[_].
+    'ub-common-name-teletex'[_].
+    'ub-common-name-universal'[_].
+    'ub-common-name-utf8'[_].
+    'ub-country-name-alpha-length'[_].
+    'ub-country-name-numeric-length'[_].
+    'ub-domain-defined-attribute-type-length'[_].
+    'ub-domain-defined-attribute-value-length'[_].
+    'ub-domain-defined-attributes'[_].
+    'ub-domain-name-length'[_].
+    'ub-e163-4-number-length'[_].
+    'ub-e163-4-sub-address-length'[_].
+    'ub-emailaddress-length'[_].
+    'ub-extension-attributes'[_].
+    'ub-generation-qualifier-length'[_].
+    'ub-given-name-length'[_].
+    'ub-initials-length'[_].
+    'ub-integer-options'[_].
+    'ub-locality-name'[_].
+    'ub-locality-name-universal'[_].
+    'ub-locality-name-utf8'[_].
+    'ub-match'[_].
+    'ub-name'[_].
+    'ub-name-printable'[_].
+    'ub-name-teletex'[_].
+    'ub-name-universal'[_].
+    'ub-name-utf8'[_].
+    'ub-numeric-user-id-length'[_].
+    'ub-organization-name'[_].
+    'ub-organization-name-printable'[_].
+    'ub-organization-name-teletex'[_].
+    'ub-organization-name-universal'[_].
+    'ub-organization-name-utf8'[_].
+    'ub-organizational-unit-name'[_].
+    'ub-organizational-unit-name-printable'[_].
+    'ub-organizational-unit-name-teletex'[_].
+    'ub-organizational-unit-name-universal'[_].
+    'ub-organizational-unit-name-utf8'[_].
+    'ub-organizational-units'[_].
+    'ub-pds-name-length'[_].
+    'ub-pds-parameter-length'[_].
+    'ub-pds-physical-address-lines'[_].
+    'ub-postal-code-length'[_].
+    'ub-pseudonym'[_].
+    'ub-pseudonym-universal'[_].
+    'ub-pseudonym-utf8'[_].
+    'ub-serial-number'[_].
+    'ub-state-name'[_].
+    'ub-state-name-universal'[_].
+    'ub-state-name-utf8'[_].
+    'ub-surname-length'[_].
+    'ub-terminal-id-length'[_].
+    'ub-title'[_].
+    'ub-title-printable'[_].
+    'ub-title-teletex'[_].
+    'ub-title-universal'[_].
+    'ub-title-utf8'[_].
+    'ub-unformatted-address-length'[_].
+    'ub-x121-address-length'[_].
+    'unformatted-postal-address'[_].
+    'unique-postal-name'[_].
+    versionOne[_].
+  }.
+
+  aes[Out] :- 'OTP-PUB-KEY':aes[Out].
+
+  'ansi-X9-62'[Out] :- 'OTP-PUB-KEY':'ansi-X9-62'[Out].
+
+  anyExtendedKeyUsage[Out] :- 'OTP-PUB-KEY':anyExtendedKeyUsage[Out].
+
+  anyPolicy[Out] :- 'OTP-PUB-KEY':anyPolicy[Out].
+
+  bit_string_format[Out] :- 'OTP-PUB-KEY':bit_string_format[Out].
+
+  brainpoolP160r1[Out] :- 'OTP-PUB-KEY':brainpoolP160r1[Out].
+
+  brainpoolP160t1[Out] :- 'OTP-PUB-KEY':brainpoolP160t1[Out].
+
+  brainpoolP192r1[Out] :- 'OTP-PUB-KEY':brainpoolP192r1[Out].
+
+  brainpoolP192t1[Out] :- 'OTP-PUB-KEY':brainpoolP192t1[Out].
+
+  brainpoolP224r1[Out] :- 'OTP-PUB-KEY':brainpoolP224r1[Out].
+
+  brainpoolP224t1[Out] :- 'OTP-PUB-KEY':brainpoolP224t1[Out].
+
+  brainpoolP256r1[Out] :- 'OTP-PUB-KEY':brainpoolP256r1[Out].
+
+  brainpoolP256t1[Out] :- 'OTP-PUB-KEY':brainpoolP256t1[Out].
+
+  brainpoolP320r1[Out] :- 'OTP-PUB-KEY':brainpoolP320r1[Out].
+
+  brainpoolP320t1[Out] :- 'OTP-PUB-KEY':brainpoolP320t1[Out].
+
+  brainpoolP384r1[Out] :- 'OTP-PUB-KEY':brainpoolP384r1[Out].
+
+  brainpoolP384t1[Out] :- 'OTP-PUB-KEY':brainpoolP384t1[Out].
+
+  brainpoolP512r1[Out] :- 'OTP-PUB-KEY':brainpoolP512r1[Out].
+
+  brainpoolP512t1[Out] :- 'OTP-PUB-KEY':brainpoolP512t1[Out].
+
+  'certicom-arc'[Out] :- 'OTP-PUB-KEY':'certicom-arc'[Out].
+
+  'characteristic-two-field'[Out] :- 'OTP-PUB-KEY':'characteristic-two-field'[Out].
+
+  'common-name'[Out] :- 'OTP-PUB-KEY':'common-name'[Out].
+
+  data[Out] :- 'OTP-PUB-KEY':data[Out].
+
+  dec_AAControls[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AAControls[Arg0, Arg1, Out].
+
+  dec_ACClearAttrs[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ACClearAttrs[Arg0, Arg1, Out].
+
+  'dec_AES-IV'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_AES-IV'[Arg0, Arg1, Out].
+
+  dec_AcceptableResponses[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AcceptableResponses[Arg0, Arg1, Out].
+
+  dec_AccessDescription[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AccessDescription[Arg0, Arg1, Out].
+
+  dec_AdministrationDomainName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AdministrationDomainName[Arg0, Arg1, Out].
+
+  dec_AlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AlgorithmIdentifier[Arg0, Arg1, Out].
+
+  dec_AnotherName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AnotherName[Arg0, Arg1, Out].
+
+  dec_Any[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Any[Arg0, Arg1, Out].
+
+  dec_ArchiveCutoff[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ArchiveCutoff[Arg0, Arg1, Out].
+
+  dec_AttCertIssuer[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttCertIssuer[Arg0, Arg1, Out].
+
+  dec_AttCertValidityPeriod[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttCertValidityPeriod[Arg0, Arg1, Out].
+
+  dec_AttCertVersion[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttCertVersion[Arg0, Arg1, Out].
+
+  dec_AttrSpec[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttrSpec[Arg0, Arg1, Out].
+
+  dec_Attribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Attribute[Arg0, Arg1, Out].
+
+  dec_AttributeCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttributeCertificate[Arg0, Arg1, Out].
+
+  dec_AttributeCertificateInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttributeCertificateInfo[Arg0, Arg1, Out].
+
+  dec_AttributeType[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttributeType[Arg0, Arg1, Out].
+
+  dec_AttributeTypeAndValue[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttributeTypeAndValue[Arg0, Arg1, Out].
+
+  dec_AttributeValue[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AttributeValue[Arg0, Arg1, Out].
+
+  dec_AuthorityInfoAccessSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AuthorityInfoAccessSyntax[Arg0, Arg1, Out].
+
+  dec_AuthorityKeyIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_AuthorityKeyIdentifier[Arg0, Arg1, Out].
+
+  dec_BaseCRLNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_BaseCRLNumber[Arg0, Arg1, Out].
+
+  dec_BaseDistance[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_BaseDistance[Arg0, Arg1, Out].
+
+  dec_BasicConstraints[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_BasicConstraints[Arg0, Arg1, Out].
+
+  dec_BasicOCSPResponse[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_BasicOCSPResponse[Arg0, Arg1, Out].
+
+  dec_Boolean[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Boolean[Arg0, Arg1, Out].
+
+  dec_BuiltInDomainDefinedAttribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_BuiltInDomainDefinedAttribute[Arg0, Arg1, Out].
+
+  dec_BuiltInDomainDefinedAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_BuiltInDomainDefinedAttributes[Arg0, Arg1, Out].
+
+  dec_BuiltInStandardAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_BuiltInStandardAttributes[Arg0, Arg1, Out].
+
+  dec_CPSuri[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CPSuri[Arg0, Arg1, Out].
+
+  dec_CRLDistributionPoints[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CRLDistributionPoints[Arg0, Arg1, Out].
+
+  dec_CRLNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CRLNumber[Arg0, Arg1, Out].
+
+  dec_CRLReason[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CRLReason[Arg0, Arg1, Out].
+
+  dec_CRLSequence[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CRLSequence[Arg0, Arg1, Out].
+
+  dec_CertID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertID[Arg0, Arg1, Out].
+
+  dec_CertPolicyId[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertPolicyId[Arg0, Arg1, Out].
+
+  dec_CertStatus[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertStatus[Arg0, Arg1, Out].
+
+  dec_Certificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Certificate[Arg0, Arg1, Out].
+
+  dec_CertificateIssuer[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertificateIssuer[Arg0, Arg1, Out].
+
+  dec_CertificateList[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertificateList[Arg0, Arg1, Out].
+
+  dec_CertificatePolicies[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertificatePolicies[Arg0, Arg1, Out].
+
+  dec_CertificateRevocationLists[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertificateRevocationLists[Arg0, Arg1, Out].
+
+  dec_CertificateSerialNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertificateSerialNumber[Arg0, Arg1, Out].
+
+  dec_Certificates[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Certificates[Arg0, Arg1, Out].
+
+  dec_CertificationRequest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertificationRequest[Arg0, Arg1, Out].
+
+  dec_CertificationRequestInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CertificationRequestInfo[Arg0, Arg1, Out].
+
+  'dec_Characteristic-two'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_Characteristic-two'[Arg0, Arg1, Out].
+
+  dec_ClassList[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ClassList[Arg0, Arg1, Out].
+
+  dec_Clearance[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Clearance[Arg0, Arg1, Out].
+
+  dec_CommonName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CommonName[Arg0, Arg1, Out].
+
+  dec_ContentEncryptionAlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ContentEncryptionAlgorithmIdentifier[Arg0, Arg1, Out].
+
+  dec_ContentInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ContentInfo[Arg0, Arg1, Out].
+
+  dec_ContentType[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ContentType[Arg0, Arg1, Out].
+
+  dec_CountryName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CountryName[Arg0, Arg1, Out].
+
+  dec_CrlID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CrlID[Arg0, Arg1, Out].
+
+  dec_Curve[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Curve[Arg0, Arg1, Out].
+
+  dec_CurvePrivateKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CurvePrivateKey[Arg0, Arg1, Out].
+
+  dec_CurvePublicKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_CurvePublicKey[Arg0, Arg1, Out].
+
+  dec_DHParameter[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DHParameter[Arg0, Arg1, Out].
+
+  dec_DHPublicKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DHPublicKey[Arg0, Arg1, Out].
+
+  dec_DSAParams[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DSAParams[Arg0, Arg1, Out].
+
+  dec_DSAPrivateKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DSAPrivateKey[Arg0, Arg1, Out].
+
+  dec_DSAPublicKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DSAPublicKey[Arg0, Arg1, Out].
+
+  dec_Data[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Data[Arg0, Arg1, Out].
+
+  dec_Digest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Digest[Arg0, Arg1, Out].
+
+  dec_DigestAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DigestAlgorithm[Arg0, Arg1, Out].
+
+  dec_DigestAlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DigestAlgorithmIdentifier[Arg0, Arg1, Out].
+
+  dec_DigestAlgorithmIdentifiers[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DigestAlgorithmIdentifiers[Arg0, Arg1, Out].
+
+  dec_DigestEncryptionAlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DigestEncryptionAlgorithmIdentifier[Arg0, Arg1, Out].
+
+  'dec_DigestInfoPKCS-1'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_DigestInfoPKCS-1'[Arg0, Arg1, Out].
+
+  'dec_DigestInfoPKCS-7'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_DigestInfoPKCS-7'[Arg0, Arg1, Out].
+
+  dec_DigestedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DigestedData[Arg0, Arg1, Out].
+
+  dec_DirectoryString[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DirectoryString[Arg0, Arg1, Out].
+
+  dec_DisplayText[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DisplayText[Arg0, Arg1, Out].
+
+  dec_DistinguishedName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DistinguishedName[Arg0, Arg1, Out].
+
+  dec_DistributionPoint[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DistributionPoint[Arg0, Arg1, Out].
+
+  dec_DistributionPointName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DistributionPointName[Arg0, Arg1, Out].
+
+  dec_DomainComponent[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DomainComponent[Arg0, Arg1, Out].
+
+  dec_DomainParameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_DomainParameters[Arg0, Arg1, Out].
+
+  'dec_Dss-Parms'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_Dss-Parms'[Arg0, Arg1, Out].
+
+  'dec_Dss-Sig-Value'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_Dss-Sig-Value'[Arg0, Arg1, Out].
+
+  'dec_ECDSA-Sig-Value'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_ECDSA-Sig-Value'[Arg0, Arg1, Out].
+
+  dec_ECPVer[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ECPVer[Arg0, Arg1, Out].
+
+  dec_ECParameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ECParameters[Arg0, Arg1, Out].
+
+  dec_ECPoint[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ECPoint[Arg0, Arg1, Out].
+
+  dec_ECPrivateKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ECPrivateKey[Arg0, Arg1, Out].
+
+  dec_EDIPartyName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EDIPartyName[Arg0, Arg1, Out].
+
+  dec_EcpkParameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EcpkParameters[Arg0, Arg1, Out].
+
+  dec_EmailAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EmailAddress[Arg0, Arg1, Out].
+
+  dec_EncodingParameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EncodingParameters[Arg0, Arg1, Out].
+
+  dec_EncryptedContent[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EncryptedContent[Arg0, Arg1, Out].
+
+  dec_EncryptedContentInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EncryptedContentInfo[Arg0, Arg1, Out].
+
+  dec_EncryptedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EncryptedData[Arg0, Arg1, Out].
+
+  dec_EncryptedDigest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EncryptedDigest[Arg0, Arg1, Out].
+
+  dec_EncryptedKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EncryptedKey[Arg0, Arg1, Out].
+
+  dec_EnvelopedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_EnvelopedData[Arg0, Arg1, Out].
+
+  dec_ExtKeyUsageSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtKeyUsageSyntax[Arg0, Arg1, Out].
+
+  dec_ExtendedCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtendedCertificate[Arg0, Arg1, Out].
+
+  dec_ExtendedCertificateOrCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtendedCertificateOrCertificate[Arg0, Arg1, Out].
+
+  dec_ExtendedCertificatesAndCertificates[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtendedCertificatesAndCertificates[Arg0, Arg1, Out].
+
+  dec_ExtendedNetworkAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtendedNetworkAddress[Arg0, Arg1, Out].
+
+  dec_Extension[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Extension[Arg0, Arg1, Out].
+
+  'dec_Extension-Any'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_Extension-Any'[Arg0, Arg1, Out].
+
+  dec_ExtensionAttribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtensionAttribute[Arg0, Arg1, Out].
+
+  dec_ExtensionAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtensionAttributes[Arg0, Arg1, Out].
+
+  dec_ExtensionORAddressComponents[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtensionORAddressComponents[Arg0, Arg1, Out].
+
+  dec_ExtensionPhysicalDeliveryAddressComponents[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtensionPhysicalDeliveryAddressComponents[Arg0, Arg1, Out].
+
+  dec_ExtensionRequest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ExtensionRequest[Arg0, Arg1, Out].
+
+  dec_Extensions[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Extensions[Arg0, Arg1, Out].
+
+  dec_FieldElement[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_FieldElement[Arg0, Arg1, Out].
+
+  dec_FieldID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_FieldID[Arg0, Arg1, Out].
+
+  dec_FreshestCRL[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_FreshestCRL[Arg0, Arg1, Out].
+
+  dec_GeneralName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_GeneralName[Arg0, Arg1, Out].
+
+  dec_GeneralNames[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_GeneralNames[Arg0, Arg1, Out].
+
+  dec_GeneralSubtree[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_GeneralSubtree[Arg0, Arg1, Out].
+
+  dec_GeneralSubtrees[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_GeneralSubtrees[Arg0, Arg1, Out].
+
+  dec_HashAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_HashAlgorithm[Arg0, Arg1, Out].
+
+  dec_HoldInstructionCode[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_HoldInstructionCode[Arg0, Arg1, Out].
+
+  dec_Holder[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Holder[Arg0, Arg1, Out].
+
+  dec_IetfAttrSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_IetfAttrSyntax[Arg0, Arg1, Out].
+
+  dec_InhibitAnyPolicy[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_InhibitAnyPolicy[Arg0, Arg1, Out].
+
+  dec_InvalidityDate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_InvalidityDate[Arg0, Arg1, Out].
+
+  dec_IssuerAltName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_IssuerAltName[Arg0, Arg1, Out].
+
+  dec_IssuerAndSerialNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_IssuerAndSerialNumber[Arg0, Arg1, Out].
+
+  dec_IssuerSerial[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_IssuerSerial[Arg0, Arg1, Out].
+
+  dec_IssuingDistributionPoint[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_IssuingDistributionPoint[Arg0, Arg1, Out].
+
+  'dec_KEA-Parms-Id'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_KEA-Parms-Id'[Arg0, Arg1, Out].
+
+  'dec_KEA-PublicKey'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_KEA-PublicKey'[Arg0, Arg1, Out].
+
+  dec_KeyEncryptionAlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_KeyEncryptionAlgorithmIdentifier[Arg0, Arg1, Out].
+
+  dec_KeyHash[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_KeyHash[Arg0, Arg1, Out].
+
+  dec_KeyIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_KeyIdentifier[Arg0, Arg1, Out].
+
+  dec_KeyPurposeId[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_KeyPurposeId[Arg0, Arg1, Out].
+
+  dec_KeyUsage[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_KeyUsage[Arg0, Arg1, Out].
+
+  dec_LocalPostalAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_LocalPostalAttributes[Arg0, Arg1, Out].
+
+  dec_MaskGenAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_MaskGenAlgorithm[Arg0, Arg1, Out].
+
+  dec_MessageDigest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_MessageDigest[Arg0, Arg1, Out].
+
+  dec_Name[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Name[Arg0, Arg1, Out].
+
+  dec_NameConstraints[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_NameConstraints[Arg0, Arg1, Out].
+
+  dec_NetworkAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_NetworkAddress[Arg0, Arg1, Out].
+
+  dec_Nonce[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Nonce[Arg0, Arg1, Out].
+
+  dec_NoticeReference[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_NoticeReference[Arg0, Arg1, Out].
+
+  dec_NumericUserIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_NumericUserIdentifier[Arg0, Arg1, Out].
+
+  dec_OCSPRequest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OCSPRequest[Arg0, Arg1, Out].
+
+  dec_OCSPResponse[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OCSPResponse[Arg0, Arg1, Out].
+
+  dec_OCSPResponseStatus[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OCSPResponseStatus[Arg0, Arg1, Out].
+
+  dec_ORAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ORAddress[Arg0, Arg1, Out].
+
+  'dec_OTP-X520countryname'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_OTP-X520countryname'[Arg0, Arg1, Out].
+
+  'dec_OTP-emailAddress'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_OTP-emailAddress'[Arg0, Arg1, Out].
+
+  dec_OTPAttributeTypeAndValue[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPAttributeTypeAndValue[Arg0, Arg1, Out].
+
+  dec_OTPCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPCertificate[Arg0, Arg1, Out].
+
+  'dec_OTPCharacteristic-two'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_OTPCharacteristic-two'[Arg0, Arg1, Out].
+
+  dec_OTPDisplayText[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPDisplayText[Arg0, Arg1, Out].
+
+  dec_OTPExtension[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPExtension[Arg0, Arg1, Out].
+
+  dec_OTPExtensionAttribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPExtensionAttribute[Arg0, Arg1, Out].
+
+  dec_OTPExtensionAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPExtensionAttributes[Arg0, Arg1, Out].
+
+  dec_OTPExtensions[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPExtensions[Arg0, Arg1, Out].
+
+  dec_OTPFieldID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPFieldID[Arg0, Arg1, Out].
+
+  dec_OTPNoticeReference[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPNoticeReference[Arg0, Arg1, Out].
+
+  dec_OTPOLDSubjectPublicKeyInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPOLDSubjectPublicKeyInfo[Arg0, Arg1, Out].
+
+  dec_OTPSubjectPublicKeyInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPSubjectPublicKeyInfo[Arg0, Arg1, Out].
+
+  'dec_OTPSubjectPublicKeyInfo-Any'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_OTPSubjectPublicKeyInfo-Any'[Arg0, Arg1, Out].
+
+  dec_OTPTBSCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPTBSCertificate[Arg0, Arg1, Out].
+
+  dec_OTPUserNotice[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OTPUserNotice[Arg0, Arg1, Out].
+
+  dec_ObjId[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ObjId[Arg0, Arg1, Out].
+
+  dec_ObjectDigestInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ObjectDigestInfo[Arg0, Arg1, Out].
+
+  dec_OrganizationName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OrganizationName[Arg0, Arg1, Out].
+
+  dec_OrganizationalUnitName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OrganizationalUnitName[Arg0, Arg1, Out].
+
+  dec_OrganizationalUnitNames[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OrganizationalUnitNames[Arg0, Arg1, Out].
+
+  dec_OtherPrimeInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OtherPrimeInfo[Arg0, Arg1, Out].
+
+  dec_OtherPrimeInfos[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_OtherPrimeInfos[Arg0, Arg1, Out].
+
+  dec_PDSName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PDSName[Arg0, Arg1, Out].
+
+  dec_PDSParameter[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PDSParameter[Arg0, Arg1, Out].
+
+  dec_PSourceAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PSourceAlgorithm[Arg0, Arg1, Out].
+
+  dec_Pentanomial[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Pentanomial[Arg0, Arg1, Out].
+
+  dec_PersonalName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PersonalName[Arg0, Arg1, Out].
+
+  dec_PhysicalDeliveryCountryName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PhysicalDeliveryCountryName[Arg0, Arg1, Out].
+
+  dec_PhysicalDeliveryOfficeName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PhysicalDeliveryOfficeName[Arg0, Arg1, Out].
+
+  dec_PhysicalDeliveryOfficeNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PhysicalDeliveryOfficeNumber[Arg0, Arg1, Out].
+
+  dec_PhysicalDeliveryOrganizationName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PhysicalDeliveryOrganizationName[Arg0, Arg1, Out].
+
+  dec_PhysicalDeliveryPersonalName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PhysicalDeliveryPersonalName[Arg0, Arg1, Out].
+
+  dec_PolicyConstraints[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PolicyConstraints[Arg0, Arg1, Out].
+
+  dec_PolicyInformation[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PolicyInformation[Arg0, Arg1, Out].
+
+  dec_PolicyMappings[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PolicyMappings[Arg0, Arg1, Out].
+
+  dec_PolicyQualifierId[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PolicyQualifierId[Arg0, Arg1, Out].
+
+  dec_PolicyQualifierInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PolicyQualifierInfo[Arg0, Arg1, Out].
+
+  dec_PostOfficeBoxAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PostOfficeBoxAddress[Arg0, Arg1, Out].
+
+  dec_PostalCode[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PostalCode[Arg0, Arg1, Out].
+
+  dec_PosteRestanteAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PosteRestanteAddress[Arg0, Arg1, Out].
+
+  dec_PreferredSignatureAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PreferredSignatureAlgorithm[Arg0, Arg1, Out].
+
+  dec_PreferredSignatureAlgorithms[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PreferredSignatureAlgorithms[Arg0, Arg1, Out].
+
+  dec_PresentationAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PresentationAddress[Arg0, Arg1, Out].
+
+  'dec_Prime-p'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_Prime-p'[Arg0, Arg1, Out].
+
+  dec_PrivateDomainName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PrivateDomainName[Arg0, Arg1, Out].
+
+  dec_PrivateKeyUsagePeriod[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PrivateKeyUsagePeriod[Arg0, Arg1, Out].
+
+  dec_ProxyInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ProxyInfo[Arg0, Arg1, Out].
+
+  dec_PublicKeyAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_PublicKeyAlgorithm[Arg0, Arg1, Out].
+
+  dec_RDNSequence[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_RDNSequence[Arg0, Arg1, Out].
+
+  'dec_RSAES-AlgorithmIdentifier'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_RSAES-AlgorithmIdentifier'[Arg0, Arg1, Out].
+
+  'dec_RSAES-OAEP-params'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_RSAES-OAEP-params'[Arg0, Arg1, Out].
+
+  dec_RSAPrivateKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_RSAPrivateKey[Arg0, Arg1, Out].
+
+  dec_RSAPublicKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_RSAPublicKey[Arg0, Arg1, Out].
+
+  'dec_RSASSA-AlgorithmIdentifier'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_RSASSA-AlgorithmIdentifier'[Arg0, Arg1, Out].
+
+  'dec_RSASSA-PSS-params'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_RSASSA-PSS-params'[Arg0, Arg1, Out].
+
+  dec_ReasonFlags[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ReasonFlags[Arg0, Arg1, Out].
+
+  dec_RecipientInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_RecipientInfo[Arg0, Arg1, Out].
+
+  dec_RecipientInfos[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_RecipientInfos[Arg0, Arg1, Out].
+
+  dec_RelativeDistinguishedName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_RelativeDistinguishedName[Arg0, Arg1, Out].
+
+  dec_Request[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Request[Arg0, Arg1, Out].
+
+  dec_ResponderID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ResponderID[Arg0, Arg1, Out].
+
+  dec_ResponseBytes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ResponseBytes[Arg0, Arg1, Out].
+
+  dec_ResponseData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ResponseData[Arg0, Arg1, Out].
+
+  dec_RevokedInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_RevokedInfo[Arg0, Arg1, Out].
+
+  dec_RoleSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_RoleSyntax[Arg0, Arg1, Out].
+
+  dec_SHA1Parameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SHA1Parameters[Arg0, Arg1, Out].
+
+  dec_SecurityCategory[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SecurityCategory[Arg0, Arg1, Out].
+
+  dec_ServiceLocator[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ServiceLocator[Arg0, Arg1, Out].
+
+  dec_Signature[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Signature[Arg0, Arg1, Out].
+
+  dec_SignatureAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SignatureAlgorithm[Arg0, Arg1, Out].
+
+  'dec_SignatureAlgorithm-Any'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_SignatureAlgorithm-Any'[Arg0, Arg1, Out].
+
+  dec_SignedAndEnvelopedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SignedAndEnvelopedData[Arg0, Arg1, Out].
+
+  dec_SignedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SignedData[Arg0, Arg1, Out].
+
+  dec_SignerInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SignerInfo[Arg0, Arg1, Out].
+
+  dec_SignerInfoAuthenticatedAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SignerInfoAuthenticatedAttributes[Arg0, Arg1, Out].
+
+  dec_SignerInfos[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SignerInfos[Arg0, Arg1, Out].
+
+  dec_SigningTime[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SigningTime[Arg0, Arg1, Out].
+
+  dec_SingleResponse[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SingleResponse[Arg0, Arg1, Out].
+
+  dec_SkipCerts[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SkipCerts[Arg0, Arg1, Out].
+
+  dec_StreetAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_StreetAddress[Arg0, Arg1, Out].
+
+  dec_SubjectAltName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SubjectAltName[Arg0, Arg1, Out].
+
+  dec_SubjectDirectoryAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SubjectDirectoryAttributes[Arg0, Arg1, Out].
+
+  dec_SubjectInfoAccessSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SubjectInfoAccessSyntax[Arg0, Arg1, Out].
+
+  dec_SubjectKeyIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SubjectKeyIdentifier[Arg0, Arg1, Out].
+
+  dec_SubjectPublicKeyInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SubjectPublicKeyInfo[Arg0, Arg1, Out].
+
+  dec_SvceAuthInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_SvceAuthInfo[Arg0, Arg1, Out].
+
+  dec_TBSCertList[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TBSCertList[Arg0, Arg1, Out].
+
+  dec_TBSCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TBSCertificate[Arg0, Arg1, Out].
+
+  dec_TBSRequest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TBSRequest[Arg0, Arg1, Out].
+
+  dec_Target[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Target[Arg0, Arg1, Out].
+
+  dec_TargetCert[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TargetCert[Arg0, Arg1, Out].
+
+  dec_Targets[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Targets[Arg0, Arg1, Out].
+
+  dec_TeletexCommonName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TeletexCommonName[Arg0, Arg1, Out].
+
+  dec_TeletexDomainDefinedAttribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TeletexDomainDefinedAttribute[Arg0, Arg1, Out].
+
+  dec_TeletexDomainDefinedAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TeletexDomainDefinedAttributes[Arg0, Arg1, Out].
+
+  dec_TeletexOrganizationName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TeletexOrganizationName[Arg0, Arg1, Out].
+
+  dec_TeletexOrganizationalUnitName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TeletexOrganizationalUnitName[Arg0, Arg1, Out].
+
+  dec_TeletexOrganizationalUnitNames[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TeletexOrganizationalUnitNames[Arg0, Arg1, Out].
+
+  dec_TeletexPersonalName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TeletexPersonalName[Arg0, Arg1, Out].
+
+  dec_TerminalIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TerminalIdentifier[Arg0, Arg1, Out].
+
+  dec_TerminalType[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TerminalType[Arg0, Arg1, Out].
+
+  dec_Time[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Time[Arg0, Arg1, Out].
+
+  dec_TrailerField[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_TrailerField[Arg0, Arg1, Out].
+
+  dec_Trinomial[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Trinomial[Arg0, Arg1, Out].
+
+  dec_UnformattedPostalAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_UnformattedPostalAddress[Arg0, Arg1, Out].
+
+  dec_UniqueIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_UniqueIdentifier[Arg0, Arg1, Out].
+
+  dec_UniquePostalName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_UniquePostalName[Arg0, Arg1, Out].
+
+  dec_UnknownInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_UnknownInfo[Arg0, Arg1, Out].
+
+  dec_UserNotice[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_UserNotice[Arg0, Arg1, Out].
+
+  dec_V2Form[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_V2Form[Arg0, Arg1, Out].
+
+  dec_ValidationParms[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_ValidationParms[Arg0, Arg1, Out].
+
+  dec_Validity[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_Validity[Arg0, Arg1, Out].
+
+  'dec_VersionOCSP-2013-88'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_VersionOCSP-2013-88'[Arg0, Arg1, Out].
+
+  'dec_VersionPKCS-1'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'dec_VersionPKCS-1'[Arg0, Arg1, Out].
+
+  dec_VersionPKIX1Explicit88[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_VersionPKIX1Explicit88[Arg0, Arg1, Out].
+
+  dec_X121Address[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X121Address[Arg0, Arg1, Out].
+
+  dec_X520CommonName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520CommonName[Arg0, Arg1, Out].
+
+  dec_X520LocalityName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520LocalityName[Arg0, Arg1, Out].
+
+  dec_X520OrganizationName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520OrganizationName[Arg0, Arg1, Out].
+
+  dec_X520OrganizationalUnitName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520OrganizationalUnitName[Arg0, Arg1, Out].
+
+  dec_X520Pseudonym[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520Pseudonym[Arg0, Arg1, Out].
+
+  dec_X520SerialNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520SerialNumber[Arg0, Arg1, Out].
+
+  dec_X520StateOrProvinceName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520StateOrProvinceName[Arg0, Arg1, Out].
+
+  dec_X520Title[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520Title[Arg0, Arg1, Out].
+
+  dec_X520countryName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520countryName[Arg0, Arg1, Out].
+
+  dec_X520dnQualifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520dnQualifier[Arg0, Arg1, Out].
+
+  dec_X520name[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':dec_X520name[Arg0, Arg1, Out].
+
+  dec_authorityInfoAccess[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_authorityInfoAccess[Arg0, Arg1, Arg2, Out].
+
+  dec_authorityKeyIdentifier[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_authorityKeyIdentifier[Arg0, Arg1, Arg2, Out].
+
+  dec_basicConstraints[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_basicConstraints[Arg0, Arg1, Arg2, Out].
+
+  dec_cRLDistributionPoints[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_cRLDistributionPoints[Arg0, Arg1, Arg2, Out].
+
+  dec_cRLNumber[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_cRLNumber[Arg0, Arg1, Arg2, Out].
+
+  dec_cRLReasons[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_cRLReasons[Arg0, Arg1, Arg2, Out].
+
+  dec_certificateIssuer[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_certificateIssuer[Arg0, Arg1, Arg2, Out].
+
+  dec_certificatePolicies[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_certificatePolicies[Arg0, Arg1, Arg2, Out].
+
+  dec_challengePassword[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_challengePassword[Arg0, Arg1, Arg2, Out].
+
+  dec_commonName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_commonName[Arg0, Arg1, Arg2, Out].
+
+  dec_contentType[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_contentType[Arg0, Arg1, Arg2, Out].
+
+  dec_counterSignature[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_counterSignature[Arg0, Arg1, Arg2, Out].
+
+  dec_countryName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_countryName[Arg0, Arg1, Arg2, Out].
+
+  dec_deltaCRLIndicator[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_deltaCRLIndicator[Arg0, Arg1, Arg2, Out].
+
+  dec_dh[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_dh[Arg0, Arg1, Arg2, Out].
+
+  dec_dnQualifier[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_dnQualifier[Arg0, Arg1, Arg2, Out].
+
+  dec_domainComponent[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_domainComponent[Arg0, Arg1, Arg2, Out].
+
+  dec_dsa[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_dsa[Arg0, Arg1, Arg2, Out].
+
+  'dec_dsa-with-sha1'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_dsa-with-sha1'[Arg0, Arg1, Arg2, Out].
+
+  'dec_dsa-with-sha224'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_dsa-with-sha224'[Arg0, Arg1, Arg2, Out].
+
+  'dec_dsa-with-sha256'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_dsa-with-sha256'[Arg0, Arg1, Arg2, Out].
+
+  dec_dsaWithSHA1[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_dsaWithSHA1[Arg0, Arg1, Arg2, Out].
+
+  'dec_ec-public-key'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_ec-public-key'[Arg0, Arg1, Arg2, Out].
+
+  'dec_ecdsa-with-sha1'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_ecdsa-with-sha1'[Arg0, Arg1, Arg2, Out].
+
+  'dec_ecdsa-with-sha224'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_ecdsa-with-sha224'[Arg0, Arg1, Arg2, Out].
+
+  'dec_ecdsa-with-sha256'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_ecdsa-with-sha256'[Arg0, Arg1, Arg2, Out].
+
+  'dec_ecdsa-with-sha384'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_ecdsa-with-sha384'[Arg0, Arg1, Arg2, Out].
+
+  'dec_ecdsa-with-sha512'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_ecdsa-with-sha512'[Arg0, Arg1, Arg2, Out].
+
+  dec_emailAddress[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_emailAddress[Arg0, Arg1, Arg2, Out].
+
+  dec_extKeyUsage[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_extKeyUsage[Arg0, Arg1, Arg2, Out].
+
+  dec_extensionRequest[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_extensionRequest[Arg0, Arg1, Arg2, Out].
+
+  dec_failInfo[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_failInfo[Arg0, Arg1, Arg2, Out].
+
+  'dec_field-characteristic-two'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_field-characteristic-two'[Arg0, Arg1, Arg2, Out].
+
+  'dec_field-prime-field'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_field-prime-field'[Arg0, Arg1, Arg2, Out].
+
+  dec_freshestCRL[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_freshestCRL[Arg0, Arg1, Arg2, Out].
+
+  dec_generationQualifier[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_generationQualifier[Arg0, Arg1, Arg2, Out].
+
+  dec_givenName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_givenName[Arg0, Arg1, Arg2, Out].
+
+  'dec_gn-basis'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_gn-basis'[Arg0, Arg1, Arg2, Out].
+
+  dec_holdInstructionCode[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_holdInstructionCode[Arg0, Arg1, Arg2, Out].
+
+  dec_inhibitAnyPolicy[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_inhibitAnyPolicy[Arg0, Arg1, Arg2, Out].
+
+  dec_initials[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_initials[Arg0, Arg1, Arg2, Out].
+
+  dec_invalidityDate[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_invalidityDate[Arg0, Arg1, Arg2, Out].
+
+  dec_issuerAltName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_issuerAltName[Arg0, Arg1, Arg2, Out].
+
+  dec_issuingDistributionPoint[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_issuingDistributionPoint[Arg0, Arg1, Arg2, Out].
+
+  dec_kea[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_kea[Arg0, Arg1, Arg2, Out].
+
+  dec_keyUsage[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_keyUsage[Arg0, Arg1, Arg2, Out].
+
+  dec_localityName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_localityName[Arg0, Arg1, Arg2, Out].
+
+  'dec_md2-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_md2-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'dec_md5-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_md5-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  dec_messageDigest[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_messageDigest[Arg0, Arg1, Arg2, Out].
+
+  dec_messageType[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_messageType[Arg0, Arg1, Arg2, Out].
+
+  dec_name[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_name[Arg0, Arg1, Arg2, Out].
+
+  dec_nameConstraints[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_nameConstraints[Arg0, Arg1, Arg2, Out].
+
+  dec_organizationName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_organizationName[Arg0, Arg1, Arg2, Out].
+
+  dec_organizationalUnitName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_organizationalUnitName[Arg0, Arg1, Arg2, Out].
+
+  dec_pkiStatus[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_pkiStatus[Arg0, Arg1, Arg2, Out].
+
+  dec_policyConstraints[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_policyConstraints[Arg0, Arg1, Arg2, Out].
+
+  dec_policyMappings[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_policyMappings[Arg0, Arg1, Arg2, Out].
+
+  'dec_pp-basis'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_pp-basis'[Arg0, Arg1, Arg2, Out].
+
+  dec_privateKeyUsagePeriod[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_privateKeyUsagePeriod[Arg0, Arg1, Arg2, Out].
+
+  dec_pseudonym[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_pseudonym[Arg0, Arg1, Arg2, Out].
+
+  dec_recipientNonce[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_recipientNonce[Arg0, Arg1, Arg2, Out].
+
+  'dec_rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'dec_rsa-pss'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_rsa-pss'[Arg0, Arg1, Arg2, Out].
+
+  'dec_rsassa-pss'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_rsassa-pss'[Arg0, Arg1, Arg2, Out].
+
+  dec_senderNonce[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_senderNonce[Arg0, Arg1, Arg2, Out].
+
+  dec_serialNumber[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_serialNumber[Arg0, Arg1, Arg2, Out].
+
+  'dec_sha-1with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_sha-1with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'dec_sha1-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_sha1-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'dec_sha224-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_sha224-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'dec_sha256-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_sha256-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'dec_sha384-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_sha384-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'dec_sha512-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_sha512-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  dec_signingTime[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_signingTime[Arg0, Arg1, Arg2, Out].
+
+  dec_stateOrProvinceName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_stateOrProvinceName[Arg0, Arg1, Arg2, Out].
+
+  dec_subjectAltName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_subjectAltName[Arg0, Arg1, Arg2, Out].
+
+  dec_subjectDirectoryAttributes[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_subjectDirectoryAttributes[Arg0, Arg1, Arg2, Out].
+
+  dec_subjectInfoAccess[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_subjectInfoAccess[Arg0, Arg1, Arg2, Out].
+
+  dec_subjectKeyIdentifier[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_subjectKeyIdentifier[Arg0, Arg1, Arg2, Out].
+
+  dec_surname[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_surname[Arg0, Arg1, Arg2, Out].
+
+  dec_title[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_title[Arg0, Arg1, Arg2, Out].
+
+  'dec_tp-basis'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_tp-basis'[Arg0, Arg1, Arg2, Out].
+
+  dec_transactionID[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':dec_transactionID[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-common-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-common-name'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-extended-network-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-extended-network-address'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-extension-OR-address-components'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-extension-OR-address-components'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-extension-physical-delivery-address-components'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-extension-physical-delivery-address-components'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-local-postal-attributes'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-local-postal-attributes'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-pds-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-pds-name'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-physical-delivery-country-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-physical-delivery-country-name'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-physical-delivery-office-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-physical-delivery-office-name'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-physical-delivery-office-number'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-physical-delivery-office-number'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-physical-delivery-organization-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-physical-delivery-organization-name'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-physical-delivery-personal-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-physical-delivery-personal-name'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-post-office-box-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-post-office-box-address'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-postal-code'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-postal-code'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-poste-restante-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-poste-restante-address'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-street-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-street-address'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-teletex-common-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-teletex-common-name'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-teletex-domain-defined-attributes'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-teletex-domain-defined-attributes'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-teletex-personal-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-teletex-personal-name'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-terminal-type'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-terminal-type'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-unformatted-postal-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-unformatted-postal-address'[Arg0, Arg1, Arg2, Out].
+
+  'dec_x400-unique-postal-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'dec_x400-unique-postal-name'[Arg0, Arg1, Arg2, Out].
+
+  decode[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':decode[Arg0, Arg1, Out].
+
+  decode_TBSCertList_exclusive[Arg0, Out] :- 'OTP-PUB-KEY':decode_TBSCertList_exclusive[Arg0, Out].
+
+  decode_TBSCert_exclusive[Arg0, Out] :- 'OTP-PUB-KEY':decode_TBSCert_exclusive[Arg0, Out].
+
+  decode_part[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':decode_part[Arg0, Arg1, Out].
+
+  dhKeyAgreement[Out] :- 'OTP-PUB-KEY':dhKeyAgreement[Out].
+
+  dhpublicnumber[Out] :- 'OTP-PUB-KEY':dhpublicnumber[Out].
+
+  'dialyzer-suppressions'[Arg0, Out] :- 'OTP-PUB-KEY':'dialyzer-suppressions'[Arg0, Out].
+
+  digestedData[Out] :- 'OTP-PUB-KEY':digestedData[Out].
+
+  ecStdCurvesAndGeneration[Out] :- 'OTP-PUB-KEY':ecStdCurvesAndGeneration[Out].
+
+  'ecdsa-with-SHA1'[Out] :- 'OTP-PUB-KEY':'ecdsa-with-SHA1'[Out].
+
+  'ecdsa-with-SHA2'[Out] :- 'OTP-PUB-KEY':'ecdsa-with-SHA2'[Out].
+
+  'ecdsa-with-SHA224'[Out] :- 'OTP-PUB-KEY':'ecdsa-with-SHA224'[Out].
+
+  'ecdsa-with-SHA256'[Out] :- 'OTP-PUB-KEY':'ecdsa-with-SHA256'[Out].
+
+  'ecdsa-with-SHA384'[Out] :- 'OTP-PUB-KEY':'ecdsa-with-SHA384'[Out].
+
+  'ecdsa-with-SHA512'[Out] :- 'OTP-PUB-KEY':'ecdsa-with-SHA512'[Out].
+
+  ellipticCurve[Out] :- 'OTP-PUB-KEY':ellipticCurve[Out].
+
+  ellipticCurveRFC5639[Out] :- 'OTP-PUB-KEY':ellipticCurveRFC5639[Out].
+
+  emptyString[Out] :- 'OTP-PUB-KEY':emptyString[Out].
+
+  enc_AAControls[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AAControls[Arg0, Arg1, Out].
+
+  enc_ACClearAttrs[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ACClearAttrs[Arg0, Arg1, Out].
+
+  'enc_AES-IV'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_AES-IV'[Arg0, Arg1, Out].
+
+  enc_AcceptableResponses[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AcceptableResponses[Arg0, Arg1, Out].
+
+  enc_AccessDescription[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AccessDescription[Arg0, Arg1, Out].
+
+  enc_AdministrationDomainName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AdministrationDomainName[Arg0, Arg1, Out].
+
+  enc_AlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AlgorithmIdentifier[Arg0, Arg1, Out].
+
+  enc_AnotherName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AnotherName[Arg0, Arg1, Out].
+
+  enc_Any[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Any[Arg0, Arg1, Out].
+
+  enc_ArchiveCutoff[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ArchiveCutoff[Arg0, Arg1, Out].
+
+  enc_AttCertIssuer[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttCertIssuer[Arg0, Arg1, Out].
+
+  enc_AttCertValidityPeriod[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttCertValidityPeriod[Arg0, Arg1, Out].
+
+  enc_AttCertVersion[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttCertVersion[Arg0, Arg1, Out].
+
+  enc_AttrSpec[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttrSpec[Arg0, Arg1, Out].
+
+  enc_Attribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Attribute[Arg0, Arg1, Out].
+
+  enc_AttributeCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttributeCertificate[Arg0, Arg1, Out].
+
+  enc_AttributeCertificateInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttributeCertificateInfo[Arg0, Arg1, Out].
+
+  enc_AttributeType[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttributeType[Arg0, Arg1, Out].
+
+  enc_AttributeTypeAndValue[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttributeTypeAndValue[Arg0, Arg1, Out].
+
+  enc_AttributeValue[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AttributeValue[Arg0, Arg1, Out].
+
+  enc_AuthorityInfoAccessSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AuthorityInfoAccessSyntax[Arg0, Arg1, Out].
+
+  enc_AuthorityKeyIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_AuthorityKeyIdentifier[Arg0, Arg1, Out].
+
+  enc_BaseCRLNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_BaseCRLNumber[Arg0, Arg1, Out].
+
+  enc_BaseDistance[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_BaseDistance[Arg0, Arg1, Out].
+
+  enc_BasicConstraints[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_BasicConstraints[Arg0, Arg1, Out].
+
+  enc_BasicOCSPResponse[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_BasicOCSPResponse[Arg0, Arg1, Out].
+
+  enc_Boolean[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Boolean[Arg0, Arg1, Out].
+
+  enc_BuiltInDomainDefinedAttribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_BuiltInDomainDefinedAttribute[Arg0, Arg1, Out].
+
+  enc_BuiltInDomainDefinedAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_BuiltInDomainDefinedAttributes[Arg0, Arg1, Out].
+
+  enc_BuiltInStandardAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_BuiltInStandardAttributes[Arg0, Arg1, Out].
+
+  enc_CPSuri[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CPSuri[Arg0, Arg1, Out].
+
+  enc_CRLDistributionPoints[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CRLDistributionPoints[Arg0, Arg1, Out].
+
+  enc_CRLNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CRLNumber[Arg0, Arg1, Out].
+
+  enc_CRLReason[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CRLReason[Arg0, Arg1, Out].
+
+  enc_CRLSequence[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CRLSequence[Arg0, Arg1, Out].
+
+  enc_CertID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertID[Arg0, Arg1, Out].
+
+  enc_CertPolicyId[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertPolicyId[Arg0, Arg1, Out].
+
+  enc_CertStatus[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertStatus[Arg0, Arg1, Out].
+
+  enc_Certificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Certificate[Arg0, Arg1, Out].
+
+  enc_CertificateIssuer[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertificateIssuer[Arg0, Arg1, Out].
+
+  enc_CertificateList[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertificateList[Arg0, Arg1, Out].
+
+  enc_CertificatePolicies[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertificatePolicies[Arg0, Arg1, Out].
+
+  enc_CertificateRevocationLists[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertificateRevocationLists[Arg0, Arg1, Out].
+
+  enc_CertificateSerialNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertificateSerialNumber[Arg0, Arg1, Out].
+
+  enc_Certificates[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Certificates[Arg0, Arg1, Out].
+
+  enc_CertificationRequest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertificationRequest[Arg0, Arg1, Out].
+
+  enc_CertificationRequestInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CertificationRequestInfo[Arg0, Arg1, Out].
+
+  'enc_Characteristic-two'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_Characteristic-two'[Arg0, Arg1, Out].
+
+  enc_ClassList[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ClassList[Arg0, Arg1, Out].
+
+  enc_Clearance[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Clearance[Arg0, Arg1, Out].
+
+  enc_CommonName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CommonName[Arg0, Arg1, Out].
+
+  enc_ContentEncryptionAlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ContentEncryptionAlgorithmIdentifier[Arg0, Arg1, Out].
+
+  enc_ContentInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ContentInfo[Arg0, Arg1, Out].
+
+  enc_ContentType[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ContentType[Arg0, Arg1, Out].
+
+  enc_CountryName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CountryName[Arg0, Arg1, Out].
+
+  enc_CrlID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CrlID[Arg0, Arg1, Out].
+
+  enc_Curve[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Curve[Arg0, Arg1, Out].
+
+  enc_CurvePrivateKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CurvePrivateKey[Arg0, Arg1, Out].
+
+  enc_CurvePublicKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_CurvePublicKey[Arg0, Arg1, Out].
+
+  enc_DHParameter[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DHParameter[Arg0, Arg1, Out].
+
+  enc_DHPublicKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DHPublicKey[Arg0, Arg1, Out].
+
+  enc_DSAParams[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DSAParams[Arg0, Arg1, Out].
+
+  enc_DSAPrivateKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DSAPrivateKey[Arg0, Arg1, Out].
+
+  enc_DSAPublicKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DSAPublicKey[Arg0, Arg1, Out].
+
+  enc_Data[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Data[Arg0, Arg1, Out].
+
+  enc_Digest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Digest[Arg0, Arg1, Out].
+
+  enc_DigestAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DigestAlgorithm[Arg0, Arg1, Out].
+
+  enc_DigestAlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DigestAlgorithmIdentifier[Arg0, Arg1, Out].
+
+  enc_DigestAlgorithmIdentifiers[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DigestAlgorithmIdentifiers[Arg0, Arg1, Out].
+
+  enc_DigestEncryptionAlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DigestEncryptionAlgorithmIdentifier[Arg0, Arg1, Out].
+
+  'enc_DigestInfoPKCS-1'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_DigestInfoPKCS-1'[Arg0, Arg1, Out].
+
+  'enc_DigestInfoPKCS-7'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_DigestInfoPKCS-7'[Arg0, Arg1, Out].
+
+  enc_DigestedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DigestedData[Arg0, Arg1, Out].
+
+  enc_DirectoryString[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DirectoryString[Arg0, Arg1, Out].
+
+  enc_DisplayText[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DisplayText[Arg0, Arg1, Out].
+
+  enc_DistinguishedName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DistinguishedName[Arg0, Arg1, Out].
+
+  enc_DistributionPoint[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DistributionPoint[Arg0, Arg1, Out].
+
+  enc_DistributionPointName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DistributionPointName[Arg0, Arg1, Out].
+
+  enc_DomainComponent[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DomainComponent[Arg0, Arg1, Out].
+
+  enc_DomainParameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_DomainParameters[Arg0, Arg1, Out].
+
+  'enc_Dss-Parms'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_Dss-Parms'[Arg0, Arg1, Out].
+
+  'enc_Dss-Sig-Value'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_Dss-Sig-Value'[Arg0, Arg1, Out].
+
+  'enc_ECDSA-Sig-Value'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_ECDSA-Sig-Value'[Arg0, Arg1, Out].
+
+  enc_ECPVer[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ECPVer[Arg0, Arg1, Out].
+
+  enc_ECParameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ECParameters[Arg0, Arg1, Out].
+
+  enc_ECPoint[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ECPoint[Arg0, Arg1, Out].
+
+  enc_ECPrivateKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ECPrivateKey[Arg0, Arg1, Out].
+
+  enc_EDIPartyName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EDIPartyName[Arg0, Arg1, Out].
+
+  enc_EcpkParameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EcpkParameters[Arg0, Arg1, Out].
+
+  enc_EmailAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EmailAddress[Arg0, Arg1, Out].
+
+  enc_EncodingParameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EncodingParameters[Arg0, Arg1, Out].
+
+  enc_EncryptedContent[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EncryptedContent[Arg0, Arg1, Out].
+
+  enc_EncryptedContentInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EncryptedContentInfo[Arg0, Arg1, Out].
+
+  enc_EncryptedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EncryptedData[Arg0, Arg1, Out].
+
+  enc_EncryptedDigest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EncryptedDigest[Arg0, Arg1, Out].
+
+  enc_EncryptedKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EncryptedKey[Arg0, Arg1, Out].
+
+  enc_EnvelopedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_EnvelopedData[Arg0, Arg1, Out].
+
+  enc_ExtKeyUsageSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtKeyUsageSyntax[Arg0, Arg1, Out].
+
+  enc_ExtendedCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtendedCertificate[Arg0, Arg1, Out].
+
+  enc_ExtendedCertificateOrCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtendedCertificateOrCertificate[Arg0, Arg1, Out].
+
+  enc_ExtendedCertificatesAndCertificates[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtendedCertificatesAndCertificates[Arg0, Arg1, Out].
+
+  enc_ExtendedNetworkAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtendedNetworkAddress[Arg0, Arg1, Out].
+
+  enc_Extension[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Extension[Arg0, Arg1, Out].
+
+  'enc_Extension-Any'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_Extension-Any'[Arg0, Arg1, Out].
+
+  enc_ExtensionAttribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtensionAttribute[Arg0, Arg1, Out].
+
+  enc_ExtensionAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtensionAttributes[Arg0, Arg1, Out].
+
+  enc_ExtensionORAddressComponents[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtensionORAddressComponents[Arg0, Arg1, Out].
+
+  enc_ExtensionPhysicalDeliveryAddressComponents[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtensionPhysicalDeliveryAddressComponents[Arg0, Arg1, Out].
+
+  enc_ExtensionRequest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ExtensionRequest[Arg0, Arg1, Out].
+
+  enc_Extensions[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Extensions[Arg0, Arg1, Out].
+
+  enc_FieldElement[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_FieldElement[Arg0, Arg1, Out].
+
+  enc_FieldID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_FieldID[Arg0, Arg1, Out].
+
+  enc_FreshestCRL[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_FreshestCRL[Arg0, Arg1, Out].
+
+  enc_GeneralName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_GeneralName[Arg0, Arg1, Out].
+
+  enc_GeneralNames[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_GeneralNames[Arg0, Arg1, Out].
+
+  enc_GeneralSubtree[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_GeneralSubtree[Arg0, Arg1, Out].
+
+  enc_GeneralSubtrees[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_GeneralSubtrees[Arg0, Arg1, Out].
+
+  enc_HashAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_HashAlgorithm[Arg0, Arg1, Out].
+
+  enc_HoldInstructionCode[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_HoldInstructionCode[Arg0, Arg1, Out].
+
+  enc_Holder[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Holder[Arg0, Arg1, Out].
+
+  enc_IetfAttrSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_IetfAttrSyntax[Arg0, Arg1, Out].
+
+  enc_InhibitAnyPolicy[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_InhibitAnyPolicy[Arg0, Arg1, Out].
+
+  enc_InvalidityDate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_InvalidityDate[Arg0, Arg1, Out].
+
+  enc_IssuerAltName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_IssuerAltName[Arg0, Arg1, Out].
+
+  enc_IssuerAndSerialNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_IssuerAndSerialNumber[Arg0, Arg1, Out].
+
+  enc_IssuerSerial[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_IssuerSerial[Arg0, Arg1, Out].
+
+  enc_IssuingDistributionPoint[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_IssuingDistributionPoint[Arg0, Arg1, Out].
+
+  'enc_KEA-Parms-Id'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_KEA-Parms-Id'[Arg0, Arg1, Out].
+
+  'enc_KEA-PublicKey'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_KEA-PublicKey'[Arg0, Arg1, Out].
+
+  enc_KeyEncryptionAlgorithmIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_KeyEncryptionAlgorithmIdentifier[Arg0, Arg1, Out].
+
+  enc_KeyHash[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_KeyHash[Arg0, Arg1, Out].
+
+  enc_KeyIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_KeyIdentifier[Arg0, Arg1, Out].
+
+  enc_KeyPurposeId[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_KeyPurposeId[Arg0, Arg1, Out].
+
+  enc_KeyUsage[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_KeyUsage[Arg0, Arg1, Out].
+
+  enc_LocalPostalAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_LocalPostalAttributes[Arg0, Arg1, Out].
+
+  enc_MaskGenAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_MaskGenAlgorithm[Arg0, Arg1, Out].
+
+  enc_MessageDigest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_MessageDigest[Arg0, Arg1, Out].
+
+  enc_Name[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Name[Arg0, Arg1, Out].
+
+  enc_NameConstraints[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_NameConstraints[Arg0, Arg1, Out].
+
+  enc_NetworkAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_NetworkAddress[Arg0, Arg1, Out].
+
+  enc_Nonce[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Nonce[Arg0, Arg1, Out].
+
+  enc_NoticeReference[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_NoticeReference[Arg0, Arg1, Out].
+
+  enc_NumericUserIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_NumericUserIdentifier[Arg0, Arg1, Out].
+
+  enc_OCSPRequest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OCSPRequest[Arg0, Arg1, Out].
+
+  enc_OCSPResponse[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OCSPResponse[Arg0, Arg1, Out].
+
+  enc_OCSPResponseStatus[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OCSPResponseStatus[Arg0, Arg1, Out].
+
+  enc_ORAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ORAddress[Arg0, Arg1, Out].
+
+  'enc_OTP-X520countryname'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_OTP-X520countryname'[Arg0, Arg1, Out].
+
+  'enc_OTP-emailAddress'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_OTP-emailAddress'[Arg0, Arg1, Out].
+
+  enc_OTPAttributeTypeAndValue[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPAttributeTypeAndValue[Arg0, Arg1, Out].
+
+  enc_OTPCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPCertificate[Arg0, Arg1, Out].
+
+  'enc_OTPCharacteristic-two'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_OTPCharacteristic-two'[Arg0, Arg1, Out].
+
+  enc_OTPDisplayText[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPDisplayText[Arg0, Arg1, Out].
+
+  enc_OTPExtension[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPExtension[Arg0, Arg1, Out].
+
+  enc_OTPExtensionAttribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPExtensionAttribute[Arg0, Arg1, Out].
+
+  enc_OTPExtensionAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPExtensionAttributes[Arg0, Arg1, Out].
+
+  enc_OTPExtensions[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPExtensions[Arg0, Arg1, Out].
+
+  enc_OTPFieldID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPFieldID[Arg0, Arg1, Out].
+
+  enc_OTPNoticeReference[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPNoticeReference[Arg0, Arg1, Out].
+
+  enc_OTPOLDSubjectPublicKeyInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPOLDSubjectPublicKeyInfo[Arg0, Arg1, Out].
+
+  enc_OTPSubjectPublicKeyInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPSubjectPublicKeyInfo[Arg0, Arg1, Out].
+
+  'enc_OTPSubjectPublicKeyInfo-Any'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_OTPSubjectPublicKeyInfo-Any'[Arg0, Arg1, Out].
+
+  enc_OTPTBSCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPTBSCertificate[Arg0, Arg1, Out].
+
+  enc_OTPUserNotice[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OTPUserNotice[Arg0, Arg1, Out].
+
+  enc_ObjId[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ObjId[Arg0, Arg1, Out].
+
+  enc_ObjectDigestInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ObjectDigestInfo[Arg0, Arg1, Out].
+
+  enc_OrganizationName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OrganizationName[Arg0, Arg1, Out].
+
+  enc_OrganizationalUnitName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OrganizationalUnitName[Arg0, Arg1, Out].
+
+  enc_OrganizationalUnitNames[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OrganizationalUnitNames[Arg0, Arg1, Out].
+
+  enc_OtherPrimeInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OtherPrimeInfo[Arg0, Arg1, Out].
+
+  enc_OtherPrimeInfos[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_OtherPrimeInfos[Arg0, Arg1, Out].
+
+  enc_PDSName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PDSName[Arg0, Arg1, Out].
+
+  enc_PDSParameter[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PDSParameter[Arg0, Arg1, Out].
+
+  enc_PSourceAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PSourceAlgorithm[Arg0, Arg1, Out].
+
+  enc_Pentanomial[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Pentanomial[Arg0, Arg1, Out].
+
+  enc_PersonalName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PersonalName[Arg0, Arg1, Out].
+
+  enc_PhysicalDeliveryCountryName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PhysicalDeliveryCountryName[Arg0, Arg1, Out].
+
+  enc_PhysicalDeliveryOfficeName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PhysicalDeliveryOfficeName[Arg0, Arg1, Out].
+
+  enc_PhysicalDeliveryOfficeNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PhysicalDeliveryOfficeNumber[Arg0, Arg1, Out].
+
+  enc_PhysicalDeliveryOrganizationName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PhysicalDeliveryOrganizationName[Arg0, Arg1, Out].
+
+  enc_PhysicalDeliveryPersonalName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PhysicalDeliveryPersonalName[Arg0, Arg1, Out].
+
+  enc_PolicyConstraints[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PolicyConstraints[Arg0, Arg1, Out].
+
+  enc_PolicyInformation[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PolicyInformation[Arg0, Arg1, Out].
+
+  enc_PolicyMappings[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PolicyMappings[Arg0, Arg1, Out].
+
+  enc_PolicyQualifierId[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PolicyQualifierId[Arg0, Arg1, Out].
+
+  enc_PolicyQualifierInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PolicyQualifierInfo[Arg0, Arg1, Out].
+
+  enc_PostOfficeBoxAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PostOfficeBoxAddress[Arg0, Arg1, Out].
+
+  enc_PostalCode[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PostalCode[Arg0, Arg1, Out].
+
+  enc_PosteRestanteAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PosteRestanteAddress[Arg0, Arg1, Out].
+
+  enc_PreferredSignatureAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PreferredSignatureAlgorithm[Arg0, Arg1, Out].
+
+  enc_PreferredSignatureAlgorithms[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PreferredSignatureAlgorithms[Arg0, Arg1, Out].
+
+  enc_PresentationAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PresentationAddress[Arg0, Arg1, Out].
+
+  'enc_Prime-p'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_Prime-p'[Arg0, Arg1, Out].
+
+  enc_PrivateDomainName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PrivateDomainName[Arg0, Arg1, Out].
+
+  enc_PrivateKeyUsagePeriod[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PrivateKeyUsagePeriod[Arg0, Arg1, Out].
+
+  enc_ProxyInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ProxyInfo[Arg0, Arg1, Out].
+
+  enc_PublicKeyAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_PublicKeyAlgorithm[Arg0, Arg1, Out].
+
+  enc_RDNSequence[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_RDNSequence[Arg0, Arg1, Out].
+
+  'enc_RSAES-AlgorithmIdentifier'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_RSAES-AlgorithmIdentifier'[Arg0, Arg1, Out].
+
+  'enc_RSAES-OAEP-params'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_RSAES-OAEP-params'[Arg0, Arg1, Out].
+
+  enc_RSAPrivateKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_RSAPrivateKey[Arg0, Arg1, Out].
+
+  enc_RSAPublicKey[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_RSAPublicKey[Arg0, Arg1, Out].
+
+  'enc_RSASSA-AlgorithmIdentifier'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_RSASSA-AlgorithmIdentifier'[Arg0, Arg1, Out].
+
+  'enc_RSASSA-PSS-params'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_RSASSA-PSS-params'[Arg0, Arg1, Out].
+
+  enc_ReasonFlags[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ReasonFlags[Arg0, Arg1, Out].
+
+  enc_RecipientInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_RecipientInfo[Arg0, Arg1, Out].
+
+  enc_RecipientInfos[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_RecipientInfos[Arg0, Arg1, Out].
+
+  enc_RelativeDistinguishedName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_RelativeDistinguishedName[Arg0, Arg1, Out].
+
+  enc_Request[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Request[Arg0, Arg1, Out].
+
+  enc_ResponderID[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ResponderID[Arg0, Arg1, Out].
+
+  enc_ResponseBytes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ResponseBytes[Arg0, Arg1, Out].
+
+  enc_ResponseData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ResponseData[Arg0, Arg1, Out].
+
+  enc_RevokedInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_RevokedInfo[Arg0, Arg1, Out].
+
+  enc_RoleSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_RoleSyntax[Arg0, Arg1, Out].
+
+  enc_SHA1Parameters[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SHA1Parameters[Arg0, Arg1, Out].
+
+  enc_SecurityCategory[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SecurityCategory[Arg0, Arg1, Out].
+
+  enc_ServiceLocator[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ServiceLocator[Arg0, Arg1, Out].
+
+  enc_Signature[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Signature[Arg0, Arg1, Out].
+
+  enc_SignatureAlgorithm[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SignatureAlgorithm[Arg0, Arg1, Out].
+
+  'enc_SignatureAlgorithm-Any'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_SignatureAlgorithm-Any'[Arg0, Arg1, Out].
+
+  enc_SignedAndEnvelopedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SignedAndEnvelopedData[Arg0, Arg1, Out].
+
+  enc_SignedData[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SignedData[Arg0, Arg1, Out].
+
+  enc_SignerInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SignerInfo[Arg0, Arg1, Out].
+
+  enc_SignerInfoAuthenticatedAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SignerInfoAuthenticatedAttributes[Arg0, Arg1, Out].
+
+  enc_SignerInfos[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SignerInfos[Arg0, Arg1, Out].
+
+  enc_SigningTime[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SigningTime[Arg0, Arg1, Out].
+
+  enc_SingleResponse[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SingleResponse[Arg0, Arg1, Out].
+
+  enc_SkipCerts[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SkipCerts[Arg0, Arg1, Out].
+
+  enc_StreetAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_StreetAddress[Arg0, Arg1, Out].
+
+  enc_SubjectAltName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SubjectAltName[Arg0, Arg1, Out].
+
+  enc_SubjectDirectoryAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SubjectDirectoryAttributes[Arg0, Arg1, Out].
+
+  enc_SubjectInfoAccessSyntax[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SubjectInfoAccessSyntax[Arg0, Arg1, Out].
+
+  enc_SubjectKeyIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SubjectKeyIdentifier[Arg0, Arg1, Out].
+
+  enc_SubjectPublicKeyInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SubjectPublicKeyInfo[Arg0, Arg1, Out].
+
+  enc_SvceAuthInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_SvceAuthInfo[Arg0, Arg1, Out].
+
+  enc_TBSCertList[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TBSCertList[Arg0, Arg1, Out].
+
+  enc_TBSCertificate[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TBSCertificate[Arg0, Arg1, Out].
+
+  enc_TBSRequest[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TBSRequest[Arg0, Arg1, Out].
+
+  enc_Target[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Target[Arg0, Arg1, Out].
+
+  enc_TargetCert[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TargetCert[Arg0, Arg1, Out].
+
+  enc_Targets[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Targets[Arg0, Arg1, Out].
+
+  enc_TeletexCommonName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TeletexCommonName[Arg0, Arg1, Out].
+
+  enc_TeletexDomainDefinedAttribute[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TeletexDomainDefinedAttribute[Arg0, Arg1, Out].
+
+  enc_TeletexDomainDefinedAttributes[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TeletexDomainDefinedAttributes[Arg0, Arg1, Out].
+
+  enc_TeletexOrganizationName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TeletexOrganizationName[Arg0, Arg1, Out].
+
+  enc_TeletexOrganizationalUnitName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TeletexOrganizationalUnitName[Arg0, Arg1, Out].
+
+  enc_TeletexOrganizationalUnitNames[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TeletexOrganizationalUnitNames[Arg0, Arg1, Out].
+
+  enc_TeletexPersonalName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TeletexPersonalName[Arg0, Arg1, Out].
+
+  enc_TerminalIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TerminalIdentifier[Arg0, Arg1, Out].
+
+  enc_TerminalType[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TerminalType[Arg0, Arg1, Out].
+
+  enc_Time[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Time[Arg0, Arg1, Out].
+
+  enc_TrailerField[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_TrailerField[Arg0, Arg1, Out].
+
+  enc_Trinomial[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Trinomial[Arg0, Arg1, Out].
+
+  enc_UnformattedPostalAddress[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_UnformattedPostalAddress[Arg0, Arg1, Out].
+
+  enc_UniqueIdentifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_UniqueIdentifier[Arg0, Arg1, Out].
+
+  enc_UniquePostalName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_UniquePostalName[Arg0, Arg1, Out].
+
+  enc_UnknownInfo[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_UnknownInfo[Arg0, Arg1, Out].
+
+  enc_UserNotice[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_UserNotice[Arg0, Arg1, Out].
+
+  enc_V2Form[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_V2Form[Arg0, Arg1, Out].
+
+  enc_ValidationParms[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_ValidationParms[Arg0, Arg1, Out].
+
+  enc_Validity[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_Validity[Arg0, Arg1, Out].
+
+  'enc_VersionOCSP-2013-88'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_VersionOCSP-2013-88'[Arg0, Arg1, Out].
+
+  'enc_VersionPKCS-1'[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':'enc_VersionPKCS-1'[Arg0, Arg1, Out].
+
+  enc_VersionPKIX1Explicit88[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_VersionPKIX1Explicit88[Arg0, Arg1, Out].
+
+  enc_X121Address[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X121Address[Arg0, Arg1, Out].
+
+  enc_X520CommonName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520CommonName[Arg0, Arg1, Out].
+
+  enc_X520LocalityName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520LocalityName[Arg0, Arg1, Out].
+
+  enc_X520OrganizationName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520OrganizationName[Arg0, Arg1, Out].
+
+  enc_X520OrganizationalUnitName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520OrganizationalUnitName[Arg0, Arg1, Out].
+
+  enc_X520Pseudonym[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520Pseudonym[Arg0, Arg1, Out].
+
+  enc_X520SerialNumber[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520SerialNumber[Arg0, Arg1, Out].
+
+  enc_X520StateOrProvinceName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520StateOrProvinceName[Arg0, Arg1, Out].
+
+  enc_X520Title[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520Title[Arg0, Arg1, Out].
+
+  enc_X520countryName[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520countryName[Arg0, Arg1, Out].
+
+  enc_X520dnQualifier[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520dnQualifier[Arg0, Arg1, Out].
+
+  enc_X520name[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':enc_X520name[Arg0, Arg1, Out].
+
+  enc_authorityInfoAccess[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_authorityInfoAccess[Arg0, Arg1, Arg2, Out].
+
+  enc_authorityKeyIdentifier[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_authorityKeyIdentifier[Arg0, Arg1, Arg2, Out].
+
+  enc_basicConstraints[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_basicConstraints[Arg0, Arg1, Arg2, Out].
+
+  enc_cRLDistributionPoints[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_cRLDistributionPoints[Arg0, Arg1, Arg2, Out].
+
+  enc_cRLNumber[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_cRLNumber[Arg0, Arg1, Arg2, Out].
+
+  enc_cRLReasons[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_cRLReasons[Arg0, Arg1, Arg2, Out].
+
+  enc_certificateIssuer[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_certificateIssuer[Arg0, Arg1, Arg2, Out].
+
+  enc_certificatePolicies[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_certificatePolicies[Arg0, Arg1, Arg2, Out].
+
+  enc_challengePassword[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_challengePassword[Arg0, Arg1, Arg2, Out].
+
+  enc_commonName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_commonName[Arg0, Arg1, Arg2, Out].
+
+  enc_contentType[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_contentType[Arg0, Arg1, Arg2, Out].
+
+  enc_counterSignature[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_counterSignature[Arg0, Arg1, Arg2, Out].
+
+  enc_countryName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_countryName[Arg0, Arg1, Arg2, Out].
+
+  enc_deltaCRLIndicator[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_deltaCRLIndicator[Arg0, Arg1, Arg2, Out].
+
+  enc_dh[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_dh[Arg0, Arg1, Arg2, Out].
+
+  enc_dnQualifier[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_dnQualifier[Arg0, Arg1, Arg2, Out].
+
+  enc_domainComponent[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_domainComponent[Arg0, Arg1, Arg2, Out].
+
+  enc_dsa[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_dsa[Arg0, Arg1, Arg2, Out].
+
+  'enc_dsa-with-sha1'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_dsa-with-sha1'[Arg0, Arg1, Arg2, Out].
+
+  'enc_dsa-with-sha224'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_dsa-with-sha224'[Arg0, Arg1, Arg2, Out].
+
+  'enc_dsa-with-sha256'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_dsa-with-sha256'[Arg0, Arg1, Arg2, Out].
+
+  enc_dsaWithSHA1[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_dsaWithSHA1[Arg0, Arg1, Arg2, Out].
+
+  'enc_ec-public-key'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_ec-public-key'[Arg0, Arg1, Arg2, Out].
+
+  'enc_ecdsa-with-sha1'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_ecdsa-with-sha1'[Arg0, Arg1, Arg2, Out].
+
+  'enc_ecdsa-with-sha224'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_ecdsa-with-sha224'[Arg0, Arg1, Arg2, Out].
+
+  'enc_ecdsa-with-sha256'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_ecdsa-with-sha256'[Arg0, Arg1, Arg2, Out].
+
+  'enc_ecdsa-with-sha384'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_ecdsa-with-sha384'[Arg0, Arg1, Arg2, Out].
+
+  'enc_ecdsa-with-sha512'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_ecdsa-with-sha512'[Arg0, Arg1, Arg2, Out].
+
+  enc_emailAddress[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_emailAddress[Arg0, Arg1, Arg2, Out].
+
+  enc_extKeyUsage[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_extKeyUsage[Arg0, Arg1, Arg2, Out].
+
+  enc_extensionRequest[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_extensionRequest[Arg0, Arg1, Arg2, Out].
+
+  enc_failInfo[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_failInfo[Arg0, Arg1, Arg2, Out].
+
+  'enc_field-characteristic-two'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_field-characteristic-two'[Arg0, Arg1, Arg2, Out].
+
+  'enc_field-prime-field'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_field-prime-field'[Arg0, Arg1, Arg2, Out].
+
+  enc_freshestCRL[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_freshestCRL[Arg0, Arg1, Arg2, Out].
+
+  enc_generationQualifier[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_generationQualifier[Arg0, Arg1, Arg2, Out].
+
+  enc_givenName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_givenName[Arg0, Arg1, Arg2, Out].
+
+  'enc_gn-basis'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_gn-basis'[Arg0, Arg1, Arg2, Out].
+
+  enc_holdInstructionCode[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_holdInstructionCode[Arg0, Arg1, Arg2, Out].
+
+  enc_inhibitAnyPolicy[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_inhibitAnyPolicy[Arg0, Arg1, Arg2, Out].
+
+  enc_initials[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_initials[Arg0, Arg1, Arg2, Out].
+
+  enc_invalidityDate[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_invalidityDate[Arg0, Arg1, Arg2, Out].
+
+  enc_issuerAltName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_issuerAltName[Arg0, Arg1, Arg2, Out].
+
+  enc_issuingDistributionPoint[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_issuingDistributionPoint[Arg0, Arg1, Arg2, Out].
+
+  enc_kea[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_kea[Arg0, Arg1, Arg2, Out].
+
+  enc_keyUsage[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_keyUsage[Arg0, Arg1, Arg2, Out].
+
+  enc_localityName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_localityName[Arg0, Arg1, Arg2, Out].
+
+  'enc_md2-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_md2-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'enc_md5-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_md5-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  enc_messageDigest[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_messageDigest[Arg0, Arg1, Arg2, Out].
+
+  enc_messageType[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_messageType[Arg0, Arg1, Arg2, Out].
+
+  enc_name[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_name[Arg0, Arg1, Arg2, Out].
+
+  enc_nameConstraints[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_nameConstraints[Arg0, Arg1, Arg2, Out].
+
+  enc_organizationName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_organizationName[Arg0, Arg1, Arg2, Out].
+
+  enc_organizationalUnitName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_organizationalUnitName[Arg0, Arg1, Arg2, Out].
+
+  enc_pkiStatus[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_pkiStatus[Arg0, Arg1, Arg2, Out].
+
+  enc_policyConstraints[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_policyConstraints[Arg0, Arg1, Arg2, Out].
+
+  enc_policyMappings[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_policyMappings[Arg0, Arg1, Arg2, Out].
+
+  'enc_pp-basis'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_pp-basis'[Arg0, Arg1, Arg2, Out].
+
+  enc_privateKeyUsagePeriod[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_privateKeyUsagePeriod[Arg0, Arg1, Arg2, Out].
+
+  enc_pseudonym[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_pseudonym[Arg0, Arg1, Arg2, Out].
+
+  enc_recipientNonce[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_recipientNonce[Arg0, Arg1, Arg2, Out].
+
+  'enc_rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'enc_rsa-pss'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_rsa-pss'[Arg0, Arg1, Arg2, Out].
+
+  'enc_rsassa-pss'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_rsassa-pss'[Arg0, Arg1, Arg2, Out].
+
+  enc_senderNonce[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_senderNonce[Arg0, Arg1, Arg2, Out].
+
+  enc_serialNumber[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_serialNumber[Arg0, Arg1, Arg2, Out].
+
+  'enc_sha-1with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_sha-1with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'enc_sha1-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_sha1-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'enc_sha224-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_sha224-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'enc_sha256-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_sha256-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'enc_sha384-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_sha384-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  'enc_sha512-with-rsa-encryption'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_sha512-with-rsa-encryption'[Arg0, Arg1, Arg2, Out].
+
+  enc_signingTime[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_signingTime[Arg0, Arg1, Arg2, Out].
+
+  enc_stateOrProvinceName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_stateOrProvinceName[Arg0, Arg1, Arg2, Out].
+
+  enc_subjectAltName[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_subjectAltName[Arg0, Arg1, Arg2, Out].
+
+  enc_subjectDirectoryAttributes[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_subjectDirectoryAttributes[Arg0, Arg1, Arg2, Out].
+
+  enc_subjectInfoAccess[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_subjectInfoAccess[Arg0, Arg1, Arg2, Out].
+
+  enc_subjectKeyIdentifier[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_subjectKeyIdentifier[Arg0, Arg1, Arg2, Out].
+
+  enc_surname[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_surname[Arg0, Arg1, Arg2, Out].
+
+  enc_title[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_title[Arg0, Arg1, Arg2, Out].
+
+  'enc_tp-basis'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_tp-basis'[Arg0, Arg1, Arg2, Out].
+
+  enc_transactionID[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':enc_transactionID[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-common-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-common-name'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-extended-network-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-extended-network-address'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-extension-OR-address-components'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-extension-OR-address-components'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-extension-physical-delivery-address-components'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-extension-physical-delivery-address-components'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-local-postal-attributes'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-local-postal-attributes'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-pds-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-pds-name'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-physical-delivery-country-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-physical-delivery-country-name'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-physical-delivery-office-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-physical-delivery-office-name'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-physical-delivery-office-number'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-physical-delivery-office-number'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-physical-delivery-organization-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-physical-delivery-organization-name'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-physical-delivery-personal-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-physical-delivery-personal-name'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-post-office-box-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-post-office-box-address'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-postal-code'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-postal-code'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-poste-restante-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-poste-restante-address'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-street-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-street-address'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-teletex-common-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-teletex-common-name'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-teletex-domain-defined-attributes'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-teletex-domain-defined-attributes'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-teletex-personal-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-teletex-personal-name'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-terminal-type'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-terminal-type'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-unformatted-postal-address'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-unformatted-postal-address'[Arg0, Arg1, Arg2, Out].
+
+  'enc_x400-unique-postal-name'[Arg0, Arg1, Arg2, Out] :- 'OTP-PUB-KEY':'enc_x400-unique-postal-name'[Arg0, Arg1, Arg2, Out].
+
+  encode[Arg0, Arg1, Out] :- 'OTP-PUB-KEY':encode[Arg0, Arg1, Out].
+
+  encoding_rule[Out] :- 'OTP-PUB-KEY':encoding_rule[Out].
+
+  encryptedData[Out] :- 'OTP-PUB-KEY':encryptedData[Out].
+
+  envelopedData[Out] :- 'OTP-PUB-KEY':envelopedData[Out].
+
+  'extended-network-address'[Out] :- 'OTP-PUB-KEY':'extended-network-address'[Out].
+
+  'extension-OR-address-components'[Out] :- 'OTP-PUB-KEY':'extension-OR-address-components'[Out].
+
+  'extension-physical-delivery-address-components'[Out] :- 'OTP-PUB-KEY':'extension-physical-delivery-address-components'[Out].
+
+  getdec_Authenticated[Arg0, Out] :- 'OTP-PUB-KEY':getdec_Authenticated[Arg0, Out].
+
+  getdec_CRIAttributes[Arg0, Out] :- 'OTP-PUB-KEY':getdec_CRIAttributes[Arg0, Out].
+
+  getdec_ContentEncryptionAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_ContentEncryptionAlgorithms[Arg0, Out].
+
+  getdec_Contents[Arg0, Out] :- 'OTP-PUB-KEY':getdec_Contents[Arg0, Out].
+
+  getdec_DigestAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_DigestAlgorithms[Arg0, Out].
+
+  getdec_DigestEncryptionAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_DigestEncryptionAlgorithms[Arg0, Out].
+
+  getdec_KeyEncryptionAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_KeyEncryptionAlgorithms[Arg0, Out].
+
+  'getdec_OAEP-PSSDigestAlgorithms'[Arg0, Out] :- 'OTP-PUB-KEY':'getdec_OAEP-PSSDigestAlgorithms'[Arg0, Out].
+
+  'getdec_PKCS1-v1-5DigestAlgorithms'[Arg0, Out] :- 'OTP-PUB-KEY':'getdec_PKCS1-v1-5DigestAlgorithms'[Arg0, Out].
+
+  getdec_PKCS1Algorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_PKCS1Algorithms[Arg0, Out].
+
+  getdec_PKCS1MGFAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_PKCS1MGFAlgorithms[Arg0, Out].
+
+  getdec_PKCS1PSourceAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_PKCS1PSourceAlgorithms[Arg0, Out].
+
+  getdec_PKInfoAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_PKInfoAlgorithms[Arg0, Out].
+
+  getdec_SignatureAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_SignatureAlgorithms[Arg0, Out].
+
+  getdec_SupportedAttributeTypeAndValues[Arg0, Out] :- 'OTP-PUB-KEY':getdec_SupportedAttributeTypeAndValues[Arg0, Out].
+
+  getdec_SupportedCharacteristicTwos[Arg0, Out] :- 'OTP-PUB-KEY':getdec_SupportedCharacteristicTwos[Arg0, Out].
+
+  getdec_SupportedExtensionAttributes[Arg0, Out] :- 'OTP-PUB-KEY':getdec_SupportedExtensionAttributes[Arg0, Out].
+
+  getdec_SupportedExtensions[Arg0, Out] :- 'OTP-PUB-KEY':getdec_SupportedExtensions[Arg0, Out].
+
+  getdec_SupportedFieldIds[Arg0, Out] :- 'OTP-PUB-KEY':getdec_SupportedFieldIds[Arg0, Out].
+
+  getdec_SupportedPublicKeyAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_SupportedPublicKeyAlgorithms[Arg0, Out].
+
+  getdec_SupportedSignatureAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getdec_SupportedSignatureAlgorithms[Arg0, Out].
+
+  getdec_Unauthenticated[Arg0, Out] :- 'OTP-PUB-KEY':getdec_Unauthenticated[Arg0, Out].
+
+  getdec_internal_object_set_argument_1[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_1[Arg0, Out].
+
+  getdec_internal_object_set_argument_10[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_10[Arg0, Out].
+
+  getdec_internal_object_set_argument_11[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_11[Arg0, Out].
+
+  getdec_internal_object_set_argument_12[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_12[Arg0, Out].
+
+  getdec_internal_object_set_argument_13[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_13[Arg0, Out].
+
+  getdec_internal_object_set_argument_14[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_14[Arg0, Out].
+
+  getdec_internal_object_set_argument_15[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_15[Arg0, Out].
+
+  getdec_internal_object_set_argument_16[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_16[Arg0, Out].
+
+  getdec_internal_object_set_argument_17[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_17[Arg0, Out].
+
+  getdec_internal_object_set_argument_18[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_18[Arg0, Out].
+
+  getdec_internal_object_set_argument_19[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_19[Arg0, Out].
+
+  getdec_internal_object_set_argument_2[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_2[Arg0, Out].
+
+  getdec_internal_object_set_argument_3[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_3[Arg0, Out].
+
+  getdec_internal_object_set_argument_4[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_4[Arg0, Out].
+
+  getdec_internal_object_set_argument_5[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_5[Arg0, Out].
+
+  getdec_internal_object_set_argument_6[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_6[Arg0, Out].
+
+  getdec_internal_object_set_argument_7[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_7[Arg0, Out].
+
+  getdec_internal_object_set_argument_8[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_8[Arg0, Out].
+
+  getdec_internal_object_set_argument_9[Arg0, Out] :- 'OTP-PUB-KEY':getdec_internal_object_set_argument_9[Arg0, Out].
+
+  getenc_Authenticated[Arg0, Out] :- 'OTP-PUB-KEY':getenc_Authenticated[Arg0, Out].
+
+  getenc_CRIAttributes[Arg0, Out] :- 'OTP-PUB-KEY':getenc_CRIAttributes[Arg0, Out].
+
+  getenc_ContentEncryptionAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_ContentEncryptionAlgorithms[Arg0, Out].
+
+  getenc_Contents[Arg0, Out] :- 'OTP-PUB-KEY':getenc_Contents[Arg0, Out].
+
+  getenc_DigestAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_DigestAlgorithms[Arg0, Out].
+
+  getenc_DigestEncryptionAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_DigestEncryptionAlgorithms[Arg0, Out].
+
+  getenc_KeyEncryptionAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_KeyEncryptionAlgorithms[Arg0, Out].
+
+  'getenc_OAEP-PSSDigestAlgorithms'[Arg0, Out] :- 'OTP-PUB-KEY':'getenc_OAEP-PSSDigestAlgorithms'[Arg0, Out].
+
+  'getenc_PKCS1-v1-5DigestAlgorithms'[Arg0, Out] :- 'OTP-PUB-KEY':'getenc_PKCS1-v1-5DigestAlgorithms'[Arg0, Out].
+
+  getenc_PKCS1Algorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_PKCS1Algorithms[Arg0, Out].
+
+  getenc_PKCS1MGFAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_PKCS1MGFAlgorithms[Arg0, Out].
+
+  getenc_PKCS1PSourceAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_PKCS1PSourceAlgorithms[Arg0, Out].
+
+  getenc_PKInfoAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_PKInfoAlgorithms[Arg0, Out].
+
+  getenc_SignatureAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_SignatureAlgorithms[Arg0, Out].
+
+  getenc_SupportedAttributeTypeAndValues[Arg0, Out] :- 'OTP-PUB-KEY':getenc_SupportedAttributeTypeAndValues[Arg0, Out].
+
+  getenc_SupportedCharacteristicTwos[Arg0, Out] :- 'OTP-PUB-KEY':getenc_SupportedCharacteristicTwos[Arg0, Out].
+
+  getenc_SupportedExtensionAttributes[Arg0, Out] :- 'OTP-PUB-KEY':getenc_SupportedExtensionAttributes[Arg0, Out].
+
+  getenc_SupportedExtensions[Arg0, Out] :- 'OTP-PUB-KEY':getenc_SupportedExtensions[Arg0, Out].
+
+  getenc_SupportedFieldIds[Arg0, Out] :- 'OTP-PUB-KEY':getenc_SupportedFieldIds[Arg0, Out].
+
+  getenc_SupportedPublicKeyAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_SupportedPublicKeyAlgorithms[Arg0, Out].
+
+  getenc_SupportedSignatureAlgorithms[Arg0, Out] :- 'OTP-PUB-KEY':getenc_SupportedSignatureAlgorithms[Arg0, Out].
+
+  getenc_Unauthenticated[Arg0, Out] :- 'OTP-PUB-KEY':getenc_Unauthenticated[Arg0, Out].
+
+  getenc_internal_object_set_argument_1[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_1[Arg0, Out].
+
+  getenc_internal_object_set_argument_10[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_10[Arg0, Out].
+
+  getenc_internal_object_set_argument_11[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_11[Arg0, Out].
+
+  getenc_internal_object_set_argument_12[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_12[Arg0, Out].
+
+  getenc_internal_object_set_argument_13[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_13[Arg0, Out].
+
+  getenc_internal_object_set_argument_14[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_14[Arg0, Out].
+
+  getenc_internal_object_set_argument_15[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_15[Arg0, Out].
+
+  getenc_internal_object_set_argument_16[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_16[Arg0, Out].
+
+  getenc_internal_object_set_argument_17[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_17[Arg0, Out].
+
+  getenc_internal_object_set_argument_18[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_18[Arg0, Out].
+
+  getenc_internal_object_set_argument_19[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_19[Arg0, Out].
+
+  getenc_internal_object_set_argument_2[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_2[Arg0, Out].
+
+  getenc_internal_object_set_argument_3[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_3[Arg0, Out].
+
+  getenc_internal_object_set_argument_4[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_4[Arg0, Out].
+
+  getenc_internal_object_set_argument_5[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_5[Arg0, Out].
+
+  getenc_internal_object_set_argument_6[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_6[Arg0, Out].
+
+  getenc_internal_object_set_argument_7[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_7[Arg0, Out].
+
+  getenc_internal_object_set_argument_8[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_8[Arg0, Out].
+
+  getenc_internal_object_set_argument_9[Arg0, Out] :- 'OTP-PUB-KEY':getenc_internal_object_set_argument_9[Arg0, Out].
+
+  gnBasis[Out] :- 'OTP-PUB-KEY':gnBasis[Out].
+
+  holdInstruction[Out] :- 'OTP-PUB-KEY':holdInstruction[Out].
+
+  'id-Ed25519'[Out] :- 'OTP-PUB-KEY':'id-Ed25519'[Out].
+
+  'id-Ed448'[Out] :- 'OTP-PUB-KEY':'id-Ed448'[Out].
+
+  'id-RSAES-OAEP'[Out] :- 'OTP-PUB-KEY':'id-RSAES-OAEP'[Out].
+
+  'id-RSASSA-PSS'[Out] :- 'OTP-PUB-KEY':'id-RSASSA-PSS'[Out].
+
+  'id-VeriSign'[Out] :- 'OTP-PUB-KEY':'id-VeriSign'[Out].
+
+  'id-X25519'[Out] :- 'OTP-PUB-KEY':'id-X25519'[Out].
+
+  'id-X448'[Out] :- 'OTP-PUB-KEY':'id-X448'[Out].
+
+  'id-aca'[Out] :- 'OTP-PUB-KEY':'id-aca'[Out].
+
+  'id-aca-accessIdentity'[Out] :- 'OTP-PUB-KEY':'id-aca-accessIdentity'[Out].
+
+  'id-aca-authenticationInfo'[Out] :- 'OTP-PUB-KEY':'id-aca-authenticationInfo'[Out].
+
+  'id-aca-chargingIdentity'[Out] :- 'OTP-PUB-KEY':'id-aca-chargingIdentity'[Out].
+
+  'id-aca-encAttrs'[Out] :- 'OTP-PUB-KEY':'id-aca-encAttrs'[Out].
+
+  'id-aca-group'[Out] :- 'OTP-PUB-KEY':'id-aca-group'[Out].
+
+  'id-ad'[Out] :- 'OTP-PUB-KEY':'id-ad'[Out].
+
+  'id-ad-caIssuers'[Out] :- 'OTP-PUB-KEY':'id-ad-caIssuers'[Out].
+
+  'id-ad-caRepository'[Out] :- 'OTP-PUB-KEY':'id-ad-caRepository'[Out].
+
+  'id-ad-ocsp'[Out] :- 'OTP-PUB-KEY':'id-ad-ocsp'[Out].
+
+  'id-ad-timeStamping'[Out] :- 'OTP-PUB-KEY':'id-ad-timeStamping'[Out].
+
+  'id-aes128-CBC'[Out] :- 'OTP-PUB-KEY':'id-aes128-CBC'[Out].
+
+  'id-aes128-wrap'[Out] :- 'OTP-PUB-KEY':'id-aes128-wrap'[Out].
+
+  'id-aes192-CBC'[Out] :- 'OTP-PUB-KEY':'id-aes192-CBC'[Out].
+
+  'id-aes192-wrap'[Out] :- 'OTP-PUB-KEY':'id-aes192-wrap'[Out].
+
+  'id-aes256-CBC'[Out] :- 'OTP-PUB-KEY':'id-aes256-CBC'[Out].
+
+  'id-aes256-wrap'[Out] :- 'OTP-PUB-KEY':'id-aes256-wrap'[Out].
+
+  'id-at'[Out] :- 'OTP-PUB-KEY':'id-at'[Out].
+
+  'id-at-clearance'[Out] :- 'OTP-PUB-KEY':'id-at-clearance'[Out].
+
+  'id-at-commonName'[Out] :- 'OTP-PUB-KEY':'id-at-commonName'[Out].
+
+  'id-at-countryName'[Out] :- 'OTP-PUB-KEY':'id-at-countryName'[Out].
+
+  'id-at-dnQualifier'[Out] :- 'OTP-PUB-KEY':'id-at-dnQualifier'[Out].
+
+  'id-at-generationQualifier'[Out] :- 'OTP-PUB-KEY':'id-at-generationQualifier'[Out].
+
+  'id-at-givenName'[Out] :- 'OTP-PUB-KEY':'id-at-givenName'[Out].
+
+  'id-at-initials'[Out] :- 'OTP-PUB-KEY':'id-at-initials'[Out].
+
+  'id-at-localityName'[Out] :- 'OTP-PUB-KEY':'id-at-localityName'[Out].
+
+  'id-at-name'[Out] :- 'OTP-PUB-KEY':'id-at-name'[Out].
+
+  'id-at-organizationName'[Out] :- 'OTP-PUB-KEY':'id-at-organizationName'[Out].
+
+  'id-at-organizationalUnitName'[Out] :- 'OTP-PUB-KEY':'id-at-organizationalUnitName'[Out].
+
+  'id-at-pseudonym'[Out] :- 'OTP-PUB-KEY':'id-at-pseudonym'[Out].
+
+  'id-at-role'[Out] :- 'OTP-PUB-KEY':'id-at-role'[Out].
+
+  'id-at-serialNumber'[Out] :- 'OTP-PUB-KEY':'id-at-serialNumber'[Out].
+
+  'id-at-stateOrProvinceName'[Out] :- 'OTP-PUB-KEY':'id-at-stateOrProvinceName'[Out].
+
+  'id-at-surname'[Out] :- 'OTP-PUB-KEY':'id-at-surname'[Out].
+
+  'id-at-title'[Out] :- 'OTP-PUB-KEY':'id-at-title'[Out].
+
+  'id-attributes'[Out] :- 'OTP-PUB-KEY':'id-attributes'[Out].
+
+  'id-ce'[Out] :- 'OTP-PUB-KEY':'id-ce'[Out].
+
+  'id-ce-authorityKeyIdentifier'[Out] :- 'OTP-PUB-KEY':'id-ce-authorityKeyIdentifier'[Out].
+
+  'id-ce-basicConstraints'[Out] :- 'OTP-PUB-KEY':'id-ce-basicConstraints'[Out].
+
+  'id-ce-cRLDistributionPoints'[Out] :- 'OTP-PUB-KEY':'id-ce-cRLDistributionPoints'[Out].
+
+  'id-ce-cRLNumber'[Out] :- 'OTP-PUB-KEY':'id-ce-cRLNumber'[Out].
+
+  'id-ce-cRLReasons'[Out] :- 'OTP-PUB-KEY':'id-ce-cRLReasons'[Out].
+
+  'id-ce-certificateIssuer'[Out] :- 'OTP-PUB-KEY':'id-ce-certificateIssuer'[Out].
+
+  'id-ce-certificatePolicies'[Out] :- 'OTP-PUB-KEY':'id-ce-certificatePolicies'[Out].
+
+  'id-ce-deltaCRLIndicator'[Out] :- 'OTP-PUB-KEY':'id-ce-deltaCRLIndicator'[Out].
+
+  'id-ce-extKeyUsage'[Out] :- 'OTP-PUB-KEY':'id-ce-extKeyUsage'[Out].
+
+  'id-ce-freshestCRL'[Out] :- 'OTP-PUB-KEY':'id-ce-freshestCRL'[Out].
+
+  'id-ce-holdInstructionCode'[Out] :- 'OTP-PUB-KEY':'id-ce-holdInstructionCode'[Out].
+
+  'id-ce-inhibitAnyPolicy'[Out] :- 'OTP-PUB-KEY':'id-ce-inhibitAnyPolicy'[Out].
+
+  'id-ce-invalidityDate'[Out] :- 'OTP-PUB-KEY':'id-ce-invalidityDate'[Out].
+
+  'id-ce-issuerAltName'[Out] :- 'OTP-PUB-KEY':'id-ce-issuerAltName'[Out].
+
+  'id-ce-issuingDistributionPoint'[Out] :- 'OTP-PUB-KEY':'id-ce-issuingDistributionPoint'[Out].
+
+  'id-ce-keyUsage'[Out] :- 'OTP-PUB-KEY':'id-ce-keyUsage'[Out].
+
+  'id-ce-nameConstraints'[Out] :- 'OTP-PUB-KEY':'id-ce-nameConstraints'[Out].
+
+  'id-ce-policyConstraints'[Out] :- 'OTP-PUB-KEY':'id-ce-policyConstraints'[Out].
+
+  'id-ce-policyMappings'[Out] :- 'OTP-PUB-KEY':'id-ce-policyMappings'[Out].
+
+  'id-ce-privateKeyUsagePeriod'[Out] :- 'OTP-PUB-KEY':'id-ce-privateKeyUsagePeriod'[Out].
+
+  'id-ce-subjectAltName'[Out] :- 'OTP-PUB-KEY':'id-ce-subjectAltName'[Out].
+
+  'id-ce-subjectDirectoryAttributes'[Out] :- 'OTP-PUB-KEY':'id-ce-subjectDirectoryAttributes'[Out].
+
+  'id-ce-subjectKeyIdentifier'[Out] :- 'OTP-PUB-KEY':'id-ce-subjectKeyIdentifier'[Out].
+
+  'id-ce-targetInformation'[Out] :- 'OTP-PUB-KEY':'id-ce-targetInformation'[Out].
+
+  'id-characteristic-two-basis'[Out] :- 'OTP-PUB-KEY':'id-characteristic-two-basis'[Out].
+
+  'id-domainComponent'[Out] :- 'OTP-PUB-KEY':'id-domainComponent'[Out].
+
+  'id-dsa'[Out] :- 'OTP-PUB-KEY':'id-dsa'[Out].
+
+  'id-dsa-with-sha1'[Out] :- 'OTP-PUB-KEY':'id-dsa-with-sha1'[Out].
+
+  'id-dsa-with-sha224'[Out] :- 'OTP-PUB-KEY':'id-dsa-with-sha224'[Out].
+
+  'id-dsa-with-sha256'[Out] :- 'OTP-PUB-KEY':'id-dsa-with-sha256'[Out].
+
+  'id-dsaWithSHA1'[Out] :- 'OTP-PUB-KEY':'id-dsaWithSHA1'[Out].
+
+  'id-ecPublicKey'[Out] :- 'OTP-PUB-KEY':'id-ecPublicKey'[Out].
+
+  'id-ecSigType'[Out] :- 'OTP-PUB-KEY':'id-ecSigType'[Out].
+
+  'id-edwards-curve-algs'[Out] :- 'OTP-PUB-KEY':'id-edwards-curve-algs'[Out].
+
+  'id-emailAddress'[Out] :- 'OTP-PUB-KEY':'id-emailAddress'[Out].
+
+  'id-extensionReq'[Out] :- 'OTP-PUB-KEY':'id-extensionReq'[Out].
+
+  'id-failInfo'[Out] :- 'OTP-PUB-KEY':'id-failInfo'[Out].
+
+  'id-fieldType'[Out] :- 'OTP-PUB-KEY':'id-fieldType'[Out].
+
+  'id-hmacWithSHA224'[Out] :- 'OTP-PUB-KEY':'id-hmacWithSHA224'[Out].
+
+  'id-hmacWithSHA256'[Out] :- 'OTP-PUB-KEY':'id-hmacWithSHA256'[Out].
+
+  'id-hmacWithSHA384'[Out] :- 'OTP-PUB-KEY':'id-hmacWithSHA384'[Out].
+
+  'id-hmacWithSHA512'[Out] :- 'OTP-PUB-KEY':'id-hmacWithSHA512'[Out].
+
+  'id-holdinstruction-callissuer'[Out] :- 'OTP-PUB-KEY':'id-holdinstruction-callissuer'[Out].
+
+  'id-holdinstruction-none'[Out] :- 'OTP-PUB-KEY':'id-holdinstruction-none'[Out].
+
+  'id-holdinstruction-reject'[Out] :- 'OTP-PUB-KEY':'id-holdinstruction-reject'[Out].
+
+  'id-keyExchangeAlgorithm'[Out] :- 'OTP-PUB-KEY':'id-keyExchangeAlgorithm'[Out].
+
+  'id-kp'[Out] :- 'OTP-PUB-KEY':'id-kp'[Out].
+
+  'id-kp-OCSPSigning'[Out] :- 'OTP-PUB-KEY':'id-kp-OCSPSigning'[Out].
+
+  'id-kp-clientAuth'[Out] :- 'OTP-PUB-KEY':'id-kp-clientAuth'[Out].
+
+  'id-kp-codeSigning'[Out] :- 'OTP-PUB-KEY':'id-kp-codeSigning'[Out].
+
+  'id-kp-emailProtection'[Out] :- 'OTP-PUB-KEY':'id-kp-emailProtection'[Out].
+
+  'id-kp-serverAuth'[Out] :- 'OTP-PUB-KEY':'id-kp-serverAuth'[Out].
+
+  'id-kp-timeStamping'[Out] :- 'OTP-PUB-KEY':'id-kp-timeStamping'[Out].
+
+  'id-md2'[Out] :- 'OTP-PUB-KEY':'id-md2'[Out].
+
+  'id-md5'[Out] :- 'OTP-PUB-KEY':'id-md5'[Out].
+
+  'id-messageType'[Out] :- 'OTP-PUB-KEY':'id-messageType'[Out].
+
+  'id-mgf1'[Out] :- 'OTP-PUB-KEY':'id-mgf1'[Out].
+
+  'id-pSpecified'[Out] :- 'OTP-PUB-KEY':'id-pSpecified'[Out].
+
+  'id-pe'[Out] :- 'OTP-PUB-KEY':'id-pe'[Out].
+
+  'id-pe-aaControls'[Out] :- 'OTP-PUB-KEY':'id-pe-aaControls'[Out].
+
+  'id-pe-ac-auditIdentity'[Out] :- 'OTP-PUB-KEY':'id-pe-ac-auditIdentity'[Out].
+
+  'id-pe-ac-proxying'[Out] :- 'OTP-PUB-KEY':'id-pe-ac-proxying'[Out].
+
+  'id-pe-authorityInfoAccess'[Out] :- 'OTP-PUB-KEY':'id-pe-authorityInfoAccess'[Out].
+
+  'id-pe-subjectInfoAccess'[Out] :- 'OTP-PUB-KEY':'id-pe-subjectInfoAccess'[Out].
+
+  'id-pki'[Out] :- 'OTP-PUB-KEY':'id-pki'[Out].
+
+  'id-pkiStatus'[Out] :- 'OTP-PUB-KEY':'id-pkiStatus'[Out].
+
+  'id-pkix'[Out] :- 'OTP-PUB-KEY':'id-pkix'[Out].
+
+  'id-pkix-ocsp'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp'[Out].
+
+  'id-pkix-ocsp-archive-cutoff'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-archive-cutoff'[Out].
+
+  'id-pkix-ocsp-basic'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-basic'[Out].
+
+  'id-pkix-ocsp-crl'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-crl'[Out].
+
+  'id-pkix-ocsp-extended-revoke'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-extended-revoke'[Out].
+
+  'id-pkix-ocsp-nocheck'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-nocheck'[Out].
+
+  'id-pkix-ocsp-nonce'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-nonce'[Out].
+
+  'id-pkix-ocsp-pref-sig-algs'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-pref-sig-algs'[Out].
+
+  'id-pkix-ocsp-response'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-response'[Out].
+
+  'id-pkix-ocsp-service-locator'[Out] :- 'OTP-PUB-KEY':'id-pkix-ocsp-service-locator'[Out].
+
+  'id-publicKeyType'[Out] :- 'OTP-PUB-KEY':'id-publicKeyType'[Out].
+
+  'id-qt'[Out] :- 'OTP-PUB-KEY':'id-qt'[Out].
+
+  'id-qt-cps'[Out] :- 'OTP-PUB-KEY':'id-qt-cps'[Out].
+
+  'id-qt-unotice'[Out] :- 'OTP-PUB-KEY':'id-qt-unotice'[Out].
+
+  'id-recipientNonce'[Out] :- 'OTP-PUB-KEY':'id-recipientNonce'[Out].
+
+  'id-senderNonce'[Out] :- 'OTP-PUB-KEY':'id-senderNonce'[Out].
+
+  'id-sha1'[Out] :- 'OTP-PUB-KEY':'id-sha1'[Out].
+
+  'id-sha224'[Out] :- 'OTP-PUB-KEY':'id-sha224'[Out].
+
+  'id-sha256'[Out] :- 'OTP-PUB-KEY':'id-sha256'[Out].
+
+  'id-sha384'[Out] :- 'OTP-PUB-KEY':'id-sha384'[Out].
+
+  'id-sha512'[Out] :- 'OTP-PUB-KEY':'id-sha512'[Out].
+
+  'id-transId'[Out] :- 'OTP-PUB-KEY':'id-transId'[Out].
+
+  info[Out] :- 'OTP-PUB-KEY':info[Out].
+
+  legacy_erlang_types[Out] :- 'OTP-PUB-KEY':legacy_erlang_types[Out].
+
+  'local-postal-attributes'[Out] :- 'OTP-PUB-KEY':'local-postal-attributes'[Out].
+
+  maps[Out] :- 'OTP-PUB-KEY':maps[Out].
+
+  md2WithRSAEncryption[Out] :- 'OTP-PUB-KEY':md2WithRSAEncryption[Out].
+
+  md5WithRSAEncryption[Out] :- 'OTP-PUB-KEY':md5WithRSAEncryption[Out].
+
+  mgf1SHA1[Out] :- 'OTP-PUB-KEY':mgf1SHA1[Out].
+
+  pSpecifiedEmpty[Out] :- 'OTP-PUB-KEY':pSpecifiedEmpty[Out].
+
+  'pds-name'[Out] :- 'OTP-PUB-KEY':'pds-name'[Out].
+
+  'physical-delivery-country-name'[Out] :- 'OTP-PUB-KEY':'physical-delivery-country-name'[Out].
+
+  'physical-delivery-office-name'[Out] :- 'OTP-PUB-KEY':'physical-delivery-office-name'[Out].
+
+  'physical-delivery-office-number'[Out] :- 'OTP-PUB-KEY':'physical-delivery-office-number'[Out].
+
+  'physical-delivery-organization-name'[Out] :- 'OTP-PUB-KEY':'physical-delivery-organization-name'[Out].
+
+  'physical-delivery-personal-name'[Out] :- 'OTP-PUB-KEY':'physical-delivery-personal-name'[Out].
+
+  'pkcs-1'[Out] :- 'OTP-PUB-KEY':'pkcs-1'[Out].
+
+  'pkcs-3'[Out] :- 'OTP-PUB-KEY':'pkcs-3'[Out].
+
+  'pkcs-7'[Out] :- 'OTP-PUB-KEY':'pkcs-7'[Out].
+
+  'pkcs-9'[Out] :- 'OTP-PUB-KEY':'pkcs-9'[Out].
+
+  'pkcs-9-at-challengePassword'[Out] :- 'OTP-PUB-KEY':'pkcs-9-at-challengePassword'[Out].
+
+  'pkcs-9-at-contentType'[Out] :- 'OTP-PUB-KEY':'pkcs-9-at-contentType'[Out].
+
+  'pkcs-9-at-counterSignature'[Out] :- 'OTP-PUB-KEY':'pkcs-9-at-counterSignature'[Out].
+
+  'pkcs-9-at-extensionRequest'[Out] :- 'OTP-PUB-KEY':'pkcs-9-at-extensionRequest'[Out].
+
+  'pkcs-9-at-messageDigest'[Out] :- 'OTP-PUB-KEY':'pkcs-9-at-messageDigest'[Out].
+
+  'pkcs-9-at-signingTime'[Out] :- 'OTP-PUB-KEY':'pkcs-9-at-signingTime'[Out].
+
+  'post-office-box-address'[Out] :- 'OTP-PUB-KEY':'post-office-box-address'[Out].
+
+  'postal-code'[Out] :- 'OTP-PUB-KEY':'postal-code'[Out].
+
+  'poste-restante-address'[Out] :- 'OTP-PUB-KEY':'poste-restante-address'[Out].
+
+  ppBasis[Out] :- 'OTP-PUB-KEY':ppBasis[Out].
+
+  'prime-field'[Out] :- 'OTP-PUB-KEY':'prime-field'[Out].
+
+  'rSAES-OAEP-Default-Identifier'[Out] :- 'OTP-PUB-KEY':'rSAES-OAEP-Default-Identifier'[Out].
+
+  'rSASSA-PSS-Default-Identifier'[Out] :- 'OTP-PUB-KEY':'rSASSA-PSS-Default-Identifier'[Out].
+
+  rsaEncryption[Out] :- 'OTP-PUB-KEY':rsaEncryption[Out].
+
+  secp112r1[Out] :- 'OTP-PUB-KEY':secp112r1[Out].
+
+  secp112r2[Out] :- 'OTP-PUB-KEY':secp112r2[Out].
+
+  secp128r1[Out] :- 'OTP-PUB-KEY':secp128r1[Out].
+
+  secp128r2[Out] :- 'OTP-PUB-KEY':secp128r2[Out].
+
+  secp160k1[Out] :- 'OTP-PUB-KEY':secp160k1[Out].
+
+  secp160r1[Out] :- 'OTP-PUB-KEY':secp160r1[Out].
+
+  secp160r2[Out] :- 'OTP-PUB-KEY':secp160r2[Out].
+
+  secp192k1[Out] :- 'OTP-PUB-KEY':secp192k1[Out].
+
+  secp192r1[Out] :- 'OTP-PUB-KEY':secp192r1[Out].
+
+  secp224k1[Out] :- 'OTP-PUB-KEY':secp224k1[Out].
+
+  secp224r1[Out] :- 'OTP-PUB-KEY':secp224r1[Out].
+
+  secp256k1[Out] :- 'OTP-PUB-KEY':secp256k1[Out].
+
+  secp256r1[Out] :- 'OTP-PUB-KEY':secp256r1[Out].
+
+  secp384r1[Out] :- 'OTP-PUB-KEY':secp384r1[Out].
+
+  secp521r1[Out] :- 'OTP-PUB-KEY':secp521r1[Out].
+
+  sect113r1[Out] :- 'OTP-PUB-KEY':sect113r1[Out].
+
+  sect113r2[Out] :- 'OTP-PUB-KEY':sect113r2[Out].
+
+  sect131r1[Out] :- 'OTP-PUB-KEY':sect131r1[Out].
+
+  sect131r2[Out] :- 'OTP-PUB-KEY':sect131r2[Out].
+
+  sect163k1[Out] :- 'OTP-PUB-KEY':sect163k1[Out].
+
+  sect163r1[Out] :- 'OTP-PUB-KEY':sect163r1[Out].
+
+  sect163r2[Out] :- 'OTP-PUB-KEY':sect163r2[Out].
+
+  sect193r1[Out] :- 'OTP-PUB-KEY':sect193r1[Out].
+
+  sect193r2[Out] :- 'OTP-PUB-KEY':sect193r2[Out].
+
+  sect233k1[Out] :- 'OTP-PUB-KEY':sect233k1[Out].
+
+  sect233r1[Out] :- 'OTP-PUB-KEY':sect233r1[Out].
+
+  sect239k1[Out] :- 'OTP-PUB-KEY':sect239k1[Out].
+
+  sect283k1[Out] :- 'OTP-PUB-KEY':sect283k1[Out].
+
+  sect283r1[Out] :- 'OTP-PUB-KEY':sect283r1[Out].
+
+  sect409k1[Out] :- 'OTP-PUB-KEY':sect409k1[Out].
+
+  sect409r1[Out] :- 'OTP-PUB-KEY':sect409r1[Out].
+
+  sect571k1[Out] :- 'OTP-PUB-KEY':sect571k1[Out].
+
+  sect571r1[Out] :- 'OTP-PUB-KEY':sect571r1[Out].
+
+  'sha-1WithRSAEncryption'[Out] :- 'OTP-PUB-KEY':'sha-1WithRSAEncryption'[Out].
+
+  sha1[Out] :- 'OTP-PUB-KEY':sha1[Out].
+
+  sha1WithRSAEncryption[Out] :- 'OTP-PUB-KEY':sha1WithRSAEncryption[Out].
+
+  sha224WithRSAEncryption[Out] :- 'OTP-PUB-KEY':sha224WithRSAEncryption[Out].
+
+  sha256WithRSAEncryption[Out] :- 'OTP-PUB-KEY':sha256WithRSAEncryption[Out].
+
+  sha384WithRSAEncryption[Out] :- 'OTP-PUB-KEY':sha384WithRSAEncryption[Out].
+
+  'sha512-224WithRSAEncryption'[Out] :- 'OTP-PUB-KEY':'sha512-224WithRSAEncryption'[Out].
+
+  'sha512-256WithRSAEncryption'[Out] :- 'OTP-PUB-KEY':'sha512-256WithRSAEncryption'[Out].
+
+  sha512WithRSAEncryption[Out] :- 'OTP-PUB-KEY':sha512WithRSAEncryption[Out].
+
+  signedAndEnvelopedData[Out] :- 'OTP-PUB-KEY':signedAndEnvelopedData[Out].
+
+  signedData[Out] :- 'OTP-PUB-KEY':signedData[Out].
+
+  'street-address'[Out] :- 'OTP-PUB-KEY':'street-address'[Out].
+
+  'teletex-common-name'[Out] :- 'OTP-PUB-KEY':'teletex-common-name'[Out].
+
+  'teletex-domain-defined-attributes'[Out] :- 'OTP-PUB-KEY':'teletex-domain-defined-attributes'[Out].
+
+  'teletex-organization-name'[Out] :- 'OTP-PUB-KEY':'teletex-organization-name'[Out].
+
+  'teletex-organizational-unit-names'[Out] :- 'OTP-PUB-KEY':'teletex-organizational-unit-names'[Out].
+
+  'teletex-personal-name'[Out] :- 'OTP-PUB-KEY':'teletex-personal-name'[Out].
+
+  'terminal-type'[Out] :- 'OTP-PUB-KEY':'terminal-type'[Out].
+
+  tpBasis[Out] :- 'OTP-PUB-KEY':tpBasis[Out].
+
+  'ub-common-name'[Out] :- 'OTP-PUB-KEY':'ub-common-name'[Out].
+
+  'ub-common-name-printable'[Out] :- 'OTP-PUB-KEY':'ub-common-name-printable'[Out].
+
+  'ub-common-name-teletex'[Out] :- 'OTP-PUB-KEY':'ub-common-name-teletex'[Out].
+
+  'ub-common-name-universal'[Out] :- 'OTP-PUB-KEY':'ub-common-name-universal'[Out].
+
+  'ub-common-name-utf8'[Out] :- 'OTP-PUB-KEY':'ub-common-name-utf8'[Out].
+
+  'ub-country-name-alpha-length'[Out] :- 'OTP-PUB-KEY':'ub-country-name-alpha-length'[Out].
+
+  'ub-country-name-numeric-length'[Out] :- 'OTP-PUB-KEY':'ub-country-name-numeric-length'[Out].
+
+  'ub-domain-defined-attribute-type-length'[Out] :- 'OTP-PUB-KEY':'ub-domain-defined-attribute-type-length'[Out].
+
+  'ub-domain-defined-attribute-value-length'[Out] :- 'OTP-PUB-KEY':'ub-domain-defined-attribute-value-length'[Out].
+
+  'ub-domain-defined-attributes'[Out] :- 'OTP-PUB-KEY':'ub-domain-defined-attributes'[Out].
+
+  'ub-domain-name-length'[Out] :- 'OTP-PUB-KEY':'ub-domain-name-length'[Out].
+
+  'ub-e163-4-number-length'[Out] :- 'OTP-PUB-KEY':'ub-e163-4-number-length'[Out].
+
+  'ub-e163-4-sub-address-length'[Out] :- 'OTP-PUB-KEY':'ub-e163-4-sub-address-length'[Out].
+
+  'ub-emailaddress-length'[Out] :- 'OTP-PUB-KEY':'ub-emailaddress-length'[Out].
+
+  'ub-extension-attributes'[Out] :- 'OTP-PUB-KEY':'ub-extension-attributes'[Out].
+
+  'ub-generation-qualifier-length'[Out] :- 'OTP-PUB-KEY':'ub-generation-qualifier-length'[Out].
+
+  'ub-given-name-length'[Out] :- 'OTP-PUB-KEY':'ub-given-name-length'[Out].
+
+  'ub-initials-length'[Out] :- 'OTP-PUB-KEY':'ub-initials-length'[Out].
+
+  'ub-integer-options'[Out] :- 'OTP-PUB-KEY':'ub-integer-options'[Out].
+
+  'ub-locality-name'[Out] :- 'OTP-PUB-KEY':'ub-locality-name'[Out].
+
+  'ub-locality-name-universal'[Out] :- 'OTP-PUB-KEY':'ub-locality-name-universal'[Out].
+
+  'ub-locality-name-utf8'[Out] :- 'OTP-PUB-KEY':'ub-locality-name-utf8'[Out].
+
+  'ub-match'[Out] :- 'OTP-PUB-KEY':'ub-match'[Out].
+
+  'ub-name'[Out] :- 'OTP-PUB-KEY':'ub-name'[Out].
+
+  'ub-name-printable'[Out] :- 'OTP-PUB-KEY':'ub-name-printable'[Out].
+
+  'ub-name-teletex'[Out] :- 'OTP-PUB-KEY':'ub-name-teletex'[Out].
+
+  'ub-name-universal'[Out] :- 'OTP-PUB-KEY':'ub-name-universal'[Out].
+
+  'ub-name-utf8'[Out] :- 'OTP-PUB-KEY':'ub-name-utf8'[Out].
+
+  'ub-numeric-user-id-length'[Out] :- 'OTP-PUB-KEY':'ub-numeric-user-id-length'[Out].
+
+  'ub-organization-name'[Out] :- 'OTP-PUB-KEY':'ub-organization-name'[Out].
+
+  'ub-organization-name-printable'[Out] :- 'OTP-PUB-KEY':'ub-organization-name-printable'[Out].
+
+  'ub-organization-name-teletex'[Out] :- 'OTP-PUB-KEY':'ub-organization-name-teletex'[Out].
+
+  'ub-organization-name-universal'[Out] :- 'OTP-PUB-KEY':'ub-organization-name-universal'[Out].
+
+  'ub-organization-name-utf8'[Out] :- 'OTP-PUB-KEY':'ub-organization-name-utf8'[Out].
+
+  'ub-organizational-unit-name'[Out] :- 'OTP-PUB-KEY':'ub-organizational-unit-name'[Out].
+
+  'ub-organizational-unit-name-printable'[Out] :- 'OTP-PUB-KEY':'ub-organizational-unit-name-printable'[Out].
+
+  'ub-organizational-unit-name-teletex'[Out] :- 'OTP-PUB-KEY':'ub-organizational-unit-name-teletex'[Out].
+
+  'ub-organizational-unit-name-universal'[Out] :- 'OTP-PUB-KEY':'ub-organizational-unit-name-universal'[Out].
+
+  'ub-organizational-unit-name-utf8'[Out] :- 'OTP-PUB-KEY':'ub-organizational-unit-name-utf8'[Out].
+
+  'ub-organizational-units'[Out] :- 'OTP-PUB-KEY':'ub-organizational-units'[Out].
+
+  'ub-pds-name-length'[Out] :- 'OTP-PUB-KEY':'ub-pds-name-length'[Out].
+
+  'ub-pds-parameter-length'[Out] :- 'OTP-PUB-KEY':'ub-pds-parameter-length'[Out].
+
+  'ub-pds-physical-address-lines'[Out] :- 'OTP-PUB-KEY':'ub-pds-physical-address-lines'[Out].
+
+  'ub-postal-code-length'[Out] :- 'OTP-PUB-KEY':'ub-postal-code-length'[Out].
+
+  'ub-pseudonym'[Out] :- 'OTP-PUB-KEY':'ub-pseudonym'[Out].
+
+  'ub-pseudonym-universal'[Out] :- 'OTP-PUB-KEY':'ub-pseudonym-universal'[Out].
+
+  'ub-pseudonym-utf8'[Out] :- 'OTP-PUB-KEY':'ub-pseudonym-utf8'[Out].
+
+  'ub-serial-number'[Out] :- 'OTP-PUB-KEY':'ub-serial-number'[Out].
+
+  'ub-state-name'[Out] :- 'OTP-PUB-KEY':'ub-state-name'[Out].
+
+  'ub-state-name-universal'[Out] :- 'OTP-PUB-KEY':'ub-state-name-universal'[Out].
+
+  'ub-state-name-utf8'[Out] :- 'OTP-PUB-KEY':'ub-state-name-utf8'[Out].
+
+  'ub-surname-length'[Out] :- 'OTP-PUB-KEY':'ub-surname-length'[Out].
+
+  'ub-terminal-id-length'[Out] :- 'OTP-PUB-KEY':'ub-terminal-id-length'[Out].
+
+  'ub-title'[Out] :- 'OTP-PUB-KEY':'ub-title'[Out].
+
+  'ub-title-printable'[Out] :- 'OTP-PUB-KEY':'ub-title-printable'[Out].
+
+  'ub-title-teletex'[Out] :- 'OTP-PUB-KEY':'ub-title-teletex'[Out].
+
+  'ub-title-universal'[Out] :- 'OTP-PUB-KEY':'ub-title-universal'[Out].
+
+  'ub-title-utf8'[Out] :- 'OTP-PUB-KEY':'ub-title-utf8'[Out].
+
+  'ub-unformatted-address-length'[Out] :- 'OTP-PUB-KEY':'ub-unformatted-address-length'[Out].
+
+  'ub-x121-address-length'[Out] :- 'OTP-PUB-KEY':'ub-x121-address-length'[Out].
+
+  'unformatted-postal-address'[Out] :- 'OTP-PUB-KEY':'unformatted-postal-address'[Out].
+
+  'unique-postal-name'[Out] :- 'OTP-PUB-KEY':'unique-postal-name'[Out].
+
+  versionOne[Out] :- 'OTP-PUB-KEY':versionOne[Out].
+
+}.

@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_epmd_socket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_epmd_socket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    accept_controller[_, _, _, _].
+    accept_open[_, _, _].
+    accepted[_, _, _, _].
+    connect[_, _, _, _].
+    listen_close[_, _].
+    listen_open[_, _, _].
+    listen_port[_, _, _, _].
+    net_address[_].
+    start_dist_ctrl[_, _, _].
+    supported[_].
+  }.
+
+  accept_controller[Arg0, Arg1, Arg2, Out] :- inet_epmd_socket:accept_controller[Arg0, Arg1, Arg2, Out].
+
+  accept_open[Arg0, Arg1, Out] :- inet_epmd_socket:accept_open[Arg0, Arg1, Out].
+
+  accepted[Arg0, Arg1, Arg2, Out] :- inet_epmd_socket:accepted[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- inet_epmd_socket:connect[Arg0, Arg1, Arg2, Out].
+
+  listen_close[Arg0, Out] :- inet_epmd_socket:listen_close[Arg0, Out].
+
+  listen_open[Arg0, Arg1, Out] :- inet_epmd_socket:listen_open[Arg0, Arg1, Out].
+
+  listen_port[Arg0, Arg1, Arg2, Out] :- inet_epmd_socket:listen_port[Arg0, Arg1, Arg2, Out].
+
+  net_address[Out] :- inet_epmd_socket:net_address[Out].
+
+  start_dist_ctrl[Arg0, Arg1, Out] :- inet_epmd_socket:start_dist_ctrl[Arg0, Arg1, Out].
+
+  supported[Out] :- inet_epmd_socket:supported[Out].
+
+}.

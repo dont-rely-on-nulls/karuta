@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_ftp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_ftp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    cd[_, _, _].
+    close[_, _].
+    delete[_, _, _].
+    get[_, _, _, _].
+    handle_msg[_, _, _].
+    init[_, _, _, _].
+    ls[_, _, _].
+    open[_, _].
+    put[_, _, _, _].
+    reconnect[_, _, _].
+    recv[_, _, _].
+    recv[_, _, _, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    terminate[_, _, _].
+    type[_, _, _].
+  }.
+
+  cd[Arg0, Arg1, Out] :- ct_ftp:cd[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- ct_ftp:close[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- ct_ftp:delete[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- ct_ftp:get[Arg0, Arg1, Arg2, Out].
+
+  handle_msg[Arg0, Arg1, Out] :- ct_ftp:handle_msg[Arg0, Arg1, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- ct_ftp:init[Arg0, Arg1, Arg2, Out].
+
+  ls[Arg0, Arg1, Out] :- ct_ftp:ls[Arg0, Arg1, Out].
+
+  open[Arg0, Out] :- ct_ftp:open[Arg0, Out].
+
+  put[Arg0, Arg1, Arg2, Out] :- ct_ftp:put[Arg0, Arg1, Arg2, Out].
+
+  reconnect[Arg0, Arg1, Out] :- ct_ftp:reconnect[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Out] :- ct_ftp:recv[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- ct_ftp:recv[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Out] :- ct_ftp:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- ct_ftp:send[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_ftp:terminate[Arg0, Arg1, Out].
+
+  type[Arg0, Arg1, Out] :- ct_ftp:type[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,126 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_generic] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_generic, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    find_col[_, _, _].
+    get_index_types[_, _].
+    get_own_indexes[_, _, _].
+    get_status_col[_, _, _].
+    get_table_info[_, _, _].
+    handle_table_get[_, _, _, _, _].
+    handle_table_next[_, _, _, _, _, _, _].
+    init_defaults[_, _, _].
+    init_defaults[_, _, _, _].
+    split_index_to_keys[_, _, _].
+    table_check_status[_, _, _, _, _, _].
+    table_create_rest[_, _, _, _, _, _, _].
+    table_find[_, _, _, _].
+    table_foreach[_, _, _].
+    table_foreach[_, _, _, _].
+    table_func[_, _, _].
+    table_func[_, _, _, _, _].
+    table_get_element[_, _, _, _].
+    table_get_elements[_, _, _, _].
+    table_get_elements[_, _, _, _, _].
+    table_get_row[_, _, _].
+    table_get_row[_, _, _, _].
+    table_info[_, _].
+    table_max_col[_, _, _].
+    table_next[_, _, _].
+    table_row_exists[_, _, _].
+    table_set_cols[_, _, _, _].
+    table_set_cols[_, _, _, _, _].
+    table_set_element[_, _, _, _, _].
+    table_set_elements[_, _, _, _].
+    table_set_row[_, _, _, _, _, _].
+    table_try_make_consistent[_, _, _, _].
+    table_try_row[_, _, _, _, _].
+    try_apply[_, _, _].
+    variable_func[_, _, _].
+    variable_func[_, _, _, _].
+    variable_get[_, _].
+    variable_inc[_, _, _].
+    variable_set[_, _, _].
+  }.
+
+  find_col[Arg0, Arg1, Out] :- snmp_generic:find_col[Arg0, Arg1, Out].
+
+  get_index_types[Arg0, Out] :- snmp_generic:get_index_types[Arg0, Out].
+
+  get_own_indexes[Arg0, Arg1, Out] :- snmp_generic:get_own_indexes[Arg0, Arg1, Out].
+
+  get_status_col[Arg0, Arg1, Out] :- snmp_generic:get_status_col[Arg0, Arg1, Out].
+
+  get_table_info[Arg0, Arg1, Out] :- snmp_generic:get_table_info[Arg0, Arg1, Out].
+
+  handle_table_get[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic:handle_table_get[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_table_next[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_generic:handle_table_next[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  init_defaults[Arg0, Arg1, Out] :- snmp_generic:init_defaults[Arg0, Arg1, Out].
+
+  init_defaults[Arg0, Arg1, Arg2, Out] :- snmp_generic:init_defaults[Arg0, Arg1, Arg2, Out].
+
+  split_index_to_keys[Arg0, Arg1, Out] :- snmp_generic:split_index_to_keys[Arg0, Arg1, Out].
+
+  table_check_status[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_generic:table_check_status[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  table_create_rest[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_generic:table_create_rest[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  table_find[Arg0, Arg1, Arg2, Out] :- snmp_generic:table_find[Arg0, Arg1, Arg2, Out].
+
+  table_foreach[Arg0, Arg1, Out] :- snmp_generic:table_foreach[Arg0, Arg1, Out].
+
+  table_foreach[Arg0, Arg1, Arg2, Out] :- snmp_generic:table_foreach[Arg0, Arg1, Arg2, Out].
+
+  table_func[Arg0, Arg1, Out] :- snmp_generic:table_func[Arg0, Arg1, Out].
+
+  table_func[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic:table_func[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_get_element[Arg0, Arg1, Arg2, Out] :- snmp_generic:table_get_element[Arg0, Arg1, Arg2, Out].
+
+  table_get_elements[Arg0, Arg1, Arg2, Out] :- snmp_generic:table_get_elements[Arg0, Arg1, Arg2, Out].
+
+  table_get_elements[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic:table_get_elements[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_get_row[Arg0, Arg1, Out] :- snmp_generic:table_get_row[Arg0, Arg1, Out].
+
+  table_get_row[Arg0, Arg1, Arg2, Out] :- snmp_generic:table_get_row[Arg0, Arg1, Arg2, Out].
+
+  table_info[Arg0, Out] :- snmp_generic:table_info[Arg0, Out].
+
+  table_max_col[Arg0, Arg1, Out] :- snmp_generic:table_max_col[Arg0, Arg1, Out].
+
+  table_next[Arg0, Arg1, Out] :- snmp_generic:table_next[Arg0, Arg1, Out].
+
+  table_row_exists[Arg0, Arg1, Out] :- snmp_generic:table_row_exists[Arg0, Arg1, Out].
+
+  table_set_cols[Arg0, Arg1, Arg2, Out] :- snmp_generic:table_set_cols[Arg0, Arg1, Arg2, Out].
+
+  table_set_cols[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic:table_set_cols[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_set_element[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic:table_set_element[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_set_elements[Arg0, Arg1, Arg2, Out] :- snmp_generic:table_set_elements[Arg0, Arg1, Arg2, Out].
+
+  table_set_row[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_generic:table_set_row[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  table_try_make_consistent[Arg0, Arg1, Arg2, Out] :- snmp_generic:table_try_make_consistent[Arg0, Arg1, Arg2, Out].
+
+  table_try_row[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic:table_try_row[Arg0, Arg1, Arg2, Arg3, Out].
+
+  try_apply[Arg0, Arg1, Out] :- snmp_generic:try_apply[Arg0, Arg1, Out].
+
+  variable_func[Arg0, Arg1, Out] :- snmp_generic:variable_func[Arg0, Arg1, Out].
+
+  variable_func[Arg0, Arg1, Arg2, Out] :- snmp_generic:variable_func[Arg0, Arg1, Arg2, Out].
+
+  variable_get[Arg0, Out] :- snmp_generic:variable_get[Arg0, Out].
+
+  variable_inc[Arg0, Arg1, Out] :- snmp_generic:variable_inc[Arg0, Arg1, Out].
+
+  variable_set[Arg0, Arg1, Out] :- snmp_generic:variable_set[Arg0, Arg1, Out].
+
+}.

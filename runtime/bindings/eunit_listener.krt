@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit_listener] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit_listener, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    behaviour_info[_, _].
+    start[_, _].
+    start[_, _, _].
+    test[_].
+  }.
+
+  behaviour_info[Arg0, Out] :- eunit_listener:behaviour_info[Arg0, Out].
+
+  start[Arg0, Out] :- eunit_listener:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- eunit_listener:start[Arg0, Arg1, Out].
+
+  test[Out] :- eunit_listener:test[Out].
+
+}.

@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxClipboard] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxClipboard, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    addData[_, _, _].
+    clear[_, _].
+    close[_, _].
+    destroy[_, _].
+    flush[_, _].
+    get[_].
+    getData[_, _, _].
+    isOpened[_, _].
+    isSupported[_, _, _].
+    new[_].
+    open[_, _].
+    parent_class[_, _].
+    setData[_, _, _].
+    usePrimarySelection[_, _].
+    usePrimarySelection[_, _, _].
+  }.
+
+  addData[Arg0, Arg1, Out] :- wxClipboard:addData[Arg0, Arg1, Out].
+
+  clear[Arg0, Out] :- wxClipboard:clear[Arg0, Out].
+
+  close[Arg0, Out] :- wxClipboard:close[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxClipboard:destroy[Arg0, Out].
+
+  flush[Arg0, Out] :- wxClipboard:flush[Arg0, Out].
+
+  get[Out] :- wxClipboard:get[Out].
+
+  getData[Arg0, Arg1, Out] :- wxClipboard:getData[Arg0, Arg1, Out].
+
+  isOpened[Arg0, Out] :- wxClipboard:isOpened[Arg0, Out].
+
+  isSupported[Arg0, Arg1, Out] :- wxClipboard:isSupported[Arg0, Arg1, Out].
+
+  new[Out] :- wxClipboard:new[Out].
+
+  open[Arg0, Out] :- wxClipboard:open[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxClipboard:parent_class[Arg0, Out].
+
+  setData[Arg0, Arg1, Out] :- wxClipboard:setData[Arg0, Arg1, Out].
+
+  usePrimarySelection[Arg0, Out] :- wxClipboard:usePrimarySelection[Arg0, Out].
+
+  usePrimarySelection[Arg0, Arg1, Out] :- wxClipboard:usePrimarySelection[Arg0, Arg1, Out].
+
+}.

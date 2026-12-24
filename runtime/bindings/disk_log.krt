@@ -1,0 +1,153 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[disk_log] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[disk_log, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    all[_].
+    alog[_, _, _].
+    alog_terms[_, _, _].
+    balog[_, _, _].
+    balog_terms[_, _, _].
+    bchunk[_, _, _].
+    bchunk[_, _, _, _].
+    block[_, _].
+    block[_, _, _].
+    blog[_, _, _].
+    blog_terms[_, _, _].
+    breopen[_, _, _, _].
+    btruncate[_, _, _].
+    change_header[_, _, _].
+    change_notify[_, _, _, _].
+    change_size[_, _, _].
+    chunk[_, _, _].
+    chunk[_, _, _, _].
+    chunk_info[_, _].
+    chunk_step[_, _, _, _].
+    close[_, _].
+    do_info[_, _, _].
+    do_log[_, _, _].
+    do_sync[_, _].
+    format_error[_, _].
+    ichunk_end[_, _, _].
+    inc_wrap_file[_, _].
+    info[_, _].
+    init[_, _, _].
+    internal_open[_, _, _].
+    istart_link[_, _].
+    ll_close[_, _].
+    ll_open[_, _].
+    log[_, _, _].
+    log_terms[_, _, _].
+    next_file[_, _].
+    open[_, _].
+    pid2name[_, _].
+    reopen[_, _, _].
+    reopen[_, _, _, _].
+    start[_].
+    sync[_, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    truncate[_, _].
+    truncate[_, _, _].
+    unblock[_, _].
+  }.
+
+  all[Out] :- disk_log:all[Out].
+
+  alog[Arg0, Arg1, Out] :- disk_log:alog[Arg0, Arg1, Out].
+
+  alog_terms[Arg0, Arg1, Out] :- disk_log:alog_terms[Arg0, Arg1, Out].
+
+  balog[Arg0, Arg1, Out] :- disk_log:balog[Arg0, Arg1, Out].
+
+  balog_terms[Arg0, Arg1, Out] :- disk_log:balog_terms[Arg0, Arg1, Out].
+
+  bchunk[Arg0, Arg1, Out] :- disk_log:bchunk[Arg0, Arg1, Out].
+
+  bchunk[Arg0, Arg1, Arg2, Out] :- disk_log:bchunk[Arg0, Arg1, Arg2, Out].
+
+  block[Arg0, Out] :- disk_log:block[Arg0, Out].
+
+  block[Arg0, Arg1, Out] :- disk_log:block[Arg0, Arg1, Out].
+
+  blog[Arg0, Arg1, Out] :- disk_log:blog[Arg0, Arg1, Out].
+
+  blog_terms[Arg0, Arg1, Out] :- disk_log:blog_terms[Arg0, Arg1, Out].
+
+  breopen[Arg0, Arg1, Arg2, Out] :- disk_log:breopen[Arg0, Arg1, Arg2, Out].
+
+  btruncate[Arg0, Arg1, Out] :- disk_log:btruncate[Arg0, Arg1, Out].
+
+  change_header[Arg0, Arg1, Out] :- disk_log:change_header[Arg0, Arg1, Out].
+
+  change_notify[Arg0, Arg1, Arg2, Out] :- disk_log:change_notify[Arg0, Arg1, Arg2, Out].
+
+  change_size[Arg0, Arg1, Out] :- disk_log:change_size[Arg0, Arg1, Out].
+
+  chunk[Arg0, Arg1, Out] :- disk_log:chunk[Arg0, Arg1, Out].
+
+  chunk[Arg0, Arg1, Arg2, Out] :- disk_log:chunk[Arg0, Arg1, Arg2, Out].
+
+  chunk_info[Arg0, Out] :- disk_log:chunk_info[Arg0, Out].
+
+  chunk_step[Arg0, Arg1, Arg2, Out] :- disk_log:chunk_step[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- disk_log:close[Arg0, Out].
+
+  do_info[Arg0, Arg1, Out] :- disk_log:do_info[Arg0, Arg1, Out].
+
+  do_log[Arg0, Arg1, Out] :- disk_log:do_log[Arg0, Arg1, Out].
+
+  do_sync[Arg0, Out] :- disk_log:do_sync[Arg0, Out].
+
+  format_error[Arg0, Out] :- disk_log:format_error[Arg0, Out].
+
+  ichunk_end[Arg0, Arg1, Out] :- disk_log:ichunk_end[Arg0, Arg1, Out].
+
+  inc_wrap_file[Arg0, Out] :- disk_log:inc_wrap_file[Arg0, Out].
+
+  info[Arg0, Out] :- disk_log:info[Arg0, Out].
+
+  init[Arg0, Arg1, Out] :- disk_log:init[Arg0, Arg1, Out].
+
+  internal_open[Arg0, Arg1, Out] :- disk_log:internal_open[Arg0, Arg1, Out].
+
+  istart_link[Arg0, Out] :- disk_log:istart_link[Arg0, Out].
+
+  ll_close[Arg0, Out] :- disk_log:ll_close[Arg0, Out].
+
+  ll_open[Arg0, Out] :- disk_log:ll_open[Arg0, Out].
+
+  log[Arg0, Arg1, Out] :- disk_log:log[Arg0, Arg1, Out].
+
+  log_terms[Arg0, Arg1, Out] :- disk_log:log_terms[Arg0, Arg1, Out].
+
+  next_file[Arg0, Out] :- disk_log:next_file[Arg0, Out].
+
+  open[Arg0, Out] :- disk_log:open[Arg0, Out].
+
+  pid2name[Arg0, Out] :- disk_log:pid2name[Arg0, Out].
+
+  reopen[Arg0, Arg1, Out] :- disk_log:reopen[Arg0, Arg1, Out].
+
+  reopen[Arg0, Arg1, Arg2, Out] :- disk_log:reopen[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- disk_log:start[Out].
+
+  sync[Arg0, Out] :- disk_log:sync[Arg0, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- disk_log:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- disk_log:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- disk_log:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  truncate[Arg0, Out] :- disk_log:truncate[Arg0, Out].
+
+  truncate[Arg0, Arg1, Out] :- disk_log:truncate[Arg0, Arg1, Out].
+
+  unblock[Arg0, Out] :- disk_log:unblock[Arg0, Out].
+
+}.

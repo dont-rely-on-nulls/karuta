@@ -1,0 +1,87 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    cmd_test_[_].
+    command[_, _].
+    command[_, _, _].
+    command[_, _, _, _].
+    consult_file[_, _].
+    dlist_next[_, _].
+    dlist_test_[_].
+    format_error[_, _].
+    format_error[_, _, _].
+    format_exception[_, _].
+    format_exception[_, _, _].
+    format_exception_test_[_].
+    format_exit_term[_, _].
+    format_stacktrace[_, _].
+    is_not_test[_, _].
+    is_string[_, _].
+    is_string_test_[_].
+    list_dir[_, _].
+    split_node[_, _].
+    test[_].
+    trie_match[_, _, _].
+    trie_new[_].
+    trie_store[_, _, _].
+    trie_test_[_].
+    uniq[_, _].
+    uniq_test_[_].
+  }.
+
+  cmd_test_[Out] :- eunit_lib:cmd_test_[Out].
+
+  command[Arg0, Out] :- eunit_lib:command[Arg0, Out].
+
+  command[Arg0, Arg1, Out] :- eunit_lib:command[Arg0, Arg1, Out].
+
+  command[Arg0, Arg1, Arg2, Out] :- eunit_lib:command[Arg0, Arg1, Arg2, Out].
+
+  consult_file[Arg0, Out] :- eunit_lib:consult_file[Arg0, Out].
+
+  dlist_next[Arg0, Out] :- eunit_lib:dlist_next[Arg0, Out].
+
+  dlist_test_[Out] :- eunit_lib:dlist_test_[Out].
+
+  format_error[Arg0, Out] :- eunit_lib:format_error[Arg0, Out].
+
+  format_error[Arg0, Arg1, Out] :- eunit_lib:format_error[Arg0, Arg1, Out].
+
+  format_exception[Arg0, Out] :- eunit_lib:format_exception[Arg0, Out].
+
+  format_exception[Arg0, Arg1, Out] :- eunit_lib:format_exception[Arg0, Arg1, Out].
+
+  format_exception_test_[Out] :- eunit_lib:format_exception_test_[Out].
+
+  format_exit_term[Arg0, Out] :- eunit_lib:format_exit_term[Arg0, Out].
+
+  format_stacktrace[Arg0, Out] :- eunit_lib:format_stacktrace[Arg0, Out].
+
+  is_not_test[Arg0, Out] :- eunit_lib:is_not_test[Arg0, Out].
+
+  is_string[Arg0, Out] :- eunit_lib:is_string[Arg0, Out].
+
+  is_string_test_[Out] :- eunit_lib:is_string_test_[Out].
+
+  list_dir[Arg0, Out] :- eunit_lib:list_dir[Arg0, Out].
+
+  split_node[Arg0, Out] :- eunit_lib:split_node[Arg0, Out].
+
+  test[Out] :- eunit_lib:test[Out].
+
+  trie_match[Arg0, Arg1, Out] :- eunit_lib:trie_match[Arg0, Arg1, Out].
+
+  trie_new[Out] :- eunit_lib:trie_new[Out].
+
+  trie_store[Arg0, Arg1, Out] :- eunit_lib:trie_store[Arg0, Arg1, Out].
+
+  trie_test_[Out] :- eunit_lib:trie_test_[Out].
+
+  uniq[Arg0, Out] :- eunit_lib:uniq[Arg0, Out].
+
+  uniq_test_[Out] :- eunit_lib:uniq_test_[Out].
+
+}.

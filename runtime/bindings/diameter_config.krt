@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_config] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_config, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    add_transport[_, _, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    have_transport[_, _, _].
+    init[_, _].
+    lookup[_, _].
+    remove_transport[_, _, _].
+    start_link[_].
+    start_link[_, _].
+    start_service[_, _, _].
+    state[_].
+    stop_service[_, _].
+    subscribe[_, _, _].
+    sync[_, _].
+    terminate[_, _, _].
+    uptime[_].
+    which_transports[_].
+    which_transports[_, _].
+  }.
+
+  add_transport[Arg0, Arg1, Out] :- diameter_config:add_transport[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- diameter_config:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- diameter_config:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- diameter_config:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- diameter_config:handle_info[Arg0, Arg1, Out].
+
+  have_transport[Arg0, Arg1, Out] :- diameter_config:have_transport[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- diameter_config:init[Arg0, Out].
+
+  lookup[Arg0, Out] :- diameter_config:lookup[Arg0, Out].
+
+  remove_transport[Arg0, Arg1, Out] :- diameter_config:remove_transport[Arg0, Arg1, Out].
+
+  start_link[Out] :- diameter_config:start_link[Out].
+
+  start_link[Arg0, Out] :- diameter_config:start_link[Arg0, Out].
+
+  start_service[Arg0, Arg1, Out] :- diameter_config:start_service[Arg0, Arg1, Out].
+
+  state[Out] :- diameter_config:state[Out].
+
+  stop_service[Arg0, Out] :- diameter_config:stop_service[Arg0, Out].
+
+  subscribe[Arg0, Arg1, Out] :- diameter_config:subscribe[Arg0, Arg1, Out].
+
+  sync[Arg0, Out] :- diameter_config:sync[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- diameter_config:terminate[Arg0, Arg1, Out].
+
+  uptime[Out] :- diameter_config:uptime[Out].
+
+  which_transports[Out] :- diameter_config:which_transports[Out].
+
+  which_transports[Arg0, Out] :- diameter_config:which_transports[Arg0, Out].
+
+}.

@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_usm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_usm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    generate_outgoing_msg[_, _, _, _, _, _].
+    init[_].
+    process_incoming_msg[_, _, _, _, _].
+    reset[_].
+  }.
+
+  generate_outgoing_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpm_usm:generate_outgoing_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  init[Out] :- snmpm_usm:init[Out].
+
+  process_incoming_msg[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_usm:process_incoming_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  reset[Out] :- snmpm_usm:reset[Out].
+
+}.

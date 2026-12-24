@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGridCellNumberRenderer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGridCellNumberRenderer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    draw[_, _, _, _, _, _, _, _, _].
+    getBestSize[_, _, _, _, _, _, _].
+    new[_].
+    parent_class[_, _].
+  }.
+
+  destroy[Arg0, Out] :- wxGridCellNumberRenderer:destroy[Arg0, Out].
+
+  draw[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- wxGridCellNumberRenderer:draw[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  getBestSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGridCellNumberRenderer:getBestSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  new[Out] :- wxGridCellNumberRenderer:new[Out].
+
+  parent_class[Arg0, Out] :- wxGridCellNumberRenderer:parent_class[Arg0, Out].
+
+}.

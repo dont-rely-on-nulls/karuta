@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_compact_text_encoder] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_compact_text_encoder, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    decode_message[_, _, _].
+    decode_message[_, _, _, _].
+    decode_mini_message[_, _, _, _].
+    encode_action_reply[_, _, _, _].
+    encode_action_request[_, _, _, _].
+    encode_action_requests[_, _, _, _].
+    encode_command_request[_, _, _, _].
+    encode_message[_, _, _].
+    encode_message[_, _, _, _].
+    encode_transaction[_, _, _, _].
+    token_tag2string[_, _].
+    token_tag2string[_, _, _].
+    version_of[_, _, _].
+  }.
+
+  decode_message[Arg0, Arg1, Out] :- megaco_compact_text_encoder:decode_message[Arg0, Arg1, Out].
+
+  decode_message[Arg0, Arg1, Arg2, Out] :- megaco_compact_text_encoder:decode_message[Arg0, Arg1, Arg2, Out].
+
+  decode_mini_message[Arg0, Arg1, Arg2, Out] :- megaco_compact_text_encoder:decode_mini_message[Arg0, Arg1, Arg2, Out].
+
+  encode_action_reply[Arg0, Arg1, Arg2, Out] :- megaco_compact_text_encoder:encode_action_reply[Arg0, Arg1, Arg2, Out].
+
+  encode_action_request[Arg0, Arg1, Arg2, Out] :- megaco_compact_text_encoder:encode_action_request[Arg0, Arg1, Arg2, Out].
+
+  encode_action_requests[Arg0, Arg1, Arg2, Out] :- megaco_compact_text_encoder:encode_action_requests[Arg0, Arg1, Arg2, Out].
+
+  encode_command_request[Arg0, Arg1, Arg2, Out] :- megaco_compact_text_encoder:encode_command_request[Arg0, Arg1, Arg2, Out].
+
+  encode_message[Arg0, Arg1, Out] :- megaco_compact_text_encoder:encode_message[Arg0, Arg1, Out].
+
+  encode_message[Arg0, Arg1, Arg2, Out] :- megaco_compact_text_encoder:encode_message[Arg0, Arg1, Arg2, Out].
+
+  encode_transaction[Arg0, Arg1, Arg2, Out] :- megaco_compact_text_encoder:encode_transaction[Arg0, Arg1, Arg2, Out].
+
+  token_tag2string[Arg0, Out] :- megaco_compact_text_encoder:token_tag2string[Arg0, Out].
+
+  token_tag2string[Arg0, Arg1, Out] :- megaco_compact_text_encoder:token_tag2string[Arg0, Arg1, Out].
+
+  version_of[Arg0, Arg1, Out] :- megaco_compact_text_encoder:version_of[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[sets] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[sets, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    add_element[_, _, _].
+    del_element[_, _, _].
+    filter[_, _, _].
+    filtermap[_, _, _].
+    fold[_, _, _, _].
+    from_list[_, _].
+    from_list[_, _, _].
+    intersection[_, _].
+    intersection[_, _, _].
+    is_disjoint[_, _, _].
+    is_element[_, _, _].
+    is_empty[_, _].
+    is_equal[_, _, _].
+    is_set[_, _].
+    is_subset[_, _, _].
+    map[_, _, _].
+    new[_].
+    new[_, _].
+    size[_, _].
+    subtract[_, _, _].
+    to_list[_, _].
+    union[_, _].
+    union[_, _, _].
+  }.
+
+  add_element[Arg0, Arg1, Out] :- sets:add_element[Arg0, Arg1, Out].
+
+  del_element[Arg0, Arg1, Out] :- sets:del_element[Arg0, Arg1, Out].
+
+  filter[Arg0, Arg1, Out] :- sets:filter[Arg0, Arg1, Out].
+
+  filtermap[Arg0, Arg1, Out] :- sets:filtermap[Arg0, Arg1, Out].
+
+  fold[Arg0, Arg1, Arg2, Out] :- sets:fold[Arg0, Arg1, Arg2, Out].
+
+  from_list[Arg0, Out] :- sets:from_list[Arg0, Out].
+
+  from_list[Arg0, Arg1, Out] :- sets:from_list[Arg0, Arg1, Out].
+
+  intersection[Arg0, Out] :- sets:intersection[Arg0, Out].
+
+  intersection[Arg0, Arg1, Out] :- sets:intersection[Arg0, Arg1, Out].
+
+  is_disjoint[Arg0, Arg1, Out] :- sets:is_disjoint[Arg0, Arg1, Out].
+
+  is_element[Arg0, Arg1, Out] :- sets:is_element[Arg0, Arg1, Out].
+
+  is_empty[Arg0, Out] :- sets:is_empty[Arg0, Out].
+
+  is_equal[Arg0, Arg1, Out] :- sets:is_equal[Arg0, Arg1, Out].
+
+  is_set[Arg0, Out] :- sets:is_set[Arg0, Out].
+
+  is_subset[Arg0, Arg1, Out] :- sets:is_subset[Arg0, Arg1, Out].
+
+  map[Arg0, Arg1, Out] :- sets:map[Arg0, Arg1, Out].
+
+  new[Out] :- sets:new[Out].
+
+  new[Arg0, Out] :- sets:new[Arg0, Out].
+
+  size[Arg0, Out] :- sets:size[Arg0, Out].
+
+  subtract[Arg0, Arg1, Out] :- sets:subtract[Arg0, Arg1, Out].
+
+  to_list[Arg0, Out] :- sets:to_list[Arg0, Out].
+
+  union[Arg0, Out] :- sets:union[Arg0, Out].
+
+  union[Arg0, Arg1, Out] :- sets:union[Arg0, Arg1, Out].
+
+}.

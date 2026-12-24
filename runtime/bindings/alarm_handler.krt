@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[alarm_handler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[alarm_handler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    add_alarm_handler[_, _].
+    add_alarm_handler[_, _, _].
+    clear_alarm[_, _].
+    delete_alarm_handler[_, _].
+    get_alarms[_].
+    handle_call[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    set_alarm[_, _].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  add_alarm_handler[Arg0, Out] :- alarm_handler:add_alarm_handler[Arg0, Out].
+
+  add_alarm_handler[Arg0, Arg1, Out] :- alarm_handler:add_alarm_handler[Arg0, Arg1, Out].
+
+  clear_alarm[Arg0, Out] :- alarm_handler:clear_alarm[Arg0, Out].
+
+  delete_alarm_handler[Arg0, Out] :- alarm_handler:delete_alarm_handler[Arg0, Out].
+
+  get_alarms[Out] :- alarm_handler:get_alarms[Out].
+
+  handle_call[Arg0, Arg1, Out] :- alarm_handler:handle_call[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- alarm_handler:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- alarm_handler:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- alarm_handler:init[Arg0, Out].
+
+  set_alarm[Arg0, Out] :- alarm_handler:set_alarm[Arg0, Out].
+
+  start_link[Out] :- alarm_handler:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- alarm_handler:terminate[Arg0, Arg1, Out].
+
+}.

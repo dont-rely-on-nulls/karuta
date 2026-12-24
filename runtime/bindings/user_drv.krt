@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[user_drv] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[user_drv, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    callback_mode[_].
+    init[_, _].
+    init[_, _, _, _].
+    server[_, _, _, _].
+    start[_].
+    start[_, _].
+    start_shell[_].
+    start_shell[_, _].
+    switch_loop[_, _, _, _].
+    whereis_group[_].
+  }.
+
+  callback_mode[Out] :- user_drv:callback_mode[Out].
+
+  init[Arg0, Out] :- user_drv:init[Arg0, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- user_drv:init[Arg0, Arg1, Arg2, Out].
+
+  server[Arg0, Arg1, Arg2, Out] :- user_drv:server[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- user_drv:start[Out].
+
+  start[Arg0, Out] :- user_drv:start[Arg0, Out].
+
+  start_shell[Out] :- user_drv:start_shell[Out].
+
+  start_shell[Arg0, Out] :- user_drv:start_shell[Arg0, Out].
+
+  switch_loop[Arg0, Arg1, Arg2, Out] :- user_drv:switch_loop[Arg0, Arg1, Arg2, Out].
+
+  whereis_group[Out] :- user_drv:whereis_group[Out].
+
+}.

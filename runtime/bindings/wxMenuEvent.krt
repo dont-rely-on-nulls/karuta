@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxMenuEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxMenuEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getId[_, _].
+    getMenu[_, _].
+    getMenuId[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    isCommandEvent[_, _].
+    isPopup[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getId[Arg0, Out] :- wxMenuEvent:getId[Arg0, Out].
+
+  getMenu[Arg0, Out] :- wxMenuEvent:getMenu[Arg0, Out].
+
+  getMenuId[Arg0, Out] :- wxMenuEvent:getMenuId[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxMenuEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxMenuEvent:getTimestamp[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxMenuEvent:isCommandEvent[Arg0, Out].
+
+  isPopup[Arg0, Out] :- wxMenuEvent:isPopup[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxMenuEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxMenuEvent:resumePropagation[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxMenuEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxMenuEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxMenuEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxMenuEvent:stopPropagation[Arg0, Out].
+
+}.

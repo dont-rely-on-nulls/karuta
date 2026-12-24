@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_icmd] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_icmd, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    cmd[_, _, _, _].
+    continue[_, _].
+    eval[_, _, _].
+    finish[_, _].
+    get[_, _, _, _].
+    get_binding[_, _, _].
+    handle_msg[_, _, _, _, _].
+    next[_, _].
+    set[_, _, _, _].
+    skip[_, _].
+    step[_, _].
+    stop[_, _].
+    tell_attached[_, _].
+    timeout[_, _].
+  }.
+
+  cmd[Arg0, Arg1, Arg2, Out] :- dbg_icmd:cmd[Arg0, Arg1, Arg2, Out].
+
+  continue[Arg0, Out] :- dbg_icmd:continue[Arg0, Out].
+
+  eval[Arg0, Arg1, Out] :- dbg_icmd:eval[Arg0, Arg1, Out].
+
+  finish[Arg0, Out] :- dbg_icmd:finish[Arg0, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- dbg_icmd:get[Arg0, Arg1, Arg2, Out].
+
+  get_binding[Arg0, Arg1, Out] :- dbg_icmd:get_binding[Arg0, Arg1, Out].
+
+  handle_msg[Arg0, Arg1, Arg2, Arg3, Out] :- dbg_icmd:handle_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  next[Arg0, Out] :- dbg_icmd:next[Arg0, Out].
+
+  set[Arg0, Arg1, Arg2, Out] :- dbg_icmd:set[Arg0, Arg1, Arg2, Out].
+
+  skip[Arg0, Out] :- dbg_icmd:skip[Arg0, Out].
+
+  step[Arg0, Out] :- dbg_icmd:step[Arg0, Out].
+
+  stop[Arg0, Out] :- dbg_icmd:stop[Arg0, Out].
+
+  tell_attached[Arg0, Out] :- dbg_icmd:tell_attached[Arg0, Out].
+
+  timeout[Arg0, Out] :- dbg_icmd:timeout[Arg0, Out].
+
+}.

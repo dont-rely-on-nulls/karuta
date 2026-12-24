@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edlin_expand] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edlin_expand, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    bif[_, _].
+    expand[_, _].
+    expand[_, _, _].
+    expand[_, _, _, _].
+    format_matches[_, _, _].
+    get_exports[_, _].
+    is_type[_, _, _, _].
+    match_arguments1[_, _, _, _].
+    number_matches[_, _].
+    over_word[_, _].
+    shell_default_or_bif[_, _].
+  }.
+
+  bif[Arg0, Out] :- edlin_expand:bif[Arg0, Out].
+
+  expand[Arg0, Out] :- edlin_expand:expand[Arg0, Out].
+
+  expand[Arg0, Arg1, Out] :- edlin_expand:expand[Arg0, Arg1, Out].
+
+  expand[Arg0, Arg1, Arg2, Out] :- edlin_expand:expand[Arg0, Arg1, Arg2, Out].
+
+  format_matches[Arg0, Arg1, Out] :- edlin_expand:format_matches[Arg0, Arg1, Out].
+
+  get_exports[Arg0, Out] :- edlin_expand:get_exports[Arg0, Out].
+
+  is_type[Arg0, Arg1, Arg2, Out] :- edlin_expand:is_type[Arg0, Arg1, Arg2, Out].
+
+  match_arguments1[Arg0, Arg1, Arg2, Out] :- edlin_expand:match_arguments1[Arg0, Arg1, Arg2, Out].
+
+  number_matches[Arg0, Out] :- edlin_expand:number_matches[Arg0, Out].
+
+  over_word[Arg0, Out] :- edlin_expand:over_word[Arg0, Out].
+
+  shell_default_or_bif[Arg0, Out] :- edlin_expand:shell_default_or_bif[Arg0, Out].
+
+}.

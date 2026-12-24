@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_binary_term_id_gen] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_binary_term_id_gen, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    decode_with_wildcards[_, _, _, _].
+    decode_without_wildcards[_, _, _].
+    encode_with_wildcards[_, _, _].
+    encode_without_wildcards[_, _, _].
+  }.
+
+  decode_with_wildcards[Arg0, Arg1, Arg2, Out] :- megaco_binary_term_id_gen:decode_with_wildcards[Arg0, Arg1, Arg2, Out].
+
+  decode_without_wildcards[Arg0, Arg1, Out] :- megaco_binary_term_id_gen:decode_without_wildcards[Arg0, Arg1, Out].
+
+  encode_with_wildcards[Arg0, Arg1, Out] :- megaco_binary_term_id_gen:encode_with_wildcards[Arg0, Arg1, Out].
+
+  encode_without_wildcards[Arg0, Arg1, Out] :- megaco_binary_term_id_gen:encode_without_wildcards[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxAuiTabArt] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxAuiTabArt, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    parent_class[_, _].
+    setActiveColour[_, _, _].
+    setColour[_, _, _].
+    setFlags[_, _, _].
+    setMeasuringFont[_, _, _].
+    setNormalFont[_, _, _].
+    setSelectedFont[_, _, _].
+  }.
+
+  parent_class[Arg0, Out] :- wxAuiTabArt:parent_class[Arg0, Out].
+
+  setActiveColour[Arg0, Arg1, Out] :- wxAuiTabArt:setActiveColour[Arg0, Arg1, Out].
+
+  setColour[Arg0, Arg1, Out] :- wxAuiTabArt:setColour[Arg0, Arg1, Out].
+
+  setFlags[Arg0, Arg1, Out] :- wxAuiTabArt:setFlags[Arg0, Arg1, Out].
+
+  setMeasuringFont[Arg0, Arg1, Out] :- wxAuiTabArt:setMeasuringFont[Arg0, Arg1, Out].
+
+  setNormalFont[Arg0, Arg1, Out] :- wxAuiTabArt:setNormalFont[Arg0, Arg1, Out].
+
+  setSelectedFont[Arg0, Arg1, Out] :- wxAuiTabArt:setSelectedFont[Arg0, Arg1, Out].
+
+}.

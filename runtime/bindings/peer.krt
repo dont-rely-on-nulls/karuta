@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[peer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[peer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    call[_, _, _, _, _].
+    call[_, _, _, _, _, _].
+    cast[_, _, _, _, _].
+    get_state[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    init_supervision[_, _, _].
+    random_name[_].
+    random_name[_, _].
+    send[_, _, _, _].
+    start[_].
+    start[_, _].
+    start_link[_].
+    start_link[_, _].
+    start_supervision[_].
+    stop[_, _].
+    supervision_child_spec[_].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_get_state[_, _].
+    system_replace_state[_, _, _].
+    system_terminate[_, _, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  call[Arg0, Arg1, Arg2, Arg3, Out] :- peer:call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- peer:call[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  cast[Arg0, Arg1, Arg2, Arg3, Out] :- peer:cast[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_state[Arg0, Out] :- peer:get_state[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- peer:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- peer:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- peer:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- peer:init[Arg0, Out].
+
+  init_supervision[Arg0, Arg1, Out] :- peer:init_supervision[Arg0, Arg1, Out].
+
+  random_name[Out] :- peer:random_name[Out].
+
+  random_name[Arg0, Out] :- peer:random_name[Arg0, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- peer:send[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- peer:start[Out].
+
+  start[Arg0, Out] :- peer:start[Arg0, Out].
+
+  start_link[Out] :- peer:start_link[Out].
+
+  start_link[Arg0, Out] :- peer:start_link[Arg0, Out].
+
+  start_supervision[Out] :- peer:start_supervision[Out].
+
+  stop[Arg0, Out] :- peer:stop[Arg0, Out].
+
+  supervision_child_spec[Out] :- peer:supervision_child_spec[Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- peer:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- peer:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_get_state[Arg0, Out] :- peer:system_get_state[Arg0, Out].
+
+  system_replace_state[Arg0, Arg1, Out] :- peer:system_replace_state[Arg0, Arg1, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- peer:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Arg1, Out] :- peer:terminate[Arg0, Arg1, Out].
+
+}.

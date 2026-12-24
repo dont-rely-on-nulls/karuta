@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[memsup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[memsup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/os_mon-2.10.1/ebin"]] {
+    dummy_reply[_, _].
+    format_status[_, _].
+    get_check_interval[_].
+    get_helper_timeout[_].
+    get_memory_data[_].
+    get_os_wordsize[_].
+    get_procmem_high_watermark[_].
+    get_sysmem_high_watermark[_].
+    get_system_memory_data[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    param_default[_, _].
+    param_type[_, _, _].
+    set_check_interval[_, _].
+    set_helper_timeout[_, _].
+    set_procmem_high_watermark[_, _].
+    set_sysmem_high_watermark[_, _].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  dummy_reply[Arg0, Out] :- memsup:dummy_reply[Arg0, Out].
+
+  format_status[Arg0, Out] :- memsup:format_status[Arg0, Out].
+
+  get_check_interval[Out] :- memsup:get_check_interval[Out].
+
+  get_helper_timeout[Out] :- memsup:get_helper_timeout[Out].
+
+  get_memory_data[Out] :- memsup:get_memory_data[Out].
+
+  get_os_wordsize[Out] :- memsup:get_os_wordsize[Out].
+
+  get_procmem_high_watermark[Out] :- memsup:get_procmem_high_watermark[Out].
+
+  get_sysmem_high_watermark[Out] :- memsup:get_sysmem_high_watermark[Out].
+
+  get_system_memory_data[Out] :- memsup:get_system_memory_data[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- memsup:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- memsup:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- memsup:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- memsup:init[Arg0, Out].
+
+  param_default[Arg0, Out] :- memsup:param_default[Arg0, Out].
+
+  param_type[Arg0, Arg1, Out] :- memsup:param_type[Arg0, Arg1, Out].
+
+  set_check_interval[Arg0, Out] :- memsup:set_check_interval[Arg0, Out].
+
+  set_helper_timeout[Arg0, Out] :- memsup:set_helper_timeout[Arg0, Out].
+
+  set_procmem_high_watermark[Arg0, Out] :- memsup:set_procmem_high_watermark[Arg0, Out].
+
+  set_sysmem_high_watermark[Arg0, Out] :- memsup:set_sysmem_high_watermark[Arg0, Out].
+
+  start_link[Out] :- memsup:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- memsup:terminate[Arg0, Arg1, Out].
+
+}.

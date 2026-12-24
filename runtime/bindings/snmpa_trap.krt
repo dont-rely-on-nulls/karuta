@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_trap] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_trap, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    construct_trap[_, _, _].
+    init_discovery_inform[_, _, _, _, _, _, _, _, _, _, _, _, _, _].
+    init_v2_inform[_, _, _, _, _, _, _, _, _, _].
+    init_v2_inform[_, _, _, _, _, _, _, _, _, _, _].
+    init_v3_inform[_, _, _, _, _, _, _, _, _, _].
+    init_v3_inform[_, _, _, _, _, _, _, _, _, _, _].
+    init_v3_inform[_, _, _, _, _, _, _, _, _, _, _, _].
+    send_discovery[_, _, _, _, _, _, _].
+    send_discovery_inform[_, _, _, _, _, _].
+    send_inform[_, _, _, _, _, _, _].
+    send_trap[_, _, _, _, _, _, _].
+    send_trap[_, _, _, _, _, _, _, _].
+    send_trap[_, _, _, _, _, _, _, _, _].
+    try_initialise_vars[_, _, _].
+  }.
+
+  construct_trap[Arg0, Arg1, Out] :- snmpa_trap:construct_trap[Arg0, Arg1, Out].
+
+  init_discovery_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Out] :- snmpa_trap:init_discovery_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Out].
+
+  init_v2_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- snmpa_trap:init_v2_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  init_v2_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- snmpa_trap:init_v2_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  init_v3_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- snmpa_trap:init_v3_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  init_v3_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- snmpa_trap:init_v3_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  init_v3_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- snmpa_trap:init_v3_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  send_discovery[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_trap:send_discovery[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  send_discovery_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_trap:send_discovery_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  send_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_trap:send_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_trap:send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa_trap:send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmpa_trap:send_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  try_initialise_vars[Arg0, Arg1, Out] :- snmpa_trap:try_initialise_vars[Arg0, Arg1, Out].
+
+}.

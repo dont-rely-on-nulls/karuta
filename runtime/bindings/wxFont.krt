@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxFont] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxFont, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getDefaultEncoding[_].
+    getFaceName[_, _].
+    getFamily[_, _].
+    getNativeFontInfoDesc[_, _].
+    getNativeFontInfoUserDesc[_, _].
+    getPointSize[_, _].
+    getStyle[_, _].
+    getUnderlined[_, _].
+    getWeight[_, _].
+    isFixedWidth[_, _].
+    isOk[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _, _, _].
+    new[_, _, _, _, _, _].
+    ok[_, _].
+    parent_class[_, _].
+    setDefaultEncoding[_, _].
+    setFaceName[_, _, _].
+    setFamily[_, _, _].
+    setPointSize[_, _, _].
+    setStyle[_, _, _].
+    setUnderlined[_, _, _].
+    setWeight[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxFont:destroy[Arg0, Out].
+
+  getDefaultEncoding[Out] :- wxFont:getDefaultEncoding[Out].
+
+  getFaceName[Arg0, Out] :- wxFont:getFaceName[Arg0, Out].
+
+  getFamily[Arg0, Out] :- wxFont:getFamily[Arg0, Out].
+
+  getNativeFontInfoDesc[Arg0, Out] :- wxFont:getNativeFontInfoDesc[Arg0, Out].
+
+  getNativeFontInfoUserDesc[Arg0, Out] :- wxFont:getNativeFontInfoUserDesc[Arg0, Out].
+
+  getPointSize[Arg0, Out] :- wxFont:getPointSize[Arg0, Out].
+
+  getStyle[Arg0, Out] :- wxFont:getStyle[Arg0, Out].
+
+  getUnderlined[Arg0, Out] :- wxFont:getUnderlined[Arg0, Out].
+
+  getWeight[Arg0, Out] :- wxFont:getWeight[Arg0, Out].
+
+  isFixedWidth[Arg0, Out] :- wxFont:isFixedWidth[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxFont:isOk[Arg0, Out].
+
+  new[Out] :- wxFont:new[Out].
+
+  new[Arg0, Out] :- wxFont:new[Arg0, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Out] :- wxFont:new[Arg0, Arg1, Arg2, Arg3, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxFont:new[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  ok[Arg0, Out] :- wxFont:ok[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxFont:parent_class[Arg0, Out].
+
+  setDefaultEncoding[Arg0, Out] :- wxFont:setDefaultEncoding[Arg0, Out].
+
+  setFaceName[Arg0, Arg1, Out] :- wxFont:setFaceName[Arg0, Arg1, Out].
+
+  setFamily[Arg0, Arg1, Out] :- wxFont:setFamily[Arg0, Arg1, Out].
+
+  setPointSize[Arg0, Arg1, Out] :- wxFont:setPointSize[Arg0, Arg1, Out].
+
+  setStyle[Arg0, Arg1, Out] :- wxFont:setStyle[Arg0, Arg1, Out].
+
+  setUnderlined[Arg0, Arg1, Out] :- wxFont:setUnderlined[Arg0, Arg1, Out].
+
+  setWeight[Arg0, Arg1, Out] :- wxFont:setWeight[Arg0, Arg1, Out].
+
+}.

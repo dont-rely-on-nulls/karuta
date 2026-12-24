@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_gen] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_gen, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    decode_avps[_, _, _, _].
+    empty[_, _, _].
+    empty_group[_, _, _].
+    encode_avps[_, _, _, _].
+    grouped_avp[_, _, _, _, _].
+  }.
+
+  decode_avps[Arg0, Arg1, Arg2, Out] :- diameter_gen:decode_avps[Arg0, Arg1, Arg2, Out].
+
+  empty[Arg0, Arg1, Out] :- diameter_gen:empty[Arg0, Arg1, Out].
+
+  empty_group[Arg0, Arg1, Out] :- diameter_gen:empty_group[Arg0, Arg1, Out].
+
+  encode_avps[Arg0, Arg1, Arg2, Out] :- diameter_gen:encode_avps[Arg0, Arg1, Arg2, Out].
+
+  grouped_avp[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_gen:grouped_avp[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

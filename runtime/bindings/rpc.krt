@@ -1,0 +1,114 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[rpc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[rpc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    abcast[_, _, _].
+    abcast[_, _, _, _].
+    async_call[_, _, _, _, _].
+    block_call[_, _, _, _, _].
+    block_call[_, _, _, _, _, _].
+    call[_, _, _, _, _].
+    call[_, _, _, _, _, _].
+    cast[_, _, _, _, _].
+    code_change[_, _, _, _].
+    eval_everywhere[_, _, _, _].
+    eval_everywhere[_, _, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    multi_server_call[_, _, _].
+    multi_server_call[_, _, _, _].
+    multicall[_, _, _, _].
+    multicall[_, _, _, _, _].
+    multicall[_, _, _, _, _, _].
+    nb_yield[_, _].
+    nb_yield[_, _, _].
+    parallel_eval[_, _].
+    pinfo[_, _].
+    pinfo[_, _, _].
+    pmap[_, _, _, _].
+    proxy_user_flush[_].
+    sbcast[_, _, _].
+    sbcast[_, _, _, _].
+    server_call[_, _, _, _, _].
+    start[_].
+    start_link[_].
+    stop[_].
+    terminate[_, _, _].
+    yield[_, _].
+  }.
+
+  abcast[Arg0, Arg1, Out] :- rpc:abcast[Arg0, Arg1, Out].
+
+  abcast[Arg0, Arg1, Arg2, Out] :- rpc:abcast[Arg0, Arg1, Arg2, Out].
+
+  async_call[Arg0, Arg1, Arg2, Arg3, Out] :- rpc:async_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  block_call[Arg0, Arg1, Arg2, Arg3, Out] :- rpc:block_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  block_call[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- rpc:block_call[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Out] :- rpc:call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- rpc:call[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  cast[Arg0, Arg1, Arg2, Arg3, Out] :- rpc:cast[Arg0, Arg1, Arg2, Arg3, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- rpc:code_change[Arg0, Arg1, Arg2, Out].
+
+  eval_everywhere[Arg0, Arg1, Arg2, Out] :- rpc:eval_everywhere[Arg0, Arg1, Arg2, Out].
+
+  eval_everywhere[Arg0, Arg1, Arg2, Arg3, Out] :- rpc:eval_everywhere[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- rpc:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- rpc:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- rpc:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- rpc:init[Arg0, Out].
+
+  multi_server_call[Arg0, Arg1, Out] :- rpc:multi_server_call[Arg0, Arg1, Out].
+
+  multi_server_call[Arg0, Arg1, Arg2, Out] :- rpc:multi_server_call[Arg0, Arg1, Arg2, Out].
+
+  multicall[Arg0, Arg1, Arg2, Out] :- rpc:multicall[Arg0, Arg1, Arg2, Out].
+
+  multicall[Arg0, Arg1, Arg2, Arg3, Out] :- rpc:multicall[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multicall[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- rpc:multicall[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  nb_yield[Arg0, Out] :- rpc:nb_yield[Arg0, Out].
+
+  nb_yield[Arg0, Arg1, Out] :- rpc:nb_yield[Arg0, Arg1, Out].
+
+  parallel_eval[Arg0, Out] :- rpc:parallel_eval[Arg0, Out].
+
+  pinfo[Arg0, Out] :- rpc:pinfo[Arg0, Out].
+
+  pinfo[Arg0, Arg1, Out] :- rpc:pinfo[Arg0, Arg1, Out].
+
+  pmap[Arg0, Arg1, Arg2, Out] :- rpc:pmap[Arg0, Arg1, Arg2, Out].
+
+  proxy_user_flush[Out] :- rpc:proxy_user_flush[Out].
+
+  sbcast[Arg0, Arg1, Out] :- rpc:sbcast[Arg0, Arg1, Out].
+
+  sbcast[Arg0, Arg1, Arg2, Out] :- rpc:sbcast[Arg0, Arg1, Arg2, Out].
+
+  server_call[Arg0, Arg1, Arg2, Arg3, Out] :- rpc:server_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Out] :- rpc:start[Out].
+
+  start_link[Out] :- rpc:start_link[Out].
+
+  stop[Out] :- rpc:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- rpc:terminate[Arg0, Arg1, Out].
+
+  yield[Arg0, Out] :- rpc:yield[Arg0, Out].
+
+}.

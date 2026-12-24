@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxAuiManagerEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxAuiManagerEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    canVeto[_, _].
+    getButton[_, _].
+    getDC[_, _].
+    getId[_, _].
+    getManager[_, _].
+    getPane[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    getVeto[_, _].
+    isCommandEvent[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setButton[_, _, _].
+    setCanVeto[_, _, _].
+    setDC[_, _, _].
+    setManager[_, _, _].
+    setPane[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+    veto[_, _].
+    veto[_, _, _].
+  }.
+
+  canVeto[Arg0, Out] :- wxAuiManagerEvent:canVeto[Arg0, Out].
+
+  getButton[Arg0, Out] :- wxAuiManagerEvent:getButton[Arg0, Out].
+
+  getDC[Arg0, Out] :- wxAuiManagerEvent:getDC[Arg0, Out].
+
+  getId[Arg0, Out] :- wxAuiManagerEvent:getId[Arg0, Out].
+
+  getManager[Arg0, Out] :- wxAuiManagerEvent:getManager[Arg0, Out].
+
+  getPane[Arg0, Out] :- wxAuiManagerEvent:getPane[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxAuiManagerEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxAuiManagerEvent:getTimestamp[Arg0, Out].
+
+  getVeto[Arg0, Out] :- wxAuiManagerEvent:getVeto[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxAuiManagerEvent:isCommandEvent[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxAuiManagerEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxAuiManagerEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setButton[Arg0, Arg1, Out] :- wxAuiManagerEvent:setButton[Arg0, Arg1, Out].
+
+  setCanVeto[Arg0, Arg1, Out] :- wxAuiManagerEvent:setCanVeto[Arg0, Arg1, Out].
+
+  setDC[Arg0, Arg1, Out] :- wxAuiManagerEvent:setDC[Arg0, Arg1, Out].
+
+  setManager[Arg0, Arg1, Out] :- wxAuiManagerEvent:setManager[Arg0, Arg1, Out].
+
+  setPane[Arg0, Arg1, Out] :- wxAuiManagerEvent:setPane[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxAuiManagerEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxAuiManagerEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxAuiManagerEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxAuiManagerEvent:stopPropagation[Arg0, Out].
+
+  veto[Arg0, Out] :- wxAuiManagerEvent:veto[Arg0, Out].
+
+  veto[Arg0, Arg1, Out] :- wxAuiManagerEvent:veto[Arg0, Arg1, Out].
+
+}.

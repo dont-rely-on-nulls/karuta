@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_disk_log_h] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_disk_log_h, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    adding_handler[_, _].
+    changing_config[_, _, _, _].
+    check_config[_, _, _, _, _].
+    filesync[_, _].
+    filesync[_, _, _, _].
+    filter_config[_, _].
+    handle_info[_, _, _, _].
+    init[_, _, _].
+    log[_, _, _].
+    removing_handler[_, _].
+    reset_state[_, _, _].
+    terminate[_, _, _, _].
+    write[_, _, _, _, _].
+  }.
+
+  adding_handler[Arg0, Out] :- logger_disk_log_h:adding_handler[Arg0, Out].
+
+  changing_config[Arg0, Arg1, Arg2, Out] :- logger_disk_log_h:changing_config[Arg0, Arg1, Arg2, Out].
+
+  check_config[Arg0, Arg1, Arg2, Arg3, Out] :- logger_disk_log_h:check_config[Arg0, Arg1, Arg2, Arg3, Out].
+
+  filesync[Arg0, Out] :- logger_disk_log_h:filesync[Arg0, Out].
+
+  filesync[Arg0, Arg1, Arg2, Out] :- logger_disk_log_h:filesync[Arg0, Arg1, Arg2, Out].
+
+  filter_config[Arg0, Out] :- logger_disk_log_h:filter_config[Arg0, Out].
+
+  handle_info[Arg0, Arg1, Arg2, Out] :- logger_disk_log_h:handle_info[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Arg1, Out] :- logger_disk_log_h:init[Arg0, Arg1, Out].
+
+  log[Arg0, Arg1, Out] :- logger_disk_log_h:log[Arg0, Arg1, Out].
+
+  removing_handler[Arg0, Out] :- logger_disk_log_h:removing_handler[Arg0, Out].
+
+  reset_state[Arg0, Arg1, Out] :- logger_disk_log_h:reset_state[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- logger_disk_log_h:terminate[Arg0, Arg1, Arg2, Out].
+
+  write[Arg0, Arg1, Arg2, Arg3, Out] :- logger_disk_log_h:write[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

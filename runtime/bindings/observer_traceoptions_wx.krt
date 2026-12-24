@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[observer_traceoptions_wx] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[observer_traceoptions_wx, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    output[_, _, _].
+    port_trace[_, _, _].
+    process_trace[_, _, _].
+    select_matchspec[_, _, _, _, _].
+    select_nodes[_, _, _].
+    trace_pattern[_, _, _, _, _].
+  }.
+
+  output[Arg0, Arg1, Out] :- observer_traceoptions_wx:output[Arg0, Arg1, Out].
+
+  port_trace[Arg0, Arg1, Out] :- observer_traceoptions_wx:port_trace[Arg0, Arg1, Out].
+
+  process_trace[Arg0, Arg1, Out] :- observer_traceoptions_wx:process_trace[Arg0, Arg1, Out].
+
+  select_matchspec[Arg0, Arg1, Arg2, Arg3, Out] :- observer_traceoptions_wx:select_matchspec[Arg0, Arg1, Arg2, Arg3, Out].
+
+  select_nodes[Arg0, Arg1, Out] :- observer_traceoptions_wx:select_nodes[Arg0, Arg1, Out].
+
+  trace_pattern[Arg0, Arg1, Arg2, Arg3, Out] :- observer_traceoptions_wx:trace_pattern[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

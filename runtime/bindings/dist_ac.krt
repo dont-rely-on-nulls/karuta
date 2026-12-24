@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dist_ac] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dist_ac, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    code_change[_, _, _, _].
+    get_known_nodes[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_].
+    init[_, _].
+    load_application[_, _, _].
+    permit_application[_, _, _].
+    permit_only_loaded_application[_, _, _].
+    send_timeout[_, _, _, _].
+    start_link[_].
+    takeover_application[_, _, _].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- dist_ac:code_change[Arg0, Arg1, Arg2, Out].
+
+  get_known_nodes[Out] :- dist_ac:get_known_nodes[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- dist_ac:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- dist_ac:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- dist_ac:handle_info[Arg0, Arg1, Out].
+
+  info[Out] :- dist_ac:info[Out].
+
+  init[Arg0, Out] :- dist_ac:init[Arg0, Out].
+
+  load_application[Arg0, Arg1, Out] :- dist_ac:load_application[Arg0, Arg1, Out].
+
+  permit_application[Arg0, Arg1, Out] :- dist_ac:permit_application[Arg0, Arg1, Out].
+
+  permit_only_loaded_application[Arg0, Arg1, Out] :- dist_ac:permit_only_loaded_application[Arg0, Arg1, Out].
+
+  send_timeout[Arg0, Arg1, Arg2, Out] :- dist_ac:send_timeout[Arg0, Arg1, Arg2, Out].
+
+  start_link[Out] :- dist_ac:start_link[Out].
+
+  takeover_application[Arg0, Arg1, Out] :- dist_ac:takeover_application[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- dist_ac:terminate[Arg0, Arg1, Out].
+
+}.

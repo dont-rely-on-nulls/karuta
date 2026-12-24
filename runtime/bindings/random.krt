@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[random] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[random, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    seed[_].
+    seed[_, _].
+    seed[_, _, _, _].
+    seed0[_].
+    uniform[_].
+    uniform[_, _].
+    uniform_s[_, _].
+    uniform_s[_, _, _].
+  }.
+
+  seed[Out] :- random:seed[Out].
+
+  seed[Arg0, Out] :- random:seed[Arg0, Out].
+
+  seed[Arg0, Arg1, Arg2, Out] :- random:seed[Arg0, Arg1, Arg2, Out].
+
+  seed0[Out] :- random:seed0[Out].
+
+  uniform[Out] :- random:uniform[Out].
+
+  uniform[Arg0, Out] :- random:uniform[Arg0, Out].
+
+  uniform_s[Arg0, Out] :- random:uniform_s[Arg0, Out].
+
+  uniform_s[Arg0, Arg1, Out] :- random:uniform_s[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_verbosity] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_verbosity, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    print[_, _, _, _, _].
+    print[_, _, _, _, _, _].
+    printc[_, _, _, _, _].
+    process_args[_, _, _].
+    validate[_, _].
+  }.
+
+  print[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_verbosity:print[Arg0, Arg1, Arg2, Arg3, Out].
+
+  print[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_verbosity:print[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  printc[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_verbosity:printc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  process_args[Arg0, Arg1, Out] :- snmp_verbosity:process_args[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- snmp_verbosity:validate[Arg0, Out].
+
+}.

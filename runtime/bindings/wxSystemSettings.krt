@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxSystemSettings] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxSystemSettings, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getColour[_, _].
+    getFont[_, _].
+    getMetric[_, _].
+    getMetric[_, _, _].
+    getScreenType[_].
+    parent_class[_, _].
+  }.
+
+  getColour[Arg0, Out] :- wxSystemSettings:getColour[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxSystemSettings:getFont[Arg0, Out].
+
+  getMetric[Arg0, Out] :- wxSystemSettings:getMetric[Arg0, Out].
+
+  getMetric[Arg0, Arg1, Out] :- wxSystemSettings:getMetric[Arg0, Arg1, Out].
+
+  getScreenType[Out] :- wxSystemSettings:getScreenType[Out].
+
+  parent_class[Arg0, Out] :- wxSystemSettings:parent_class[Arg0, Out].
+
+}.

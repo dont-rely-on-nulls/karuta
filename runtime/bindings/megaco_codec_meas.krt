@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_codec_meas] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_codec_meas, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/examples/meas"]] {
+    do_measure_codec[_, _, _, _, _, _, _, _].
+    do_measure_codec_loop[_, _, _, _, _, _, _, _].
+    flex_scanner_handler[_, _].
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    start1[_].
+  }.
+
+  do_measure_codec[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- megaco_codec_meas:do_measure_codec[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  do_measure_codec_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- megaco_codec_meas:do_measure_codec_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  flex_scanner_handler[Arg0, Out] :- megaco_codec_meas:flex_scanner_handler[Arg0, Out].
+
+  start[Out] :- megaco_codec_meas:start[Out].
+
+  start[Arg0, Out] :- megaco_codec_meas:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- megaco_codec_meas:start[Arg0, Arg1, Out].
+
+  start1[Out] :- megaco_codec_meas:start1[Out].
+
+}.

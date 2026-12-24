@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pool] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pool, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    attach[_, _].
+    do_spawn[_, _, _, _, _].
+    get_node[_].
+    get_nodes[_].
+    get_nodes_and_load[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    pspawn[_, _, _, _].
+    pspawn_link[_, _, _, _].
+    start[_, _].
+    start[_, _, _].
+    statistic_collector[_].
+    stop[_].
+    terminate[_, _, _].
+  }.
+
+  attach[Arg0, Out] :- pool:attach[Arg0, Out].
+
+  do_spawn[Arg0, Arg1, Arg2, Arg3, Out] :- pool:do_spawn[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_node[Out] :- pool:get_node[Out].
+
+  get_nodes[Out] :- pool:get_nodes[Out].
+
+  get_nodes_and_load[Out] :- pool:get_nodes_and_load[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- pool:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- pool:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- pool:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- pool:init[Arg0, Out].
+
+  pspawn[Arg0, Arg1, Arg2, Out] :- pool:pspawn[Arg0, Arg1, Arg2, Out].
+
+  pspawn_link[Arg0, Arg1, Arg2, Out] :- pool:pspawn_link[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Out] :- pool:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- pool:start[Arg0, Arg1, Out].
+
+  statistic_collector[Out] :- pool:statistic_collector[Out].
+
+  stop[Out] :- pool:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- pool:terminate[Arg0, Arg1, Out].
+
+}.

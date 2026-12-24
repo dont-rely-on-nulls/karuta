@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxFocusEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxFocusEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getId[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    getWindow[_, _].
+    isCommandEvent[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getId[Arg0, Out] :- wxFocusEvent:getId[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxFocusEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxFocusEvent:getTimestamp[Arg0, Out].
+
+  getWindow[Arg0, Out] :- wxFocusEvent:getWindow[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxFocusEvent:isCommandEvent[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxFocusEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxFocusEvent:resumePropagation[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxFocusEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxFocusEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxFocusEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxFocusEvent:stopPropagation[Arg0, Out].
+
+}.

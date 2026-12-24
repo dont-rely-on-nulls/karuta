@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_tcp_dist] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_tcp_dist, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    accept[_, _].
+    accept_connection[_, _, _, _, _, _].
+    accept_loop[_, _, _, _].
+    address[_].
+    close[_, _].
+    do_accept[_, _, _, _, _, _, _, _].
+    do_setup[_, _, _, _, _, _, _, _].
+    fam_address[_, _].
+    fam_listen[_, _, _, _, _].
+    fam_select[_, _, _].
+    fam_setup[_, _, _, _, _].
+    gen_accept[_, _, _].
+    gen_accept_connection[_, _, _, _, _, _, _].
+    gen_address[_, _].
+    gen_hs_data[_, _, _].
+    gen_listen[_, _, _, _].
+    gen_select[_, _, _].
+    gen_setup[_, _, _, _, _, _, _].
+    getopts[_, _, _].
+    getstat[_, _].
+    is_node_name[_, _].
+    listen[_, _].
+    listen[_, _, _].
+    merge_options[_, _, _].
+    merge_options[_, _, _, _].
+    nodelay[_].
+    select[_, _].
+    setopts[_, _, _].
+    setup[_, _, _, _, _, _].
+    tick[_, _, _].
+  }.
+
+  accept[Arg0, Out] :- inet_tcp_dist:accept[Arg0, Out].
+
+  accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_tcp_dist:accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  accept_loop[Arg0, Arg1, Arg2, Out] :- inet_tcp_dist:accept_loop[Arg0, Arg1, Arg2, Out].
+
+  address[Out] :- inet_tcp_dist:address[Out].
+
+  close[Arg0, Out] :- inet_tcp_dist:close[Arg0, Out].
+
+  do_accept[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- inet_tcp_dist:do_accept[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  do_setup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- inet_tcp_dist:do_setup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  fam_address[Arg0, Out] :- inet_tcp_dist:fam_address[Arg0, Out].
+
+  fam_listen[Arg0, Arg1, Arg2, Arg3, Out] :- inet_tcp_dist:fam_listen[Arg0, Arg1, Arg2, Arg3, Out].
+
+  fam_select[Arg0, Arg1, Out] :- inet_tcp_dist:fam_select[Arg0, Arg1, Out].
+
+  fam_setup[Arg0, Arg1, Arg2, Arg3, Out] :- inet_tcp_dist:fam_setup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gen_accept[Arg0, Arg1, Out] :- inet_tcp_dist:gen_accept[Arg0, Arg1, Out].
+
+  gen_accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- inet_tcp_dist:gen_accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  gen_address[Arg0, Out] :- inet_tcp_dist:gen_address[Arg0, Out].
+
+  gen_hs_data[Arg0, Arg1, Out] :- inet_tcp_dist:gen_hs_data[Arg0, Arg1, Out].
+
+  gen_listen[Arg0, Arg1, Arg2, Out] :- inet_tcp_dist:gen_listen[Arg0, Arg1, Arg2, Out].
+
+  gen_select[Arg0, Arg1, Out] :- inet_tcp_dist:gen_select[Arg0, Arg1, Out].
+
+  gen_setup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- inet_tcp_dist:gen_setup[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  getopts[Arg0, Arg1, Out] :- inet_tcp_dist:getopts[Arg0, Arg1, Out].
+
+  getstat[Arg0, Out] :- inet_tcp_dist:getstat[Arg0, Out].
+
+  is_node_name[Arg0, Out] :- inet_tcp_dist:is_node_name[Arg0, Out].
+
+  listen[Arg0, Out] :- inet_tcp_dist:listen[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- inet_tcp_dist:listen[Arg0, Arg1, Out].
+
+  merge_options[Arg0, Arg1, Out] :- inet_tcp_dist:merge_options[Arg0, Arg1, Out].
+
+  merge_options[Arg0, Arg1, Arg2, Out] :- inet_tcp_dist:merge_options[Arg0, Arg1, Arg2, Out].
+
+  nodelay[Out] :- inet_tcp_dist:nodelay[Out].
+
+  select[Arg0, Out] :- inet_tcp_dist:select[Arg0, Out].
+
+  setopts[Arg0, Arg1, Out] :- inet_tcp_dist:setopts[Arg0, Arg1, Out].
+
+  setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_tcp_dist:setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  tick[Arg0, Arg1, Out] :- inet_tcp_dist:tick[Arg0, Arg1, Out].
+
+}.

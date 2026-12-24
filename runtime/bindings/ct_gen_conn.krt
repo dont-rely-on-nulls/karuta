@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_gen_conn] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_gen_conn, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    call[_, _, _].
+    call[_, _, _, _].
+    code_change[_, _, _, _].
+    cont_log[_, _, _].
+    cont_log_no_timestamp[_, _, _].
+    do_within_time[_, _, _].
+    end_log[_].
+    get_conn_pid[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    log[_, _, _, _].
+    make_opts[_, _].
+    return[_, _, _].
+    start[_, _, _, _, _].
+    start_log[_, _].
+    stop[_, _].
+    terminate[_, _, _].
+  }.
+
+  call[Arg0, Arg1, Out] :- ct_gen_conn:call[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- ct_gen_conn:call[Arg0, Arg1, Arg2, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- ct_gen_conn:code_change[Arg0, Arg1, Arg2, Out].
+
+  cont_log[Arg0, Arg1, Out] :- ct_gen_conn:cont_log[Arg0, Arg1, Out].
+
+  cont_log_no_timestamp[Arg0, Arg1, Out] :- ct_gen_conn:cont_log_no_timestamp[Arg0, Arg1, Out].
+
+  do_within_time[Arg0, Arg1, Out] :- ct_gen_conn:do_within_time[Arg0, Arg1, Out].
+
+  end_log[Out] :- ct_gen_conn:end_log[Out].
+
+  get_conn_pid[Arg0, Out] :- ct_gen_conn:get_conn_pid[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ct_gen_conn:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ct_gen_conn:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ct_gen_conn:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ct_gen_conn:init[Arg0, Out].
+
+  log[Arg0, Arg1, Arg2, Out] :- ct_gen_conn:log[Arg0, Arg1, Arg2, Out].
+
+  make_opts[Arg0, Out] :- ct_gen_conn:make_opts[Arg0, Out].
+
+  return[Arg0, Arg1, Out] :- ct_gen_conn:return[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- ct_gen_conn:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_log[Arg0, Out] :- ct_gen_conn:start_log[Arg0, Out].
+
+  stop[Arg0, Out] :- ct_gen_conn:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_gen_conn:terminate[Arg0, Arg1, Out].
+
+}.

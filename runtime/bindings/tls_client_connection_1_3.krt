@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_client_connection_1_3] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_client_connection_1_3, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    callback_mode[_].
+    code_change[_, _, _, _, _].
+    config_error[_, _, _, _].
+    connection[_, _, _, _].
+    downgrade[_, _, _, _].
+    format_status[_, _, _].
+    hello_middlebox_assert[_, _, _, _].
+    hello_retry_middlebox_assert[_, _, _, _].
+    init[_, _].
+    initial_hello[_, _, _, _].
+    maybe_automatic_session_resumption[_, _].
+    maybe_generate_client_shares[_, _].
+    maybe_send_early_data[_, _].
+    start[_, _, _, _].
+    terminate[_, _, _, _].
+    user_hello[_, _, _, _].
+    wait_cert[_, _, _, _].
+    wait_cert_cr[_, _, _, _].
+    wait_cv[_, _, _, _].
+    wait_ee[_, _, _, _].
+    wait_finished[_, _, _, _].
+    wait_sh[_, _, _, _].
+  }.
+
+  callback_mode[Out] :- tls_client_connection_1_3:callback_mode[Out].
+
+  code_change[Arg0, Arg1, Arg2, Arg3, Out] :- tls_client_connection_1_3:code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  config_error[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:config_error[Arg0, Arg1, Arg2, Out].
+
+  connection[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:connection[Arg0, Arg1, Arg2, Out].
+
+  downgrade[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:downgrade[Arg0, Arg1, Arg2, Out].
+
+  format_status[Arg0, Arg1, Out] :- tls_client_connection_1_3:format_status[Arg0, Arg1, Out].
+
+  hello_middlebox_assert[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:hello_middlebox_assert[Arg0, Arg1, Arg2, Out].
+
+  hello_retry_middlebox_assert[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:hello_retry_middlebox_assert[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- tls_client_connection_1_3:init[Arg0, Out].
+
+  initial_hello[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:initial_hello[Arg0, Arg1, Arg2, Out].
+
+  maybe_automatic_session_resumption[Arg0, Out] :- tls_client_connection_1_3:maybe_automatic_session_resumption[Arg0, Out].
+
+  maybe_generate_client_shares[Arg0, Out] :- tls_client_connection_1_3:maybe_generate_client_shares[Arg0, Out].
+
+  maybe_send_early_data[Arg0, Out] :- tls_client_connection_1_3:maybe_send_early_data[Arg0, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:start[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:terminate[Arg0, Arg1, Arg2, Out].
+
+  user_hello[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:user_hello[Arg0, Arg1, Arg2, Out].
+
+  wait_cert[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:wait_cert[Arg0, Arg1, Arg2, Out].
+
+  wait_cert_cr[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:wait_cert_cr[Arg0, Arg1, Arg2, Out].
+
+  wait_cv[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:wait_cv[Arg0, Arg1, Arg2, Out].
+
+  wait_ee[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:wait_ee[Arg0, Arg1, Arg2, Out].
+
+  wait_finished[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:wait_finished[Arg0, Arg1, Arg2, Out].
+
+  wait_sh[Arg0, Arg1, Arg2, Out] :- tls_client_connection_1_3:wait_sh[Arg0, Arg1, Arg2, Out].
+
+}.

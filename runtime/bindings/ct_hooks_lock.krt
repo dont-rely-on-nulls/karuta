@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_hooks_lock] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_hooks_lock, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    release[_].
+    request[_].
+    start[_, _].
+    stop[_, _].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- ct_hooks_lock:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ct_hooks_lock:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ct_hooks_lock:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ct_hooks_lock:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ct_hooks_lock:init[Arg0, Out].
+
+  release[Out] :- ct_hooks_lock:release[Out].
+
+  request[Out] :- ct_hooks_lock:request[Out].
+
+  start[Arg0, Out] :- ct_hooks_lock:start[Arg0, Out].
+
+  stop[Arg0, Out] :- ct_hooks_lock:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_hooks_lock:terminate[Arg0, Arg1, Out].
+
+}.

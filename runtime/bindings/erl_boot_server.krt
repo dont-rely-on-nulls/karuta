@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_boot_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_boot_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    add_slave[_, _].
+    add_subnet[_, _, _].
+    boot_accept[_, _, _, _].
+    boot_init[_, _].
+    code_change[_, _, _, _].
+    delete_slave[_, _].
+    delete_subnet[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    start[_, _].
+    start_link[_, _].
+    terminate[_, _, _].
+    which_slaves[_].
+    would_be_booted[_, _].
+  }.
+
+  add_slave[Arg0, Out] :- erl_boot_server:add_slave[Arg0, Out].
+
+  add_subnet[Arg0, Arg1, Out] :- erl_boot_server:add_subnet[Arg0, Arg1, Out].
+
+  boot_accept[Arg0, Arg1, Arg2, Out] :- erl_boot_server:boot_accept[Arg0, Arg1, Arg2, Out].
+
+  boot_init[Arg0, Out] :- erl_boot_server:boot_init[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- erl_boot_server:code_change[Arg0, Arg1, Arg2, Out].
+
+  delete_slave[Arg0, Out] :- erl_boot_server:delete_slave[Arg0, Out].
+
+  delete_subnet[Arg0, Arg1, Out] :- erl_boot_server:delete_subnet[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- erl_boot_server:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- erl_boot_server:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- erl_boot_server:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- erl_boot_server:init[Arg0, Out].
+
+  start[Arg0, Out] :- erl_boot_server:start[Arg0, Out].
+
+  start_link[Arg0, Out] :- erl_boot_server:start_link[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- erl_boot_server:terminate[Arg0, Arg1, Out].
+
+  which_slaves[Out] :- erl_boot_server:which_slaves[Out].
+
+  would_be_booted[Arg0, Out] :- erl_boot_server:would_be_booted[Arg0, Out].
+
+}.

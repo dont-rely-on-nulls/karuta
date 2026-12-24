@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dtls_packet_demux] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dtls_packet_demux, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    accept[_, _, _].
+    active_once[_, _, _, _].
+    close[_, _].
+    code_change[_, _, _, _].
+    connection_setup[_, _, _].
+    get_all_opts[_, _].
+    get_sock_opts[_, _, _].
+    getstat[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    new_connection[_, _, _].
+    new_owner[_, _, _].
+    set_all_opts[_, _, _].
+    set_sock_opts[_, _, _].
+    sockname[_, _].
+    start_link[_, _, _, _, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  accept[Arg0, Arg1, Out] :- dtls_packet_demux:accept[Arg0, Arg1, Out].
+
+  active_once[Arg0, Arg1, Arg2, Out] :- dtls_packet_demux:active_once[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- dtls_packet_demux:close[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- dtls_packet_demux:code_change[Arg0, Arg1, Arg2, Out].
+
+  connection_setup[Arg0, Arg1, Out] :- dtls_packet_demux:connection_setup[Arg0, Arg1, Out].
+
+  get_all_opts[Arg0, Out] :- dtls_packet_demux:get_all_opts[Arg0, Out].
+
+  get_sock_opts[Arg0, Arg1, Out] :- dtls_packet_demux:get_sock_opts[Arg0, Arg1, Out].
+
+  getstat[Arg0, Arg1, Out] :- dtls_packet_demux:getstat[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- dtls_packet_demux:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- dtls_packet_demux:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- dtls_packet_demux:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- dtls_packet_demux:init[Arg0, Out].
+
+  new_connection[Arg0, Arg1, Out] :- dtls_packet_demux:new_connection[Arg0, Arg1, Out].
+
+  new_owner[Arg0, Arg1, Out] :- dtls_packet_demux:new_owner[Arg0, Arg1, Out].
+
+  set_all_opts[Arg0, Arg1, Out] :- dtls_packet_demux:set_all_opts[Arg0, Arg1, Out].
+
+  set_sock_opts[Arg0, Arg1, Out] :- dtls_packet_demux:set_sock_opts[Arg0, Arg1, Out].
+
+  sockname[Arg0, Out] :- dtls_packet_demux:sockname[Arg0, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- dtls_packet_demux:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  terminate[Arg0, Arg1, Out] :- dtls_packet_demux:terminate[Arg0, Arg1, Out].
+
+}.

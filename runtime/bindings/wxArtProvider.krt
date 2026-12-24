@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxArtProvider] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxArtProvider, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getBitmap[_, _].
+    getBitmap[_, _, _].
+    getIcon[_, _].
+    getIcon[_, _, _].
+    parent_class[_, _].
+  }.
+
+  getBitmap[Arg0, Out] :- wxArtProvider:getBitmap[Arg0, Out].
+
+  getBitmap[Arg0, Arg1, Out] :- wxArtProvider:getBitmap[Arg0, Arg1, Out].
+
+  getIcon[Arg0, Out] :- wxArtProvider:getIcon[Arg0, Out].
+
+  getIcon[Arg0, Arg1, Out] :- wxArtProvider:getIcon[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxArtProvider:parent_class[Arg0, Out].
+
+}.

@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_conf] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_conf, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    get_config[_, _, _, _].
+    get_config[_, _, _, _, _].
+    load_mime_types[_, _].
+    lookup[_, _, _].
+    lookup[_, _, _, _].
+    lookup[_, _, _, _, _].
+    lookup_socket_type[_, _].
+    remove[_, _].
+    remove_all[_, _].
+    store[_, _].
+    store[_, _, _].
+    validate_properties[_, _].
+    white_space_clean[_, _].
+  }.
+
+  get_config[Arg0, Arg1, Arg2, Out] :- httpd_conf:get_config[Arg0, Arg1, Arg2, Out].
+
+  get_config[Arg0, Arg1, Arg2, Arg3, Out] :- httpd_conf:get_config[Arg0, Arg1, Arg2, Arg3, Out].
+
+  load_mime_types[Arg0, Out] :- httpd_conf:load_mime_types[Arg0, Out].
+
+  lookup[Arg0, Arg1, Out] :- httpd_conf:lookup[Arg0, Arg1, Out].
+
+  lookup[Arg0, Arg1, Arg2, Out] :- httpd_conf:lookup[Arg0, Arg1, Arg2, Out].
+
+  lookup[Arg0, Arg1, Arg2, Arg3, Out] :- httpd_conf:lookup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  lookup_socket_type[Arg0, Out] :- httpd_conf:lookup_socket_type[Arg0, Out].
+
+  remove[Arg0, Out] :- httpd_conf:remove[Arg0, Out].
+
+  remove_all[Arg0, Out] :- httpd_conf:remove_all[Arg0, Out].
+
+  store[Arg0, Out] :- httpd_conf:store[Arg0, Out].
+
+  store[Arg0, Arg1, Out] :- httpd_conf:store[Arg0, Arg1, Out].
+
+  validate_properties[Arg0, Out] :- httpd_conf:validate_properties[Arg0, Out].
+
+  white_space_clean[Arg0, Out] :- httpd_conf:white_space_clean[Arg0, Out].
+
+}.

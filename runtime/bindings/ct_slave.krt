@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_slave] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_slave, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    monitor_master[_, _].
+    slave_ready[_, _, _].
+    slave_started[_, _, _].
+    start[_, _].
+    start[_, _, _].
+    start[_, _, _, _].
+    stop[_, _].
+    stop[_, _, _].
+  }.
+
+  monitor_master[Arg0, Out] :- ct_slave:monitor_master[Arg0, Out].
+
+  slave_ready[Arg0, Arg1, Out] :- ct_slave:slave_ready[Arg0, Arg1, Out].
+
+  slave_started[Arg0, Arg1, Out] :- ct_slave:slave_started[Arg0, Arg1, Out].
+
+  start[Arg0, Out] :- ct_slave:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- ct_slave:start[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- ct_slave:start[Arg0, Arg1, Arg2, Out].
+
+  stop[Arg0, Out] :- ct_slave:stop[Arg0, Out].
+
+  stop[Arg0, Arg1, Out] :- ct_slave:stop[Arg0, Arg1, Out].
+
+}.

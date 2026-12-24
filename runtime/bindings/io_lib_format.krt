@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[io_lib_format] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[io_lib_format, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    build[_, _].
+    build[_, _, _].
+    fwrite[_, _, _].
+    fwrite[_, _, _, _].
+    fwrite_g[_, _].
+    indentation[_, _, _].
+    scan[_, _, _].
+    unscan[_, _].
+  }.
+
+  build[Arg0, Out] :- io_lib_format:build[Arg0, Out].
+
+  build[Arg0, Arg1, Out] :- io_lib_format:build[Arg0, Arg1, Out].
+
+  fwrite[Arg0, Arg1, Out] :- io_lib_format:fwrite[Arg0, Arg1, Out].
+
+  fwrite[Arg0, Arg1, Arg2, Out] :- io_lib_format:fwrite[Arg0, Arg1, Arg2, Out].
+
+  fwrite_g[Arg0, Out] :- io_lib_format:fwrite_g[Arg0, Out].
+
+  indentation[Arg0, Arg1, Out] :- io_lib_format:indentation[Arg0, Arg1, Out].
+
+  scan[Arg0, Arg1, Out] :- io_lib_format:scan[Arg0, Arg1, Out].
+
+  unscan[Arg0, Out] :- io_lib_format:unscan[Arg0, Out].
+
+}.

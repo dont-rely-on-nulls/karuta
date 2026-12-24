@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eval_bits] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eval_bits, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    bin_gen[_, _, _, _, _, _, _].
+    bin_gen[_, _, _, _, _, _, _, _].
+    expr_grp[_, _, _, _].
+    expr_grp[_, _, _, _, _].
+    match_bits[_, _, _, _, _, _, _].
+    match_bits[_, _, _, _, _, _, _, _].
+  }.
+
+  bin_gen[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- eval_bits:bin_gen[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  bin_gen[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- eval_bits:bin_gen[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  expr_grp[Arg0, Arg1, Arg2, Out] :- eval_bits:expr_grp[Arg0, Arg1, Arg2, Out].
+
+  expr_grp[Arg0, Arg1, Arg2, Arg3, Out] :- eval_bits:expr_grp[Arg0, Arg1, Arg2, Arg3, Out].
+
+  match_bits[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- eval_bits:match_bits[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  match_bits[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- eval_bits:match_bits[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+}.

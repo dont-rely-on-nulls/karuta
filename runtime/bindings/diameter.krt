@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    add_transport[_, _, _].
+    call[_, _, _, _].
+    call[_, _, _, _, _].
+    is_service[_, _].
+    origin_state_id[_].
+    peer_find[_, _].
+    peer_info[_, _].
+    remove_transport[_, _, _].
+    service_info[_, _, _].
+    services[_].
+    session_id[_, _].
+    start[_].
+    start_service[_, _, _].
+    stop[_].
+    stop_service[_, _].
+    subscribe[_, _].
+    unsubscribe[_, _].
+    which_connections[_].
+    which_connections[_, _].
+    which_transports[_].
+    which_transports[_, _].
+    which_watchdogs[_].
+    which_watchdogs[_, _].
+  }.
+
+  add_transport[Arg0, Arg1, Out] :- diameter:add_transport[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- diameter:call[Arg0, Arg1, Arg2, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Out] :- diameter:call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_service[Arg0, Out] :- diameter:is_service[Arg0, Out].
+
+  origin_state_id[Out] :- diameter:origin_state_id[Out].
+
+  peer_find[Arg0, Out] :- diameter:peer_find[Arg0, Out].
+
+  peer_info[Arg0, Out] :- diameter:peer_info[Arg0, Out].
+
+  remove_transport[Arg0, Arg1, Out] :- diameter:remove_transport[Arg0, Arg1, Out].
+
+  service_info[Arg0, Arg1, Out] :- diameter:service_info[Arg0, Arg1, Out].
+
+  services[Out] :- diameter:services[Out].
+
+  session_id[Arg0, Out] :- diameter:session_id[Arg0, Out].
+
+  start[Out] :- diameter:start[Out].
+
+  start_service[Arg0, Arg1, Out] :- diameter:start_service[Arg0, Arg1, Out].
+
+  stop[Out] :- diameter:stop[Out].
+
+  stop_service[Arg0, Out] :- diameter:stop_service[Arg0, Out].
+
+  subscribe[Arg0, Out] :- diameter:subscribe[Arg0, Out].
+
+  unsubscribe[Arg0, Out] :- diameter:unsubscribe[Arg0, Out].
+
+  which_connections[Out] :- diameter:which_connections[Out].
+
+  which_connections[Arg0, Out] :- diameter:which_connections[Arg0, Out].
+
+  which_transports[Out] :- diameter:which_transports[Out].
+
+  which_transports[Arg0, Out] :- diameter:which_transports[Arg0, Out].
+
+  which_watchdogs[Out] :- diameter:which_watchdogs[Out].
+
+  which_watchdogs[Arg0, Out] :- diameter:which_watchdogs[Arg0, Out].
+
+}.

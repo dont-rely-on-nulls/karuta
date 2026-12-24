@@ -1,0 +1,258 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[test_server_ctrl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[test_server_ctrl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    abort[_].
+    abort_current_testcase[_, _].
+    add_case[_, _, _].
+    add_case[_, _, _, _].
+    add_case_with_skip[_, _, _, _].
+    add_case_with_skip[_, _, _, _, _].
+    add_cases[_, _, _].
+    add_cases[_, _, _, _].
+    add_cases_with_skip[_, _, _, _].
+    add_cases_with_skip[_, _, _, _, _].
+    add_conf[_, _, _, _].
+    add_conf_with_skip[_, _, _, _, _].
+    add_dir[_, _, _].
+    add_dir[_, _, _, _].
+    add_dir_with_skip[_, _, _, _].
+    add_dir_with_skip[_, _, _, _, _].
+    add_module[_, _].
+    add_module[_, _, _].
+    add_module_with_skip[_, _, _].
+    add_module_with_skip[_, _, _, _].
+    add_spec[_, _].
+    add_tests_with_skip[_, _, _, _].
+    cover[_, _].
+    cover[_, _, _].
+    cover[_, _, _, _].
+    cover_analyse[_, _, _].
+    cover_compile[_, _, _, _, _, _, _, _].
+    create_priv_dir[_, _].
+    cross_cover_analyse[_, _, _].
+    do_spec[_, _, _].
+    do_spec_list[_, _, _].
+    do_test_cases[_, _, _, _, _].
+    escape_chars[_, _].
+    find_release[_, _].
+    format[_, _].
+    format[_, _, _].
+    format[_, _, _, _].
+    get_hosts[_].
+    get_levels[_].
+    get_target_info[_].
+    get_timetrap_parameters[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    i[_].
+    idle_notify[_, _].
+    init[_, _].
+    is_release_available[_, _].
+    jobs[_].
+    kill_slavenodes[_].
+    multiply_timetraps[_, _].
+    node_started[_, _].
+    p[_, _].
+    p[_, _, _, _].
+    pi[_, _, _].
+    pi[_, _, _, _, _].
+    print[_, _, _].
+    print[_, _, _, _].
+    print[_, _, _, _, _].
+    print_timestamp[_, _, _].
+    reject_io_reqs[_, _].
+    run_test[_, _].
+    scale_timetraps[_, _].
+    set_levels[_, _, _, _].
+    set_random_seed[_, _].
+    start[_].
+    start[_, _].
+    start_get_totals[_, _].
+    start_link[_, _].
+    start_node[_, _, _, _].
+    stop[_].
+    stop_get_totals[_].
+    stop_node[_, _].
+    t[_].
+    t[_, _].
+    terminate[_, _, _].
+    testcase_callback[_, _].
+    to_string[_, _].
+    uri_encode[_, _].
+    uri_encode[_, _, _].
+    wait_finish[_].
+    wait_for_node[_, _].
+    xhtml[_, _, _].
+  }.
+
+  abort[Out] :- test_server_ctrl:abort[Out].
+
+  abort_current_testcase[Arg0, Out] :- test_server_ctrl:abort_current_testcase[Arg0, Out].
+
+  add_case[Arg0, Arg1, Out] :- test_server_ctrl:add_case[Arg0, Arg1, Out].
+
+  add_case[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_case[Arg0, Arg1, Arg2, Out].
+
+  add_case_with_skip[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_case_with_skip[Arg0, Arg1, Arg2, Out].
+
+  add_case_with_skip[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_ctrl:add_case_with_skip[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add_cases[Arg0, Arg1, Out] :- test_server_ctrl:add_cases[Arg0, Arg1, Out].
+
+  add_cases[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_cases[Arg0, Arg1, Arg2, Out].
+
+  add_cases_with_skip[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_cases_with_skip[Arg0, Arg1, Arg2, Out].
+
+  add_cases_with_skip[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_ctrl:add_cases_with_skip[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add_conf[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_conf[Arg0, Arg1, Arg2, Out].
+
+  add_conf_with_skip[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_ctrl:add_conf_with_skip[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add_dir[Arg0, Arg1, Out] :- test_server_ctrl:add_dir[Arg0, Arg1, Out].
+
+  add_dir[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_dir[Arg0, Arg1, Arg2, Out].
+
+  add_dir_with_skip[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_dir_with_skip[Arg0, Arg1, Arg2, Out].
+
+  add_dir_with_skip[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_ctrl:add_dir_with_skip[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add_module[Arg0, Out] :- test_server_ctrl:add_module[Arg0, Out].
+
+  add_module[Arg0, Arg1, Out] :- test_server_ctrl:add_module[Arg0, Arg1, Out].
+
+  add_module_with_skip[Arg0, Arg1, Out] :- test_server_ctrl:add_module_with_skip[Arg0, Arg1, Out].
+
+  add_module_with_skip[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_module_with_skip[Arg0, Arg1, Arg2, Out].
+
+  add_spec[Arg0, Out] :- test_server_ctrl:add_spec[Arg0, Out].
+
+  add_tests_with_skip[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:add_tests_with_skip[Arg0, Arg1, Arg2, Out].
+
+  cover[Arg0, Out] :- test_server_ctrl:cover[Arg0, Out].
+
+  cover[Arg0, Arg1, Out] :- test_server_ctrl:cover[Arg0, Arg1, Out].
+
+  cover[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:cover[Arg0, Arg1, Arg2, Out].
+
+  cover_analyse[Arg0, Arg1, Out] :- test_server_ctrl:cover_analyse[Arg0, Arg1, Out].
+
+  cover_compile[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- test_server_ctrl:cover_compile[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  create_priv_dir[Arg0, Out] :- test_server_ctrl:create_priv_dir[Arg0, Out].
+
+  cross_cover_analyse[Arg0, Arg1, Out] :- test_server_ctrl:cross_cover_analyse[Arg0, Arg1, Out].
+
+  do_spec[Arg0, Arg1, Out] :- test_server_ctrl:do_spec[Arg0, Arg1, Out].
+
+  do_spec_list[Arg0, Arg1, Out] :- test_server_ctrl:do_spec_list[Arg0, Arg1, Out].
+
+  do_test_cases[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_ctrl:do_test_cases[Arg0, Arg1, Arg2, Arg3, Out].
+
+  escape_chars[Arg0, Out] :- test_server_ctrl:escape_chars[Arg0, Out].
+
+  find_release[Arg0, Out] :- test_server_ctrl:find_release[Arg0, Out].
+
+  format[Arg0, Out] :- test_server_ctrl:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- test_server_ctrl:format[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:format[Arg0, Arg1, Arg2, Out].
+
+  get_hosts[Out] :- test_server_ctrl:get_hosts[Out].
+
+  get_levels[Out] :- test_server_ctrl:get_levels[Out].
+
+  get_target_info[Out] :- test_server_ctrl:get_target_info[Out].
+
+  get_timetrap_parameters[Out] :- test_server_ctrl:get_timetrap_parameters[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- test_server_ctrl:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- test_server_ctrl:handle_info[Arg0, Arg1, Out].
+
+  i[Out] :- test_server_ctrl:i[Out].
+
+  idle_notify[Arg0, Out] :- test_server_ctrl:idle_notify[Arg0, Out].
+
+  init[Arg0, Out] :- test_server_ctrl:init[Arg0, Out].
+
+  is_release_available[Arg0, Out] :- test_server_ctrl:is_release_available[Arg0, Out].
+
+  jobs[Out] :- test_server_ctrl:jobs[Out].
+
+  kill_slavenodes[Out] :- test_server_ctrl:kill_slavenodes[Out].
+
+  multiply_timetraps[Arg0, Out] :- test_server_ctrl:multiply_timetraps[Arg0, Out].
+
+  node_started[Arg0, Out] :- test_server_ctrl:node_started[Arg0, Out].
+
+  p[Arg0, Out] :- test_server_ctrl:p[Arg0, Out].
+
+  p[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:p[Arg0, Arg1, Arg2, Out].
+
+  pi[Arg0, Arg1, Out] :- test_server_ctrl:pi[Arg0, Arg1, Out].
+
+  pi[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_ctrl:pi[Arg0, Arg1, Arg2, Arg3, Out].
+
+  print[Arg0, Arg1, Out] :- test_server_ctrl:print[Arg0, Arg1, Out].
+
+  print[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:print[Arg0, Arg1, Arg2, Out].
+
+  print[Arg0, Arg1, Arg2, Arg3, Out] :- test_server_ctrl:print[Arg0, Arg1, Arg2, Arg3, Out].
+
+  print_timestamp[Arg0, Arg1, Out] :- test_server_ctrl:print_timestamp[Arg0, Arg1, Out].
+
+  reject_io_reqs[Arg0, Out] :- test_server_ctrl:reject_io_reqs[Arg0, Out].
+
+  run_test[Arg0, Out] :- test_server_ctrl:run_test[Arg0, Out].
+
+  scale_timetraps[Arg0, Out] :- test_server_ctrl:scale_timetraps[Arg0, Out].
+
+  set_levels[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:set_levels[Arg0, Arg1, Arg2, Out].
+
+  set_random_seed[Arg0, Out] :- test_server_ctrl:set_random_seed[Arg0, Out].
+
+  start[Out] :- test_server_ctrl:start[Out].
+
+  start[Arg0, Out] :- test_server_ctrl:start[Arg0, Out].
+
+  start_get_totals[Arg0, Out] :- test_server_ctrl:start_get_totals[Arg0, Out].
+
+  start_link[Arg0, Out] :- test_server_ctrl:start_link[Arg0, Out].
+
+  start_node[Arg0, Arg1, Arg2, Out] :- test_server_ctrl:start_node[Arg0, Arg1, Arg2, Out].
+
+  stop[Out] :- test_server_ctrl:stop[Out].
+
+  stop_get_totals[Out] :- test_server_ctrl:stop_get_totals[Out].
+
+  stop_node[Arg0, Out] :- test_server_ctrl:stop_node[Arg0, Out].
+
+  t[Out] :- test_server_ctrl:t[Out].
+
+  t[Arg0, Out] :- test_server_ctrl:t[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- test_server_ctrl:terminate[Arg0, Arg1, Out].
+
+  testcase_callback[Arg0, Out] :- test_server_ctrl:testcase_callback[Arg0, Out].
+
+  to_string[Arg0, Out] :- test_server_ctrl:to_string[Arg0, Out].
+
+  uri_encode[Arg0, Out] :- test_server_ctrl:uri_encode[Arg0, Out].
+
+  uri_encode[Arg0, Arg1, Out] :- test_server_ctrl:uri_encode[Arg0, Arg1, Out].
+
+  wait_finish[Out] :- test_server_ctrl:wait_finish[Out].
+
+  wait_for_node[Arg0, Out] :- test_server_ctrl:wait_for_node[Arg0, Out].
+
+  xhtml[Arg0, Arg1, Out] :- test_server_ctrl:xhtml[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxHtmlLinkEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxHtmlLinkEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getClientData[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getLinkInfo[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getClientData[Arg0, Out] :- wxHtmlLinkEvent:getClientData[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxHtmlLinkEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxHtmlLinkEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxHtmlLinkEvent:getInt[Arg0, Out].
+
+  getLinkInfo[Arg0, Out] :- wxHtmlLinkEvent:getLinkInfo[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxHtmlLinkEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxHtmlLinkEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxHtmlLinkEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxHtmlLinkEvent:getTimestamp[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxHtmlLinkEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxHtmlLinkEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxHtmlLinkEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxHtmlLinkEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxHtmlLinkEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxHtmlLinkEvent:setInt[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxHtmlLinkEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxHtmlLinkEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxHtmlLinkEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxHtmlLinkEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxHtmlLinkEvent:stopPropagation[Arg0, Out].
+
+}.

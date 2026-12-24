@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPrintout] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPrintout, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    fitThisSizeToPage[_, _, _].
+    fitThisSizeToPageMargins[_, _, _, _].
+    fitThisSizeToPaper[_, _, _].
+    getDC[_, _].
+    getLogicalPageMarginsRect[_, _, _].
+    getLogicalPageRect[_, _].
+    getLogicalPaperRect[_, _].
+    getPPIPrinter[_, _].
+    getPPIScreen[_, _].
+    getPageSizeMM[_, _].
+    getPageSizePixels[_, _].
+    getPaperRectPixels[_, _].
+    getTitle[_, _].
+    isPreview[_, _].
+    mapScreenSizeToDevice[_, _].
+    mapScreenSizeToPage[_, _].
+    mapScreenSizeToPageMargins[_, _, _].
+    mapScreenSizeToPaper[_, _].
+    new[_, _, _].
+    new[_, _, _, _].
+    offsetLogicalOrigin[_, _, _, _].
+    parent_class[_, _].
+    setLogicalOrigin[_, _, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxPrintout:destroy[Arg0, Out].
+
+  fitThisSizeToPage[Arg0, Arg1, Out] :- wxPrintout:fitThisSizeToPage[Arg0, Arg1, Out].
+
+  fitThisSizeToPageMargins[Arg0, Arg1, Arg2, Out] :- wxPrintout:fitThisSizeToPageMargins[Arg0, Arg1, Arg2, Out].
+
+  fitThisSizeToPaper[Arg0, Arg1, Out] :- wxPrintout:fitThisSizeToPaper[Arg0, Arg1, Out].
+
+  getDC[Arg0, Out] :- wxPrintout:getDC[Arg0, Out].
+
+  getLogicalPageMarginsRect[Arg0, Arg1, Out] :- wxPrintout:getLogicalPageMarginsRect[Arg0, Arg1, Out].
+
+  getLogicalPageRect[Arg0, Out] :- wxPrintout:getLogicalPageRect[Arg0, Out].
+
+  getLogicalPaperRect[Arg0, Out] :- wxPrintout:getLogicalPaperRect[Arg0, Out].
+
+  getPPIPrinter[Arg0, Out] :- wxPrintout:getPPIPrinter[Arg0, Out].
+
+  getPPIScreen[Arg0, Out] :- wxPrintout:getPPIScreen[Arg0, Out].
+
+  getPageSizeMM[Arg0, Out] :- wxPrintout:getPageSizeMM[Arg0, Out].
+
+  getPageSizePixels[Arg0, Out] :- wxPrintout:getPageSizePixels[Arg0, Out].
+
+  getPaperRectPixels[Arg0, Out] :- wxPrintout:getPaperRectPixels[Arg0, Out].
+
+  getTitle[Arg0, Out] :- wxPrintout:getTitle[Arg0, Out].
+
+  isPreview[Arg0, Out] :- wxPrintout:isPreview[Arg0, Out].
+
+  mapScreenSizeToDevice[Arg0, Out] :- wxPrintout:mapScreenSizeToDevice[Arg0, Out].
+
+  mapScreenSizeToPage[Arg0, Out] :- wxPrintout:mapScreenSizeToPage[Arg0, Out].
+
+  mapScreenSizeToPageMargins[Arg0, Arg1, Out] :- wxPrintout:mapScreenSizeToPageMargins[Arg0, Arg1, Out].
+
+  mapScreenSizeToPaper[Arg0, Out] :- wxPrintout:mapScreenSizeToPaper[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxPrintout:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxPrintout:new[Arg0, Arg1, Arg2, Out].
+
+  offsetLogicalOrigin[Arg0, Arg1, Arg2, Out] :- wxPrintout:offsetLogicalOrigin[Arg0, Arg1, Arg2, Out].
+
+  parent_class[Arg0, Out] :- wxPrintout:parent_class[Arg0, Out].
+
+  setLogicalOrigin[Arg0, Arg1, Arg2, Out] :- wxPrintout:setLogicalOrigin[Arg0, Arg1, Arg2, Out].
+
+}.

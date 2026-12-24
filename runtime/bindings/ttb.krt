@@ -1,0 +1,132 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ttb] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ttb, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    ctp[_].
+    ctp[_, _].
+    ctp[_, _, _].
+    ctp[_, _, _, _].
+    ctpe[_, _].
+    ctpg[_].
+    ctpg[_, _].
+    ctpg[_, _, _].
+    ctpg[_, _, _, _].
+    ctpl[_].
+    ctpl[_, _].
+    ctpl[_, _, _].
+    ctpl[_, _, _, _].
+    dump_ti[_, _].
+    format[_, _].
+    format[_, _, _].
+    get_et_handler[_].
+    list_config[_, _].
+    list_history[_].
+    p[_, _, _].
+    run_config[_, _].
+    run_config[_, _, _].
+    run_history[_, _].
+    seq_trigger_ms[_].
+    seq_trigger_ms[_, _].
+    start_trace[_, _, _, _, _].
+    stop[_].
+    stop[_, _].
+    tp[_, _, _].
+    tp[_, _, _, _].
+    tp[_, _, _, _, _].
+    tpe[_, _, _].
+    tpl[_, _, _].
+    tpl[_, _, _, _].
+    tpl[_, _, _, _, _].
+    tracer[_].
+    tracer[_, _].
+    tracer[_, _, _].
+    write_config[_, _, _].
+    write_config[_, _, _, _].
+    write_trace_info[_, _, _].
+  }.
+
+  ctp[Out] :- ttb:ctp[Out].
+
+  ctp[Arg0, Out] :- ttb:ctp[Arg0, Out].
+
+  ctp[Arg0, Arg1, Out] :- ttb:ctp[Arg0, Arg1, Out].
+
+  ctp[Arg0, Arg1, Arg2, Out] :- ttb:ctp[Arg0, Arg1, Arg2, Out].
+
+  ctpe[Arg0, Out] :- ttb:ctpe[Arg0, Out].
+
+  ctpg[Out] :- ttb:ctpg[Out].
+
+  ctpg[Arg0, Out] :- ttb:ctpg[Arg0, Out].
+
+  ctpg[Arg0, Arg1, Out] :- ttb:ctpg[Arg0, Arg1, Out].
+
+  ctpg[Arg0, Arg1, Arg2, Out] :- ttb:ctpg[Arg0, Arg1, Arg2, Out].
+
+  ctpl[Out] :- ttb:ctpl[Out].
+
+  ctpl[Arg0, Out] :- ttb:ctpl[Arg0, Out].
+
+  ctpl[Arg0, Arg1, Out] :- ttb:ctpl[Arg0, Arg1, Out].
+
+  ctpl[Arg0, Arg1, Arg2, Out] :- ttb:ctpl[Arg0, Arg1, Arg2, Out].
+
+  dump_ti[Arg0, Out] :- ttb:dump_ti[Arg0, Out].
+
+  format[Arg0, Out] :- ttb:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- ttb:format[Arg0, Arg1, Out].
+
+  get_et_handler[Out] :- ttb:get_et_handler[Out].
+
+  list_config[Arg0, Out] :- ttb:list_config[Arg0, Out].
+
+  list_history[Out] :- ttb:list_history[Out].
+
+  p[Arg0, Arg1, Out] :- ttb:p[Arg0, Arg1, Out].
+
+  run_config[Arg0, Out] :- ttb:run_config[Arg0, Out].
+
+  run_config[Arg0, Arg1, Out] :- ttb:run_config[Arg0, Arg1, Out].
+
+  run_history[Arg0, Out] :- ttb:run_history[Arg0, Out].
+
+  seq_trigger_ms[Out] :- ttb:seq_trigger_ms[Out].
+
+  seq_trigger_ms[Arg0, Out] :- ttb:seq_trigger_ms[Arg0, Out].
+
+  start_trace[Arg0, Arg1, Arg2, Arg3, Out] :- ttb:start_trace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Out] :- ttb:stop[Out].
+
+  stop[Arg0, Out] :- ttb:stop[Arg0, Out].
+
+  tp[Arg0, Arg1, Out] :- ttb:tp[Arg0, Arg1, Out].
+
+  tp[Arg0, Arg1, Arg2, Out] :- ttb:tp[Arg0, Arg1, Arg2, Out].
+
+  tp[Arg0, Arg1, Arg2, Arg3, Out] :- ttb:tp[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tpe[Arg0, Arg1, Out] :- ttb:tpe[Arg0, Arg1, Out].
+
+  tpl[Arg0, Arg1, Out] :- ttb:tpl[Arg0, Arg1, Out].
+
+  tpl[Arg0, Arg1, Arg2, Out] :- ttb:tpl[Arg0, Arg1, Arg2, Out].
+
+  tpl[Arg0, Arg1, Arg2, Arg3, Out] :- ttb:tpl[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tracer[Out] :- ttb:tracer[Out].
+
+  tracer[Arg0, Out] :- ttb:tracer[Arg0, Out].
+
+  tracer[Arg0, Arg1, Out] :- ttb:tracer[Arg0, Arg1, Out].
+
+  write_config[Arg0, Arg1, Out] :- ttb:write_config[Arg0, Arg1, Out].
+
+  write_config[Arg0, Arg1, Arg2, Out] :- ttb:write_config[Arg0, Arg1, Arg2, Out].
+
+  write_trace_info[Arg0, Arg1, Out] :- ttb:write_trace_info[Arg0, Arg1, Out].
+
+}.

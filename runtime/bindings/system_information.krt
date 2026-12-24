@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[system_information] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[system_information, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    application[_, _].
+    application[_, _, _].
+    applications[_].
+    applications[_, _].
+    code_change[_, _, _, _].
+    environment[_].
+    environment[_, _].
+    from_file[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    load_report[_].
+    load_report[_, _, _].
+    module[_, _].
+    module[_, _, _].
+    report[_].
+    sanity_check[_].
+    start[_].
+    stop[_].
+    terminate[_, _, _].
+    to_file[_, _].
+  }.
+
+  application[Arg0, Out] :- system_information:application[Arg0, Out].
+
+  application[Arg0, Arg1, Out] :- system_information:application[Arg0, Arg1, Out].
+
+  applications[Out] :- system_information:applications[Out].
+
+  applications[Arg0, Out] :- system_information:applications[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- system_information:code_change[Arg0, Arg1, Arg2, Out].
+
+  environment[Out] :- system_information:environment[Out].
+
+  environment[Arg0, Out] :- system_information:environment[Arg0, Out].
+
+  from_file[Arg0, Out] :- system_information:from_file[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- system_information:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- system_information:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- system_information:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- system_information:init[Arg0, Out].
+
+  load_report[Out] :- system_information:load_report[Out].
+
+  load_report[Arg0, Arg1, Out] :- system_information:load_report[Arg0, Arg1, Out].
+
+  module[Arg0, Out] :- system_information:module[Arg0, Out].
+
+  module[Arg0, Arg1, Out] :- system_information:module[Arg0, Arg1, Out].
+
+  report[Out] :- system_information:report[Out].
+
+  sanity_check[Out] :- system_information:sanity_check[Out].
+
+  start[Out] :- system_information:start[Out].
+
+  stop[Out] :- system_information:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- system_information:terminate[Arg0, Arg1, Out].
+
+  to_file[Arg0, Out] :- system_information:to_file[Arg0, Out].
+
+}.

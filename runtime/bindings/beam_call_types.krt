@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_call_types] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_call_types, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    arith_type[_, _, _].
+    types[_, _, _, _].
+    will_succeed[_, _, _, _].
+  }.
+
+  arith_type[Arg0, Arg1, Out] :- beam_call_types:arith_type[Arg0, Arg1, Out].
+
+  types[Arg0, Arg1, Arg2, Out] :- beam_call_types:types[Arg0, Arg1, Arg2, Out].
+
+  will_succeed[Arg0, Arg1, Arg2, Out] :- beam_call_types:will_succeed[Arg0, Arg1, Arg2, Out].
+
+}.

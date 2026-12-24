@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_app] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_app, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    behaviour_info[_, _].
+    start[_, _, _].
+    stop[_, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- diameter_app:behaviour_info[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- diameter_app:start[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- diameter_app:stop[Arg0, Out].
+
+}.

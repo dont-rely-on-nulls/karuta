@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cprof] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cprof, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    analyse[_].
+    analyse[_, _].
+    analyse[_, _, _].
+    analyze[_].
+    analyze[_, _].
+    analyze[_, _, _].
+    pause[_].
+    pause[_, _].
+    pause[_, _, _].
+    pause[_, _, _, _].
+    restart[_].
+    restart[_, _].
+    restart[_, _, _].
+    restart[_, _, _, _].
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    start[_, _, _, _].
+    stop[_].
+    stop[_, _].
+    stop[_, _, _].
+    stop[_, _, _, _].
+  }.
+
+  analyse[Out] :- cprof:analyse[Out].
+
+  analyse[Arg0, Out] :- cprof:analyse[Arg0, Out].
+
+  analyse[Arg0, Arg1, Out] :- cprof:analyse[Arg0, Arg1, Out].
+
+  analyze[Out] :- cprof:analyze[Out].
+
+  analyze[Arg0, Out] :- cprof:analyze[Arg0, Out].
+
+  analyze[Arg0, Arg1, Out] :- cprof:analyze[Arg0, Arg1, Out].
+
+  pause[Out] :- cprof:pause[Out].
+
+  pause[Arg0, Out] :- cprof:pause[Arg0, Out].
+
+  pause[Arg0, Arg1, Out] :- cprof:pause[Arg0, Arg1, Out].
+
+  pause[Arg0, Arg1, Arg2, Out] :- cprof:pause[Arg0, Arg1, Arg2, Out].
+
+  restart[Out] :- cprof:restart[Out].
+
+  restart[Arg0, Out] :- cprof:restart[Arg0, Out].
+
+  restart[Arg0, Arg1, Out] :- cprof:restart[Arg0, Arg1, Out].
+
+  restart[Arg0, Arg1, Arg2, Out] :- cprof:restart[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- cprof:start[Out].
+
+  start[Arg0, Out] :- cprof:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- cprof:start[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- cprof:start[Arg0, Arg1, Arg2, Out].
+
+  stop[Out] :- cprof:stop[Out].
+
+  stop[Arg0, Out] :- cprof:stop[Arg0, Out].
+
+  stop[Arg0, Arg1, Out] :- cprof:stop[Arg0, Arg1, Out].
+
+  stop[Arg0, Arg1, Arg2, Out] :- cprof:stop[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,132 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_local_db] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_local_db, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    backup[_, _].
+    code_change[_, _, _, _].
+    dump[_].
+    get_elements[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_].
+    init[_, _].
+    match[_, _, _].
+    print[_].
+    print[_, _].
+    print[_, _, _].
+    register_notify_client[_, _, _].
+    start_link[_, _, _, _].
+    start_link[_, _, _, _, _].
+    stop[_].
+    table_construct_row[_, _, _, _, _].
+    table_create[_, _].
+    table_create_row[_, _, _, _].
+    table_create_row[_, _, _, _, _].
+    table_delete[_, _].
+    table_delete_row[_, _, _].
+    table_exists[_, _].
+    table_func[_, _, _].
+    table_func[_, _, _, _, _].
+    table_get[_, _].
+    table_get_element[_, _, _, _].
+    table_get_elements[_, _, _, _, _].
+    table_get_row[_, _, _].
+    table_max_col[_, _, _].
+    table_next[_, _, _].
+    table_set_elements[_, _, _, _].
+    table_set_status[_, _, _, _, _, _, _, _].
+    terminate[_, _, _].
+    unregister_notify_client[_, _].
+    variable_delete[_, _].
+    variable_get[_, _].
+    variable_inc[_, _, _].
+    variable_set[_, _, _].
+    verbosity[_, _].
+  }.
+
+  backup[Arg0, Out] :- snmpa_local_db:backup[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- snmpa_local_db:code_change[Arg0, Arg1, Arg2, Out].
+
+  dump[Out] :- snmpa_local_db:dump[Out].
+
+  get_elements[Arg0, Arg1, Out] :- snmpa_local_db:get_elements[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmpa_local_db:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- snmpa_local_db:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- snmpa_local_db:handle_info[Arg0, Arg1, Out].
+
+  info[Out] :- snmpa_local_db:info[Out].
+
+  init[Arg0, Out] :- snmpa_local_db:init[Arg0, Out].
+
+  match[Arg0, Arg1, Out] :- snmpa_local_db:match[Arg0, Arg1, Out].
+
+  print[Out] :- snmpa_local_db:print[Out].
+
+  print[Arg0, Out] :- snmpa_local_db:print[Arg0, Out].
+
+  print[Arg0, Arg1, Out] :- snmpa_local_db:print[Arg0, Arg1, Out].
+
+  register_notify_client[Arg0, Arg1, Out] :- snmpa_local_db:register_notify_client[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- snmpa_local_db:start_link[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_local_db:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Out] :- snmpa_local_db:stop[Out].
+
+  table_construct_row[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_local_db:table_construct_row[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_create[Arg0, Out] :- snmpa_local_db:table_create[Arg0, Out].
+
+  table_create_row[Arg0, Arg1, Arg2, Out] :- snmpa_local_db:table_create_row[Arg0, Arg1, Arg2, Out].
+
+  table_create_row[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_local_db:table_create_row[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_delete[Arg0, Out] :- snmpa_local_db:table_delete[Arg0, Out].
+
+  table_delete_row[Arg0, Arg1, Out] :- snmpa_local_db:table_delete_row[Arg0, Arg1, Out].
+
+  table_exists[Arg0, Out] :- snmpa_local_db:table_exists[Arg0, Out].
+
+  table_func[Arg0, Arg1, Out] :- snmpa_local_db:table_func[Arg0, Arg1, Out].
+
+  table_func[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_local_db:table_func[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_get[Arg0, Out] :- snmpa_local_db:table_get[Arg0, Out].
+
+  table_get_element[Arg0, Arg1, Arg2, Out] :- snmpa_local_db:table_get_element[Arg0, Arg1, Arg2, Out].
+
+  table_get_elements[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_local_db:table_get_elements[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_get_row[Arg0, Arg1, Out] :- snmpa_local_db:table_get_row[Arg0, Arg1, Out].
+
+  table_max_col[Arg0, Arg1, Out] :- snmpa_local_db:table_max_col[Arg0, Arg1, Out].
+
+  table_next[Arg0, Arg1, Out] :- snmpa_local_db:table_next[Arg0, Arg1, Out].
+
+  table_set_elements[Arg0, Arg1, Arg2, Out] :- snmpa_local_db:table_set_elements[Arg0, Arg1, Arg2, Out].
+
+  table_set_status[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa_local_db:table_set_status[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  terminate[Arg0, Arg1, Out] :- snmpa_local_db:terminate[Arg0, Arg1, Out].
+
+  unregister_notify_client[Arg0, Out] :- snmpa_local_db:unregister_notify_client[Arg0, Out].
+
+  variable_delete[Arg0, Out] :- snmpa_local_db:variable_delete[Arg0, Out].
+
+  variable_get[Arg0, Out] :- snmpa_local_db:variable_get[Arg0, Out].
+
+  variable_inc[Arg0, Arg1, Out] :- snmpa_local_db:variable_inc[Arg0, Arg1, Out].
+
+  variable_set[Arg0, Arg1, Out] :- snmpa_local_db:variable_set[Arg0, Arg1, Out].
+
+  verbosity[Arg0, Out] :- snmpa_local_db:verbosity[Arg0, Out].
+
+}.

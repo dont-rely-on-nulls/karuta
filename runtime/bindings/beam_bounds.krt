@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_bounds] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_bounds, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    bounds[_, _, _].
+    bounds[_, _, _, _].
+    infer_relop_types[_, _, _, _].
+    is_masking_redundant[_, _, _].
+    relop[_, _, _, _].
+  }.
+
+  bounds[Arg0, Arg1, Out] :- beam_bounds:bounds[Arg0, Arg1, Out].
+
+  bounds[Arg0, Arg1, Arg2, Out] :- beam_bounds:bounds[Arg0, Arg1, Arg2, Out].
+
+  infer_relop_types[Arg0, Arg1, Arg2, Out] :- beam_bounds:infer_relop_types[Arg0, Arg1, Arg2, Out].
+
+  is_masking_redundant[Arg0, Arg1, Out] :- beam_bounds:is_masking_redundant[Arg0, Arg1, Out].
+
+  relop[Arg0, Arg1, Arg2, Out] :- beam_bounds:relop[Arg0, Arg1, Arg2, Out].
+
+}.

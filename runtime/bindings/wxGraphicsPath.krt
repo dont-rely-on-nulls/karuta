@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGraphicsPath] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGraphicsPath, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    addArc[_, _, _, _, _, _, _].
+    addArc[_, _, _, _, _, _, _, _].
+    addArcToPoint[_, _, _, _, _, _, _].
+    addCircle[_, _, _, _, _].
+    addCurveToPoint[_, _, _, _, _].
+    addCurveToPoint[_, _, _, _, _, _, _, _].
+    addEllipse[_, _, _, _, _, _].
+    addLineToPoint[_, _, _].
+    addLineToPoint[_, _, _, _].
+    addPath[_, _, _].
+    addQuadCurveToPoint[_, _, _, _, _, _].
+    addRectangle[_, _, _, _, _, _].
+    addRoundedRectangle[_, _, _, _, _, _, _].
+    closeSubpath[_, _].
+    contains[_, _, _].
+    contains[_, _, _, _].
+    contains[_, _, _, _, _].
+    getBox[_, _].
+    getCurrentPoint[_, _].
+    getRenderer[_, _].
+    isNull[_, _].
+    moveToPoint[_, _, _].
+    moveToPoint[_, _, _, _].
+    parent_class[_, _].
+    transform[_, _, _].
+  }.
+
+  addArc[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsPath:addArc[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  addArc[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- wxGraphicsPath:addArc[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  addArcToPoint[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsPath:addArcToPoint[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  addCircle[Arg0, Arg1, Arg2, Arg3, Out] :- wxGraphicsPath:addCircle[Arg0, Arg1, Arg2, Arg3, Out].
+
+  addCurveToPoint[Arg0, Arg1, Arg2, Arg3, Out] :- wxGraphicsPath:addCurveToPoint[Arg0, Arg1, Arg2, Arg3, Out].
+
+  addCurveToPoint[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- wxGraphicsPath:addCurveToPoint[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  addEllipse[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGraphicsPath:addEllipse[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  addLineToPoint[Arg0, Arg1, Out] :- wxGraphicsPath:addLineToPoint[Arg0, Arg1, Out].
+
+  addLineToPoint[Arg0, Arg1, Arg2, Out] :- wxGraphicsPath:addLineToPoint[Arg0, Arg1, Arg2, Out].
+
+  addPath[Arg0, Arg1, Out] :- wxGraphicsPath:addPath[Arg0, Arg1, Out].
+
+  addQuadCurveToPoint[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGraphicsPath:addQuadCurveToPoint[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  addRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGraphicsPath:addRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  addRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGraphicsPath:addRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  closeSubpath[Arg0, Out] :- wxGraphicsPath:closeSubpath[Arg0, Out].
+
+  contains[Arg0, Arg1, Out] :- wxGraphicsPath:contains[Arg0, Arg1, Out].
+
+  contains[Arg0, Arg1, Arg2, Out] :- wxGraphicsPath:contains[Arg0, Arg1, Arg2, Out].
+
+  contains[Arg0, Arg1, Arg2, Arg3, Out] :- wxGraphicsPath:contains[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getBox[Arg0, Out] :- wxGraphicsPath:getBox[Arg0, Out].
+
+  getCurrentPoint[Arg0, Out] :- wxGraphicsPath:getCurrentPoint[Arg0, Out].
+
+  getRenderer[Arg0, Out] :- wxGraphicsPath:getRenderer[Arg0, Out].
+
+  isNull[Arg0, Out] :- wxGraphicsPath:isNull[Arg0, Out].
+
+  moveToPoint[Arg0, Arg1, Out] :- wxGraphicsPath:moveToPoint[Arg0, Arg1, Out].
+
+  moveToPoint[Arg0, Arg1, Arg2, Out] :- wxGraphicsPath:moveToPoint[Arg0, Arg1, Arg2, Out].
+
+  parent_class[Arg0, Out] :- wxGraphicsPath:parent_class[Arg0, Out].
+
+  transform[Arg0, Arg1, Out] :- wxGraphicsPath:transform[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dtls_socket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dtls_socket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    accept[_, _, _, _].
+    close[_, _, _].
+    close_listen[_, _, _].
+    connect[_, _, _, _, _].
+    default_cb_info[_].
+    default_inet_values[_].
+    emulated_options[_].
+    emulated_options[_, _].
+    getopts[_, _, _, _].
+    getstat[_, _, _, _].
+    internal_inet_values[_].
+    listen[_, _, _].
+    peername[_, _, _].
+    port[_, _, _].
+    send[_, _, _, _].
+    setopts[_, _, _, _].
+    socket[_, _, _, _, _].
+    sockname[_, _, _].
+  }.
+
+  accept[Arg0, Arg1, Arg2, Out] :- dtls_socket:accept[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Arg1, Out] :- dtls_socket:close[Arg0, Arg1, Out].
+
+  close_listen[Arg0, Arg1, Out] :- dtls_socket:close_listen[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- dtls_socket:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  default_cb_info[Out] :- dtls_socket:default_cb_info[Out].
+
+  default_inet_values[Out] :- dtls_socket:default_inet_values[Out].
+
+  emulated_options[Out] :- dtls_socket:emulated_options[Out].
+
+  emulated_options[Arg0, Out] :- dtls_socket:emulated_options[Arg0, Out].
+
+  getopts[Arg0, Arg1, Arg2, Out] :- dtls_socket:getopts[Arg0, Arg1, Arg2, Out].
+
+  getstat[Arg0, Arg1, Arg2, Out] :- dtls_socket:getstat[Arg0, Arg1, Arg2, Out].
+
+  internal_inet_values[Out] :- dtls_socket:internal_inet_values[Out].
+
+  listen[Arg0, Arg1, Out] :- dtls_socket:listen[Arg0, Arg1, Out].
+
+  peername[Arg0, Arg1, Out] :- dtls_socket:peername[Arg0, Arg1, Out].
+
+  port[Arg0, Arg1, Out] :- dtls_socket:port[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- dtls_socket:send[Arg0, Arg1, Arg2, Out].
+
+  setopts[Arg0, Arg1, Arg2, Out] :- dtls_socket:setopts[Arg0, Arg1, Arg2, Out].
+
+  socket[Arg0, Arg1, Arg2, Arg3, Out] :- dtls_socket:socket[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sockname[Arg0, Arg1, Out] :- dtls_socket:sockname[Arg0, Arg1, Out].
+
+}.

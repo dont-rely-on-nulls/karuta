@@ -1,0 +1,12 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_wx_view] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_wx_view, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    start[_, _, _].
+  }.
+
+  start[Arg0, Arg1, Out] :- dbg_wx_view:start[Arg0, Arg1, Out].
+
+}.

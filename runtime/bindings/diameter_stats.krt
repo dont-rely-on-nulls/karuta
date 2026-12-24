@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_stats] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_stats, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    code_change[_, _, _, _].
+    flush[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    incr[_, _].
+    incr[_, _, _, _].
+    init[_, _].
+    read[_, _].
+    reg[_, _].
+    reg[_, _, _].
+    start_link[_].
+    state[_].
+    sum[_, _].
+    terminate[_, _, _].
+    uptime[_].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- diameter_stats:code_change[Arg0, Arg1, Arg2, Out].
+
+  flush[Arg0, Out] :- diameter_stats:flush[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- diameter_stats:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- diameter_stats:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- diameter_stats:handle_info[Arg0, Arg1, Out].
+
+  incr[Arg0, Out] :- diameter_stats:incr[Arg0, Out].
+
+  incr[Arg0, Arg1, Arg2, Out] :- diameter_stats:incr[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- diameter_stats:init[Arg0, Out].
+
+  read[Arg0, Out] :- diameter_stats:read[Arg0, Out].
+
+  reg[Arg0, Out] :- diameter_stats:reg[Arg0, Out].
+
+  reg[Arg0, Arg1, Out] :- diameter_stats:reg[Arg0, Arg1, Out].
+
+  start_link[Out] :- diameter_stats:start_link[Out].
+
+  state[Out] :- diameter_stats:state[Out].
+
+  sum[Arg0, Out] :- diameter_stats:sum[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- diameter_stats:terminate[Arg0, Arg1, Out].
+
+  uptime[Out] :- diameter_stats:uptime[Out].
+
+}.

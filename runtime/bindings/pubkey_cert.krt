@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pubkey_cert] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pubkey_cert, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    apply_fun[_, _, _, _, _, _].
+    cert_auth_key_id[_, _].
+    distribution_points[_, _].
+    extensions_list[_, _].
+    gen_test_certs[_, _].
+    init_validation_state[_, _, _, _].
+    is_fixed_dh_cert[_, _].
+    is_issuer[_, _, _].
+    is_self_signed[_, _].
+    issuer_id[_, _, _].
+    match_name[_, _, _, _].
+    normalize_general_name[_, _].
+    prepare_for_next_cert[_, _, _].
+    root_cert[_, _, _].
+    select_extension[_, _, _].
+    subject_id[_, _].
+    time_str_2_gregorian_sec[_, _].
+    validate_extensions[_, _, _, _, _].
+    validate_issuer[_, _, _, _, _].
+    validate_names[_, _, _, _, _, _, _].
+    validate_signature[_, _, _, _, _, _, _].
+    validate_time[_, _, _, _].
+    verify_data[_, _].
+    verify_fun[_, _, _, _, _].
+    x509_pkix_sign_types[_, _].
+  }.
+
+  apply_fun[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- pubkey_cert:apply_fun[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  cert_auth_key_id[Arg0, Out] :- pubkey_cert:cert_auth_key_id[Arg0, Out].
+
+  distribution_points[Arg0, Out] :- pubkey_cert:distribution_points[Arg0, Out].
+
+  extensions_list[Arg0, Out] :- pubkey_cert:extensions_list[Arg0, Out].
+
+  gen_test_certs[Arg0, Out] :- pubkey_cert:gen_test_certs[Arg0, Out].
+
+  init_validation_state[Arg0, Arg1, Arg2, Out] :- pubkey_cert:init_validation_state[Arg0, Arg1, Arg2, Out].
+
+  is_fixed_dh_cert[Arg0, Out] :- pubkey_cert:is_fixed_dh_cert[Arg0, Out].
+
+  is_issuer[Arg0, Arg1, Out] :- pubkey_cert:is_issuer[Arg0, Arg1, Out].
+
+  is_self_signed[Arg0, Out] :- pubkey_cert:is_self_signed[Arg0, Out].
+
+  issuer_id[Arg0, Arg1, Out] :- pubkey_cert:issuer_id[Arg0, Arg1, Out].
+
+  match_name[Arg0, Arg1, Arg2, Out] :- pubkey_cert:match_name[Arg0, Arg1, Arg2, Out].
+
+  normalize_general_name[Arg0, Out] :- pubkey_cert:normalize_general_name[Arg0, Out].
+
+  prepare_for_next_cert[Arg0, Arg1, Out] :- pubkey_cert:prepare_for_next_cert[Arg0, Arg1, Out].
+
+  root_cert[Arg0, Arg1, Out] :- pubkey_cert:root_cert[Arg0, Arg1, Out].
+
+  select_extension[Arg0, Arg1, Out] :- pubkey_cert:select_extension[Arg0, Arg1, Out].
+
+  subject_id[Arg0, Out] :- pubkey_cert:subject_id[Arg0, Out].
+
+  time_str_2_gregorian_sec[Arg0, Out] :- pubkey_cert:time_str_2_gregorian_sec[Arg0, Out].
+
+  validate_extensions[Arg0, Arg1, Arg2, Arg3, Out] :- pubkey_cert:validate_extensions[Arg0, Arg1, Arg2, Arg3, Out].
+
+  validate_issuer[Arg0, Arg1, Arg2, Arg3, Out] :- pubkey_cert:validate_issuer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  validate_names[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- pubkey_cert:validate_names[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  validate_signature[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- pubkey_cert:validate_signature[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  validate_time[Arg0, Arg1, Arg2, Out] :- pubkey_cert:validate_time[Arg0, Arg1, Arg2, Out].
+
+  verify_data[Arg0, Out] :- pubkey_cert:verify_data[Arg0, Out].
+
+  verify_fun[Arg0, Arg1, Arg2, Arg3, Out] :- pubkey_cert:verify_fun[Arg0, Arg1, Arg2, Arg3, Out].
+
+  x509_pkix_sign_types[Arg0, Out] :- pubkey_cert:x509_pkix_sign_types[Arg0, Out].
+
+}.

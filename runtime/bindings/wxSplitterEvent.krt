@@ -1,0 +1,90 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxSplitterEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxSplitterEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    allow[_, _].
+    getClientData[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getSashPosition[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    getWindowBeingRemoved[_, _].
+    getX[_, _].
+    getY[_, _].
+    isAllowed[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setSashPosition[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+    veto[_, _].
+  }.
+
+  allow[Arg0, Out] :- wxSplitterEvent:allow[Arg0, Out].
+
+  getClientData[Arg0, Out] :- wxSplitterEvent:getClientData[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxSplitterEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxSplitterEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxSplitterEvent:getInt[Arg0, Out].
+
+  getSashPosition[Arg0, Out] :- wxSplitterEvent:getSashPosition[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxSplitterEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxSplitterEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxSplitterEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxSplitterEvent:getTimestamp[Arg0, Out].
+
+  getWindowBeingRemoved[Arg0, Out] :- wxSplitterEvent:getWindowBeingRemoved[Arg0, Out].
+
+  getX[Arg0, Out] :- wxSplitterEvent:getX[Arg0, Out].
+
+  getY[Arg0, Out] :- wxSplitterEvent:getY[Arg0, Out].
+
+  isAllowed[Arg0, Out] :- wxSplitterEvent:isAllowed[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxSplitterEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxSplitterEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxSplitterEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxSplitterEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxSplitterEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxSplitterEvent:setInt[Arg0, Arg1, Out].
+
+  setSashPosition[Arg0, Arg1, Out] :- wxSplitterEvent:setSashPosition[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxSplitterEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxSplitterEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxSplitterEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxSplitterEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxSplitterEvent:stopPropagation[Arg0, Out].
+
+  veto[Arg0, Out] :- wxSplitterEvent:veto[Arg0, Out].
+
+}.

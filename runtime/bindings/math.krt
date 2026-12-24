@@ -1,0 +1,87 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[math] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[math, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    acos[_, _].
+    acosh[_, _].
+    asin[_, _].
+    asinh[_, _].
+    atan[_, _].
+    atan2[_, _, _].
+    atanh[_, _].
+    ceil[_, _].
+    cos[_, _].
+    cosh[_, _].
+    erf[_, _].
+    erfc[_, _].
+    exp[_, _].
+    floor[_, _].
+    fmod[_, _, _].
+    log[_, _].
+    log10[_, _].
+    log2[_, _].
+    pi[_].
+    pow[_, _, _].
+    sin[_, _].
+    sinh[_, _].
+    sqrt[_, _].
+    tan[_, _].
+    tanh[_, _].
+    tau[_].
+  }.
+
+  acos[Arg0, Out] :- math:acos[Arg0, Out].
+
+  acosh[Arg0, Out] :- math:acosh[Arg0, Out].
+
+  asin[Arg0, Out] :- math:asin[Arg0, Out].
+
+  asinh[Arg0, Out] :- math:asinh[Arg0, Out].
+
+  atan[Arg0, Out] :- math:atan[Arg0, Out].
+
+  atan2[Arg0, Arg1, Out] :- math:atan2[Arg0, Arg1, Out].
+
+  atanh[Arg0, Out] :- math:atanh[Arg0, Out].
+
+  ceil[Arg0, Out] :- math:ceil[Arg0, Out].
+
+  cos[Arg0, Out] :- math:cos[Arg0, Out].
+
+  cosh[Arg0, Out] :- math:cosh[Arg0, Out].
+
+  erf[Arg0, Out] :- math:erf[Arg0, Out].
+
+  erfc[Arg0, Out] :- math:erfc[Arg0, Out].
+
+  exp[Arg0, Out] :- math:exp[Arg0, Out].
+
+  floor[Arg0, Out] :- math:floor[Arg0, Out].
+
+  fmod[Arg0, Arg1, Out] :- math:fmod[Arg0, Arg1, Out].
+
+  log[Arg0, Out] :- math:log[Arg0, Out].
+
+  log10[Arg0, Out] :- math:log10[Arg0, Out].
+
+  log2[Arg0, Out] :- math:log2[Arg0, Out].
+
+  pi[Out] :- math:pi[Out].
+
+  pow[Arg0, Arg1, Out] :- math:pow[Arg0, Arg1, Out].
+
+  sin[Arg0, Out] :- math:sin[Arg0, Out].
+
+  sinh[Arg0, Out] :- math:sinh[Arg0, Out].
+
+  sqrt[Arg0, Out] :- math:sqrt[Arg0, Out].
+
+  tan[Arg0, Out] :- math:tan[Arg0, Out].
+
+  tanh[Arg0, Out] :- math:tanh[Arg0, Out].
+
+  tau[Out] :- math:tau[Out].
+
+}.

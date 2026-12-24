@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_app] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_app, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    convert_config[_].
+    convert_config[_, _].
+    start[_, _].
+  }.
+
+  convert_config[Out] :- snmpa_app:convert_config[Out].
+
+  convert_config[Arg0, Out] :- snmpa_app:convert_config[Arg0, Out].
+
+  start[Arg0, Out] :- snmpa_app:start[Arg0, Out].
+
+}.

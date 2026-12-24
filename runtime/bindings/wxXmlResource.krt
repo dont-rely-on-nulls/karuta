@@ -1,0 +1,105 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxXmlResource] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxXmlResource, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    attachUnknownControl[_, _, _, _].
+    attachUnknownControl[_, _, _, _, _].
+    clearHandlers[_, _].
+    compareVersion[_, _, _, _, _, _].
+    destroy[_, _].
+    get[_].
+    getFlags[_, _].
+    getVersion[_, _].
+    getXRCID[_, _].
+    getXRCID[_, _, _].
+    initAllHandlers[_, _].
+    load[_, _, _].
+    loadBitmap[_, _, _].
+    loadDialog[_, _, _, _].
+    loadDialog[_, _, _, _, _].
+    loadFrame[_, _, _, _].
+    loadFrame[_, _, _, _, _].
+    loadIcon[_, _, _].
+    loadMenu[_, _, _].
+    loadMenuBar[_, _, _].
+    loadMenuBar[_, _, _, _].
+    loadPanel[_, _, _, _].
+    loadPanel[_, _, _, _, _].
+    loadToolBar[_, _, _, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    parent_class[_, _].
+    set[_, _].
+    setFlags[_, _, _].
+    unload[_, _, _].
+    xrcctrl[_, _, _, _].
+  }.
+
+  attachUnknownControl[Arg0, Arg1, Arg2, Out] :- wxXmlResource:attachUnknownControl[Arg0, Arg1, Arg2, Out].
+
+  attachUnknownControl[Arg0, Arg1, Arg2, Arg3, Out] :- wxXmlResource:attachUnknownControl[Arg0, Arg1, Arg2, Arg3, Out].
+
+  clearHandlers[Arg0, Out] :- wxXmlResource:clearHandlers[Arg0, Out].
+
+  compareVersion[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxXmlResource:compareVersion[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  destroy[Arg0, Out] :- wxXmlResource:destroy[Arg0, Out].
+
+  get[Out] :- wxXmlResource:get[Out].
+
+  getFlags[Arg0, Out] :- wxXmlResource:getFlags[Arg0, Out].
+
+  getVersion[Arg0, Out] :- wxXmlResource:getVersion[Arg0, Out].
+
+  getXRCID[Arg0, Out] :- wxXmlResource:getXRCID[Arg0, Out].
+
+  getXRCID[Arg0, Arg1, Out] :- wxXmlResource:getXRCID[Arg0, Arg1, Out].
+
+  initAllHandlers[Arg0, Out] :- wxXmlResource:initAllHandlers[Arg0, Out].
+
+  load[Arg0, Arg1, Out] :- wxXmlResource:load[Arg0, Arg1, Out].
+
+  loadBitmap[Arg0, Arg1, Out] :- wxXmlResource:loadBitmap[Arg0, Arg1, Out].
+
+  loadDialog[Arg0, Arg1, Arg2, Out] :- wxXmlResource:loadDialog[Arg0, Arg1, Arg2, Out].
+
+  loadDialog[Arg0, Arg1, Arg2, Arg3, Out] :- wxXmlResource:loadDialog[Arg0, Arg1, Arg2, Arg3, Out].
+
+  loadFrame[Arg0, Arg1, Arg2, Out] :- wxXmlResource:loadFrame[Arg0, Arg1, Arg2, Out].
+
+  loadFrame[Arg0, Arg1, Arg2, Arg3, Out] :- wxXmlResource:loadFrame[Arg0, Arg1, Arg2, Arg3, Out].
+
+  loadIcon[Arg0, Arg1, Out] :- wxXmlResource:loadIcon[Arg0, Arg1, Out].
+
+  loadMenu[Arg0, Arg1, Out] :- wxXmlResource:loadMenu[Arg0, Arg1, Out].
+
+  loadMenuBar[Arg0, Arg1, Out] :- wxXmlResource:loadMenuBar[Arg0, Arg1, Out].
+
+  loadMenuBar[Arg0, Arg1, Arg2, Out] :- wxXmlResource:loadMenuBar[Arg0, Arg1, Arg2, Out].
+
+  loadPanel[Arg0, Arg1, Arg2, Out] :- wxXmlResource:loadPanel[Arg0, Arg1, Arg2, Out].
+
+  loadPanel[Arg0, Arg1, Arg2, Arg3, Out] :- wxXmlResource:loadPanel[Arg0, Arg1, Arg2, Arg3, Out].
+
+  loadToolBar[Arg0, Arg1, Arg2, Out] :- wxXmlResource:loadToolBar[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- wxXmlResource:new[Out].
+
+  new[Arg0, Out] :- wxXmlResource:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxXmlResource:new[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxXmlResource:parent_class[Arg0, Out].
+
+  set[Arg0, Out] :- wxXmlResource:set[Arg0, Out].
+
+  setFlags[Arg0, Arg1, Out] :- wxXmlResource:setFlags[Arg0, Arg1, Out].
+
+  unload[Arg0, Arg1, Out] :- wxXmlResource:unload[Arg0, Arg1, Out].
+
+  xrcctrl[Arg0, Arg1, Arg2, Out] :- wxXmlResource:xrcctrl[Arg0, Arg1, Arg2, Out].
+
+}.

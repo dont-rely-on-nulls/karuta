@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_callgraph] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_callgraph, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    add_edges[_, _, _].
+    add_edges[_, _, _, _].
+    all_nodes[_, _].
+    delete[_, _].
+    finalize[_, _].
+    get_depends_on[_, _, _].
+    in_neighbours[_, _, _].
+    is_escaping[_, _, _].
+    is_self_rec[_, _, _].
+    lookup_call_site[_, _, _].
+    lookup_label[_, _, _].
+    lookup_letrec[_, _, _].
+    lookup_name[_, _, _].
+    lookup_rec_var[_, _, _].
+    merge_module_deps[_, _, _].
+    mod_deps_to_dot[_, _, _].
+    mod_deps_to_ps[_, _, _, _].
+    module_call_deps[_, _].
+    module_postorder_from_funs[_, _, _].
+    modules[_, _].
+    new[_].
+    non_local_calls[_, _].
+    remove_external[_, _].
+    reset_from_funs[_, _, _].
+    scan_core_tree[_, _, _].
+    strip_module_deps[_, _, _].
+    to_dot[_, _, _].
+    to_ps[_, _, _, _].
+  }.
+
+  add_edges[Arg0, Arg1, Out] :- dialyzer_callgraph:add_edges[Arg0, Arg1, Out].
+
+  add_edges[Arg0, Arg1, Arg2, Out] :- dialyzer_callgraph:add_edges[Arg0, Arg1, Arg2, Out].
+
+  all_nodes[Arg0, Out] :- dialyzer_callgraph:all_nodes[Arg0, Out].
+
+  delete[Arg0, Out] :- dialyzer_callgraph:delete[Arg0, Out].
+
+  finalize[Arg0, Out] :- dialyzer_callgraph:finalize[Arg0, Out].
+
+  get_depends_on[Arg0, Arg1, Out] :- dialyzer_callgraph:get_depends_on[Arg0, Arg1, Out].
+
+  in_neighbours[Arg0, Arg1, Out] :- dialyzer_callgraph:in_neighbours[Arg0, Arg1, Out].
+
+  is_escaping[Arg0, Arg1, Out] :- dialyzer_callgraph:is_escaping[Arg0, Arg1, Out].
+
+  is_self_rec[Arg0, Arg1, Out] :- dialyzer_callgraph:is_self_rec[Arg0, Arg1, Out].
+
+  lookup_call_site[Arg0, Arg1, Out] :- dialyzer_callgraph:lookup_call_site[Arg0, Arg1, Out].
+
+  lookup_label[Arg0, Arg1, Out] :- dialyzer_callgraph:lookup_label[Arg0, Arg1, Out].
+
+  lookup_letrec[Arg0, Arg1, Out] :- dialyzer_callgraph:lookup_letrec[Arg0, Arg1, Out].
+
+  lookup_name[Arg0, Arg1, Out] :- dialyzer_callgraph:lookup_name[Arg0, Arg1, Out].
+
+  lookup_rec_var[Arg0, Arg1, Out] :- dialyzer_callgraph:lookup_rec_var[Arg0, Arg1, Out].
+
+  merge_module_deps[Arg0, Arg1, Out] :- dialyzer_callgraph:merge_module_deps[Arg0, Arg1, Out].
+
+  mod_deps_to_dot[Arg0, Arg1, Out] :- dialyzer_callgraph:mod_deps_to_dot[Arg0, Arg1, Out].
+
+  mod_deps_to_ps[Arg0, Arg1, Arg2, Out] :- dialyzer_callgraph:mod_deps_to_ps[Arg0, Arg1, Arg2, Out].
+
+  module_call_deps[Arg0, Out] :- dialyzer_callgraph:module_call_deps[Arg0, Out].
+
+  module_postorder_from_funs[Arg0, Arg1, Out] :- dialyzer_callgraph:module_postorder_from_funs[Arg0, Arg1, Out].
+
+  modules[Arg0, Out] :- dialyzer_callgraph:modules[Arg0, Out].
+
+  new[Out] :- dialyzer_callgraph:new[Out].
+
+  non_local_calls[Arg0, Out] :- dialyzer_callgraph:non_local_calls[Arg0, Out].
+
+  remove_external[Arg0, Out] :- dialyzer_callgraph:remove_external[Arg0, Out].
+
+  reset_from_funs[Arg0, Arg1, Out] :- dialyzer_callgraph:reset_from_funs[Arg0, Arg1, Out].
+
+  scan_core_tree[Arg0, Arg1, Out] :- dialyzer_callgraph:scan_core_tree[Arg0, Arg1, Out].
+
+  strip_module_deps[Arg0, Arg1, Out] :- dialyzer_callgraph:strip_module_deps[Arg0, Arg1, Out].
+
+  to_dot[Arg0, Arg1, Out] :- dialyzer_callgraph:to_dot[Arg0, Arg1, Out].
+
+  to_ps[Arg0, Arg1, Arg2, Out] :- dialyzer_callgraph:to_ps[Arg0, Arg1, Arg2, Out].
+
+}.

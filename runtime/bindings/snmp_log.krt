@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_log] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_log, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    change_size[_, _, _].
+    close[_, _].
+    create[_, _, _, _, _].
+    create[_, _, _, _, _, _].
+    create[_, _, _, _, _, _, _].
+    downgrade[_, _].
+    info[_, _].
+    log[_, _, _, _].
+    log[_, _, _, _, _].
+    log_to_io[_, _, _, _, _].
+    log_to_io[_, _, _, _, _, _].
+    log_to_io[_, _, _, _, _, _, _].
+    log_to_io[_, _, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _, _, _].
+    open[_, _].
+    open[_, _, _].
+    sync[_, _].
+    upgrade[_, _].
+    upgrade[_, _, _].
+    validate[_, _].
+    validate[_, _, _].
+  }.
+
+  change_size[Arg0, Arg1, Out] :- snmp_log:change_size[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- snmp_log:close[Arg0, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_log:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_log:create[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_log:create[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  downgrade[Arg0, Out] :- snmp_log:downgrade[Arg0, Out].
+
+  info[Arg0, Out] :- snmp_log:info[Arg0, Out].
+
+  log[Arg0, Arg1, Arg2, Out] :- snmp_log:log[Arg0, Arg1, Arg2, Out].
+
+  log[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_log:log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_log:log_to_io[Arg0, Arg1, Arg2, Arg3, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_log:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_log:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmp_log:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_log:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_log:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmp_log:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmp_log:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  open[Arg0, Out] :- snmp_log:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- snmp_log:open[Arg0, Arg1, Out].
+
+  sync[Arg0, Out] :- snmp_log:sync[Arg0, Out].
+
+  upgrade[Arg0, Out] :- snmp_log:upgrade[Arg0, Out].
+
+  upgrade[Arg0, Arg1, Out] :- snmp_log:upgrade[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- snmp_log:validate[Arg0, Out].
+
+  validate[Arg0, Arg1, Out] :- snmp_log:validate[Arg0, Arg1, Out].
+
+}.

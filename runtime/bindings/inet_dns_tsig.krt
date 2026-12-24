@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_dns_tsig] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_dns_tsig, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    init[_, _].
+    sign[_, _, _].
+    sign[_, _, _, _].
+    verify[_, _, _, _].
+  }.
+
+  init[Arg0, Out] :- inet_dns_tsig:init[Arg0, Out].
+
+  sign[Arg0, Arg1, Out] :- inet_dns_tsig:sign[Arg0, Arg1, Out].
+
+  sign[Arg0, Arg1, Arg2, Out] :- inet_dns_tsig:sign[Arg0, Arg1, Arg2, Out].
+
+  verify[Arg0, Arg1, Arg2, Out] :- inet_dns_tsig:verify[Arg0, Arg1, Arg2, Out].
+
+}.

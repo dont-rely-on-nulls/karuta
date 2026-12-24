@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[compile] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[compile, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    compile[_, _, _, _].
+    compile_abstr[_, _, _, _].
+    compile_asm[_, _, _, _].
+    compile_core[_, _, _, _].
+    env_compiler_options[_].
+    file[_, _].
+    file[_, _, _].
+    format_error[_, _].
+    forms[_, _].
+    forms[_, _, _].
+    noenv_file[_, _, _].
+    noenv_forms[_, _, _].
+    noenv_output_generated[_, _].
+    options[_].
+    output_generated[_, _].
+    run_sub_passes[_, _, _].
+  }.
+
+  compile[Arg0, Arg1, Arg2, Out] :- compile:compile[Arg0, Arg1, Arg2, Out].
+
+  compile_abstr[Arg0, Arg1, Arg2, Out] :- compile:compile_abstr[Arg0, Arg1, Arg2, Out].
+
+  compile_asm[Arg0, Arg1, Arg2, Out] :- compile:compile_asm[Arg0, Arg1, Arg2, Out].
+
+  compile_core[Arg0, Arg1, Arg2, Out] :- compile:compile_core[Arg0, Arg1, Arg2, Out].
+
+  env_compiler_options[Out] :- compile:env_compiler_options[Out].
+
+  file[Arg0, Out] :- compile:file[Arg0, Out].
+
+  file[Arg0, Arg1, Out] :- compile:file[Arg0, Arg1, Out].
+
+  format_error[Arg0, Out] :- compile:format_error[Arg0, Out].
+
+  forms[Arg0, Out] :- compile:forms[Arg0, Out].
+
+  forms[Arg0, Arg1, Out] :- compile:forms[Arg0, Arg1, Out].
+
+  noenv_file[Arg0, Arg1, Out] :- compile:noenv_file[Arg0, Arg1, Out].
+
+  noenv_forms[Arg0, Arg1, Out] :- compile:noenv_forms[Arg0, Arg1, Out].
+
+  noenv_output_generated[Arg0, Out] :- compile:noenv_output_generated[Arg0, Out].
+
+  options[Out] :- compile:options[Out].
+
+  output_generated[Arg0, Out] :- compile:output_generated[Arg0, Out].
+
+  run_sub_passes[Arg0, Arg1, Out] :- compile:run_sub_passes[Arg0, Arg1, Out].
+
+}.

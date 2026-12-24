@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_socket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_socket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    close[_, _, _].
+    deliver[_, _, _, _].
+    peername[_, _, _].
+    resolve[_].
+  }.
+
+  close[Arg0, Arg1, Out] :- httpd_socket:close[Arg0, Arg1, Out].
+
+  deliver[Arg0, Arg1, Arg2, Out] :- httpd_socket:deliver[Arg0, Arg1, Arg2, Out].
+
+  peername[Arg0, Arg1, Out] :- httpd_socket:peername[Arg0, Arg1, Out].
+
+  resolve[Out] :- httpd_socket:resolve[Out].
+
+}.

@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[reltool_fgraph] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[reltool_fgraph, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/reltool-1.0.1/ebin"]] {
+    add[_, _, _, _].
+    del[_, _, _].
+    foldl[_, _, _, _].
+    foreach[_, _, _].
+    get[_, _, _].
+    is_defined[_, _, _].
+    map[_, _, _].
+    mapfoldl[_, _, _, _].
+    new[_].
+    set[_, _, _, _].
+    size[_, _].
+    step[_, _, _].
+    step[_, _, _, _].
+  }.
+
+  add[Arg0, Arg1, Arg2, Out] :- reltool_fgraph:add[Arg0, Arg1, Arg2, Out].
+
+  del[Arg0, Arg1, Out] :- reltool_fgraph:del[Arg0, Arg1, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- reltool_fgraph:foldl[Arg0, Arg1, Arg2, Out].
+
+  foreach[Arg0, Arg1, Out] :- reltool_fgraph:foreach[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Out] :- reltool_fgraph:get[Arg0, Arg1, Out].
+
+  is_defined[Arg0, Arg1, Out] :- reltool_fgraph:is_defined[Arg0, Arg1, Out].
+
+  map[Arg0, Arg1, Out] :- reltool_fgraph:map[Arg0, Arg1, Out].
+
+  mapfoldl[Arg0, Arg1, Arg2, Out] :- reltool_fgraph:mapfoldl[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- reltool_fgraph:new[Out].
+
+  set[Arg0, Arg1, Arg2, Out] :- reltool_fgraph:set[Arg0, Arg1, Arg2, Out].
+
+  size[Arg0, Out] :- reltool_fgraph:size[Arg0, Out].
+
+  step[Arg0, Arg1, Out] :- reltool_fgraph:step[Arg0, Arg1, Out].
+
+  step[Arg0, Arg1, Arg2, Out] :- reltool_fgraph:step[Arg0, Arg1, Arg2, Out].
+
+}.

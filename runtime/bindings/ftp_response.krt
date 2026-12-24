@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ftp_response] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ftp_response, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ftp-1.2.3/ebin"]] {
+    error_string[_, _].
+    interpret[_, _].
+    parse_lines[_, _, _, _].
+  }.
+
+  error_string[Arg0, Out] :- ftp_response:error_string[Arg0, Out].
+
+  interpret[Arg0, Out] :- ftp_response:interpret[Arg0, Out].
+
+  parse_lines[Arg0, Arg1, Arg2, Out] :- ftp_response:parse_lines[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[crypto_ec_curves] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[crypto_ec_curves, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/crypto-5.5.3.2/ebin"]] {
+    curve[_, _].
+    curve_with_name[_, _].
+    curves[_].
+  }.
+
+  curve[Arg0, Out] :- crypto_ec_curves:curve[Arg0, Out].
+
+  curve_with_name[Arg0, Out] :- crypto_ec_curves:curve_with_name[Arg0, Out].
+
+  curves[Out] :- crypto_ec_curves:curves[Out].
+
+}.

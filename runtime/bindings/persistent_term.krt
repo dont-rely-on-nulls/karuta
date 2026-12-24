@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[persistent_term] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[persistent_term, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    erase[_, _].
+    get[_].
+    get[_, _].
+    get[_, _, _].
+    info[_].
+    put[_, _, _].
+  }.
+
+  erase[Arg0, Out] :- persistent_term:erase[Arg0, Out].
+
+  get[Out] :- persistent_term:get[Out].
+
+  get[Arg0, Out] :- persistent_term:get[Arg0, Out].
+
+  get[Arg0, Arg1, Out] :- persistent_term:get[Arg0, Arg1, Out].
+
+  info[Out] :- persistent_term:info[Out].
+
+  put[Arg0, Arg1, Out] :- persistent_term:put[Arg0, Arg1, Out].
+
+}.

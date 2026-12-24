@@ -1,0 +1,102 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_service] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_service, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    await_service_cleanup[_, _].
+    call_module[_, _, _, _].
+    code_change[_, _, _, _].
+    find_incoming_app[_, _, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_, _, _].
+    init[_, _].
+    notify[_, _, _].
+    peer_info[_, _].
+    pick_peer[_, _, _, _].
+    services[_].
+    services[_, _].
+    start[_, _].
+    start_link[_, _].
+    start_transport[_, _, _].
+    state[_, _].
+    stop[_, _].
+    stop_transport[_, _, _].
+    subscribe[_, _].
+    subscriptions[_].
+    subscriptions[_, _].
+    terminate[_, _, _].
+    unsubscribe[_, _].
+    uptime[_, _].
+    which_connections[_].
+    which_connections[_, _].
+    which_watchdogs[_].
+    which_watchdogs[_, _].
+    whois[_, _].
+  }.
+
+  await_service_cleanup[Arg0, Out] :- diameter_service:await_service_cleanup[Arg0, Out].
+
+  call_module[Arg0, Arg1, Arg2, Out] :- diameter_service:call_module[Arg0, Arg1, Arg2, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- diameter_service:code_change[Arg0, Arg1, Arg2, Out].
+
+  find_incoming_app[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_service:find_incoming_app[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- diameter_service:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- diameter_service:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- diameter_service:handle_info[Arg0, Arg1, Out].
+
+  info[Arg0, Arg1, Out] :- diameter_service:info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- diameter_service:init[Arg0, Out].
+
+  notify[Arg0, Arg1, Out] :- diameter_service:notify[Arg0, Arg1, Out].
+
+  peer_info[Arg0, Out] :- diameter_service:peer_info[Arg0, Out].
+
+  pick_peer[Arg0, Arg1, Arg2, Out] :- diameter_service:pick_peer[Arg0, Arg1, Arg2, Out].
+
+  services[Out] :- diameter_service:services[Out].
+
+  services[Arg0, Out] :- diameter_service:services[Arg0, Out].
+
+  start[Arg0, Out] :- diameter_service:start[Arg0, Out].
+
+  start_link[Arg0, Out] :- diameter_service:start_link[Arg0, Out].
+
+  start_transport[Arg0, Arg1, Out] :- diameter_service:start_transport[Arg0, Arg1, Out].
+
+  state[Arg0, Out] :- diameter_service:state[Arg0, Out].
+
+  stop[Arg0, Out] :- diameter_service:stop[Arg0, Out].
+
+  stop_transport[Arg0, Arg1, Out] :- diameter_service:stop_transport[Arg0, Arg1, Out].
+
+  subscribe[Arg0, Out] :- diameter_service:subscribe[Arg0, Out].
+
+  subscriptions[Out] :- diameter_service:subscriptions[Out].
+
+  subscriptions[Arg0, Out] :- diameter_service:subscriptions[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- diameter_service:terminate[Arg0, Arg1, Out].
+
+  unsubscribe[Arg0, Out] :- diameter_service:unsubscribe[Arg0, Out].
+
+  uptime[Arg0, Out] :- diameter_service:uptime[Arg0, Out].
+
+  which_connections[Out] :- diameter_service:which_connections[Out].
+
+  which_connections[Arg0, Out] :- diameter_service:which_connections[Arg0, Out].
+
+  which_watchdogs[Out] :- diameter_service:which_watchdogs[Out].
+
+  which_watchdogs[Arg0, Out] :- diameter_service:which_watchdogs[Arg0, Out].
+
+  whois[Arg0, Out] :- diameter_service:whois[Arg0, Out].
+
+}.

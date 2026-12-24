@@ -1,0 +1,96 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[shell] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[shell, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    catch_exception[_, _].
+    default_multiline_prompt[_, _].
+    erl_pp_format_func[_, _].
+    format_shell_func[_, _].
+    get_function[_, _, _].
+    get_state[_].
+    history[_, _].
+    inverted_space_prompt[_, _].
+    local_allowed[_, _, _, _].
+    local_func[_].
+    local_func[_, _].
+    multiline_prompt_func[_, _].
+    non_local_allowed[_, _, _, _].
+    prompt_func[_, _].
+    prompt_width[_, _].
+    prompt_width[_, _, _].
+    read_and_add_records[_, _, _, _, _, _].
+    results[_, _].
+    server[_, _].
+    server[_, _, _].
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    start_interactive[_].
+    start_interactive[_, _].
+    start_restricted[_, _].
+    stop_restricted[_].
+    strings[_, _].
+    whereis[_].
+  }.
+
+  catch_exception[Arg0, Out] :- shell:catch_exception[Arg0, Out].
+
+  default_multiline_prompt[Arg0, Out] :- shell:default_multiline_prompt[Arg0, Out].
+
+  erl_pp_format_func[Arg0, Out] :- shell:erl_pp_format_func[Arg0, Out].
+
+  format_shell_func[Arg0, Out] :- shell:format_shell_func[Arg0, Out].
+
+  get_function[Arg0, Arg1, Out] :- shell:get_function[Arg0, Arg1, Out].
+
+  get_state[Out] :- shell:get_state[Out].
+
+  history[Arg0, Out] :- shell:history[Arg0, Out].
+
+  inverted_space_prompt[Arg0, Out] :- shell:inverted_space_prompt[Arg0, Out].
+
+  local_allowed[Arg0, Arg1, Arg2, Out] :- shell:local_allowed[Arg0, Arg1, Arg2, Out].
+
+  local_func[Out] :- shell:local_func[Out].
+
+  local_func[Arg0, Out] :- shell:local_func[Arg0, Out].
+
+  multiline_prompt_func[Arg0, Out] :- shell:multiline_prompt_func[Arg0, Out].
+
+  non_local_allowed[Arg0, Arg1, Arg2, Out] :- shell:non_local_allowed[Arg0, Arg1, Arg2, Out].
+
+  prompt_func[Arg0, Out] :- shell:prompt_func[Arg0, Out].
+
+  prompt_width[Arg0, Out] :- shell:prompt_width[Arg0, Out].
+
+  prompt_width[Arg0, Arg1, Out] :- shell:prompt_width[Arg0, Arg1, Out].
+
+  read_and_add_records[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- shell:read_and_add_records[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  results[Arg0, Out] :- shell:results[Arg0, Out].
+
+  server[Arg0, Out] :- shell:server[Arg0, Out].
+
+  server[Arg0, Arg1, Out] :- shell:server[Arg0, Arg1, Out].
+
+  start[Out] :- shell:start[Out].
+
+  start[Arg0, Out] :- shell:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- shell:start[Arg0, Arg1, Out].
+
+  start_interactive[Out] :- shell:start_interactive[Out].
+
+  start_interactive[Arg0, Out] :- shell:start_interactive[Arg0, Out].
+
+  start_restricted[Arg0, Out] :- shell:start_restricted[Arg0, Out].
+
+  stop_restricted[Out] :- shell:stop_restricted[Out].
+
+  strings[Arg0, Out] :- shell:strings[Arg0, Out].
+
+  whereis[Out] :- shell:whereis[Out].
+
+}.

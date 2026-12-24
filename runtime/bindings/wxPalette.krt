@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPalette] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPalette, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    create[_, _, _, _, _].
+    destroy[_, _].
+    getColoursCount[_, _].
+    getPixel[_, _, _, _, _].
+    getRGB[_, _, _].
+    isOk[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _, _].
+    ok[_, _].
+    parent_class[_, _].
+  }.
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxPalette:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  destroy[Arg0, Out] :- wxPalette:destroy[Arg0, Out].
+
+  getColoursCount[Arg0, Out] :- wxPalette:getColoursCount[Arg0, Out].
+
+  getPixel[Arg0, Arg1, Arg2, Arg3, Out] :- wxPalette:getPixel[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getRGB[Arg0, Arg1, Out] :- wxPalette:getRGB[Arg0, Arg1, Out].
+
+  isOk[Arg0, Out] :- wxPalette:isOk[Arg0, Out].
+
+  new[Out] :- wxPalette:new[Out].
+
+  new[Arg0, Out] :- wxPalette:new[Arg0, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxPalette:new[Arg0, Arg1, Arg2, Out].
+
+  ok[Arg0, Out] :- wxPalette:ok[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxPalette:parent_class[Arg0, Out].
+
+}.

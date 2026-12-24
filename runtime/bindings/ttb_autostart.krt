@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ttb_autostart] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ttb_autostart, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    code_change[_, _, _, _].
+    delete_config[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    read_config[_].
+    start_link[_].
+    terminate[_, _, _].
+    write_config[_, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- ttb_autostart:code_change[Arg0, Arg1, Arg2, Out].
+
+  delete_config[Out] :- ttb_autostart:delete_config[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ttb_autostart:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ttb_autostart:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ttb_autostart:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ttb_autostart:init[Arg0, Out].
+
+  read_config[Out] :- ttb_autostart:read_config[Out].
+
+  start_link[Out] :- ttb_autostart:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- ttb_autostart:terminate[Arg0, Arg1, Out].
+
+  write_config[Arg0, Out] :- ttb_autostart:write_config[Arg0, Out].
+
+}.

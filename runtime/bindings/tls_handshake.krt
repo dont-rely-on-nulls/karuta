@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_handshake] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_handshake, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    client_hello[_, _, _, _, _, _, _, _, _, _, _, _].
+    decode_handshake[_, _, _, _].
+    encode_handshake[_, _, _].
+    get_signature_ext[_, _, _, _].
+    get_tls_handshakes[_, _, _, _, _].
+    hello[_, _, _, _, _].
+    hello[_, _, _, _, _, _].
+    ocsp_nonce[_, _].
+  }.
+
+  client_hello[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- tls_handshake:client_hello[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  decode_handshake[Arg0, Arg1, Arg2, Out] :- tls_handshake:decode_handshake[Arg0, Arg1, Arg2, Out].
+
+  encode_handshake[Arg0, Arg1, Out] :- tls_handshake:encode_handshake[Arg0, Arg1, Out].
+
+  get_signature_ext[Arg0, Arg1, Arg2, Out] :- tls_handshake:get_signature_ext[Arg0, Arg1, Arg2, Out].
+
+  get_tls_handshakes[Arg0, Arg1, Arg2, Arg3, Out] :- tls_handshake:get_tls_handshakes[Arg0, Arg1, Arg2, Arg3, Out].
+
+  hello[Arg0, Arg1, Arg2, Arg3, Out] :- tls_handshake:hello[Arg0, Arg1, Arg2, Arg3, Out].
+
+  hello[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_handshake:hello[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  ocsp_nonce[Arg0, Out] :- tls_handshake:ocsp_nonce[Arg0, Out].
+
+}.

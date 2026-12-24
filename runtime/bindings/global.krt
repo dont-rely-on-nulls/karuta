@@ -1,0 +1,120 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[global] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[global, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    code_change[_, _, _, _].
+    del_lock[_, _].
+    del_lock[_, _, _].
+    disconnect[_].
+    get_locker[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_].
+    init[_, _].
+    notify_all_name[_, _, _, _].
+    random_exit_name[_, _, _, _].
+    random_notify_name[_, _, _, _].
+    re_register_name[_, _, _].
+    re_register_name[_, _, _, _].
+    register_name[_, _, _].
+    register_name[_, _, _, _].
+    register_name_external[_, _, _].
+    register_name_external[_, _, _, _].
+    registered_names[_].
+    resolve_it[_, _, _, _, _].
+    send[_, _, _].
+    set_lock[_, _].
+    set_lock[_, _, _].
+    set_lock[_, _, _, _].
+    start[_].
+    start_link[_].
+    stop[_].
+    sync[_].
+    sync[_, _].
+    terminate[_, _, _].
+    trans[_, _, _].
+    trans[_, _, _, _].
+    trans[_, _, _, _, _].
+    unregister_name[_, _].
+    unregister_name_external[_, _].
+    whereis_name[_, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- global:code_change[Arg0, Arg1, Arg2, Out].
+
+  del_lock[Arg0, Out] :- global:del_lock[Arg0, Out].
+
+  del_lock[Arg0, Arg1, Out] :- global:del_lock[Arg0, Arg1, Out].
+
+  disconnect[Out] :- global:disconnect[Out].
+
+  get_locker[Out] :- global:get_locker[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- global:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- global:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- global:handle_info[Arg0, Arg1, Out].
+
+  info[Out] :- global:info[Out].
+
+  init[Arg0, Out] :- global:init[Arg0, Out].
+
+  notify_all_name[Arg0, Arg1, Arg2, Out] :- global:notify_all_name[Arg0, Arg1, Arg2, Out].
+
+  random_exit_name[Arg0, Arg1, Arg2, Out] :- global:random_exit_name[Arg0, Arg1, Arg2, Out].
+
+  random_notify_name[Arg0, Arg1, Arg2, Out] :- global:random_notify_name[Arg0, Arg1, Arg2, Out].
+
+  re_register_name[Arg0, Arg1, Out] :- global:re_register_name[Arg0, Arg1, Out].
+
+  re_register_name[Arg0, Arg1, Arg2, Out] :- global:re_register_name[Arg0, Arg1, Arg2, Out].
+
+  register_name[Arg0, Arg1, Out] :- global:register_name[Arg0, Arg1, Out].
+
+  register_name[Arg0, Arg1, Arg2, Out] :- global:register_name[Arg0, Arg1, Arg2, Out].
+
+  register_name_external[Arg0, Arg1, Out] :- global:register_name_external[Arg0, Arg1, Out].
+
+  register_name_external[Arg0, Arg1, Arg2, Out] :- global:register_name_external[Arg0, Arg1, Arg2, Out].
+
+  registered_names[Out] :- global:registered_names[Out].
+
+  resolve_it[Arg0, Arg1, Arg2, Arg3, Out] :- global:resolve_it[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send[Arg0, Arg1, Out] :- global:send[Arg0, Arg1, Out].
+
+  set_lock[Arg0, Out] :- global:set_lock[Arg0, Out].
+
+  set_lock[Arg0, Arg1, Out] :- global:set_lock[Arg0, Arg1, Out].
+
+  set_lock[Arg0, Arg1, Arg2, Out] :- global:set_lock[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- global:start[Out].
+
+  start_link[Out] :- global:start_link[Out].
+
+  stop[Out] :- global:stop[Out].
+
+  sync[Out] :- global:sync[Out].
+
+  sync[Arg0, Out] :- global:sync[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- global:terminate[Arg0, Arg1, Out].
+
+  trans[Arg0, Arg1, Out] :- global:trans[Arg0, Arg1, Out].
+
+  trans[Arg0, Arg1, Arg2, Out] :- global:trans[Arg0, Arg1, Arg2, Out].
+
+  trans[Arg0, Arg1, Arg2, Arg3, Out] :- global:trans[Arg0, Arg1, Arg2, Arg3, Out].
+
+  unregister_name[Arg0, Out] :- global:unregister_name[Arg0, Out].
+
+  unregister_name_external[Arg0, Out] :- global:unregister_name_external[Arg0, Out].
+
+  whereis_name[Arg0, Out] :- global:whereis_name[Arg0, Out].
+
+}.

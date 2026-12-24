@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxSetCursorEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxSetCursorEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getCursor[_, _].
+    getId[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    getX[_, _].
+    getY[_, _].
+    hasCursor[_, _].
+    isCommandEvent[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setCursor[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getCursor[Arg0, Out] :- wxSetCursorEvent:getCursor[Arg0, Out].
+
+  getId[Arg0, Out] :- wxSetCursorEvent:getId[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxSetCursorEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxSetCursorEvent:getTimestamp[Arg0, Out].
+
+  getX[Arg0, Out] :- wxSetCursorEvent:getX[Arg0, Out].
+
+  getY[Arg0, Out] :- wxSetCursorEvent:getY[Arg0, Out].
+
+  hasCursor[Arg0, Out] :- wxSetCursorEvent:hasCursor[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxSetCursorEvent:isCommandEvent[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxSetCursorEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxSetCursorEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxSetCursorEvent:setCursor[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxSetCursorEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxSetCursorEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxSetCursorEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxSetCursorEvent:stopPropagation[Arg0, Out].
+
+}.

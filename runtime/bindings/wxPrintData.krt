@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPrintData] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPrintData, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getBin[_, _].
+    getCollate[_, _].
+    getColour[_, _].
+    getDuplex[_, _].
+    getNoCopies[_, _].
+    getOrientation[_, _].
+    getPaperId[_, _].
+    getPrinterName[_, _].
+    getQuality[_, _].
+    isOk[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setBin[_, _, _].
+    setCollate[_, _, _].
+    setColour[_, _, _].
+    setDuplex[_, _, _].
+    setNoCopies[_, _, _].
+    setOrientation[_, _, _].
+    setPaperId[_, _, _].
+    setPrinterName[_, _, _].
+    setQuality[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxPrintData:destroy[Arg0, Out].
+
+  getBin[Arg0, Out] :- wxPrintData:getBin[Arg0, Out].
+
+  getCollate[Arg0, Out] :- wxPrintData:getCollate[Arg0, Out].
+
+  getColour[Arg0, Out] :- wxPrintData:getColour[Arg0, Out].
+
+  getDuplex[Arg0, Out] :- wxPrintData:getDuplex[Arg0, Out].
+
+  getNoCopies[Arg0, Out] :- wxPrintData:getNoCopies[Arg0, Out].
+
+  getOrientation[Arg0, Out] :- wxPrintData:getOrientation[Arg0, Out].
+
+  getPaperId[Arg0, Out] :- wxPrintData:getPaperId[Arg0, Out].
+
+  getPrinterName[Arg0, Out] :- wxPrintData:getPrinterName[Arg0, Out].
+
+  getQuality[Arg0, Out] :- wxPrintData:getQuality[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxPrintData:isOk[Arg0, Out].
+
+  new[Out] :- wxPrintData:new[Out].
+
+  new[Arg0, Out] :- wxPrintData:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxPrintData:parent_class[Arg0, Out].
+
+  setBin[Arg0, Arg1, Out] :- wxPrintData:setBin[Arg0, Arg1, Out].
+
+  setCollate[Arg0, Arg1, Out] :- wxPrintData:setCollate[Arg0, Arg1, Out].
+
+  setColour[Arg0, Arg1, Out] :- wxPrintData:setColour[Arg0, Arg1, Out].
+
+  setDuplex[Arg0, Arg1, Out] :- wxPrintData:setDuplex[Arg0, Arg1, Out].
+
+  setNoCopies[Arg0, Arg1, Out] :- wxPrintData:setNoCopies[Arg0, Arg1, Out].
+
+  setOrientation[Arg0, Arg1, Out] :- wxPrintData:setOrientation[Arg0, Arg1, Out].
+
+  setPaperId[Arg0, Arg1, Out] :- wxPrintData:setPaperId[Arg0, Arg1, Out].
+
+  setPrinterName[Arg0, Arg1, Out] :- wxPrintData:setPrinterName[Arg0, Arg1, Out].
+
+  setQuality[Arg0, Arg1, Out] :- wxPrintData:setQuality[Arg0, Arg1, Out].
+
+}.

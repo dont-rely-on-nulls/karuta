@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_crl_hash_dir] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_crl_hash_dir, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    fresh_crl[_, _, _].
+    lookup[_, _, _, _].
+    select[_, _, _].
+  }.
+
+  fresh_crl[Arg0, Arg1, Out] :- ssl_crl_hash_dir:fresh_crl[Arg0, Arg1, Out].
+
+  lookup[Arg0, Arg1, Arg2, Out] :- ssl_crl_hash_dir:lookup[Arg0, Arg1, Arg2, Out].
+
+  select[Arg0, Arg1, Out] :- ssl_crl_hash_dir:select[Arg0, Arg1, Out].
+
+}.

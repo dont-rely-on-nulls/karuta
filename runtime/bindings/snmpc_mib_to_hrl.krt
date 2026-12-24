@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpc_mib_to_hrl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpc_mib_to_hrl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    compile[_, _, _, _].
+    convert[_, _].
+    convert[_, _, _, _].
+  }.
+
+  compile[Arg0, Arg1, Arg2, Out] :- snmpc_mib_to_hrl:compile[Arg0, Arg1, Arg2, Out].
+
+  convert[Arg0, Out] :- snmpc_mib_to_hrl:convert[Arg0, Out].
+
+  convert[Arg0, Arg1, Arg2, Out] :- snmpc_mib_to_hrl:convert[Arg0, Arg1, Arg2, Out].
+
+}.

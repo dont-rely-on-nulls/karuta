@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_dtls_client_connection] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_dtls_client_connection, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    abbreviated[_, _, _, _].
+    certify[_, _, _, _].
+    cipher[_, _, _, _].
+    connection[_, _, _, _].
+    downgrade[_, _, _, _].
+    handle_session[_, _, _, _, _, _, _, _].
+    hello[_, _, _, _].
+    user_hello[_, _, _, _].
+    wait_stapling[_, _, _, _].
+  }.
+
+  abbreviated[Arg0, Arg1, Arg2, Out] :- tls_dtls_client_connection:abbreviated[Arg0, Arg1, Arg2, Out].
+
+  certify[Arg0, Arg1, Arg2, Out] :- tls_dtls_client_connection:certify[Arg0, Arg1, Arg2, Out].
+
+  cipher[Arg0, Arg1, Arg2, Out] :- tls_dtls_client_connection:cipher[Arg0, Arg1, Arg2, Out].
+
+  connection[Arg0, Arg1, Arg2, Out] :- tls_dtls_client_connection:connection[Arg0, Arg1, Arg2, Out].
+
+  downgrade[Arg0, Arg1, Arg2, Out] :- tls_dtls_client_connection:downgrade[Arg0, Arg1, Arg2, Out].
+
+  handle_session[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- tls_dtls_client_connection:handle_session[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  hello[Arg0, Arg1, Arg2, Out] :- tls_dtls_client_connection:hello[Arg0, Arg1, Arg2, Out].
+
+  user_hello[Arg0, Arg1, Arg2, Out] :- tls_dtls_client_connection:user_hello[Arg0, Arg1, Arg2, Out].
+
+  wait_stapling[Arg0, Arg1, Arg2, Out] :- tls_dtls_client_connection:wait_stapling[Arg0, Arg1, Arg2, Out].
+
+}.

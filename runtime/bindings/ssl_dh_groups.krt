@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_dh_groups] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_dh_groups, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    dh_params[_, _].
+    ffdhe2048_generator[_].
+    ffdhe2048_prime[_].
+    ffdhe3072_generator[_].
+    ffdhe3072_prime[_].
+    ffdhe4096_generator[_].
+    ffdhe4096_prime[_].
+    ffdhe6144_generator[_].
+    ffdhe6144_prime[_].
+    ffdhe8192_generator[_].
+    ffdhe8192_prime[_].
+    modp2048_generator[_].
+    modp2048_prime[_].
+  }.
+
+  dh_params[Arg0, Out] :- ssl_dh_groups:dh_params[Arg0, Out].
+
+  ffdhe2048_generator[Out] :- ssl_dh_groups:ffdhe2048_generator[Out].
+
+  ffdhe2048_prime[Out] :- ssl_dh_groups:ffdhe2048_prime[Out].
+
+  ffdhe3072_generator[Out] :- ssl_dh_groups:ffdhe3072_generator[Out].
+
+  ffdhe3072_prime[Out] :- ssl_dh_groups:ffdhe3072_prime[Out].
+
+  ffdhe4096_generator[Out] :- ssl_dh_groups:ffdhe4096_generator[Out].
+
+  ffdhe4096_prime[Out] :- ssl_dh_groups:ffdhe4096_prime[Out].
+
+  ffdhe6144_generator[Out] :- ssl_dh_groups:ffdhe6144_generator[Out].
+
+  ffdhe6144_prime[Out] :- ssl_dh_groups:ffdhe6144_prime[Out].
+
+  ffdhe8192_generator[Out] :- ssl_dh_groups:ffdhe8192_generator[Out].
+
+  ffdhe8192_prime[Out] :- ssl_dh_groups:ffdhe8192_prime[Out].
+
+  modp2048_generator[Out] :- ssl_dh_groups:modp2048_generator[Out].
+
+  modp2048_prime[Out] :- ssl_dh_groups:modp2048_prime[Out].
+
+}.

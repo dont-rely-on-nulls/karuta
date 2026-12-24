@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[runtime_tools] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[runtime_tools, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    start[_, _, _].
+    stop[_, _].
+  }.
+
+  start[Arg0, Arg1, Out] :- runtime_tools:start[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- runtime_tools:stop[Arg0, Out].
+
+}.

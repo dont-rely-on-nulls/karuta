@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_make] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_make, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    all[_].
+    all[_, _].
+    files[_, _].
+    files[_, _, _].
+  }.
+
+  all[Out] :- ct_make:all[Out].
+
+  all[Arg0, Out] :- ct_make:all[Arg0, Out].
+
+  files[Arg0, Out] :- ct_make:files[Arg0, Out].
+
+  files[Arg0, Arg1, Out] :- ct_make:files[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_server_connection] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_server_connection, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    abbreviated[_, _, _, _].
+    callback_mode[_].
+    certify[_, _, _, _].
+    cipher[_, _, _, _].
+    code_change[_, _, _, _, _].
+    config_error[_, _, _, _].
+    connection[_, _, _, _].
+    downgrade[_, _, _, _].
+    format_status[_, _, _].
+    handle_trace[_, _, _, _].
+    hello[_, _, _, _].
+    init[_, _].
+    initial_hello[_, _, _, _].
+    terminate[_, _, _, _].
+    user_hello[_, _, _, _].
+    wait_cert_verify[_, _, _, _].
+  }.
+
+  abbreviated[Arg0, Arg1, Arg2, Out] :- tls_server_connection:abbreviated[Arg0, Arg1, Arg2, Out].
+
+  callback_mode[Out] :- tls_server_connection:callback_mode[Out].
+
+  certify[Arg0, Arg1, Arg2, Out] :- tls_server_connection:certify[Arg0, Arg1, Arg2, Out].
+
+  cipher[Arg0, Arg1, Arg2, Out] :- tls_server_connection:cipher[Arg0, Arg1, Arg2, Out].
+
+  code_change[Arg0, Arg1, Arg2, Arg3, Out] :- tls_server_connection:code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  config_error[Arg0, Arg1, Arg2, Out] :- tls_server_connection:config_error[Arg0, Arg1, Arg2, Out].
+
+  connection[Arg0, Arg1, Arg2, Out] :- tls_server_connection:connection[Arg0, Arg1, Arg2, Out].
+
+  downgrade[Arg0, Arg1, Arg2, Out] :- tls_server_connection:downgrade[Arg0, Arg1, Arg2, Out].
+
+  format_status[Arg0, Arg1, Out] :- tls_server_connection:format_status[Arg0, Arg1, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- tls_server_connection:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  hello[Arg0, Arg1, Arg2, Out] :- tls_server_connection:hello[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- tls_server_connection:init[Arg0, Out].
+
+  initial_hello[Arg0, Arg1, Arg2, Out] :- tls_server_connection:initial_hello[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- tls_server_connection:terminate[Arg0, Arg1, Arg2, Out].
+
+  user_hello[Arg0, Arg1, Arg2, Out] :- tls_server_connection:user_hello[Arg0, Arg1, Arg2, Out].
+
+  wait_cert_verify[Arg0, Arg1, Arg2, Out] :- tls_server_connection:wait_cert_verify[Arg0, Arg1, Arg2, Out].
+
+}.

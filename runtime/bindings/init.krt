@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[init] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[init, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    archive_extension[_].
+    boot[_, _].
+    code_path_choice[_].
+    ensure_loaded[_, _].
+    fetch_loaded[_].
+    get_argument[_, _].
+    get_arguments[_].
+    get_configfd[_, _].
+    get_plain_arguments[_].
+    get_status[_].
+    make_permanent[_, _, _].
+    notify_when_started[_, _].
+    objfile_extension[_].
+    reboot[_].
+    restart[_].
+    restart[_, _].
+    run_on_load_handlers[_].
+    script_id[_].
+    script_name[_].
+    set_configfd[_, _, _].
+    stop[_].
+    stop[_, _].
+    wait_until_started[_].
+  }.
+
+  archive_extension[Out] :- init:archive_extension[Out].
+
+  boot[Arg0, Out] :- init:boot[Arg0, Out].
+
+  code_path_choice[Out] :- init:code_path_choice[Out].
+
+  ensure_loaded[Arg0, Out] :- init:ensure_loaded[Arg0, Out].
+
+  fetch_loaded[Out] :- init:fetch_loaded[Out].
+
+  get_argument[Arg0, Out] :- init:get_argument[Arg0, Out].
+
+  get_arguments[Out] :- init:get_arguments[Out].
+
+  get_configfd[Arg0, Out] :- init:get_configfd[Arg0, Out].
+
+  get_plain_arguments[Out] :- init:get_plain_arguments[Out].
+
+  get_status[Out] :- init:get_status[Out].
+
+  make_permanent[Arg0, Arg1, Out] :- init:make_permanent[Arg0, Arg1, Out].
+
+  notify_when_started[Arg0, Out] :- init:notify_when_started[Arg0, Out].
+
+  objfile_extension[Out] :- init:objfile_extension[Out].
+
+  reboot[Out] :- init:reboot[Out].
+
+  restart[Out] :- init:restart[Out].
+
+  restart[Arg0, Out] :- init:restart[Arg0, Out].
+
+  run_on_load_handlers[Out] :- init:run_on_load_handlers[Out].
+
+  script_id[Out] :- init:script_id[Out].
+
+  script_name[Out] :- init:script_name[Out].
+
+  set_configfd[Arg0, Arg1, Out] :- init:set_configfd[Arg0, Arg1, Out].
+
+  stop[Out] :- init:stop[Out].
+
+  stop[Arg0, Out] :- init:stop[Arg0, Out].
+
+  wait_until_started[Out] :- init:wait_until_started[Out].
+
+}.

@@ -1,0 +1,204 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_handshake] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_handshake, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    add_alpn[_, _, _].
+    add_selected_version[_, _].
+    add_server_share[_, _, _, _].
+    available_signature_algs[_, _, _].
+    available_signature_algs[_, _, _, _].
+    available_suites[_, _, _].
+    certificate[_, _, _, _, _].
+    certificate_authorities[_, _, _].
+    certificate_request[_, _, _, _, _, _].
+    certificate_verify[_, _, _, _, _, _, _].
+    certify[_, _, _, _, _, _, _, _, _, _].
+    cipher_suites[_, _, _, _].
+    client_certificate_verify[_, _, _, _, _, _, _].
+    client_hello_extensions[_, _, _, _, _, _, _, _, _, _, _].
+    decode_alpn[_, _].
+    decode_client_key[_, _, _, _].
+    decode_extensions[_, _, _, _].
+    decode_handshake[_, _, _, _].
+    decode_hello_extensions[_, _, _, _, _].
+    decode_server_key[_, _, _, _].
+    decode_suites[_, _, _].
+    decode_vector[_, _].
+    digitally_signed[_, _, _, _, _, _].
+    empty_extensions[_, _, _].
+    encode_client_protocol_negotiation[_, _, _].
+    encode_extensions[_, _].
+    encode_extensions[_, _, _].
+    encode_handshake[_, _, _].
+    encode_hello_extensions[_, _].
+    encode_protocols_advertised_on_server[_, _].
+    extension_value[_, _].
+    finished[_, _, _, _, _, _].
+    get_cert_params[_, _].
+    handle_client_hello_extensions[_, _, _, _, _, _, _, _, _, _, _].
+    handle_server_hello_extensions[_, _, _, _, _, _, _, _, _, _].
+    handle_trace[_, _, _, _].
+    hello_request[_].
+    init_handshake_history[_].
+    key_exchange[_, _, _, _].
+    master_secret[_, _, _, _, _].
+    max_frag_enum[_, _].
+    next_protocol[_, _].
+    path_validation[_, _, _, _, _, _, _, _, _, _, _].
+    path_validation_options[_, _, _].
+    premaster_secret[_, _, _].
+    premaster_secret[_, _, _, _].
+    premaster_secret[_, _, _, _, _].
+    select_curve[_, _, _].
+    select_curve[_, _, _, _].
+    select_hashsign[_, _, _, _, _].
+    select_hashsign[_, _, _, _, _, _].
+    select_hashsign_algs[_, _, _, _].
+    select_own_cert[_, _].
+    select_session[_, _, _, _, _, _, _, _, _].
+    select_supported_version[_, _, _].
+    select_version[_, _, _, _].
+    server_hello[_, _, _, _, _].
+    server_hello_done[_].
+    server_key_exchange_hash[_, _, _].
+    supported_hashsigns[_, _].
+    update_handshake_history[_, _, _].
+    validation_fun_and_state[_, _, _, _, _].
+    verify_connection[_, _, _, _, _, _, _].
+    verify_server_key[_, _, _, _, _, _].
+    verify_signature[_, _, _, _, _, _].
+  }.
+
+  add_alpn[Arg0, Arg1, Out] :- ssl_handshake:add_alpn[Arg0, Arg1, Out].
+
+  add_selected_version[Arg0, Out] :- ssl_handshake:add_selected_version[Arg0, Out].
+
+  add_server_share[Arg0, Arg1, Arg2, Out] :- ssl_handshake:add_server_share[Arg0, Arg1, Arg2, Out].
+
+  available_signature_algs[Arg0, Arg1, Out] :- ssl_handshake:available_signature_algs[Arg0, Arg1, Out].
+
+  available_signature_algs[Arg0, Arg1, Arg2, Out] :- ssl_handshake:available_signature_algs[Arg0, Arg1, Arg2, Out].
+
+  available_suites[Arg0, Arg1, Out] :- ssl_handshake:available_suites[Arg0, Arg1, Out].
+
+  certificate[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_handshake:certificate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  certificate_authorities[Arg0, Arg1, Out] :- ssl_handshake:certificate_authorities[Arg0, Arg1, Out].
+
+  certificate_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_handshake:certificate_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  certificate_verify[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssl_handshake:certificate_verify[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  certify[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- ssl_handshake:certify[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  cipher_suites[Arg0, Arg1, Arg2, Out] :- ssl_handshake:cipher_suites[Arg0, Arg1, Arg2, Out].
+
+  client_certificate_verify[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssl_handshake:client_certificate_verify[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  client_hello_extensions[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- ssl_handshake:client_hello_extensions[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  decode_alpn[Arg0, Out] :- ssl_handshake:decode_alpn[Arg0, Out].
+
+  decode_client_key[Arg0, Arg1, Arg2, Out] :- ssl_handshake:decode_client_key[Arg0, Arg1, Arg2, Out].
+
+  decode_extensions[Arg0, Arg1, Arg2, Out] :- ssl_handshake:decode_extensions[Arg0, Arg1, Arg2, Out].
+
+  decode_handshake[Arg0, Arg1, Arg2, Out] :- ssl_handshake:decode_handshake[Arg0, Arg1, Arg2, Out].
+
+  decode_hello_extensions[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_handshake:decode_hello_extensions[Arg0, Arg1, Arg2, Arg3, Out].
+
+  decode_server_key[Arg0, Arg1, Arg2, Out] :- ssl_handshake:decode_server_key[Arg0, Arg1, Arg2, Out].
+
+  decode_suites[Arg0, Arg1, Out] :- ssl_handshake:decode_suites[Arg0, Arg1, Out].
+
+  decode_vector[Arg0, Out] :- ssl_handshake:decode_vector[Arg0, Out].
+
+  digitally_signed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_handshake:digitally_signed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  empty_extensions[Arg0, Arg1, Out] :- ssl_handshake:empty_extensions[Arg0, Arg1, Out].
+
+  encode_client_protocol_negotiation[Arg0, Arg1, Out] :- ssl_handshake:encode_client_protocol_negotiation[Arg0, Arg1, Out].
+
+  encode_extensions[Arg0, Out] :- ssl_handshake:encode_extensions[Arg0, Out].
+
+  encode_extensions[Arg0, Arg1, Out] :- ssl_handshake:encode_extensions[Arg0, Arg1, Out].
+
+  encode_handshake[Arg0, Arg1, Out] :- ssl_handshake:encode_handshake[Arg0, Arg1, Out].
+
+  encode_hello_extensions[Arg0, Out] :- ssl_handshake:encode_hello_extensions[Arg0, Out].
+
+  encode_protocols_advertised_on_server[Arg0, Out] :- ssl_handshake:encode_protocols_advertised_on_server[Arg0, Out].
+
+  extension_value[Arg0, Out] :- ssl_handshake:extension_value[Arg0, Out].
+
+  finished[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_handshake:finished[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  get_cert_params[Arg0, Out] :- ssl_handshake:get_cert_params[Arg0, Out].
+
+  handle_client_hello_extensions[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- ssl_handshake:handle_client_hello_extensions[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  handle_server_hello_extensions[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- ssl_handshake:handle_server_hello_extensions[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- ssl_handshake:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  hello_request[Out] :- ssl_handshake:hello_request[Out].
+
+  init_handshake_history[Out] :- ssl_handshake:init_handshake_history[Out].
+
+  key_exchange[Arg0, Arg1, Arg2, Out] :- ssl_handshake:key_exchange[Arg0, Arg1, Arg2, Out].
+
+  master_secret[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_handshake:master_secret[Arg0, Arg1, Arg2, Arg3, Out].
+
+  max_frag_enum[Arg0, Out] :- ssl_handshake:max_frag_enum[Arg0, Out].
+
+  next_protocol[Arg0, Out] :- ssl_handshake:next_protocol[Arg0, Out].
+
+  path_validation[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- ssl_handshake:path_validation[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  path_validation_options[Arg0, Arg1, Out] :- ssl_handshake:path_validation_options[Arg0, Arg1, Out].
+
+  premaster_secret[Arg0, Arg1, Out] :- ssl_handshake:premaster_secret[Arg0, Arg1, Out].
+
+  premaster_secret[Arg0, Arg1, Arg2, Out] :- ssl_handshake:premaster_secret[Arg0, Arg1, Arg2, Out].
+
+  premaster_secret[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_handshake:premaster_secret[Arg0, Arg1, Arg2, Arg3, Out].
+
+  select_curve[Arg0, Arg1, Out] :- ssl_handshake:select_curve[Arg0, Arg1, Out].
+
+  select_curve[Arg0, Arg1, Arg2, Out] :- ssl_handshake:select_curve[Arg0, Arg1, Arg2, Out].
+
+  select_hashsign[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_handshake:select_hashsign[Arg0, Arg1, Arg2, Arg3, Out].
+
+  select_hashsign[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_handshake:select_hashsign[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  select_hashsign_algs[Arg0, Arg1, Arg2, Out] :- ssl_handshake:select_hashsign_algs[Arg0, Arg1, Arg2, Out].
+
+  select_own_cert[Arg0, Out] :- ssl_handshake:select_own_cert[Arg0, Out].
+
+  select_session[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- ssl_handshake:select_session[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  select_supported_version[Arg0, Arg1, Out] :- ssl_handshake:select_supported_version[Arg0, Arg1, Out].
+
+  select_version[Arg0, Arg1, Arg2, Out] :- ssl_handshake:select_version[Arg0, Arg1, Arg2, Out].
+
+  server_hello[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_handshake:server_hello[Arg0, Arg1, Arg2, Arg3, Out].
+
+  server_hello_done[Out] :- ssl_handshake:server_hello_done[Out].
+
+  server_key_exchange_hash[Arg0, Arg1, Out] :- ssl_handshake:server_key_exchange_hash[Arg0, Arg1, Out].
+
+  supported_hashsigns[Arg0, Out] :- ssl_handshake:supported_hashsigns[Arg0, Out].
+
+  update_handshake_history[Arg0, Arg1, Out] :- ssl_handshake:update_handshake_history[Arg0, Arg1, Out].
+
+  validation_fun_and_state[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_handshake:validation_fun_and_state[Arg0, Arg1, Arg2, Arg3, Out].
+
+  verify_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssl_handshake:verify_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  verify_server_key[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_handshake:verify_server_key[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  verify_signature[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_handshake:verify_signature[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

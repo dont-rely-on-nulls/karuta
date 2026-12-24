@@ -1,0 +1,312 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxAuiPaneInfo] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxAuiPaneInfo, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    bestSize[_, _, _].
+    bestSize[_, _, _, _].
+    bottom[_, _].
+    bottomDockable[_, _].
+    bottomDockable[_, _, _].
+    caption[_, _, _].
+    captionVisible[_, _].
+    captionVisible[_, _, _].
+    centre[_, _].
+    centrePane[_, _].
+    closeButton[_, _].
+    closeButton[_, _, _].
+    defaultPane[_, _].
+    destroy[_, _].
+    destroyOnClose[_, _].
+    destroyOnClose[_, _, _].
+    direction[_, _, _].
+    dock[_, _].
+    dockable[_, _].
+    dockable[_, _, _].
+    fixed[_, _].
+    float[_, _].
+    floatable[_, _].
+    floatable[_, _, _].
+    floatingPosition[_, _, _].
+    floatingPosition[_, _, _, _].
+    floatingSize[_, _, _].
+    floatingSize[_, _, _, _].
+    getDirection[_, _].
+    getFloatingPosition[_, _].
+    getFloatingSize[_, _].
+    getFrame[_, _].
+    getLayer[_, _].
+    getPosition[_, _].
+    getRow[_, _].
+    getWindow[_, _].
+    gripper[_, _].
+    gripper[_, _, _].
+    gripperTop[_, _].
+    gripperTop[_, _, _].
+    hasBorder[_, _].
+    hasCaption[_, _].
+    hasCloseButton[_, _].
+    hasFlag[_, _, _].
+    hasGripper[_, _].
+    hasGripperTop[_, _].
+    hasMaximizeButton[_, _].
+    hasMinimizeButton[_, _].
+    hasPinButton[_, _].
+    hide[_, _].
+    isBottomDockable[_, _].
+    isDocked[_, _].
+    isFixed[_, _].
+    isFloatable[_, _].
+    isFloating[_, _].
+    isLeftDockable[_, _].
+    isMovable[_, _].
+    isOk[_, _].
+    isResizable[_, _].
+    isRightDockable[_, _].
+    isShown[_, _].
+    isToolbar[_, _].
+    isTopDockable[_, _].
+    layer[_, _, _].
+    left[_, _].
+    leftDockable[_, _].
+    leftDockable[_, _, _].
+    maxSize[_, _, _].
+    maxSize[_, _, _, _].
+    maximizeButton[_, _].
+    maximizeButton[_, _, _].
+    minSize[_, _, _].
+    minSize[_, _, _, _].
+    minimizeButton[_, _].
+    minimizeButton[_, _, _].
+    movable[_, _].
+    movable[_, _, _].
+    name[_, _, _].
+    new[_].
+    new[_, _].
+    paneBorder[_, _].
+    paneBorder[_, _, _].
+    parent_class[_, _].
+    pinButton[_, _].
+    pinButton[_, _, _].
+    position[_, _, _].
+    resizable[_, _].
+    resizable[_, _, _].
+    right[_, _].
+    rightDockable[_, _].
+    rightDockable[_, _, _].
+    row[_, _, _].
+    safeSet[_, _, _].
+    setFlag[_, _, _, _].
+    show[_, _].
+    show[_, _, _].
+    toolbarPane[_, _].
+    top[_, _].
+    topDockable[_, _].
+    topDockable[_, _, _].
+    window[_, _, _].
+  }.
+
+  bestSize[Arg0, Arg1, Out] :- wxAuiPaneInfo:bestSize[Arg0, Arg1, Out].
+
+  bestSize[Arg0, Arg1, Arg2, Out] :- wxAuiPaneInfo:bestSize[Arg0, Arg1, Arg2, Out].
+
+  bottom[Arg0, Out] :- wxAuiPaneInfo:bottom[Arg0, Out].
+
+  bottomDockable[Arg0, Out] :- wxAuiPaneInfo:bottomDockable[Arg0, Out].
+
+  bottomDockable[Arg0, Arg1, Out] :- wxAuiPaneInfo:bottomDockable[Arg0, Arg1, Out].
+
+  caption[Arg0, Arg1, Out] :- wxAuiPaneInfo:caption[Arg0, Arg1, Out].
+
+  captionVisible[Arg0, Out] :- wxAuiPaneInfo:captionVisible[Arg0, Out].
+
+  captionVisible[Arg0, Arg1, Out] :- wxAuiPaneInfo:captionVisible[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxAuiPaneInfo:centre[Arg0, Out].
+
+  centrePane[Arg0, Out] :- wxAuiPaneInfo:centrePane[Arg0, Out].
+
+  closeButton[Arg0, Out] :- wxAuiPaneInfo:closeButton[Arg0, Out].
+
+  closeButton[Arg0, Arg1, Out] :- wxAuiPaneInfo:closeButton[Arg0, Arg1, Out].
+
+  defaultPane[Arg0, Out] :- wxAuiPaneInfo:defaultPane[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxAuiPaneInfo:destroy[Arg0, Out].
+
+  destroyOnClose[Arg0, Out] :- wxAuiPaneInfo:destroyOnClose[Arg0, Out].
+
+  destroyOnClose[Arg0, Arg1, Out] :- wxAuiPaneInfo:destroyOnClose[Arg0, Arg1, Out].
+
+  direction[Arg0, Arg1, Out] :- wxAuiPaneInfo:direction[Arg0, Arg1, Out].
+
+  dock[Arg0, Out] :- wxAuiPaneInfo:dock[Arg0, Out].
+
+  dockable[Arg0, Out] :- wxAuiPaneInfo:dockable[Arg0, Out].
+
+  dockable[Arg0, Arg1, Out] :- wxAuiPaneInfo:dockable[Arg0, Arg1, Out].
+
+  fixed[Arg0, Out] :- wxAuiPaneInfo:fixed[Arg0, Out].
+
+  float[Arg0, Out] :- wxAuiPaneInfo:float[Arg0, Out].
+
+  floatable[Arg0, Out] :- wxAuiPaneInfo:floatable[Arg0, Out].
+
+  floatable[Arg0, Arg1, Out] :- wxAuiPaneInfo:floatable[Arg0, Arg1, Out].
+
+  floatingPosition[Arg0, Arg1, Out] :- wxAuiPaneInfo:floatingPosition[Arg0, Arg1, Out].
+
+  floatingPosition[Arg0, Arg1, Arg2, Out] :- wxAuiPaneInfo:floatingPosition[Arg0, Arg1, Arg2, Out].
+
+  floatingSize[Arg0, Arg1, Out] :- wxAuiPaneInfo:floatingSize[Arg0, Arg1, Out].
+
+  floatingSize[Arg0, Arg1, Arg2, Out] :- wxAuiPaneInfo:floatingSize[Arg0, Arg1, Arg2, Out].
+
+  getDirection[Arg0, Out] :- wxAuiPaneInfo:getDirection[Arg0, Out].
+
+  getFloatingPosition[Arg0, Out] :- wxAuiPaneInfo:getFloatingPosition[Arg0, Out].
+
+  getFloatingSize[Arg0, Out] :- wxAuiPaneInfo:getFloatingSize[Arg0, Out].
+
+  getFrame[Arg0, Out] :- wxAuiPaneInfo:getFrame[Arg0, Out].
+
+  getLayer[Arg0, Out] :- wxAuiPaneInfo:getLayer[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxAuiPaneInfo:getPosition[Arg0, Out].
+
+  getRow[Arg0, Out] :- wxAuiPaneInfo:getRow[Arg0, Out].
+
+  getWindow[Arg0, Out] :- wxAuiPaneInfo:getWindow[Arg0, Out].
+
+  gripper[Arg0, Out] :- wxAuiPaneInfo:gripper[Arg0, Out].
+
+  gripper[Arg0, Arg1, Out] :- wxAuiPaneInfo:gripper[Arg0, Arg1, Out].
+
+  gripperTop[Arg0, Out] :- wxAuiPaneInfo:gripperTop[Arg0, Out].
+
+  gripperTop[Arg0, Arg1, Out] :- wxAuiPaneInfo:gripperTop[Arg0, Arg1, Out].
+
+  hasBorder[Arg0, Out] :- wxAuiPaneInfo:hasBorder[Arg0, Out].
+
+  hasCaption[Arg0, Out] :- wxAuiPaneInfo:hasCaption[Arg0, Out].
+
+  hasCloseButton[Arg0, Out] :- wxAuiPaneInfo:hasCloseButton[Arg0, Out].
+
+  hasFlag[Arg0, Arg1, Out] :- wxAuiPaneInfo:hasFlag[Arg0, Arg1, Out].
+
+  hasGripper[Arg0, Out] :- wxAuiPaneInfo:hasGripper[Arg0, Out].
+
+  hasGripperTop[Arg0, Out] :- wxAuiPaneInfo:hasGripperTop[Arg0, Out].
+
+  hasMaximizeButton[Arg0, Out] :- wxAuiPaneInfo:hasMaximizeButton[Arg0, Out].
+
+  hasMinimizeButton[Arg0, Out] :- wxAuiPaneInfo:hasMinimizeButton[Arg0, Out].
+
+  hasPinButton[Arg0, Out] :- wxAuiPaneInfo:hasPinButton[Arg0, Out].
+
+  hide[Arg0, Out] :- wxAuiPaneInfo:hide[Arg0, Out].
+
+  isBottomDockable[Arg0, Out] :- wxAuiPaneInfo:isBottomDockable[Arg0, Out].
+
+  isDocked[Arg0, Out] :- wxAuiPaneInfo:isDocked[Arg0, Out].
+
+  isFixed[Arg0, Out] :- wxAuiPaneInfo:isFixed[Arg0, Out].
+
+  isFloatable[Arg0, Out] :- wxAuiPaneInfo:isFloatable[Arg0, Out].
+
+  isFloating[Arg0, Out] :- wxAuiPaneInfo:isFloating[Arg0, Out].
+
+  isLeftDockable[Arg0, Out] :- wxAuiPaneInfo:isLeftDockable[Arg0, Out].
+
+  isMovable[Arg0, Out] :- wxAuiPaneInfo:isMovable[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxAuiPaneInfo:isOk[Arg0, Out].
+
+  isResizable[Arg0, Out] :- wxAuiPaneInfo:isResizable[Arg0, Out].
+
+  isRightDockable[Arg0, Out] :- wxAuiPaneInfo:isRightDockable[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxAuiPaneInfo:isShown[Arg0, Out].
+
+  isToolbar[Arg0, Out] :- wxAuiPaneInfo:isToolbar[Arg0, Out].
+
+  isTopDockable[Arg0, Out] :- wxAuiPaneInfo:isTopDockable[Arg0, Out].
+
+  layer[Arg0, Arg1, Out] :- wxAuiPaneInfo:layer[Arg0, Arg1, Out].
+
+  left[Arg0, Out] :- wxAuiPaneInfo:left[Arg0, Out].
+
+  leftDockable[Arg0, Out] :- wxAuiPaneInfo:leftDockable[Arg0, Out].
+
+  leftDockable[Arg0, Arg1, Out] :- wxAuiPaneInfo:leftDockable[Arg0, Arg1, Out].
+
+  maxSize[Arg0, Arg1, Out] :- wxAuiPaneInfo:maxSize[Arg0, Arg1, Out].
+
+  maxSize[Arg0, Arg1, Arg2, Out] :- wxAuiPaneInfo:maxSize[Arg0, Arg1, Arg2, Out].
+
+  maximizeButton[Arg0, Out] :- wxAuiPaneInfo:maximizeButton[Arg0, Out].
+
+  maximizeButton[Arg0, Arg1, Out] :- wxAuiPaneInfo:maximizeButton[Arg0, Arg1, Out].
+
+  minSize[Arg0, Arg1, Out] :- wxAuiPaneInfo:minSize[Arg0, Arg1, Out].
+
+  minSize[Arg0, Arg1, Arg2, Out] :- wxAuiPaneInfo:minSize[Arg0, Arg1, Arg2, Out].
+
+  minimizeButton[Arg0, Out] :- wxAuiPaneInfo:minimizeButton[Arg0, Out].
+
+  minimizeButton[Arg0, Arg1, Out] :- wxAuiPaneInfo:minimizeButton[Arg0, Arg1, Out].
+
+  movable[Arg0, Out] :- wxAuiPaneInfo:movable[Arg0, Out].
+
+  movable[Arg0, Arg1, Out] :- wxAuiPaneInfo:movable[Arg0, Arg1, Out].
+
+  name[Arg0, Arg1, Out] :- wxAuiPaneInfo:name[Arg0, Arg1, Out].
+
+  new[Out] :- wxAuiPaneInfo:new[Out].
+
+  new[Arg0, Out] :- wxAuiPaneInfo:new[Arg0, Out].
+
+  paneBorder[Arg0, Out] :- wxAuiPaneInfo:paneBorder[Arg0, Out].
+
+  paneBorder[Arg0, Arg1, Out] :- wxAuiPaneInfo:paneBorder[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxAuiPaneInfo:parent_class[Arg0, Out].
+
+  pinButton[Arg0, Out] :- wxAuiPaneInfo:pinButton[Arg0, Out].
+
+  pinButton[Arg0, Arg1, Out] :- wxAuiPaneInfo:pinButton[Arg0, Arg1, Out].
+
+  position[Arg0, Arg1, Out] :- wxAuiPaneInfo:position[Arg0, Arg1, Out].
+
+  resizable[Arg0, Out] :- wxAuiPaneInfo:resizable[Arg0, Out].
+
+  resizable[Arg0, Arg1, Out] :- wxAuiPaneInfo:resizable[Arg0, Arg1, Out].
+
+  right[Arg0, Out] :- wxAuiPaneInfo:right[Arg0, Out].
+
+  rightDockable[Arg0, Out] :- wxAuiPaneInfo:rightDockable[Arg0, Out].
+
+  rightDockable[Arg0, Arg1, Out] :- wxAuiPaneInfo:rightDockable[Arg0, Arg1, Out].
+
+  row[Arg0, Arg1, Out] :- wxAuiPaneInfo:row[Arg0, Arg1, Out].
+
+  safeSet[Arg0, Arg1, Out] :- wxAuiPaneInfo:safeSet[Arg0, Arg1, Out].
+
+  setFlag[Arg0, Arg1, Arg2, Out] :- wxAuiPaneInfo:setFlag[Arg0, Arg1, Arg2, Out].
+
+  show[Arg0, Out] :- wxAuiPaneInfo:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxAuiPaneInfo:show[Arg0, Arg1, Out].
+
+  toolbarPane[Arg0, Out] :- wxAuiPaneInfo:toolbarPane[Arg0, Out].
+
+  top[Arg0, Out] :- wxAuiPaneInfo:top[Arg0, Out].
+
+  topDockable[Arg0, Out] :- wxAuiPaneInfo:topDockable[Arg0, Out].
+
+  topDockable[Arg0, Arg1, Out] :- wxAuiPaneInfo:topDockable[Arg0, Arg1, Out].
+
+  window[Arg0, Arg1, Out] :- wxAuiPaneInfo:window[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,117 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_util] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_util, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    convert_netscapecookie_date[_, _].
+    convert_request_date[_, _].
+    create_etag[_, _].
+    create_etag[_, _, _].
+    custom_date[_].
+    day[_, _].
+    dir_validate[_, _, _].
+    enable_debug[_, _].
+    error_log[_, _, _].
+    file_validate[_, _, _].
+    ip_address[_, _, _].
+    lookup[_, _, _].
+    lookup[_, _, _, _].
+    lookup_mime[_, _, _].
+    lookup_mime[_, _, _, _].
+    lookup_mime_default[_, _, _].
+    lookup_mime_default[_, _, _, _].
+    make_name[_, _, _].
+    make_name[_, _, _, _].
+    make_name[_, _, _, _, _].
+    message[_, _, _, _].
+    mime_type_validate[_, _].
+    mime_types_validate[_, _].
+    module_validate[_, _].
+    modules_validate[_, _].
+    month[_, _].
+    multi_lookup[_, _, _].
+    reason_phrase[_, _].
+    rfc1123_date[_].
+    rfc1123_date[_, _].
+    split[_, _, _, _].
+    split_path[_, _].
+    split_script_path[_, _].
+    strip_extension_dot[_, _].
+    uniq[_, _].
+    valid_options[_, _, _, _].
+  }.
+
+  convert_netscapecookie_date[Arg0, Out] :- httpd_util:convert_netscapecookie_date[Arg0, Out].
+
+  convert_request_date[Arg0, Out] :- httpd_util:convert_request_date[Arg0, Out].
+
+  create_etag[Arg0, Out] :- httpd_util:create_etag[Arg0, Out].
+
+  create_etag[Arg0, Arg1, Out] :- httpd_util:create_etag[Arg0, Arg1, Out].
+
+  custom_date[Out] :- httpd_util:custom_date[Out].
+
+  day[Arg0, Out] :- httpd_util:day[Arg0, Out].
+
+  dir_validate[Arg0, Arg1, Out] :- httpd_util:dir_validate[Arg0, Arg1, Out].
+
+  enable_debug[Arg0, Out] :- httpd_util:enable_debug[Arg0, Out].
+
+  error_log[Arg0, Arg1, Out] :- httpd_util:error_log[Arg0, Arg1, Out].
+
+  file_validate[Arg0, Arg1, Out] :- httpd_util:file_validate[Arg0, Arg1, Out].
+
+  ip_address[Arg0, Arg1, Out] :- httpd_util:ip_address[Arg0, Arg1, Out].
+
+  lookup[Arg0, Arg1, Out] :- httpd_util:lookup[Arg0, Arg1, Out].
+
+  lookup[Arg0, Arg1, Arg2, Out] :- httpd_util:lookup[Arg0, Arg1, Arg2, Out].
+
+  lookup_mime[Arg0, Arg1, Out] :- httpd_util:lookup_mime[Arg0, Arg1, Out].
+
+  lookup_mime[Arg0, Arg1, Arg2, Out] :- httpd_util:lookup_mime[Arg0, Arg1, Arg2, Out].
+
+  lookup_mime_default[Arg0, Arg1, Out] :- httpd_util:lookup_mime_default[Arg0, Arg1, Out].
+
+  lookup_mime_default[Arg0, Arg1, Arg2, Out] :- httpd_util:lookup_mime_default[Arg0, Arg1, Arg2, Out].
+
+  make_name[Arg0, Arg1, Out] :- httpd_util:make_name[Arg0, Arg1, Out].
+
+  make_name[Arg0, Arg1, Arg2, Out] :- httpd_util:make_name[Arg0, Arg1, Arg2, Out].
+
+  make_name[Arg0, Arg1, Arg2, Arg3, Out] :- httpd_util:make_name[Arg0, Arg1, Arg2, Arg3, Out].
+
+  message[Arg0, Arg1, Arg2, Out] :- httpd_util:message[Arg0, Arg1, Arg2, Out].
+
+  mime_type_validate[Arg0, Out] :- httpd_util:mime_type_validate[Arg0, Out].
+
+  mime_types_validate[Arg0, Out] :- httpd_util:mime_types_validate[Arg0, Out].
+
+  module_validate[Arg0, Out] :- httpd_util:module_validate[Arg0, Out].
+
+  modules_validate[Arg0, Out] :- httpd_util:modules_validate[Arg0, Out].
+
+  month[Arg0, Out] :- httpd_util:month[Arg0, Out].
+
+  multi_lookup[Arg0, Arg1, Out] :- httpd_util:multi_lookup[Arg0, Arg1, Out].
+
+  reason_phrase[Arg0, Out] :- httpd_util:reason_phrase[Arg0, Out].
+
+  rfc1123_date[Out] :- httpd_util:rfc1123_date[Out].
+
+  rfc1123_date[Arg0, Out] :- httpd_util:rfc1123_date[Arg0, Out].
+
+  split[Arg0, Arg1, Arg2, Out] :- httpd_util:split[Arg0, Arg1, Arg2, Out].
+
+  split_path[Arg0, Out] :- httpd_util:split_path[Arg0, Out].
+
+  split_script_path[Arg0, Out] :- httpd_util:split_script_path[Arg0, Out].
+
+  strip_extension_dot[Arg0, Out] :- httpd_util:strip_extension_dot[Arg0, Out].
+
+  uniq[Arg0, Out] :- httpd_util:uniq[Arg0, Out].
+
+  valid_options[Arg0, Arg1, Arg2, Out] :- httpd_util:valid_options[Arg0, Arg1, Arg2, Out].
+
+}.

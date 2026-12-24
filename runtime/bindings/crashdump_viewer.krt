@@ -1,0 +1,129 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[crashdump_viewer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[crashdump_viewer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    allocated_areas[_].
+    allocator_info[_].
+    atoms[_].
+    code_change[_, _, _, _].
+    debug[_, _].
+    dist_info[_].
+    ets_tables[_, _].
+    expand_binary[_, _].
+    funs[_].
+    general_info[_].
+    get_dump_versions[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    hash_tables[_].
+    index_tables[_].
+    init[_, _].
+    internal_ets_tables[_].
+    loaded_mod_details[_, _].
+    loaded_modules[_].
+    memory[_].
+    node_info[_, _].
+    persistent_terms[_].
+    port[_, _].
+    ports[_].
+    proc_details[_, _].
+    processes[_].
+    read_file[_, _].
+    schedulers[_].
+    script_start[_].
+    script_start[_, _].
+    start[_].
+    start[_, _].
+    start_link[_].
+    stop[_].
+    stop_debug[_].
+    terminate[_, _, _].
+    timers[_, _].
+    to_proplist[_, _, _].
+    to_value_list[_, _].
+  }.
+
+  allocated_areas[Out] :- crashdump_viewer:allocated_areas[Out].
+
+  allocator_info[Out] :- crashdump_viewer:allocator_info[Out].
+
+  atoms[Out] :- crashdump_viewer:atoms[Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- crashdump_viewer:code_change[Arg0, Arg1, Arg2, Out].
+
+  debug[Arg0, Out] :- crashdump_viewer:debug[Arg0, Out].
+
+  dist_info[Out] :- crashdump_viewer:dist_info[Out].
+
+  ets_tables[Arg0, Out] :- crashdump_viewer:ets_tables[Arg0, Out].
+
+  expand_binary[Arg0, Out] :- crashdump_viewer:expand_binary[Arg0, Out].
+
+  funs[Out] :- crashdump_viewer:funs[Out].
+
+  general_info[Out] :- crashdump_viewer:general_info[Out].
+
+  get_dump_versions[Out] :- crashdump_viewer:get_dump_versions[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- crashdump_viewer:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- crashdump_viewer:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- crashdump_viewer:handle_info[Arg0, Arg1, Out].
+
+  hash_tables[Out] :- crashdump_viewer:hash_tables[Out].
+
+  index_tables[Out] :- crashdump_viewer:index_tables[Out].
+
+  init[Arg0, Out] :- crashdump_viewer:init[Arg0, Out].
+
+  internal_ets_tables[Out] :- crashdump_viewer:internal_ets_tables[Out].
+
+  loaded_mod_details[Arg0, Out] :- crashdump_viewer:loaded_mod_details[Arg0, Out].
+
+  loaded_modules[Out] :- crashdump_viewer:loaded_modules[Out].
+
+  memory[Out] :- crashdump_viewer:memory[Out].
+
+  node_info[Arg0, Out] :- crashdump_viewer:node_info[Arg0, Out].
+
+  persistent_terms[Out] :- crashdump_viewer:persistent_terms[Out].
+
+  port[Arg0, Out] :- crashdump_viewer:port[Arg0, Out].
+
+  ports[Out] :- crashdump_viewer:ports[Out].
+
+  proc_details[Arg0, Out] :- crashdump_viewer:proc_details[Arg0, Out].
+
+  processes[Out] :- crashdump_viewer:processes[Out].
+
+  read_file[Arg0, Out] :- crashdump_viewer:read_file[Arg0, Out].
+
+  schedulers[Out] :- crashdump_viewer:schedulers[Out].
+
+  script_start[Out] :- crashdump_viewer:script_start[Out].
+
+  script_start[Arg0, Out] :- crashdump_viewer:script_start[Arg0, Out].
+
+  start[Out] :- crashdump_viewer:start[Out].
+
+  start[Arg0, Out] :- crashdump_viewer:start[Arg0, Out].
+
+  start_link[Out] :- crashdump_viewer:start_link[Out].
+
+  stop[Out] :- crashdump_viewer:stop[Out].
+
+  stop_debug[Out] :- crashdump_viewer:stop_debug[Out].
+
+  terminate[Arg0, Arg1, Out] :- crashdump_viewer:terminate[Arg0, Arg1, Out].
+
+  timers[Arg0, Out] :- crashdump_viewer:timers[Arg0, Out].
+
+  to_proplist[Arg0, Arg1, Out] :- crashdump_viewer:to_proplist[Arg0, Arg1, Out].
+
+  to_value_list[Arg0, Out] :- crashdump_viewer:to_value_list[Arg0, Out].
+
+}.

@@ -1,0 +1,12 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_discovery_handler_default] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_discovery_handler_default, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    stage1_finish[_, _, _, _].
+  }.
+
+  stage1_finish[Arg0, Arg1, Arg2, Out] :- snmpa_discovery_handler_default:stage1_finish[Arg0, Arg1, Arg2, Out].
+
+}.

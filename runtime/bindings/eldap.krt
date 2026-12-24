@@ -1,0 +1,156 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eldap] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eldap, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eldap-1.2.14.1/ebin"]] {
+    add[_, _, _, _].
+    add[_, _, _, _, _].
+    'and'[_, _].
+    approxMatch[_, _, _].
+    baseObject[_].
+    close[_, _].
+    controlling_process[_, _, _].
+    delete[_, _, _].
+    delete[_, _, _, _].
+    derefAlways[_].
+    derefFindingBaseObj[_].
+    derefInSearching[_].
+    equalityMatch[_, _, _].
+    extensibleMatch[_, _, _].
+    getopts[_, _, _].
+    greaterOrEqual[_, _, _].
+    info[_, _].
+    lessOrEqual[_, _, _].
+    loop[_, _, _].
+    mod_add[_, _, _].
+    mod_delete[_, _, _].
+    mod_replace[_, _, _].
+    modify[_, _, _, _].
+    modify[_, _, _, _, _].
+    modify_dn[_, _, _, _, _, _].
+    modify_password[_, _, _, _].
+    modify_password[_, _, _, _, _].
+    modify_password[_, _, _, _, _, _].
+    neverDerefAliases[_].
+    'not'[_, _].
+    open[_, _].
+    open[_, _, _].
+    'or'[_, _].
+    paged_result_control[_, _].
+    paged_result_control[_, _, _].
+    paged_result_cookie[_, _].
+    parse_dn[_, _].
+    parse_ldap_url[_, _].
+    present[_, _].
+    search[_, _, _].
+    search[_, _, _, _].
+    simple_bind[_, _, _, _].
+    simple_bind[_, _, _, _, _].
+    singleLevel[_].
+    start_tls[_, _, _].
+    start_tls[_, _, _, _].
+    start_tls[_, _, _, _, _].
+    substrings[_, _, _].
+    wholeSubtree[_].
+  }.
+
+  add[Arg0, Arg1, Arg2, Out] :- eldap:add[Arg0, Arg1, Arg2, Out].
+
+  add[Arg0, Arg1, Arg2, Arg3, Out] :- eldap:add[Arg0, Arg1, Arg2, Arg3, Out].
+
+  'and'[Arg0, Out] :- eldap:'and'[Arg0, Out].
+
+  approxMatch[Arg0, Arg1, Out] :- eldap:approxMatch[Arg0, Arg1, Out].
+
+  baseObject[Out] :- eldap:baseObject[Out].
+
+  close[Arg0, Out] :- eldap:close[Arg0, Out].
+
+  controlling_process[Arg0, Arg1, Out] :- eldap:controlling_process[Arg0, Arg1, Out].
+
+  delete[Arg0, Arg1, Out] :- eldap:delete[Arg0, Arg1, Out].
+
+  delete[Arg0, Arg1, Arg2, Out] :- eldap:delete[Arg0, Arg1, Arg2, Out].
+
+  derefAlways[Out] :- eldap:derefAlways[Out].
+
+  derefFindingBaseObj[Out] :- eldap:derefFindingBaseObj[Out].
+
+  derefInSearching[Out] :- eldap:derefInSearching[Out].
+
+  equalityMatch[Arg0, Arg1, Out] :- eldap:equalityMatch[Arg0, Arg1, Out].
+
+  extensibleMatch[Arg0, Arg1, Out] :- eldap:extensibleMatch[Arg0, Arg1, Out].
+
+  getopts[Arg0, Arg1, Out] :- eldap:getopts[Arg0, Arg1, Out].
+
+  greaterOrEqual[Arg0, Arg1, Out] :- eldap:greaterOrEqual[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- eldap:info[Arg0, Out].
+
+  lessOrEqual[Arg0, Arg1, Out] :- eldap:lessOrEqual[Arg0, Arg1, Out].
+
+  loop[Arg0, Arg1, Out] :- eldap:loop[Arg0, Arg1, Out].
+
+  mod_add[Arg0, Arg1, Out] :- eldap:mod_add[Arg0, Arg1, Out].
+
+  mod_delete[Arg0, Arg1, Out] :- eldap:mod_delete[Arg0, Arg1, Out].
+
+  mod_replace[Arg0, Arg1, Out] :- eldap:mod_replace[Arg0, Arg1, Out].
+
+  modify[Arg0, Arg1, Arg2, Out] :- eldap:modify[Arg0, Arg1, Arg2, Out].
+
+  modify[Arg0, Arg1, Arg2, Arg3, Out] :- eldap:modify[Arg0, Arg1, Arg2, Arg3, Out].
+
+  modify_dn[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- eldap:modify_dn[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  modify_password[Arg0, Arg1, Arg2, Out] :- eldap:modify_password[Arg0, Arg1, Arg2, Out].
+
+  modify_password[Arg0, Arg1, Arg2, Arg3, Out] :- eldap:modify_password[Arg0, Arg1, Arg2, Arg3, Out].
+
+  modify_password[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- eldap:modify_password[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  neverDerefAliases[Out] :- eldap:neverDerefAliases[Out].
+
+  'not'[Arg0, Out] :- eldap:'not'[Arg0, Out].
+
+  open[Arg0, Out] :- eldap:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- eldap:open[Arg0, Arg1, Out].
+
+  'or'[Arg0, Out] :- eldap:'or'[Arg0, Out].
+
+  paged_result_control[Arg0, Out] :- eldap:paged_result_control[Arg0, Out].
+
+  paged_result_control[Arg0, Arg1, Out] :- eldap:paged_result_control[Arg0, Arg1, Out].
+
+  paged_result_cookie[Arg0, Out] :- eldap:paged_result_cookie[Arg0, Out].
+
+  parse_dn[Arg0, Out] :- eldap:parse_dn[Arg0, Out].
+
+  parse_ldap_url[Arg0, Out] :- eldap:parse_ldap_url[Arg0, Out].
+
+  present[Arg0, Out] :- eldap:present[Arg0, Out].
+
+  search[Arg0, Arg1, Out] :- eldap:search[Arg0, Arg1, Out].
+
+  search[Arg0, Arg1, Arg2, Out] :- eldap:search[Arg0, Arg1, Arg2, Out].
+
+  simple_bind[Arg0, Arg1, Arg2, Out] :- eldap:simple_bind[Arg0, Arg1, Arg2, Out].
+
+  simple_bind[Arg0, Arg1, Arg2, Arg3, Out] :- eldap:simple_bind[Arg0, Arg1, Arg2, Arg3, Out].
+
+  singleLevel[Out] :- eldap:singleLevel[Out].
+
+  start_tls[Arg0, Arg1, Out] :- eldap:start_tls[Arg0, Arg1, Out].
+
+  start_tls[Arg0, Arg1, Arg2, Out] :- eldap:start_tls[Arg0, Arg1, Arg2, Out].
+
+  start_tls[Arg0, Arg1, Arg2, Arg3, Out] :- eldap:start_tls[Arg0, Arg1, Arg2, Arg3, Out].
+
+  substrings[Arg0, Arg1, Out] :- eldap:substrings[Arg0, Arg1, Out].
+
+  wholeSubtree[Out] :- eldap:wholeSubtree[Out].
+
+}.

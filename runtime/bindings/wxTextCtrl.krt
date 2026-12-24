@@ -1,0 +1,726 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxTextCtrl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxTextCtrl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    appendText[_, _, _].
+    cacheBestSize[_, _, _].
+    canCopy[_, _].
+    canCut[_, _].
+    canPaste[_, _].
+    canRedo[_, _].
+    canSetTransparent[_, _].
+    canUndo[_, _].
+    captureMouse[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    changeValue[_, _, _].
+    clear[_, _].
+    clearBackground[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    copy[_, _].
+    create[_, _, _, _].
+    create[_, _, _, _, _].
+    cut[_, _].
+    destroy[_, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    discardEdits[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    dragAcceptFiles[_, _, _].
+    emulateKeyPress[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getCaret[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientSize[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDefaultStyle[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getId[_, _].
+    getInsertionPoint[_, _].
+    getLabel[_, _].
+    getLastPosition[_, _].
+    getLineLength[_, _, _].
+    getLineText[_, _, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getNumberOfLines[_, _].
+    getParent[_, _].
+    getPosition[_, _].
+    getRange[_, _, _, _].
+    getRect[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSelection[_, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getStringSelection[_, _].
+    getStyle[_, _, _, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getValue[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    invalidateBestSize[_, _].
+    isDoubleBuffered[_, _].
+    isEditable[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isModified[_, _].
+    isMultiLine[_, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isSingleLine[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    loadFile[_, _, _].
+    loadFile[_, _, _, _].
+    lower[_, _].
+    markDirty[_, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    new[_].
+    new[_, _, _].
+    new[_, _, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    paste[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    positionToXY[_, _, _].
+    raise[_, _].
+    redo[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    releaseMouse[_, _].
+    remove[_, _, _, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    replace[_, _, _, _, _].
+    saveFile[_, _].
+    saveFile[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    setAcceleratorTable[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setCaret[_, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDefaultStyle[_, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setEditable[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHelpText[_, _, _].
+    setId[_, _, _].
+    setInsertionPoint[_, _, _].
+    setInsertionPointEnd[_, _].
+    setLabel[_, _, _].
+    setMaxLength[_, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPalette[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setSelection[_, _, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setStyle[_, _, _, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setValue[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    showPosition[_, _, _].
+    thaw[_, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    undo[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+    writeText[_, _, _].
+    xYToPosition[_, _, _, _].
+  }.
+
+  appendText[Arg0, Arg1, Out] :- wxTextCtrl:appendText[Arg0, Arg1, Out].
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxTextCtrl:cacheBestSize[Arg0, Arg1, Out].
+
+  canCopy[Arg0, Out] :- wxTextCtrl:canCopy[Arg0, Out].
+
+  canCut[Arg0, Out] :- wxTextCtrl:canCut[Arg0, Out].
+
+  canPaste[Arg0, Out] :- wxTextCtrl:canPaste[Arg0, Out].
+
+  canRedo[Arg0, Out] :- wxTextCtrl:canRedo[Arg0, Out].
+
+  canSetTransparent[Arg0, Out] :- wxTextCtrl:canSetTransparent[Arg0, Out].
+
+  canUndo[Arg0, Out] :- wxTextCtrl:canUndo[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxTextCtrl:captureMouse[Arg0, Out].
+
+  center[Arg0, Out] :- wxTextCtrl:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxTextCtrl:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxTextCtrl:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxTextCtrl:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxTextCtrl:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxTextCtrl:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxTextCtrl:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxTextCtrl:centreOnParent[Arg0, Arg1, Out].
+
+  changeValue[Arg0, Arg1, Out] :- wxTextCtrl:changeValue[Arg0, Arg1, Out].
+
+  clear[Arg0, Out] :- wxTextCtrl:clear[Arg0, Out].
+
+  clearBackground[Arg0, Out] :- wxTextCtrl:clearBackground[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxTextCtrl:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxTextCtrl:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxTextCtrl:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxTextCtrl:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxTextCtrl:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxTextCtrl:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  copy[Arg0, Out] :- wxTextCtrl:copy[Arg0, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:create[Arg0, Arg1, Arg2, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxTextCtrl:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cut[Arg0, Out] :- wxTextCtrl:cut[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxTextCtrl:destroy[Arg0, Out].
+
+  destroyChildren[Arg0, Out] :- wxTextCtrl:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxTextCtrl:disable[Arg0, Out].
+
+  discardEdits[Arg0, Out] :- wxTextCtrl:discardEdits[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxTextCtrl:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxTextCtrl:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:disconnect[Arg0, Arg1, Arg2, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxTextCtrl:dragAcceptFiles[Arg0, Arg1, Out].
+
+  emulateKeyPress[Arg0, Arg1, Out] :- wxTextCtrl:emulateKeyPress[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxTextCtrl:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxTextCtrl:enable[Arg0, Arg1, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxTextCtrl:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxTextCtrl:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxTextCtrl:fitInside[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxTextCtrl:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxTextCtrl:getAcceleratorTable[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxTextCtrl:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxTextCtrl:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxTextCtrl:getBestSize[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxTextCtrl:getCaret[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxTextCtrl:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxTextCtrl:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxTextCtrl:getChildren[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxTextCtrl:getClientSize[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxTextCtrl:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxTextCtrl:getContentScaleFactor[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxTextCtrl:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxTextCtrl:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxTextCtrl:getDPIScaleFactor[Arg0, Out].
+
+  getDefaultStyle[Arg0, Out] :- wxTextCtrl:getDefaultStyle[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxTextCtrl:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxTextCtrl:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxTextCtrl:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxTextCtrl:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxTextCtrl:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxTextCtrl:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxTextCtrl:getHelpText[Arg0, Out].
+
+  getId[Arg0, Out] :- wxTextCtrl:getId[Arg0, Out].
+
+  getInsertionPoint[Arg0, Out] :- wxTextCtrl:getInsertionPoint[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxTextCtrl:getLabel[Arg0, Out].
+
+  getLastPosition[Arg0, Out] :- wxTextCtrl:getLastPosition[Arg0, Out].
+
+  getLineLength[Arg0, Arg1, Out] :- wxTextCtrl:getLineLength[Arg0, Arg1, Out].
+
+  getLineText[Arg0, Arg1, Out] :- wxTextCtrl:getLineText[Arg0, Arg1, Out].
+
+  getMaxSize[Arg0, Out] :- wxTextCtrl:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxTextCtrl:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxTextCtrl:getName[Arg0, Out].
+
+  getNumberOfLines[Arg0, Out] :- wxTextCtrl:getNumberOfLines[Arg0, Out].
+
+  getParent[Arg0, Out] :- wxTextCtrl:getParent[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxTextCtrl:getPosition[Arg0, Out].
+
+  getRange[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:getRange[Arg0, Arg1, Arg2, Out].
+
+  getRect[Arg0, Out] :- wxTextCtrl:getRect[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxTextCtrl:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxTextCtrl:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxTextCtrl:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxTextCtrl:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxTextCtrl:getScrollThumb[Arg0, Arg1, Out].
+
+  getSelection[Arg0, Out] :- wxTextCtrl:getSelection[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxTextCtrl:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxTextCtrl:getSizer[Arg0, Out].
+
+  getStringSelection[Arg0, Out] :- wxTextCtrl:getStringSelection[Arg0, Out].
+
+  getStyle[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:getStyle[Arg0, Arg1, Arg2, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxTextCtrl:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxTextCtrl:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxTextCtrl:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxTextCtrl:getUpdateRegion[Arg0, Out].
+
+  getValue[Arg0, Out] :- wxTextCtrl:getValue[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxTextCtrl:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxTextCtrl:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxTextCtrl:getWindowVariant[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxTextCtrl:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxTextCtrl:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxTextCtrl:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxTextCtrl:hide[Arg0, Out].
+
+  inheritAttributes[Arg0, Out] :- wxTextCtrl:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxTextCtrl:initDialog[Arg0, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxTextCtrl:invalidateBestSize[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxTextCtrl:isDoubleBuffered[Arg0, Out].
+
+  isEditable[Arg0, Out] :- wxTextCtrl:isEditable[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxTextCtrl:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxTextCtrl:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxTextCtrl:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxTextCtrl:isFrozen[Arg0, Out].
+
+  isModified[Arg0, Out] :- wxTextCtrl:isModified[Arg0, Out].
+
+  isMultiLine[Arg0, Out] :- wxTextCtrl:isMultiLine[Arg0, Out].
+
+  isRetained[Arg0, Out] :- wxTextCtrl:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxTextCtrl:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxTextCtrl:isShownOnScreen[Arg0, Out].
+
+  isSingleLine[Arg0, Out] :- wxTextCtrl:isSingleLine[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxTextCtrl:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxTextCtrl:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxTextCtrl:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxTextCtrl:lineUp[Arg0, Out].
+
+  loadFile[Arg0, Arg1, Out] :- wxTextCtrl:loadFile[Arg0, Arg1, Out].
+
+  loadFile[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:loadFile[Arg0, Arg1, Arg2, Out].
+
+  lower[Arg0, Out] :- wxTextCtrl:lower[Arg0, Out].
+
+  markDirty[Arg0, Out] :- wxTextCtrl:markDirty[Arg0, Out].
+
+  move[Arg0, Arg1, Out] :- wxTextCtrl:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxTextCtrl:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxTextCtrl:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxTextCtrl:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  navigate[Arg0, Out] :- wxTextCtrl:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxTextCtrl:navigate[Arg0, Arg1, Out].
+
+  new[Out] :- wxTextCtrl:new[Out].
+
+  new[Arg0, Arg1, Out] :- wxTextCtrl:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:new[Arg0, Arg1, Arg2, Out].
+
+  pageDown[Arg0, Out] :- wxTextCtrl:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxTextCtrl:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxTextCtrl:parent_class[Arg0, Out].
+
+  paste[Arg0, Out] :- wxTextCtrl:paste[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxTextCtrl:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxTextCtrl:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  positionToXY[Arg0, Arg1, Out] :- wxTextCtrl:positionToXY[Arg0, Arg1, Out].
+
+  raise[Arg0, Out] :- wxTextCtrl:raise[Arg0, Out].
+
+  redo[Arg0, Out] :- wxTextCtrl:redo[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxTextCtrl:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxTextCtrl:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxTextCtrl:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxTextCtrl:releaseMouse[Arg0, Out].
+
+  remove[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:remove[Arg0, Arg1, Arg2, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxTextCtrl:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxTextCtrl:reparent[Arg0, Arg1, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- wxTextCtrl:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  saveFile[Arg0, Out] :- wxTextCtrl:saveFile[Arg0, Out].
+
+  saveFile[Arg0, Arg1, Out] :- wxTextCtrl:saveFile[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxTextCtrl:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxTextCtrl:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxTextCtrl:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxTextCtrl:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxTextCtrl:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxTextCtrl:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxTextCtrl:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxTextCtrl:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxTextCtrl:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxTextCtrl:setCaret[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxTextCtrl:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxTextCtrl:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxTextCtrl:setCursor[Arg0, Arg1, Out].
+
+  setDefaultStyle[Arg0, Arg1, Out] :- wxTextCtrl:setDefaultStyle[Arg0, Arg1, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxTextCtrl:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxTextCtrl:setDropTarget[Arg0, Arg1, Out].
+
+  setEditable[Arg0, Arg1, Out] :- wxTextCtrl:setEditable[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxTextCtrl:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxTextCtrl:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxTextCtrl:setFocusFromKbd[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxTextCtrl:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxTextCtrl:setForegroundColour[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxTextCtrl:setHelpText[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxTextCtrl:setId[Arg0, Arg1, Out].
+
+  setInsertionPoint[Arg0, Arg1, Out] :- wxTextCtrl:setInsertionPoint[Arg0, Arg1, Out].
+
+  setInsertionPointEnd[Arg0, Out] :- wxTextCtrl:setInsertionPointEnd[Arg0, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxTextCtrl:setLabel[Arg0, Arg1, Out].
+
+  setMaxLength[Arg0, Arg1, Out] :- wxTextCtrl:setMaxLength[Arg0, Arg1, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxTextCtrl:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxTextCtrl:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxTextCtrl:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxTextCtrl:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxTextCtrl:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxTextCtrl:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxTextCtrl:setPalette[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxTextCtrl:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxTextCtrl:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxTextCtrl:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSelection[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:setSelection[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxTextCtrl:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxTextCtrl:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxTextCtrl:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxTextCtrl:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxTextCtrl:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxTextCtrl:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxTextCtrl:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setStyle[Arg0, Arg1, Arg2, Arg3, Out] :- wxTextCtrl:setStyle[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxTextCtrl:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxTextCtrl:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxTextCtrl:setTransparent[Arg0, Arg1, Out].
+
+  setValue[Arg0, Arg1, Out] :- wxTextCtrl:setValue[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxTextCtrl:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxTextCtrl:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxTextCtrl:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxTextCtrl:setWindowVariant[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxTextCtrl:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxTextCtrl:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxTextCtrl:show[Arg0, Arg1, Out].
+
+  showPosition[Arg0, Arg1, Out] :- wxTextCtrl:showPosition[Arg0, Arg1, Out].
+
+  thaw[Arg0, Out] :- wxTextCtrl:thaw[Arg0, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxTextCtrl:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxTextCtrl:transferDataToWindow[Arg0, Out].
+
+  undo[Arg0, Out] :- wxTextCtrl:undo[Arg0, Out].
+
+  update[Arg0, Out] :- wxTextCtrl:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxTextCtrl:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxTextCtrl:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxTextCtrl:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:warpPointer[Arg0, Arg1, Arg2, Out].
+
+  writeText[Arg0, Arg1, Out] :- wxTextCtrl:writeText[Arg0, Arg1, Out].
+
+  xYToPosition[Arg0, Arg1, Arg2, Out] :- wxTextCtrl:xYToPosition[Arg0, Arg1, Arg2, Out].
+
+}.

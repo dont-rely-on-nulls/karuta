@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_mib_storage_mnesia] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_mib_storage_mnesia, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    backup[_, _, _].
+    close[_, _].
+    delete[_, _].
+    delete[_, _, _].
+    info[_, _].
+    info[_, _, _].
+    match_delete[_, _, _].
+    match_object[_, _, _].
+    open[_, _, _, _, _, _].
+    read[_, _, _].
+    sync[_, _].
+    tab2list[_, _].
+    write[_, _, _].
+  }.
+
+  backup[Arg0, Arg1, Out] :- snmpa_mib_storage_mnesia:backup[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- snmpa_mib_storage_mnesia:close[Arg0, Out].
+
+  delete[Arg0, Out] :- snmpa_mib_storage_mnesia:delete[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- snmpa_mib_storage_mnesia:delete[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- snmpa_mib_storage_mnesia:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- snmpa_mib_storage_mnesia:info[Arg0, Arg1, Out].
+
+  match_delete[Arg0, Arg1, Out] :- snmpa_mib_storage_mnesia:match_delete[Arg0, Arg1, Out].
+
+  match_object[Arg0, Arg1, Out] :- snmpa_mib_storage_mnesia:match_object[Arg0, Arg1, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_mib_storage_mnesia:open[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  read[Arg0, Arg1, Out] :- snmpa_mib_storage_mnesia:read[Arg0, Arg1, Out].
+
+  sync[Arg0, Out] :- snmpa_mib_storage_mnesia:sync[Arg0, Out].
+
+  tab2list[Arg0, Out] :- snmpa_mib_storage_mnesia:tab2list[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- snmpa_mib_storage_mnesia:write[Arg0, Arg1, Out].
+
+}.

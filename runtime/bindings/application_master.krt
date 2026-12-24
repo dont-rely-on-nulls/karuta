@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[application_master] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[application_master, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    get_child[_, _].
+    init[_, _, _, _].
+    start_it[_, _, _, _, _].
+    start_link[_, _, _].
+    start_type[_].
+    stop[_, _].
+  }.
+
+  get_child[Arg0, Out] :- application_master:get_child[Arg0, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- application_master:init[Arg0, Arg1, Arg2, Out].
+
+  start_it[Arg0, Arg1, Arg2, Arg3, Out] :- application_master:start_it[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Out] :- application_master:start_link[Arg0, Arg1, Out].
+
+  start_type[Out] :- application_master:start_type[Out].
+
+  stop[Arg0, Out] :- application_master:stop[Arg0, Out].
+
+}.

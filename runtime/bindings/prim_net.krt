@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[prim_net] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[prim_net, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    debug[_, _].
+    get_adapters_addresses[_, _].
+    get_if_entry[_, _].
+    get_interface_info[_, _].
+    get_ip_address_table[_, _].
+    getaddrinfo[_, _, _].
+    gethostname[_].
+    getifaddrs[_, _].
+    getnameinfo[_, _, _].
+    getservbyname[_, _, _].
+    getservbyport[_, _, _].
+    if_index2name[_, _].
+    if_name2index[_, _].
+    if_names[_].
+    info[_].
+    on_load[_].
+    on_load[_, _].
+  }.
+
+  debug[Arg0, Out] :- prim_net:debug[Arg0, Out].
+
+  get_adapters_addresses[Arg0, Out] :- prim_net:get_adapters_addresses[Arg0, Out].
+
+  get_if_entry[Arg0, Out] :- prim_net:get_if_entry[Arg0, Out].
+
+  get_interface_info[Arg0, Out] :- prim_net:get_interface_info[Arg0, Out].
+
+  get_ip_address_table[Arg0, Out] :- prim_net:get_ip_address_table[Arg0, Out].
+
+  getaddrinfo[Arg0, Arg1, Out] :- prim_net:getaddrinfo[Arg0, Arg1, Out].
+
+  gethostname[Out] :- prim_net:gethostname[Out].
+
+  getifaddrs[Arg0, Out] :- prim_net:getifaddrs[Arg0, Out].
+
+  getnameinfo[Arg0, Arg1, Out] :- prim_net:getnameinfo[Arg0, Arg1, Out].
+
+  getservbyname[Arg0, Arg1, Out] :- prim_net:getservbyname[Arg0, Arg1, Out].
+
+  getservbyport[Arg0, Arg1, Out] :- prim_net:getservbyport[Arg0, Arg1, Out].
+
+  if_index2name[Arg0, Out] :- prim_net:if_index2name[Arg0, Out].
+
+  if_name2index[Arg0, Out] :- prim_net:if_name2index[Arg0, Out].
+
+  if_names[Out] :- prim_net:if_names[Out].
+
+  info[Out] :- prim_net:info[Out].
+
+  on_load[Out] :- prim_net:on_load[Out].
+
+  on_load[Arg0, Out] :- prim_net:on_load[Arg0, Out].
+
+}.

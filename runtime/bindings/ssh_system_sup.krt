@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_system_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_system_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    addresses[_, _].
+    get_acceptor_options[_, _].
+    get_daemon_listen_address[_, _].
+    get_options[_, _, _].
+    init[_, _].
+    replace_acceptor_options[_, _, _].
+    start_connection[_, _, _, _, _].
+    start_link[_, _, _, _].
+    start_system[_, _, _].
+    stop_listener[_, _].
+    stop_system[_, _].
+  }.
+
+  addresses[Arg0, Out] :- ssh_system_sup:addresses[Arg0, Out].
+
+  get_acceptor_options[Arg0, Out] :- ssh_system_sup:get_acceptor_options[Arg0, Out].
+
+  get_daemon_listen_address[Arg0, Out] :- ssh_system_sup:get_daemon_listen_address[Arg0, Out].
+
+  get_options[Arg0, Arg1, Out] :- ssh_system_sup:get_options[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ssh_system_sup:init[Arg0, Out].
+
+  replace_acceptor_options[Arg0, Arg1, Out] :- ssh_system_sup:replace_acceptor_options[Arg0, Arg1, Out].
+
+  start_connection[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_system_sup:start_connection[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- ssh_system_sup:start_link[Arg0, Arg1, Arg2, Out].
+
+  start_system[Arg0, Arg1, Out] :- ssh_system_sup:start_system[Arg0, Arg1, Out].
+
+  stop_listener[Arg0, Out] :- ssh_system_sup:stop_listener[Arg0, Out].
+
+  stop_system[Arg0, Out] :- ssh_system_sup:stop_system[Arg0, Out].
+
+}.

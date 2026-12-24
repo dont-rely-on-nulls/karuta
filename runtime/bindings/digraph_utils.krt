@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[digraph_utils] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[digraph_utils, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    arborescence_root[_, _].
+    components[_, _].
+    condensation[_, _].
+    cyclic_strong_components[_, _].
+    is_acyclic[_, _].
+    is_arborescence[_, _].
+    is_tree[_, _].
+    loop_vertices[_, _].
+    postorder[_, _].
+    preorder[_, _].
+    reachable[_, _, _].
+    reachable_neighbours[_, _, _].
+    reaching[_, _, _].
+    reaching_neighbours[_, _, _].
+    strong_components[_, _].
+    subgraph[_, _, _].
+    subgraph[_, _, _, _].
+    topsort[_, _].
+  }.
+
+  arborescence_root[Arg0, Out] :- digraph_utils:arborescence_root[Arg0, Out].
+
+  components[Arg0, Out] :- digraph_utils:components[Arg0, Out].
+
+  condensation[Arg0, Out] :- digraph_utils:condensation[Arg0, Out].
+
+  cyclic_strong_components[Arg0, Out] :- digraph_utils:cyclic_strong_components[Arg0, Out].
+
+  is_acyclic[Arg0, Out] :- digraph_utils:is_acyclic[Arg0, Out].
+
+  is_arborescence[Arg0, Out] :- digraph_utils:is_arborescence[Arg0, Out].
+
+  is_tree[Arg0, Out] :- digraph_utils:is_tree[Arg0, Out].
+
+  loop_vertices[Arg0, Out] :- digraph_utils:loop_vertices[Arg0, Out].
+
+  postorder[Arg0, Out] :- digraph_utils:postorder[Arg0, Out].
+
+  preorder[Arg0, Out] :- digraph_utils:preorder[Arg0, Out].
+
+  reachable[Arg0, Arg1, Out] :- digraph_utils:reachable[Arg0, Arg1, Out].
+
+  reachable_neighbours[Arg0, Arg1, Out] :- digraph_utils:reachable_neighbours[Arg0, Arg1, Out].
+
+  reaching[Arg0, Arg1, Out] :- digraph_utils:reaching[Arg0, Arg1, Out].
+
+  reaching_neighbours[Arg0, Arg1, Out] :- digraph_utils:reaching_neighbours[Arg0, Arg1, Out].
+
+  strong_components[Arg0, Out] :- digraph_utils:strong_components[Arg0, Out].
+
+  subgraph[Arg0, Arg1, Out] :- digraph_utils:subgraph[Arg0, Arg1, Out].
+
+  subgraph[Arg0, Arg1, Arg2, Out] :- digraph_utils:subgraph[Arg0, Arg1, Arg2, Out].
+
+  topsort[Arg0, Out] :- digraph_utils:topsort[Arg0, Out].
+
+}.

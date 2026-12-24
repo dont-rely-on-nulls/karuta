@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_request_handler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_request_handler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    code_change[_, _, _, _].
+    format_status[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    socket_ownership_transfered[_, _, _, _].
+    start_link[_, _, _].
+    start_link[_, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- httpd_request_handler:code_change[Arg0, Arg1, Arg2, Out].
+
+  format_status[Arg0, Arg1, Out] :- httpd_request_handler:format_status[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- httpd_request_handler:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- httpd_request_handler:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- httpd_request_handler:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- httpd_request_handler:init[Arg0, Out].
+
+  socket_ownership_transfered[Arg0, Arg1, Arg2, Out] :- httpd_request_handler:socket_ownership_transfered[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Out] :- httpd_request_handler:start_link[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- httpd_request_handler:start_link[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Out] :- httpd_request_handler:terminate[Arg0, Arg1, Out].
+
+}.

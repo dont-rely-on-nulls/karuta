@@ -1,0 +1,267 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_db] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_db, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    add_alt_ns[_, _].
+    add_alt_ns[_, _, _].
+    add_host[_, _, _].
+    add_hosts[_, _].
+    add_ns[_, _].
+    add_ns[_, _, _].
+    add_rc[_, _].
+    add_rc_bin[_, _].
+    add_rc_list[_, _].
+    add_resolv[_, _].
+    add_rr[_, _].
+    add_rr[_, _, _, _, _, _].
+    add_search[_, _].
+    add_socks_methods[_, _].
+    add_socks_noproxy[_, _].
+    clear_cache[_].
+    clear_hosts[_].
+    del_alt_ns[_, _].
+    del_alt_ns[_, _, _].
+    del_host[_, _].
+    del_ns[_, _].
+    del_ns[_, _, _].
+    del_rr[_, _, _, _, _].
+    del_search[_, _].
+    del_socks_methods[_].
+    del_socks_methods[_, _].
+    del_socks_noproxy[_, _].
+    eq_domains[_, _, _].
+    get_hosts_file[_].
+    get_rc[_].
+    get_searchlist[_].
+    getbyname[_, _, _].
+    gethostbyaddr[_, _, _].
+    gethostname[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    ins_alt_ns[_, _].
+    ins_alt_ns[_, _, _].
+    ins_ns[_, _].
+    ins_ns[_, _, _].
+    ins_search[_, _].
+    lookup_socket[_, _].
+    put_socket_type[_, _, _].
+    register_socket[_, _, _].
+    res_check_option[_, _, _].
+    res_gethostbyaddr[_, _, _, _].
+    res_hostent_by_domain[_, _, _, _].
+    res_option[_, _].
+    res_option[_, _, _].
+    res_update_conf[_].
+    res_update_hosts[_].
+    reset[_].
+    sctp_module[_].
+    set_cache_refresh[_, _].
+    set_cache_size[_, _].
+    set_dnssec_ok[_, _].
+    set_domain[_, _].
+    set_edns[_, _].
+    set_hostname[_, _].
+    set_hosts_file[_, _].
+    set_inet6[_, _].
+    set_lookup[_, _].
+    set_recurse[_, _].
+    set_resolv_conf[_, _].
+    set_retry[_, _].
+    set_sctp_module[_, _].
+    set_servfail_retry_timeout[_, _].
+    set_socks_port[_, _].
+    set_socks_server[_, _].
+    set_tcp_module[_, _].
+    set_timeout[_, _].
+    set_udp_module[_, _].
+    set_udp_payload_size[_, _].
+    set_usevc[_, _].
+    socks_option[_, _].
+    start[_].
+    start_link[_].
+    stop[_].
+    take_socket_type[_, _].
+    tcp_module[_].
+    terminate[_, _, _].
+    tolower[_, _].
+    udp_module[_].
+    unregister_socket[_, _].
+  }.
+
+  add_alt_ns[Arg0, Out] :- inet_db:add_alt_ns[Arg0, Out].
+
+  add_alt_ns[Arg0, Arg1, Out] :- inet_db:add_alt_ns[Arg0, Arg1, Out].
+
+  add_host[Arg0, Arg1, Out] :- inet_db:add_host[Arg0, Arg1, Out].
+
+  add_hosts[Arg0, Out] :- inet_db:add_hosts[Arg0, Out].
+
+  add_ns[Arg0, Out] :- inet_db:add_ns[Arg0, Out].
+
+  add_ns[Arg0, Arg1, Out] :- inet_db:add_ns[Arg0, Arg1, Out].
+
+  add_rc[Arg0, Out] :- inet_db:add_rc[Arg0, Out].
+
+  add_rc_bin[Arg0, Out] :- inet_db:add_rc_bin[Arg0, Out].
+
+  add_rc_list[Arg0, Out] :- inet_db:add_rc_list[Arg0, Out].
+
+  add_resolv[Arg0, Out] :- inet_db:add_resolv[Arg0, Out].
+
+  add_rr[Arg0, Out] :- inet_db:add_rr[Arg0, Out].
+
+  add_rr[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_db:add_rr[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  add_search[Arg0, Out] :- inet_db:add_search[Arg0, Out].
+
+  add_socks_methods[Arg0, Out] :- inet_db:add_socks_methods[Arg0, Out].
+
+  add_socks_noproxy[Arg0, Out] :- inet_db:add_socks_noproxy[Arg0, Out].
+
+  clear_cache[Out] :- inet_db:clear_cache[Out].
+
+  clear_hosts[Out] :- inet_db:clear_hosts[Out].
+
+  del_alt_ns[Arg0, Out] :- inet_db:del_alt_ns[Arg0, Out].
+
+  del_alt_ns[Arg0, Arg1, Out] :- inet_db:del_alt_ns[Arg0, Arg1, Out].
+
+  del_host[Arg0, Out] :- inet_db:del_host[Arg0, Out].
+
+  del_ns[Arg0, Out] :- inet_db:del_ns[Arg0, Out].
+
+  del_ns[Arg0, Arg1, Out] :- inet_db:del_ns[Arg0, Arg1, Out].
+
+  del_rr[Arg0, Arg1, Arg2, Arg3, Out] :- inet_db:del_rr[Arg0, Arg1, Arg2, Arg3, Out].
+
+  del_search[Arg0, Out] :- inet_db:del_search[Arg0, Out].
+
+  del_socks_methods[Out] :- inet_db:del_socks_methods[Out].
+
+  del_socks_methods[Arg0, Out] :- inet_db:del_socks_methods[Arg0, Out].
+
+  del_socks_noproxy[Arg0, Out] :- inet_db:del_socks_noproxy[Arg0, Out].
+
+  eq_domains[Arg0, Arg1, Out] :- inet_db:eq_domains[Arg0, Arg1, Out].
+
+  get_hosts_file[Out] :- inet_db:get_hosts_file[Out].
+
+  get_rc[Out] :- inet_db:get_rc[Out].
+
+  get_searchlist[Out] :- inet_db:get_searchlist[Out].
+
+  getbyname[Arg0, Arg1, Out] :- inet_db:getbyname[Arg0, Arg1, Out].
+
+  gethostbyaddr[Arg0, Arg1, Out] :- inet_db:gethostbyaddr[Arg0, Arg1, Out].
+
+  gethostname[Out] :- inet_db:gethostname[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- inet_db:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- inet_db:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- inet_db:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- inet_db:init[Arg0, Out].
+
+  ins_alt_ns[Arg0, Out] :- inet_db:ins_alt_ns[Arg0, Out].
+
+  ins_alt_ns[Arg0, Arg1, Out] :- inet_db:ins_alt_ns[Arg0, Arg1, Out].
+
+  ins_ns[Arg0, Out] :- inet_db:ins_ns[Arg0, Out].
+
+  ins_ns[Arg0, Arg1, Out] :- inet_db:ins_ns[Arg0, Arg1, Out].
+
+  ins_search[Arg0, Out] :- inet_db:ins_search[Arg0, Out].
+
+  lookup_socket[Arg0, Out] :- inet_db:lookup_socket[Arg0, Out].
+
+  put_socket_type[Arg0, Arg1, Out] :- inet_db:put_socket_type[Arg0, Arg1, Out].
+
+  register_socket[Arg0, Arg1, Out] :- inet_db:register_socket[Arg0, Arg1, Out].
+
+  res_check_option[Arg0, Arg1, Out] :- inet_db:res_check_option[Arg0, Arg1, Out].
+
+  res_gethostbyaddr[Arg0, Arg1, Arg2, Out] :- inet_db:res_gethostbyaddr[Arg0, Arg1, Arg2, Out].
+
+  res_hostent_by_domain[Arg0, Arg1, Arg2, Out] :- inet_db:res_hostent_by_domain[Arg0, Arg1, Arg2, Out].
+
+  res_option[Arg0, Out] :- inet_db:res_option[Arg0, Out].
+
+  res_option[Arg0, Arg1, Out] :- inet_db:res_option[Arg0, Arg1, Out].
+
+  res_update_conf[Out] :- inet_db:res_update_conf[Out].
+
+  res_update_hosts[Out] :- inet_db:res_update_hosts[Out].
+
+  reset[Out] :- inet_db:reset[Out].
+
+  sctp_module[Out] :- inet_db:sctp_module[Out].
+
+  set_cache_refresh[Arg0, Out] :- inet_db:set_cache_refresh[Arg0, Out].
+
+  set_cache_size[Arg0, Out] :- inet_db:set_cache_size[Arg0, Out].
+
+  set_dnssec_ok[Arg0, Out] :- inet_db:set_dnssec_ok[Arg0, Out].
+
+  set_domain[Arg0, Out] :- inet_db:set_domain[Arg0, Out].
+
+  set_edns[Arg0, Out] :- inet_db:set_edns[Arg0, Out].
+
+  set_hostname[Arg0, Out] :- inet_db:set_hostname[Arg0, Out].
+
+  set_hosts_file[Arg0, Out] :- inet_db:set_hosts_file[Arg0, Out].
+
+  set_inet6[Arg0, Out] :- inet_db:set_inet6[Arg0, Out].
+
+  set_lookup[Arg0, Out] :- inet_db:set_lookup[Arg0, Out].
+
+  set_recurse[Arg0, Out] :- inet_db:set_recurse[Arg0, Out].
+
+  set_resolv_conf[Arg0, Out] :- inet_db:set_resolv_conf[Arg0, Out].
+
+  set_retry[Arg0, Out] :- inet_db:set_retry[Arg0, Out].
+
+  set_sctp_module[Arg0, Out] :- inet_db:set_sctp_module[Arg0, Out].
+
+  set_servfail_retry_timeout[Arg0, Out] :- inet_db:set_servfail_retry_timeout[Arg0, Out].
+
+  set_socks_port[Arg0, Out] :- inet_db:set_socks_port[Arg0, Out].
+
+  set_socks_server[Arg0, Out] :- inet_db:set_socks_server[Arg0, Out].
+
+  set_tcp_module[Arg0, Out] :- inet_db:set_tcp_module[Arg0, Out].
+
+  set_timeout[Arg0, Out] :- inet_db:set_timeout[Arg0, Out].
+
+  set_udp_module[Arg0, Out] :- inet_db:set_udp_module[Arg0, Out].
+
+  set_udp_payload_size[Arg0, Out] :- inet_db:set_udp_payload_size[Arg0, Out].
+
+  set_usevc[Arg0, Out] :- inet_db:set_usevc[Arg0, Out].
+
+  socks_option[Arg0, Out] :- inet_db:socks_option[Arg0, Out].
+
+  start[Out] :- inet_db:start[Out].
+
+  start_link[Out] :- inet_db:start_link[Out].
+
+  stop[Out] :- inet_db:stop[Out].
+
+  take_socket_type[Arg0, Out] :- inet_db:take_socket_type[Arg0, Out].
+
+  tcp_module[Out] :- inet_db:tcp_module[Out].
+
+  terminate[Arg0, Arg1, Out] :- inet_db:terminate[Arg0, Arg1, Out].
+
+  tolower[Arg0, Out] :- inet_db:tolower[Arg0, Out].
+
+  udp_module[Out] :- inet_db:udp_module[Out].
+
+  unregister_socket[Arg0, Out] :- inet_db:unregister_socket[Arg0, Out].
+
+}.

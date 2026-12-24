@@ -1,0 +1,12 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_script_env] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_script_env, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    create_env[_, _, _, _].
+  }.
+
+  create_env[Arg0, Arg1, Arg2, Out] :- httpd_script_env:create_env[Arg0, Arg1, Arg2, Out].
+
+}.

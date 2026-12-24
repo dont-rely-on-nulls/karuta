@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_vacm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_vacm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    backup[_, _].
+    cleanup[_].
+    delete[_, _].
+    dump_table[_].
+    get_mib_view[_, _, _, _, _, _].
+    get_next_row[_, _].
+    get_row[_, _].
+    init[_, _].
+    init[_, _, _].
+    insert[_, _].
+    insert[_, _, _].
+  }.
+
+  backup[Arg0, Out] :- snmpa_vacm:backup[Arg0, Out].
+
+  cleanup[Out] :- snmpa_vacm:cleanup[Out].
+
+  delete[Arg0, Out] :- snmpa_vacm:delete[Arg0, Out].
+
+  dump_table[Out] :- snmpa_vacm:dump_table[Out].
+
+  get_mib_view[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_vacm:get_mib_view[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  get_next_row[Arg0, Out] :- snmpa_vacm:get_next_row[Arg0, Out].
+
+  get_row[Arg0, Out] :- snmpa_vacm:get_row[Arg0, Out].
+
+  init[Arg0, Out] :- snmpa_vacm:init[Arg0, Out].
+
+  init[Arg0, Arg1, Out] :- snmpa_vacm:init[Arg0, Arg1, Out].
+
+  insert[Arg0, Out] :- snmpa_vacm:insert[Arg0, Out].
+
+  insert[Arg0, Arg1, Out] :- snmpa_vacm:insert[Arg0, Arg1, Out].
+
+}.

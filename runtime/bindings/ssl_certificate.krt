@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_certificate] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_certificate, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    available_cert_key_pairs[_, _].
+    available_cert_key_pairs[_, _, _].
+    certificate_chain[_, _, _, _].
+    certificate_chain[_, _, _, _, _, _].
+    extensions_list[_, _].
+    file_to_certificats[_, _, _].
+    file_to_crls[_, _, _].
+    find_cross_sign_root_paths[_, _, _, _, _].
+    handle_cert_auths[_, _, _, _, _].
+    handle_trace[_, _, _, _].
+    is_valid_key_usage[_, _, _].
+    public_key_type[_, _].
+    select_extension[_, _, _].
+    trusted_cert_and_paths[_, _, _, _, _].
+    validate[_, _, _, _, _].
+  }.
+
+  available_cert_key_pairs[Arg0, Out] :- ssl_certificate:available_cert_key_pairs[Arg0, Out].
+
+  available_cert_key_pairs[Arg0, Arg1, Out] :- ssl_certificate:available_cert_key_pairs[Arg0, Arg1, Out].
+
+  certificate_chain[Arg0, Arg1, Arg2, Out] :- ssl_certificate:certificate_chain[Arg0, Arg1, Arg2, Out].
+
+  certificate_chain[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_certificate:certificate_chain[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  extensions_list[Arg0, Out] :- ssl_certificate:extensions_list[Arg0, Out].
+
+  file_to_certificats[Arg0, Arg1, Out] :- ssl_certificate:file_to_certificats[Arg0, Arg1, Out].
+
+  file_to_crls[Arg0, Arg1, Out] :- ssl_certificate:file_to_crls[Arg0, Arg1, Out].
+
+  find_cross_sign_root_paths[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_certificate:find_cross_sign_root_paths[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_cert_auths[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_certificate:handle_cert_auths[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- ssl_certificate:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  is_valid_key_usage[Arg0, Arg1, Out] :- ssl_certificate:is_valid_key_usage[Arg0, Arg1, Out].
+
+  public_key_type[Arg0, Out] :- ssl_certificate:public_key_type[Arg0, Out].
+
+  select_extension[Arg0, Arg1, Out] :- ssl_certificate:select_extension[Arg0, Arg1, Out].
+
+  trusted_cert_and_paths[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_certificate:trusted_cert_and_paths[Arg0, Arg1, Arg2, Arg3, Out].
+
+  validate[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_certificate:validate[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

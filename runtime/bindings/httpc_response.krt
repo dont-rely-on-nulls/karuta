@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpc_response] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpc_response, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    error[_, _, _].
+    is_server_closing[_, _].
+    parse[_, _].
+    parse_headers[_, _].
+    parse_reason_phrase[_, _].
+    parse_status_code[_, _].
+    parse_version[_, _].
+    result[_, _, _].
+    send[_, _, _].
+    stream_start[_, _, _, _].
+    whole_body[_, _].
+    whole_body[_, _, _].
+  }.
+
+  error[Arg0, Arg1, Out] :- httpc_response:error[Arg0, Arg1, Out].
+
+  is_server_closing[Arg0, Out] :- httpc_response:is_server_closing[Arg0, Out].
+
+  parse[Arg0, Out] :- httpc_response:parse[Arg0, Out].
+
+  parse_headers[Arg0, Out] :- httpc_response:parse_headers[Arg0, Out].
+
+  parse_reason_phrase[Arg0, Out] :- httpc_response:parse_reason_phrase[Arg0, Out].
+
+  parse_status_code[Arg0, Out] :- httpc_response:parse_status_code[Arg0, Out].
+
+  parse_version[Arg0, Out] :- httpc_response:parse_version[Arg0, Out].
+
+  result[Arg0, Arg1, Out] :- httpc_response:result[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Out] :- httpc_response:send[Arg0, Arg1, Out].
+
+  stream_start[Arg0, Arg1, Arg2, Out] :- httpc_response:stream_start[Arg0, Arg1, Arg2, Out].
+
+  whole_body[Arg0, Out] :- httpc_response:whole_body[Arg0, Out].
+
+  whole_body[Arg0, Arg1, Out] :- httpc_response:whole_body[Arg0, Arg1, Out].
+
+}.

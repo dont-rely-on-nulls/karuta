@@ -1,0 +1,201 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_util] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_util, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    close_connections[_].
+    create_table[_, _, _, _].
+    delete_overridden_silenced_connections[_].
+    delete_suite_data[_].
+    delete_suite_data[_, _].
+    delete_testdata[_].
+    delete_testdata[_, _].
+    does_connection_exist[_, _, _, _].
+    get_attached[_, _].
+    get_connection[_, _, _].
+    get_connections[_, _].
+    get_key_from_name[_, _].
+    get_mode[_].
+    get_overridden_silenced_connections[_].
+    get_profile_data[_].
+    get_profile_data[_, _].
+    get_profile_data[_, _, _].
+    get_start_dir[_].
+    get_target_name[_, _].
+    get_testdata[_, _].
+    get_testdata[_, _, _].
+    get_testdir[_, _, _].
+    get_verbosity[_, _].
+    is_marked[_, _].
+    is_marked[_, _, _].
+    is_silenced[_, _].
+    is_silenced[_, _, _].
+    is_test_dir[_, _].
+    kill_attached[_, _, _].
+    listenv[_, _].
+    mark_process[_].
+    mark_process[_, _].
+    match_delete_suite_data[_, _].
+    match_delete_testdata[_, _].
+    open_url[_, _, _, _].
+    override_silence_all_connections[_].
+    override_silence_connections[_, _].
+    parse_table[_, _].
+    read_opts[_].
+    read_suite_data[_, _].
+    register_connection[_, _, _, _, _].
+    remaining_test_procs[_].
+    reset_cwd[_].
+    reset_silent_connections[_].
+    save_suite_data[_, _, _].
+    save_suite_data[_, _, _, _].
+    save_suite_data_async[_, _, _].
+    save_suite_data_async[_, _, _, _].
+    set_cwd[_, _].
+    set_testdata[_, _].
+    set_testdata_async[_, _].
+    set_verbosity[_, _].
+    silence_all_connections[_].
+    silence_connections[_, _].
+    start[_].
+    start[_, _].
+    start[_, _, _, _].
+    start[_, _, _, _, _].
+    stop[_, _].
+    unregister_connection[_, _].
+    update_last_run_index[_].
+    update_testdata[_, _, _].
+    update_testdata[_, _, _, _].
+    warn_duplicates[_, _].
+  }.
+
+  close_connections[Out] :- ct_util:close_connections[Out].
+
+  create_table[Arg0, Arg1, Arg2, Out] :- ct_util:create_table[Arg0, Arg1, Arg2, Out].
+
+  delete_overridden_silenced_connections[Out] :- ct_util:delete_overridden_silenced_connections[Out].
+
+  delete_suite_data[Out] :- ct_util:delete_suite_data[Out].
+
+  delete_suite_data[Arg0, Out] :- ct_util:delete_suite_data[Arg0, Out].
+
+  delete_testdata[Out] :- ct_util:delete_testdata[Out].
+
+  delete_testdata[Arg0, Out] :- ct_util:delete_testdata[Arg0, Out].
+
+  does_connection_exist[Arg0, Arg1, Arg2, Out] :- ct_util:does_connection_exist[Arg0, Arg1, Arg2, Out].
+
+  get_attached[Arg0, Out] :- ct_util:get_attached[Arg0, Out].
+
+  get_connection[Arg0, Arg1, Out] :- ct_util:get_connection[Arg0, Arg1, Out].
+
+  get_connections[Arg0, Out] :- ct_util:get_connections[Arg0, Out].
+
+  get_key_from_name[Arg0, Out] :- ct_util:get_key_from_name[Arg0, Out].
+
+  get_mode[Out] :- ct_util:get_mode[Out].
+
+  get_overridden_silenced_connections[Out] :- ct_util:get_overridden_silenced_connections[Out].
+
+  get_profile_data[Out] :- ct_util:get_profile_data[Out].
+
+  get_profile_data[Arg0, Out] :- ct_util:get_profile_data[Arg0, Out].
+
+  get_profile_data[Arg0, Arg1, Out] :- ct_util:get_profile_data[Arg0, Arg1, Out].
+
+  get_start_dir[Out] :- ct_util:get_start_dir[Out].
+
+  get_target_name[Arg0, Out] :- ct_util:get_target_name[Arg0, Out].
+
+  get_testdata[Arg0, Out] :- ct_util:get_testdata[Arg0, Out].
+
+  get_testdata[Arg0, Arg1, Out] :- ct_util:get_testdata[Arg0, Arg1, Out].
+
+  get_testdir[Arg0, Arg1, Out] :- ct_util:get_testdir[Arg0, Arg1, Out].
+
+  get_verbosity[Arg0, Out] :- ct_util:get_verbosity[Arg0, Out].
+
+  is_marked[Arg0, Out] :- ct_util:is_marked[Arg0, Out].
+
+  is_marked[Arg0, Arg1, Out] :- ct_util:is_marked[Arg0, Arg1, Out].
+
+  is_silenced[Arg0, Out] :- ct_util:is_silenced[Arg0, Out].
+
+  is_silenced[Arg0, Arg1, Out] :- ct_util:is_silenced[Arg0, Arg1, Out].
+
+  is_test_dir[Arg0, Out] :- ct_util:is_test_dir[Arg0, Out].
+
+  kill_attached[Arg0, Arg1, Out] :- ct_util:kill_attached[Arg0, Arg1, Out].
+
+  listenv[Arg0, Out] :- ct_util:listenv[Arg0, Out].
+
+  mark_process[Out] :- ct_util:mark_process[Out].
+
+  mark_process[Arg0, Out] :- ct_util:mark_process[Arg0, Out].
+
+  match_delete_suite_data[Arg0, Out] :- ct_util:match_delete_suite_data[Arg0, Out].
+
+  match_delete_testdata[Arg0, Out] :- ct_util:match_delete_testdata[Arg0, Out].
+
+  open_url[Arg0, Arg1, Arg2, Out] :- ct_util:open_url[Arg0, Arg1, Arg2, Out].
+
+  override_silence_all_connections[Out] :- ct_util:override_silence_all_connections[Out].
+
+  override_silence_connections[Arg0, Out] :- ct_util:override_silence_connections[Arg0, Out].
+
+  parse_table[Arg0, Out] :- ct_util:parse_table[Arg0, Out].
+
+  read_opts[Out] :- ct_util:read_opts[Out].
+
+  read_suite_data[Arg0, Out] :- ct_util:read_suite_data[Arg0, Out].
+
+  register_connection[Arg0, Arg1, Arg2, Arg3, Out] :- ct_util:register_connection[Arg0, Arg1, Arg2, Arg3, Out].
+
+  remaining_test_procs[Out] :- ct_util:remaining_test_procs[Out].
+
+  reset_cwd[Out] :- ct_util:reset_cwd[Out].
+
+  reset_silent_connections[Out] :- ct_util:reset_silent_connections[Out].
+
+  save_suite_data[Arg0, Arg1, Out] :- ct_util:save_suite_data[Arg0, Arg1, Out].
+
+  save_suite_data[Arg0, Arg1, Arg2, Out] :- ct_util:save_suite_data[Arg0, Arg1, Arg2, Out].
+
+  save_suite_data_async[Arg0, Arg1, Out] :- ct_util:save_suite_data_async[Arg0, Arg1, Out].
+
+  save_suite_data_async[Arg0, Arg1, Arg2, Out] :- ct_util:save_suite_data_async[Arg0, Arg1, Arg2, Out].
+
+  set_cwd[Arg0, Out] :- ct_util:set_cwd[Arg0, Out].
+
+  set_testdata[Arg0, Out] :- ct_util:set_testdata[Arg0, Out].
+
+  set_testdata_async[Arg0, Out] :- ct_util:set_testdata_async[Arg0, Out].
+
+  set_verbosity[Arg0, Out] :- ct_util:set_verbosity[Arg0, Out].
+
+  silence_all_connections[Out] :- ct_util:silence_all_connections[Out].
+
+  silence_connections[Arg0, Out] :- ct_util:silence_connections[Arg0, Out].
+
+  start[Out] :- ct_util:start[Out].
+
+  start[Arg0, Out] :- ct_util:start[Arg0, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- ct_util:start[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- ct_util:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Arg0, Out] :- ct_util:stop[Arg0, Out].
+
+  unregister_connection[Arg0, Out] :- ct_util:unregister_connection[Arg0, Out].
+
+  update_last_run_index[Out] :- ct_util:update_last_run_index[Out].
+
+  update_testdata[Arg0, Arg1, Out] :- ct_util:update_testdata[Arg0, Arg1, Out].
+
+  update_testdata[Arg0, Arg1, Arg2, Out] :- ct_util:update_testdata[Arg0, Arg1, Arg2, Out].
+
+  warn_duplicates[Arg0, Out] :- ct_util:warn_duplicates[Arg0, Out].
+
+}.

@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_proper_ext] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_proper_ext, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/proper_ext"]] {
+    existing_atom[_].
+    safe_any[_].
+    safe_atom[_].
+    safe_list[_].
+    safe_map[_].
+    safe_term[_].
+    safe_tuple[_].
+  }.
+
+  existing_atom[Out] :- ct_proper_ext:existing_atom[Out].
+
+  safe_any[Out] :- ct_proper_ext:safe_any[Out].
+
+  safe_atom[Out] :- ct_proper_ext:safe_atom[Out].
+
+  safe_list[Out] :- ct_proper_ext:safe_list[Out].
+
+  safe_map[Out] :- ct_proper_ext:safe_map[Out].
+
+  safe_term[Out] :- ct_proper_ext:safe_term[Out].
+
+  safe_tuple[Out] :- ct_proper_ext:safe_tuple[Out].
+
+}.

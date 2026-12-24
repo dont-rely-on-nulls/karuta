@@ -1,0 +1,102 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_ucs] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_ucs, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    from_latin9[_, _].
+    from_ucs2be[_, _].
+    from_ucs2be[_, _, _].
+    from_ucs2le[_, _].
+    from_ucs2le[_, _, _].
+    from_ucs4be[_, _].
+    from_ucs4be[_, _, _].
+    from_ucs4le[_, _].
+    from_ucs4le[_, _, _].
+    from_utf16be[_, _].
+    from_utf16be[_, _, _].
+    from_utf16le[_, _].
+    from_utf16le[_, _, _].
+    from_utf8[_, _].
+    is_ascii[_, _].
+    is_bmpchar[_, _].
+    is_incharset[_, _, _].
+    is_iso10646[_, _].
+    is_iso646_basic[_, _].
+    is_latin1[_, _].
+    is_unicode[_, _].
+    is_visible_ascii[_, _].
+    is_visible_latin1[_, _].
+    to_ucs2be[_, _].
+    to_ucs2le[_, _].
+    to_ucs4be[_, _].
+    to_ucs4le[_, _].
+    to_unicode[_, _, _].
+    to_utf16be[_, _].
+    to_utf16le[_, _].
+    to_utf8[_, _].
+  }.
+
+  from_latin9[Arg0, Out] :- xmerl_ucs:from_latin9[Arg0, Out].
+
+  from_ucs2be[Arg0, Out] :- xmerl_ucs:from_ucs2be[Arg0, Out].
+
+  from_ucs2be[Arg0, Arg1, Out] :- xmerl_ucs:from_ucs2be[Arg0, Arg1, Out].
+
+  from_ucs2le[Arg0, Out] :- xmerl_ucs:from_ucs2le[Arg0, Out].
+
+  from_ucs2le[Arg0, Arg1, Out] :- xmerl_ucs:from_ucs2le[Arg0, Arg1, Out].
+
+  from_ucs4be[Arg0, Out] :- xmerl_ucs:from_ucs4be[Arg0, Out].
+
+  from_ucs4be[Arg0, Arg1, Out] :- xmerl_ucs:from_ucs4be[Arg0, Arg1, Out].
+
+  from_ucs4le[Arg0, Out] :- xmerl_ucs:from_ucs4le[Arg0, Out].
+
+  from_ucs4le[Arg0, Arg1, Out] :- xmerl_ucs:from_ucs4le[Arg0, Arg1, Out].
+
+  from_utf16be[Arg0, Out] :- xmerl_ucs:from_utf16be[Arg0, Out].
+
+  from_utf16be[Arg0, Arg1, Out] :- xmerl_ucs:from_utf16be[Arg0, Arg1, Out].
+
+  from_utf16le[Arg0, Out] :- xmerl_ucs:from_utf16le[Arg0, Out].
+
+  from_utf16le[Arg0, Arg1, Out] :- xmerl_ucs:from_utf16le[Arg0, Arg1, Out].
+
+  from_utf8[Arg0, Out] :- xmerl_ucs:from_utf8[Arg0, Out].
+
+  is_ascii[Arg0, Out] :- xmerl_ucs:is_ascii[Arg0, Out].
+
+  is_bmpchar[Arg0, Out] :- xmerl_ucs:is_bmpchar[Arg0, Out].
+
+  is_incharset[Arg0, Arg1, Out] :- xmerl_ucs:is_incharset[Arg0, Arg1, Out].
+
+  is_iso10646[Arg0, Out] :- xmerl_ucs:is_iso10646[Arg0, Out].
+
+  is_iso646_basic[Arg0, Out] :- xmerl_ucs:is_iso646_basic[Arg0, Out].
+
+  is_latin1[Arg0, Out] :- xmerl_ucs:is_latin1[Arg0, Out].
+
+  is_unicode[Arg0, Out] :- xmerl_ucs:is_unicode[Arg0, Out].
+
+  is_visible_ascii[Arg0, Out] :- xmerl_ucs:is_visible_ascii[Arg0, Out].
+
+  is_visible_latin1[Arg0, Out] :- xmerl_ucs:is_visible_latin1[Arg0, Out].
+
+  to_ucs2be[Arg0, Out] :- xmerl_ucs:to_ucs2be[Arg0, Out].
+
+  to_ucs2le[Arg0, Out] :- xmerl_ucs:to_ucs2le[Arg0, Out].
+
+  to_ucs4be[Arg0, Out] :- xmerl_ucs:to_ucs4be[Arg0, Out].
+
+  to_ucs4le[Arg0, Out] :- xmerl_ucs:to_ucs4le[Arg0, Out].
+
+  to_unicode[Arg0, Arg1, Out] :- xmerl_ucs:to_unicode[Arg0, Arg1, Out].
+
+  to_utf16be[Arg0, Out] :- xmerl_ucs:to_utf16be[Arg0, Out].
+
+  to_utf16le[Arg0, Out] :- xmerl_ucs:to_utf16le[Arg0, Out].
+
+  to_utf8[Arg0, Out] :- xmerl_ucs:to_utf8[Arg0, Out].
+
+}.

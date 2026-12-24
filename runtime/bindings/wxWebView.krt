@@ -1,0 +1,720 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxWebView] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxWebView, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    cacheBestSize[_, _, _].
+    canCopy[_, _].
+    canCut[_, _].
+    canGoBack[_, _].
+    canGoForward[_, _].
+    canPaste[_, _].
+    canRedo[_, _].
+    canSetTransparent[_, _].
+    canSetZoomType[_, _, _].
+    canUndo[_, _].
+    captureMouse[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    clearBackground[_, _].
+    clearHistory[_, _].
+    clearSelection[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    copy[_, _].
+    cut[_, _].
+    deleteSelection[_, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    dragAcceptFiles[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    enableContextMenu[_, _].
+    enableContextMenu[_, _, _].
+    enableHistory[_, _].
+    enableHistory[_, _, _].
+    find[_, _, _].
+    find[_, _, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getCaret[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientSize[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCurrentTitle[_, _].
+    getCurrentURL[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getId[_, _].
+    getLabel[_, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getPageSource[_, _].
+    getPageText[_, _].
+    getParent[_, _].
+    getPosition[_, _].
+    getRect[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSelectedSource[_, _].
+    getSelectedText[_, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    getZoom[_, _].
+    getZoomFactor[_, _].
+    getZoomType[_, _].
+    goBack[_, _].
+    goForward[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasSelection[_, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    invalidateBestSize[_, _].
+    isBackendAvailable[_, _].
+    isBusy[_, _].
+    isContextMenuEnabled[_, _].
+    isDoubleBuffered[_, _].
+    isEditable[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    loadURL[_, _, _].
+    lower[_, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    new[_, _, _].
+    new[_, _, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    paste[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    print[_, _].
+    raise[_, _].
+    redo[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    releaseMouse[_, _].
+    reload[_, _].
+    reload[_, _, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    runScript[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    selectAll[_, _].
+    setAcceleratorTable[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setCaret[_, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setEditable[_, _].
+    setEditable[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHelpText[_, _, _].
+    setId[_, _, _].
+    setLabel[_, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPage[_, _, _, _].
+    setPalette[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    setZoom[_, _, _].
+    setZoomFactor[_, _, _].
+    setZoomType[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    stop[_, _].
+    thaw[_, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    undo[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+  }.
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxWebView:cacheBestSize[Arg0, Arg1, Out].
+
+  canCopy[Arg0, Out] :- wxWebView:canCopy[Arg0, Out].
+
+  canCut[Arg0, Out] :- wxWebView:canCut[Arg0, Out].
+
+  canGoBack[Arg0, Out] :- wxWebView:canGoBack[Arg0, Out].
+
+  canGoForward[Arg0, Out] :- wxWebView:canGoForward[Arg0, Out].
+
+  canPaste[Arg0, Out] :- wxWebView:canPaste[Arg0, Out].
+
+  canRedo[Arg0, Out] :- wxWebView:canRedo[Arg0, Out].
+
+  canSetTransparent[Arg0, Out] :- wxWebView:canSetTransparent[Arg0, Out].
+
+  canSetZoomType[Arg0, Arg1, Out] :- wxWebView:canSetZoomType[Arg0, Arg1, Out].
+
+  canUndo[Arg0, Out] :- wxWebView:canUndo[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxWebView:captureMouse[Arg0, Out].
+
+  center[Arg0, Out] :- wxWebView:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxWebView:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxWebView:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxWebView:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxWebView:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxWebView:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxWebView:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxWebView:centreOnParent[Arg0, Arg1, Out].
+
+  clearBackground[Arg0, Out] :- wxWebView:clearBackground[Arg0, Out].
+
+  clearHistory[Arg0, Out] :- wxWebView:clearHistory[Arg0, Out].
+
+  clearSelection[Arg0, Out] :- wxWebView:clearSelection[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxWebView:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxWebView:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxWebView:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxWebView:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxWebView:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxWebView:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxWebView:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxWebView:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  copy[Arg0, Out] :- wxWebView:copy[Arg0, Out].
+
+  cut[Arg0, Out] :- wxWebView:cut[Arg0, Out].
+
+  deleteSelection[Arg0, Out] :- wxWebView:deleteSelection[Arg0, Out].
+
+  destroyChildren[Arg0, Out] :- wxWebView:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxWebView:disable[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxWebView:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxWebView:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxWebView:disconnect[Arg0, Arg1, Arg2, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxWebView:dragAcceptFiles[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxWebView:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxWebView:enable[Arg0, Arg1, Out].
+
+  enableContextMenu[Arg0, Out] :- wxWebView:enableContextMenu[Arg0, Out].
+
+  enableContextMenu[Arg0, Arg1, Out] :- wxWebView:enableContextMenu[Arg0, Arg1, Out].
+
+  enableHistory[Arg0, Out] :- wxWebView:enableHistory[Arg0, Out].
+
+  enableHistory[Arg0, Arg1, Out] :- wxWebView:enableHistory[Arg0, Arg1, Out].
+
+  find[Arg0, Arg1, Out] :- wxWebView:find[Arg0, Arg1, Out].
+
+  find[Arg0, Arg1, Arg2, Out] :- wxWebView:find[Arg0, Arg1, Arg2, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxWebView:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxWebView:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxWebView:fitInside[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxWebView:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxWebView:getAcceleratorTable[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxWebView:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxWebView:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxWebView:getBestSize[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxWebView:getCaret[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxWebView:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxWebView:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxWebView:getChildren[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxWebView:getClientSize[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxWebView:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxWebView:getContentScaleFactor[Arg0, Out].
+
+  getCurrentTitle[Arg0, Out] :- wxWebView:getCurrentTitle[Arg0, Out].
+
+  getCurrentURL[Arg0, Out] :- wxWebView:getCurrentURL[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxWebView:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxWebView:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxWebView:getDPIScaleFactor[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxWebView:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxWebView:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxWebView:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxWebView:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxWebView:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxWebView:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxWebView:getHelpText[Arg0, Out].
+
+  getId[Arg0, Out] :- wxWebView:getId[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxWebView:getLabel[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxWebView:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxWebView:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxWebView:getName[Arg0, Out].
+
+  getPageSource[Arg0, Out] :- wxWebView:getPageSource[Arg0, Out].
+
+  getPageText[Arg0, Out] :- wxWebView:getPageText[Arg0, Out].
+
+  getParent[Arg0, Out] :- wxWebView:getParent[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxWebView:getPosition[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxWebView:getRect[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxWebView:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxWebView:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxWebView:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxWebView:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxWebView:getScrollThumb[Arg0, Arg1, Out].
+
+  getSelectedSource[Arg0, Out] :- wxWebView:getSelectedSource[Arg0, Out].
+
+  getSelectedText[Arg0, Out] :- wxWebView:getSelectedText[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxWebView:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxWebView:getSizer[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxWebView:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxWebView:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxWebView:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxWebView:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxWebView:getUpdateRegion[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxWebView:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxWebView:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxWebView:getWindowVariant[Arg0, Out].
+
+  getZoom[Arg0, Out] :- wxWebView:getZoom[Arg0, Out].
+
+  getZoomFactor[Arg0, Out] :- wxWebView:getZoomFactor[Arg0, Out].
+
+  getZoomType[Arg0, Out] :- wxWebView:getZoomType[Arg0, Out].
+
+  goBack[Arg0, Out] :- wxWebView:goBack[Arg0, Out].
+
+  goForward[Arg0, Out] :- wxWebView:goForward[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxWebView:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxWebView:hasScrollbar[Arg0, Arg1, Out].
+
+  hasSelection[Arg0, Out] :- wxWebView:hasSelection[Arg0, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxWebView:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxWebView:hide[Arg0, Out].
+
+  inheritAttributes[Arg0, Out] :- wxWebView:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxWebView:initDialog[Arg0, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxWebView:invalidateBestSize[Arg0, Out].
+
+  isBackendAvailable[Arg0, Out] :- wxWebView:isBackendAvailable[Arg0, Out].
+
+  isBusy[Arg0, Out] :- wxWebView:isBusy[Arg0, Out].
+
+  isContextMenuEnabled[Arg0, Out] :- wxWebView:isContextMenuEnabled[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxWebView:isDoubleBuffered[Arg0, Out].
+
+  isEditable[Arg0, Out] :- wxWebView:isEditable[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxWebView:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxWebView:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxWebView:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxWebView:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxWebView:isFrozen[Arg0, Out].
+
+  isRetained[Arg0, Out] :- wxWebView:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxWebView:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxWebView:isShownOnScreen[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxWebView:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxWebView:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxWebView:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxWebView:lineUp[Arg0, Out].
+
+  loadURL[Arg0, Arg1, Out] :- wxWebView:loadURL[Arg0, Arg1, Out].
+
+  lower[Arg0, Out] :- wxWebView:lower[Arg0, Out].
+
+  move[Arg0, Arg1, Out] :- wxWebView:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxWebView:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxWebView:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxWebView:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxWebView:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  navigate[Arg0, Out] :- wxWebView:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxWebView:navigate[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Out] :- wxWebView:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxWebView:new[Arg0, Arg1, Arg2, Out].
+
+  pageDown[Arg0, Out] :- wxWebView:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxWebView:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxWebView:parent_class[Arg0, Out].
+
+  paste[Arg0, Out] :- wxWebView:paste[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxWebView:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxWebView:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxWebView:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  print[Arg0, Out] :- wxWebView:print[Arg0, Out].
+
+  raise[Arg0, Out] :- wxWebView:raise[Arg0, Out].
+
+  redo[Arg0, Out] :- wxWebView:redo[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxWebView:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxWebView:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxWebView:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxWebView:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxWebView:releaseMouse[Arg0, Out].
+
+  reload[Arg0, Out] :- wxWebView:reload[Arg0, Out].
+
+  reload[Arg0, Arg1, Out] :- wxWebView:reload[Arg0, Arg1, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxWebView:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxWebView:reparent[Arg0, Arg1, Out].
+
+  runScript[Arg0, Arg1, Out] :- wxWebView:runScript[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxWebView:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxWebView:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxWebView:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxWebView:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxWebView:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxWebView:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  selectAll[Arg0, Out] :- wxWebView:selectAll[Arg0, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxWebView:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxWebView:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxWebView:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxWebView:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxWebView:setCaret[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxWebView:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxWebView:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxWebView:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxWebView:setCursor[Arg0, Arg1, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxWebView:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxWebView:setDropTarget[Arg0, Arg1, Out].
+
+  setEditable[Arg0, Out] :- wxWebView:setEditable[Arg0, Out].
+
+  setEditable[Arg0, Arg1, Out] :- wxWebView:setEditable[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxWebView:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxWebView:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxWebView:setFocusFromKbd[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxWebView:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxWebView:setForegroundColour[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxWebView:setHelpText[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxWebView:setId[Arg0, Arg1, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxWebView:setLabel[Arg0, Arg1, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxWebView:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxWebView:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxWebView:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxWebView:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxWebView:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxWebView:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPage[Arg0, Arg1, Arg2, Out] :- wxWebView:setPage[Arg0, Arg1, Arg2, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxWebView:setPalette[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxWebView:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxWebView:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxWebView:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxWebView:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxWebView:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxWebView:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxWebView:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxWebView:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxWebView:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxWebView:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxWebView:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxWebView:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxWebView:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxWebView:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxWebView:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxWebView:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxWebView:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxWebView:setTransparent[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxWebView:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxWebView:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxWebView:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxWebView:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxWebView:setWindowVariant[Arg0, Arg1, Out].
+
+  setZoom[Arg0, Arg1, Out] :- wxWebView:setZoom[Arg0, Arg1, Out].
+
+  setZoomFactor[Arg0, Arg1, Out] :- wxWebView:setZoomFactor[Arg0, Arg1, Out].
+
+  setZoomType[Arg0, Arg1, Out] :- wxWebView:setZoomType[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxWebView:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxWebView:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxWebView:show[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- wxWebView:stop[Arg0, Out].
+
+  thaw[Arg0, Out] :- wxWebView:thaw[Arg0, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxWebView:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxWebView:transferDataToWindow[Arg0, Out].
+
+  undo[Arg0, Out] :- wxWebView:undo[Arg0, Out].
+
+  update[Arg0, Out] :- wxWebView:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxWebView:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxWebView:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxWebView:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxWebView:warpPointer[Arg0, Arg1, Arg2, Out].
+
+}.

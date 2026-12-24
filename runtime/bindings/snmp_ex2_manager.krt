@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_ex2_manager] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_ex2_manager, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/examples/ex2"]] {
+    agent[_, _, _].
+    code_change[_, _, _, _].
+    handle_agent[_, _, _, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_error[_, _, _, _].
+    handle_info[_, _, _].
+    handle_inform[_, _, _, _].
+    handle_invalid_result[_, _, _, _].
+    handle_pdu[_, _, _, _, _].
+    handle_report[_, _, _, _].
+    handle_trap[_, _, _, _].
+    init[_, _].
+    oid_to_name[_, _].
+    start_link[_].
+    start_link[_, _].
+    stop[_].
+    sync_get[_, _, _].
+    sync_get_bulk[_, _, _, _, _].
+    sync_get_next[_, _, _].
+    sync_set[_, _, _].
+    terminate[_, _, _].
+  }.
+
+  agent[Arg0, Arg1, Out] :- snmp_ex2_manager:agent[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- snmp_ex2_manager:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_agent[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_ex2_manager:handle_agent[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmp_ex2_manager:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- snmp_ex2_manager:handle_cast[Arg0, Arg1, Out].
+
+  handle_error[Arg0, Arg1, Arg2, Out] :- snmp_ex2_manager:handle_error[Arg0, Arg1, Arg2, Out].
+
+  handle_info[Arg0, Arg1, Out] :- snmp_ex2_manager:handle_info[Arg0, Arg1, Out].
+
+  handle_inform[Arg0, Arg1, Arg2, Out] :- snmp_ex2_manager:handle_inform[Arg0, Arg1, Arg2, Out].
+
+  handle_invalid_result[Arg0, Arg1, Arg2, Out] :- snmp_ex2_manager:handle_invalid_result[Arg0, Arg1, Arg2, Out].
+
+  handle_pdu[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_ex2_manager:handle_pdu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_report[Arg0, Arg1, Arg2, Out] :- snmp_ex2_manager:handle_report[Arg0, Arg1, Arg2, Out].
+
+  handle_trap[Arg0, Arg1, Arg2, Out] :- snmp_ex2_manager:handle_trap[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- snmp_ex2_manager:init[Arg0, Out].
+
+  oid_to_name[Arg0, Out] :- snmp_ex2_manager:oid_to_name[Arg0, Out].
+
+  start_link[Out] :- snmp_ex2_manager:start_link[Out].
+
+  start_link[Arg0, Out] :- snmp_ex2_manager:start_link[Arg0, Out].
+
+  stop[Out] :- snmp_ex2_manager:stop[Out].
+
+  sync_get[Arg0, Arg1, Out] :- snmp_ex2_manager:sync_get[Arg0, Arg1, Out].
+
+  sync_get_bulk[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_ex2_manager:sync_get_bulk[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sync_get_next[Arg0, Arg1, Out] :- snmp_ex2_manager:sync_get_next[Arg0, Arg1, Out].
+
+  sync_set[Arg0, Arg1, Out] :- snmp_ex2_manager:sync_set[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- snmp_ex2_manager:terminate[Arg0, Arg1, Out].
+
+}.

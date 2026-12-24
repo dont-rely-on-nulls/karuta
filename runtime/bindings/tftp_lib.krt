@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tftp_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tftp_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tftp-1.2.2.1/ebin"]] {
+    add_default_callbacks[_, _].
+    decode_msg[_, _].
+    encode_msg[_, _].
+    host_to_string[_, _].
+    parse_config[_, _].
+    parse_config[_, _, _].
+    replace_val[_, _, _, _].
+    to_lower[_, _].
+  }.
+
+  add_default_callbacks[Arg0, Out] :- tftp_lib:add_default_callbacks[Arg0, Out].
+
+  decode_msg[Arg0, Out] :- tftp_lib:decode_msg[Arg0, Out].
+
+  encode_msg[Arg0, Out] :- tftp_lib:encode_msg[Arg0, Out].
+
+  host_to_string[Arg0, Out] :- tftp_lib:host_to_string[Arg0, Out].
+
+  parse_config[Arg0, Out] :- tftp_lib:parse_config[Arg0, Out].
+
+  parse_config[Arg0, Arg1, Out] :- tftp_lib:parse_config[Arg0, Arg1, Out].
+
+  replace_val[Arg0, Arg1, Arg2, Out] :- tftp_lib:replace_val[Arg0, Arg1, Arg2, Out].
+
+  to_lower[Arg0, Out] :- tftp_lib:to_lower[Arg0, Out].
+
+}.

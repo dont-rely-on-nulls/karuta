@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_release_test] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_release_test, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    behaviour_info[_, _].
+    cleanup[_, _].
+    get_app_vsns[_, _, _].
+    get_appup[_, _, _].
+    init[_, _].
+    upgrade[_, _, _, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- ct_release_test:behaviour_info[Arg0, Out].
+
+  cleanup[Arg0, Out] :- ct_release_test:cleanup[Arg0, Out].
+
+  get_app_vsns[Arg0, Arg1, Out] :- ct_release_test:get_app_vsns[Arg0, Arg1, Out].
+
+  get_appup[Arg0, Arg1, Out] :- ct_release_test:get_appup[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ct_release_test:init[Arg0, Out].
+
+  upgrade[Arg0, Arg1, Arg2, Arg3, Out] :- ct_release_test:upgrade[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

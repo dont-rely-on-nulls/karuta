@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet6_sctp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet6_sctp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    close[_, _].
+    connect[_, _, _, _, _].
+    connect[_, _, _, _, _, _].
+    connectx[_, _, _, _].
+    connectx[_, _, _, _, _].
+    getaddr[_, _].
+    getaddr[_, _, _].
+    getserv[_, _].
+    listen[_, _, _].
+    open[_, _].
+    peeloff[_, _, _].
+    recv[_, _, _].
+    send[_, _, _, _, _].
+    sendmsg[_, _, _, _].
+    translate_ip[_, _].
+  }.
+
+  close[Arg0, Out] :- inet6_sctp:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- inet6_sctp:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet6_sctp:connect[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  connectx[Arg0, Arg1, Arg2, Out] :- inet6_sctp:connectx[Arg0, Arg1, Arg2, Out].
+
+  connectx[Arg0, Arg1, Arg2, Arg3, Out] :- inet6_sctp:connectx[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getaddr[Arg0, Out] :- inet6_sctp:getaddr[Arg0, Out].
+
+  getaddr[Arg0, Arg1, Out] :- inet6_sctp:getaddr[Arg0, Arg1, Out].
+
+  getserv[Arg0, Out] :- inet6_sctp:getserv[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- inet6_sctp:listen[Arg0, Arg1, Out].
+
+  open[Arg0, Out] :- inet6_sctp:open[Arg0, Out].
+
+  peeloff[Arg0, Arg1, Out] :- inet6_sctp:peeloff[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Out] :- inet6_sctp:recv[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Out] :- inet6_sctp:send[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sendmsg[Arg0, Arg1, Arg2, Out] :- inet6_sctp:sendmsg[Arg0, Arg1, Arg2, Out].
+
+  translate_ip[Arg0, Out] :- inet6_sctp:translate_ip[Arg0, Out].
+
+}.

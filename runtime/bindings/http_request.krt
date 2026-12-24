@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[http_request] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[http_request, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    headers[_, _, _].
+    http_headers[_, _].
+    is_absolut_uri[_, _].
+    key_value[_, _].
+    normalize_host[_, _, _, _].
+  }.
+
+  headers[Arg0, Arg1, Out] :- http_request:headers[Arg0, Arg1, Out].
+
+  http_headers[Arg0, Out] :- http_request:http_headers[Arg0, Out].
+
+  is_absolut_uri[Arg0, Out] :- http_request:is_absolut_uri[Arg0, Out].
+
+  key_value[Arg0, Out] :- http_request:key_value[Arg0, Out].
+
+  normalize_host[Arg0, Arg1, Arg2, Out] :- http_request:normalize_host[Arg0, Arg1, Arg2, Out].
+
+}.

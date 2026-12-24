@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[os] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[os, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    cmd[_, _].
+    cmd[_, _, _].
+    env[_].
+    find_executable[_, _].
+    find_executable[_, _, _].
+    getenv[_].
+    getenv[_, _].
+    getenv[_, _, _].
+    getpid[_].
+    internal_init_cmd_shell[_].
+    perf_counter[_].
+    perf_counter[_, _].
+    putenv[_, _, _].
+    set_signal[_, _, _].
+    system_time[_].
+    system_time[_, _].
+    timestamp[_].
+    type[_].
+    unsetenv[_, _].
+    version[_].
+  }.
+
+  cmd[Arg0, Out] :- os:cmd[Arg0, Out].
+
+  cmd[Arg0, Arg1, Out] :- os:cmd[Arg0, Arg1, Out].
+
+  env[Out] :- os:env[Out].
+
+  find_executable[Arg0, Out] :- os:find_executable[Arg0, Out].
+
+  find_executable[Arg0, Arg1, Out] :- os:find_executable[Arg0, Arg1, Out].
+
+  getenv[Out] :- os:getenv[Out].
+
+  getenv[Arg0, Out] :- os:getenv[Arg0, Out].
+
+  getenv[Arg0, Arg1, Out] :- os:getenv[Arg0, Arg1, Out].
+
+  getpid[Out] :- os:getpid[Out].
+
+  internal_init_cmd_shell[Out] :- os:internal_init_cmd_shell[Out].
+
+  perf_counter[Out] :- os:perf_counter[Out].
+
+  perf_counter[Arg0, Out] :- os:perf_counter[Arg0, Out].
+
+  putenv[Arg0, Arg1, Out] :- os:putenv[Arg0, Arg1, Out].
+
+  set_signal[Arg0, Arg1, Out] :- os:set_signal[Arg0, Arg1, Out].
+
+  system_time[Out] :- os:system_time[Out].
+
+  system_time[Arg0, Out] :- os:system_time[Arg0, Out].
+
+  timestamp[Out] :- os:timestamp[Out].
+
+  type[Out] :- os:type[Out].
+
+  unsetenv[Arg0, Out] :- os:unsetenv[Arg0, Out].
+
+  version[Out] :- os:version[Out].
+
+}.

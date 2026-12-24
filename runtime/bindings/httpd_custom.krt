@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_custom] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_custom, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    customize_headers[_, _, _, _].
+    request_header[_, _].
+    response_default_headers[_].
+    response_default_headers[_, _].
+    response_header[_, _].
+  }.
+
+  customize_headers[Arg0, Arg1, Arg2, Out] :- httpd_custom:customize_headers[Arg0, Arg1, Arg2, Out].
+
+  request_header[Arg0, Out] :- httpd_custom:request_header[Arg0, Out].
+
+  response_default_headers[Out] :- httpd_custom:response_default_headers[Out].
+
+  response_default_headers[Arg0, Out] :- httpd_custom:response_default_headers[Arg0, Out].
+
+  response_header[Arg0, Out] :- httpd_custom:response_header[Arg0, Out].
+
+}.

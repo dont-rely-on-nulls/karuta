@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_master] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_master, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    abort[_].
+    abort[_, _].
+    basic_html[_, _].
+    esc_chars[_, _].
+    get_event_mgr_ref[_].
+    init_master[_, _, _, _, _, _, _, _].
+    init_node_ctrl[_, _, _, _].
+    progress[_].
+    run[_, _].
+    run[_, _, _, _].
+    run[_, _, _, _, _].
+    run_on_node[_, _, _].
+    run_on_node[_, _, _, _].
+    run_test[_, _].
+    run_test[_, _, _].
+    status[_, _, _].
+  }.
+
+  abort[Out] :- ct_master:abort[Out].
+
+  abort[Arg0, Out] :- ct_master:abort[Arg0, Out].
+
+  basic_html[Arg0, Out] :- ct_master:basic_html[Arg0, Out].
+
+  esc_chars[Arg0, Out] :- ct_master:esc_chars[Arg0, Out].
+
+  get_event_mgr_ref[Out] :- ct_master:get_event_mgr_ref[Out].
+
+  init_master[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- ct_master:init_master[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  init_node_ctrl[Arg0, Arg1, Arg2, Out] :- ct_master:init_node_ctrl[Arg0, Arg1, Arg2, Out].
+
+  progress[Out] :- ct_master:progress[Out].
+
+  run[Arg0, Out] :- ct_master:run[Arg0, Out].
+
+  run[Arg0, Arg1, Arg2, Out] :- ct_master:run[Arg0, Arg1, Arg2, Out].
+
+  run[Arg0, Arg1, Arg2, Arg3, Out] :- ct_master:run[Arg0, Arg1, Arg2, Arg3, Out].
+
+  run_on_node[Arg0, Arg1, Out] :- ct_master:run_on_node[Arg0, Arg1, Out].
+
+  run_on_node[Arg0, Arg1, Arg2, Out] :- ct_master:run_on_node[Arg0, Arg1, Arg2, Out].
+
+  run_test[Arg0, Out] :- ct_master:run_test[Arg0, Out].
+
+  run_test[Arg0, Arg1, Out] :- ct_master:run_test[Arg0, Arg1, Out].
+
+  status[Arg0, Arg1, Out] :- ct_master:status[Arg0, Arg1, Out].
+
+}.

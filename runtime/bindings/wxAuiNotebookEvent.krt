@@ -1,0 +1,90 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxAuiNotebookEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxAuiNotebookEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    allow[_, _].
+    getClientData[_, _].
+    getDragSource[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getOldSelection[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    isAllowed[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setDragSource[_, _, _].
+    setInt[_, _, _].
+    setOldSelection[_, _, _].
+    setSelection[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+    veto[_, _].
+  }.
+
+  allow[Arg0, Out] :- wxAuiNotebookEvent:allow[Arg0, Out].
+
+  getClientData[Arg0, Out] :- wxAuiNotebookEvent:getClientData[Arg0, Out].
+
+  getDragSource[Arg0, Out] :- wxAuiNotebookEvent:getDragSource[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxAuiNotebookEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxAuiNotebookEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxAuiNotebookEvent:getInt[Arg0, Out].
+
+  getOldSelection[Arg0, Out] :- wxAuiNotebookEvent:getOldSelection[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxAuiNotebookEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxAuiNotebookEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxAuiNotebookEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxAuiNotebookEvent:getTimestamp[Arg0, Out].
+
+  isAllowed[Arg0, Out] :- wxAuiNotebookEvent:isAllowed[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxAuiNotebookEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxAuiNotebookEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxAuiNotebookEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxAuiNotebookEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxAuiNotebookEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setDragSource[Arg0, Arg1, Out] :- wxAuiNotebookEvent:setDragSource[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxAuiNotebookEvent:setInt[Arg0, Arg1, Out].
+
+  setOldSelection[Arg0, Arg1, Out] :- wxAuiNotebookEvent:setOldSelection[Arg0, Arg1, Out].
+
+  setSelection[Arg0, Arg1, Out] :- wxAuiNotebookEvent:setSelection[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxAuiNotebookEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxAuiNotebookEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxAuiNotebookEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxAuiNotebookEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxAuiNotebookEvent:stopPropagation[Arg0, Out].
+
+  veto[Arg0, Out] :- wxAuiNotebookEvent:veto[Arg0, Out].
+
+}.

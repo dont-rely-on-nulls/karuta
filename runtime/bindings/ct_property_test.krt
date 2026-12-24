@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_property_test] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_property_test, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    cmnd_names[_, _].
+    init_per_suite[_, _].
+    init_tool[_, _].
+    num_calls[_, _].
+    present_result[_, _, _, _, _].
+    present_result[_, _, _, _, _, _].
+    print_frequency[_].
+    print_frequency_ranges[_].
+    quickcheck[_, _, _].
+    sequential_parallel[_, _].
+    title[_, _, _].
+    title[_, _, _, _].
+  }.
+
+  cmnd_names[Arg0, Out] :- ct_property_test:cmnd_names[Arg0, Out].
+
+  init_per_suite[Arg0, Out] :- ct_property_test:init_per_suite[Arg0, Out].
+
+  init_tool[Arg0, Out] :- ct_property_test:init_tool[Arg0, Out].
+
+  num_calls[Arg0, Out] :- ct_property_test:num_calls[Arg0, Out].
+
+  present_result[Arg0, Arg1, Arg2, Arg3, Out] :- ct_property_test:present_result[Arg0, Arg1, Arg2, Arg3, Out].
+
+  present_result[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_property_test:present_result[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  print_frequency[Out] :- ct_property_test:print_frequency[Out].
+
+  print_frequency_ranges[Out] :- ct_property_test:print_frequency_ranges[Out].
+
+  quickcheck[Arg0, Arg1, Out] :- ct_property_test:quickcheck[Arg0, Arg1, Out].
+
+  sequential_parallel[Arg0, Out] :- ct_property_test:sequential_parallel[Arg0, Out].
+
+  title[Arg0, Arg1, Out] :- ct_property_test:title[Arg0, Arg1, Out].
+
+  title[Arg0, Arg1, Arg2, Out] :- ct_property_test:title[Arg0, Arg1, Arg2, Out].
+
+}.

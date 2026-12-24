@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_codec_mstone2] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_codec_mstone2, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/examples/meas"]] {
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    start[_, _, _, _].
+    start[_, _, _, _, _].
+  }.
+
+  start[Out] :- megaco_codec_mstone2:start[Out].
+
+  start[Arg0, Out] :- megaco_codec_mstone2:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- megaco_codec_mstone2:start[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- megaco_codec_mstone2:start[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_codec_mstone2:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

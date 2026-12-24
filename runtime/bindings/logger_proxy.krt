@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_proxy] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_proxy, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    child_spec[_].
+    get_default_config[_].
+    handle_info[_, _, _].
+    handle_load[_, _, _].
+    init[_, _].
+    log[_, _].
+    notify[_, _, _].
+    restart[_].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  child_spec[Out] :- logger_proxy:child_spec[Out].
+
+  get_default_config[Out] :- logger_proxy:get_default_config[Out].
+
+  handle_info[Arg0, Arg1, Out] :- logger_proxy:handle_info[Arg0, Arg1, Out].
+
+  handle_load[Arg0, Arg1, Out] :- logger_proxy:handle_load[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- logger_proxy:init[Arg0, Out].
+
+  log[Arg0, Out] :- logger_proxy:log[Arg0, Out].
+
+  notify[Arg0, Arg1, Out] :- logger_proxy:notify[Arg0, Arg1, Out].
+
+  restart[Out] :- logger_proxy:restart[Out].
+
+  start_link[Out] :- logger_proxy:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- logger_proxy:terminate[Arg0, Arg1, Out].
+
+}.

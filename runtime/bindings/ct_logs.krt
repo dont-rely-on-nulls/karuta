@@ -1,0 +1,138 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_logs] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_logs, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    add_external_logs[_, _].
+    add_link[_, _, _, _].
+    basic_html[_].
+    clear_stylesheet[_, _].
+    close[_, _, _, _].
+    cont_log[_, _, _].
+    cont_log_no_timestamp[_, _, _].
+    ct_log[_, _, _, _].
+    end_log[_].
+    end_tc[_, _].
+    escape_chars[_, _].
+    get_log_dir[_].
+    get_log_dir[_, _].
+    get_ts_html_wrapper[_, _, _, _, _, _].
+    init[_, _, _, _].
+    init_tc[_, _].
+    insert_javascript[_, _].
+    locate_priv_file[_, _].
+    log[_, _, _, _].
+    make_all_runs_index[_, _, _].
+    make_all_suites_index[_, _, _].
+    make_last_run_index[_].
+    make_relative[_, _].
+    parse_keep_logs[_, _].
+    register_groupleader[_, _, _].
+    set_stylesheet[_, _, _].
+    simulate[_].
+    start_log[_, _].
+    tc_log[_, _, _, _].
+    tc_log[_, _, _, _, _].
+    tc_log[_, _, _, _, _, _].
+    tc_log[_, _, _, _, _, _, _].
+    tc_log_async[_, _, _, _].
+    tc_log_async[_, _, _, _, _, _].
+    tc_pal[_, _, _, _].
+    tc_pal[_, _, _, _, _].
+    tc_pal[_, _, _, _, _, _].
+    tc_print[_, _, _, _].
+    tc_print[_, _, _, _, _].
+    tc_print[_, _, _, _, _, _].
+    unregister_groupleader[_, _].
+    uri[_, _].
+    xhtml[_, _, _].
+  }.
+
+  add_external_logs[Arg0, Out] :- ct_logs:add_external_logs[Arg0, Out].
+
+  add_link[Arg0, Arg1, Arg2, Out] :- ct_logs:add_link[Arg0, Arg1, Arg2, Out].
+
+  basic_html[Out] :- ct_logs:basic_html[Out].
+
+  clear_stylesheet[Arg0, Out] :- ct_logs:clear_stylesheet[Arg0, Out].
+
+  close[Arg0, Arg1, Arg2, Out] :- ct_logs:close[Arg0, Arg1, Arg2, Out].
+
+  cont_log[Arg0, Arg1, Out] :- ct_logs:cont_log[Arg0, Arg1, Out].
+
+  cont_log_no_timestamp[Arg0, Arg1, Out] :- ct_logs:cont_log_no_timestamp[Arg0, Arg1, Out].
+
+  ct_log[Arg0, Arg1, Arg2, Out] :- ct_logs:ct_log[Arg0, Arg1, Arg2, Out].
+
+  end_log[Out] :- ct_logs:end_log[Out].
+
+  end_tc[Arg0, Out] :- ct_logs:end_tc[Arg0, Out].
+
+  escape_chars[Arg0, Out] :- ct_logs:escape_chars[Arg0, Out].
+
+  get_log_dir[Out] :- ct_logs:get_log_dir[Out].
+
+  get_log_dir[Arg0, Out] :- ct_logs:get_log_dir[Arg0, Out].
+
+  get_ts_html_wrapper[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_logs:get_ts_html_wrapper[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- ct_logs:init[Arg0, Arg1, Arg2, Out].
+
+  init_tc[Arg0, Out] :- ct_logs:init_tc[Arg0, Out].
+
+  insert_javascript[Arg0, Out] :- ct_logs:insert_javascript[Arg0, Out].
+
+  locate_priv_file[Arg0, Out] :- ct_logs:locate_priv_file[Arg0, Out].
+
+  log[Arg0, Arg1, Arg2, Out] :- ct_logs:log[Arg0, Arg1, Arg2, Out].
+
+  make_all_runs_index[Arg0, Arg1, Out] :- ct_logs:make_all_runs_index[Arg0, Arg1, Out].
+
+  make_all_suites_index[Arg0, Arg1, Out] :- ct_logs:make_all_suites_index[Arg0, Arg1, Out].
+
+  make_last_run_index[Out] :- ct_logs:make_last_run_index[Out].
+
+  make_relative[Arg0, Out] :- ct_logs:make_relative[Arg0, Out].
+
+  parse_keep_logs[Arg0, Out] :- ct_logs:parse_keep_logs[Arg0, Out].
+
+  register_groupleader[Arg0, Arg1, Out] :- ct_logs:register_groupleader[Arg0, Arg1, Out].
+
+  set_stylesheet[Arg0, Arg1, Out] :- ct_logs:set_stylesheet[Arg0, Arg1, Out].
+
+  simulate[Out] :- ct_logs:simulate[Out].
+
+  start_log[Arg0, Out] :- ct_logs:start_log[Arg0, Out].
+
+  tc_log[Arg0, Arg1, Arg2, Out] :- ct_logs:tc_log[Arg0, Arg1, Arg2, Out].
+
+  tc_log[Arg0, Arg1, Arg2, Arg3, Out] :- ct_logs:tc_log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tc_log[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_logs:tc_log[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  tc_log[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ct_logs:tc_log[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  tc_log_async[Arg0, Arg1, Arg2, Out] :- ct_logs:tc_log_async[Arg0, Arg1, Arg2, Out].
+
+  tc_log_async[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_logs:tc_log_async[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  tc_pal[Arg0, Arg1, Arg2, Out] :- ct_logs:tc_pal[Arg0, Arg1, Arg2, Out].
+
+  tc_pal[Arg0, Arg1, Arg2, Arg3, Out] :- ct_logs:tc_pal[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tc_pal[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_logs:tc_pal[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  tc_print[Arg0, Arg1, Arg2, Out] :- ct_logs:tc_print[Arg0, Arg1, Arg2, Out].
+
+  tc_print[Arg0, Arg1, Arg2, Arg3, Out] :- ct_logs:tc_print[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tc_print[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_logs:tc_print[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  unregister_groupleader[Arg0, Out] :- ct_logs:unregister_groupleader[Arg0, Out].
+
+  uri[Arg0, Out] :- ct_logs:uri[Arg0, Out].
+
+  xhtml[Arg0, Arg1, Out] :- ct_logs:xhtml[Arg0, Arg1, Out].
+
+}.

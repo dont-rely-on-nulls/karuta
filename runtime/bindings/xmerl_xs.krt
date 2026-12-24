@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_xs] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_xs, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    built_in_rules[_, _, _].
+    select[_, _, _].
+    value_of[_, _].
+    xslapply[_, _, _].
+  }.
+
+  built_in_rules[Arg0, Arg1, Out] :- xmerl_xs:built_in_rules[Arg0, Arg1, Out].
+
+  select[Arg0, Arg1, Out] :- xmerl_xs:select[Arg0, Arg1, Out].
+
+  value_of[Arg0, Out] :- xmerl_xs:value_of[Arg0, Out].
+
+  xslapply[Arg0, Arg1, Out] :- xmerl_xs:xslapply[Arg0, Arg1, Out].
+
+}.

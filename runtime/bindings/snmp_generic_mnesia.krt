@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_generic_mnesia] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_generic_mnesia, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    table_delete_row[_, _, _].
+    table_func[_, _, _].
+    table_func[_, _, _, _, _].
+    table_get_elements[_, _, _, _, _].
+    table_get_row[_, _, _].
+    table_get_row[_, _, _, _].
+    table_next[_, _, _].
+    table_set_cols[_, _, _, _, _].
+    table_set_element[_, _, _, _, _].
+    table_set_elements[_, _, _, _].
+    table_set_status[_, _, _, _, _, _, _, _].
+    table_try_make_consistent[_, _, _].
+    variable_get[_, _].
+    variable_inc[_, _, _].
+    variable_set[_, _, _].
+  }.
+
+  table_delete_row[Arg0, Arg1, Out] :- snmp_generic_mnesia:table_delete_row[Arg0, Arg1, Out].
+
+  table_func[Arg0, Arg1, Out] :- snmp_generic_mnesia:table_func[Arg0, Arg1, Out].
+
+  table_func[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic_mnesia:table_func[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_get_elements[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic_mnesia:table_get_elements[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_get_row[Arg0, Arg1, Out] :- snmp_generic_mnesia:table_get_row[Arg0, Arg1, Out].
+
+  table_get_row[Arg0, Arg1, Arg2, Out] :- snmp_generic_mnesia:table_get_row[Arg0, Arg1, Arg2, Out].
+
+  table_next[Arg0, Arg1, Out] :- snmp_generic_mnesia:table_next[Arg0, Arg1, Out].
+
+  table_set_cols[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic_mnesia:table_set_cols[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_set_element[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_generic_mnesia:table_set_element[Arg0, Arg1, Arg2, Arg3, Out].
+
+  table_set_elements[Arg0, Arg1, Arg2, Out] :- snmp_generic_mnesia:table_set_elements[Arg0, Arg1, Arg2, Out].
+
+  table_set_status[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmp_generic_mnesia:table_set_status[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  table_try_make_consistent[Arg0, Arg1, Out] :- snmp_generic_mnesia:table_try_make_consistent[Arg0, Arg1, Out].
+
+  variable_get[Arg0, Out] :- snmp_generic_mnesia:variable_get[Arg0, Out].
+
+  variable_inc[Arg0, Arg1, Out] :- snmp_generic_mnesia:variable_inc[Arg0, Arg1, Out].
+
+  variable_set[Arg0, Arg1, Out] :- snmp_generic_mnesia:variable_set[Arg0, Arg1, Out].
+
+}.

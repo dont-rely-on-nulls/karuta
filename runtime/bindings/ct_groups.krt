@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_groups] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_groups, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    delete_subs[_, _, _].
+    expand_groups[_, _, _, _].
+    find_groups[_, _, _, _, _].
+    make_all_conf[_, _, _, _].
+    make_all_conf[_, _, _, _, _].
+    make_conf[_, _, _, _, _, _].
+    search_and_override[_, _, _, _].
+  }.
+
+  delete_subs[Arg0, Arg1, Out] :- ct_groups:delete_subs[Arg0, Arg1, Out].
+
+  expand_groups[Arg0, Arg1, Arg2, Out] :- ct_groups:expand_groups[Arg0, Arg1, Arg2, Out].
+
+  find_groups[Arg0, Arg1, Arg2, Arg3, Out] :- ct_groups:find_groups[Arg0, Arg1, Arg2, Arg3, Out].
+
+  make_all_conf[Arg0, Arg1, Arg2, Out] :- ct_groups:make_all_conf[Arg0, Arg1, Arg2, Out].
+
+  make_all_conf[Arg0, Arg1, Arg2, Arg3, Out] :- ct_groups:make_all_conf[Arg0, Arg1, Arg2, Arg3, Out].
+
+  make_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_groups:make_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  search_and_override[Arg0, Arg1, Arg2, Out] :- ct_groups:search_and_override[Arg0, Arg1, Arg2, Out].
+
+}.

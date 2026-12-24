@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[et_selector] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[et_selector, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/et-1.7.1/ebin"]] {
+    change_pattern[_, _].
+    make_pattern[_, _].
+    parse_event[_, _, _].
+  }.
+
+  change_pattern[Arg0, Out] :- et_selector:change_pattern[Arg0, Out].
+
+  make_pattern[Arg0, Out] :- et_selector:make_pattern[Arg0, Out].
+
+  parse_event[Arg0, Arg1, Out] :- et_selector:parse_event[Arg0, Arg1, Out].
+
+}.

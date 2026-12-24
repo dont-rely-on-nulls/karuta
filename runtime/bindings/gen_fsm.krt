@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gen_fsm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gen_fsm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    behaviour_info[_, _].
+    cancel_timer[_, _].
+    enter_loop[_, _, _, _, _].
+    enter_loop[_, _, _, _, _, _].
+    enter_loop[_, _, _, _, _, _, _].
+    format_log[_, _].
+    format_log[_, _, _].
+    format_status[_, _, _].
+    init_it[_, _, _, _, _, _, _].
+    reply[_, _, _].
+    send_all_state_event[_, _, _].
+    send_event[_, _, _].
+    send_event_after[_, _, _].
+    start[_, _, _, _].
+    start[_, _, _, _, _].
+    start_link[_, _, _, _].
+    start_link[_, _, _, _, _].
+    start_timer[_, _, _].
+    stop[_, _].
+    stop[_, _, _, _].
+    sync_send_all_state_event[_, _, _].
+    sync_send_all_state_event[_, _, _, _].
+    sync_send_event[_, _, _].
+    sync_send_event[_, _, _, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_get_state[_, _].
+    system_replace_state[_, _, _].
+    system_terminate[_, _, _, _, _].
+    wake_hib[_, _, _, _, _, _, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- gen_fsm:behaviour_info[Arg0, Out].
+
+  cancel_timer[Arg0, Out] :- gen_fsm:cancel_timer[Arg0, Out].
+
+  enter_loop[Arg0, Arg1, Arg2, Arg3, Out] :- gen_fsm:enter_loop[Arg0, Arg1, Arg2, Arg3, Out].
+
+  enter_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen_fsm:enter_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  enter_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gen_fsm:enter_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  format_log[Arg0, Out] :- gen_fsm:format_log[Arg0, Out].
+
+  format_log[Arg0, Arg1, Out] :- gen_fsm:format_log[Arg0, Arg1, Out].
+
+  format_status[Arg0, Arg1, Out] :- gen_fsm:format_status[Arg0, Arg1, Out].
+
+  init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gen_fsm:init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  reply[Arg0, Arg1, Out] :- gen_fsm:reply[Arg0, Arg1, Out].
+
+  send_all_state_event[Arg0, Arg1, Out] :- gen_fsm:send_all_state_event[Arg0, Arg1, Out].
+
+  send_event[Arg0, Arg1, Out] :- gen_fsm:send_event[Arg0, Arg1, Out].
+
+  send_event_after[Arg0, Arg1, Out] :- gen_fsm:send_event_after[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- gen_fsm:start[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- gen_fsm:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- gen_fsm:start_link[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- gen_fsm:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_timer[Arg0, Arg1, Out] :- gen_fsm:start_timer[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- gen_fsm:stop[Arg0, Out].
+
+  stop[Arg0, Arg1, Arg2, Out] :- gen_fsm:stop[Arg0, Arg1, Arg2, Out].
+
+  sync_send_all_state_event[Arg0, Arg1, Out] :- gen_fsm:sync_send_all_state_event[Arg0, Arg1, Out].
+
+  sync_send_all_state_event[Arg0, Arg1, Arg2, Out] :- gen_fsm:sync_send_all_state_event[Arg0, Arg1, Arg2, Out].
+
+  sync_send_event[Arg0, Arg1, Out] :- gen_fsm:sync_send_event[Arg0, Arg1, Out].
+
+  sync_send_event[Arg0, Arg1, Arg2, Out] :- gen_fsm:sync_send_event[Arg0, Arg1, Arg2, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- gen_fsm:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- gen_fsm:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_get_state[Arg0, Out] :- gen_fsm:system_get_state[Arg0, Out].
+
+  system_replace_state[Arg0, Arg1, Out] :- gen_fsm:system_replace_state[Arg0, Arg1, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- gen_fsm:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  wake_hib[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gen_fsm:wake_hib[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+}.

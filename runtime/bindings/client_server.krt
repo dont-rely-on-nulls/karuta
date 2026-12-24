@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[client_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[client_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/examples/ebin"]] {
+    init_connect[_, _].
+    start[_].
+  }.
+
+  init_connect[Arg0, Out] :- client_server:init_connect[Arg0, Out].
+
+  start[Out] :- client_server:start[Out].
+
+}.

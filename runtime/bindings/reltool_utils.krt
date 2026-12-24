@@ -1,0 +1,150 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[reltool_utils] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[reltool_utils, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/reltool-1.0.1/ebin"]] {
+    add_warning[_, _, _, _].
+    app_dir_test[_, _, _].
+    assign_image_list[_, _].
+    call[_, _, _].
+    cast[_, _, _].
+    choose_default[_, _, _, _].
+    copy_file[_, _, _].
+    create_dir[_, _].
+    decode_regexps[_, _, _, _].
+    default_rels[_].
+    default_val[_, _, _].
+    delete[_, _, _].
+    elem_to_index[_, _, _].
+    erl_libs[_].
+    erl_libs[_, _, _].
+    escript_foldl[_, _, _, _].
+    get_column_width[_, _].
+    get_item[_, _].
+    get_items[_, _].
+    get_latest_resize[_, _].
+    get_selected_items[_, _, _, _].
+    incl_cond_to_index[_, _].
+    incl_conds[_].
+    lib_dirs[_, _].
+    list_dir[_, _].
+    list_to_incl_cond[_, _].
+    list_to_mod_cond[_, _].
+    mod_cond_to_index[_, _].
+    mod_conds[_].
+    normalize_dir[_, _].
+    prim_consult[_, _].
+    print[_, _, _, _, _].
+    read_file[_, _].
+    read_file_info[_, _].
+    recursive_copy_file[_, _, _].
+    recursive_delete[_, _].
+    reply[_, _, _, _].
+    root_dir[_].
+    safe_keysearch[_, _, _, _, _, _].
+    select_item[_, _, _].
+    select_items[_, _, _, _].
+    split_app_dir[_, _].
+    split_app_name[_, _].
+    throw_error[_, _, _].
+    wait_for_stop_motion[_, _, _].
+    write_file[_, _, _].
+    write_file_info[_, _, _].
+  }.
+
+  add_warning[Arg0, Arg1, Arg2, Out] :- reltool_utils:add_warning[Arg0, Arg1, Arg2, Out].
+
+  app_dir_test[Arg0, Arg1, Out] :- reltool_utils:app_dir_test[Arg0, Arg1, Out].
+
+  assign_image_list[Arg0, Out] :- reltool_utils:assign_image_list[Arg0, Out].
+
+  call[Arg0, Arg1, Out] :- reltool_utils:call[Arg0, Arg1, Out].
+
+  cast[Arg0, Arg1, Out] :- reltool_utils:cast[Arg0, Arg1, Out].
+
+  choose_default[Arg0, Arg1, Arg2, Out] :- reltool_utils:choose_default[Arg0, Arg1, Arg2, Out].
+
+  copy_file[Arg0, Arg1, Out] :- reltool_utils:copy_file[Arg0, Arg1, Out].
+
+  create_dir[Arg0, Out] :- reltool_utils:create_dir[Arg0, Out].
+
+  decode_regexps[Arg0, Arg1, Arg2, Out] :- reltool_utils:decode_regexps[Arg0, Arg1, Arg2, Out].
+
+  default_rels[Out] :- reltool_utils:default_rels[Out].
+
+  default_val[Arg0, Arg1, Out] :- reltool_utils:default_val[Arg0, Arg1, Out].
+
+  delete[Arg0, Arg1, Out] :- reltool_utils:delete[Arg0, Arg1, Out].
+
+  elem_to_index[Arg0, Arg1, Out] :- reltool_utils:elem_to_index[Arg0, Arg1, Out].
+
+  erl_libs[Out] :- reltool_utils:erl_libs[Out].
+
+  erl_libs[Arg0, Arg1, Out] :- reltool_utils:erl_libs[Arg0, Arg1, Out].
+
+  escript_foldl[Arg0, Arg1, Arg2, Out] :- reltool_utils:escript_foldl[Arg0, Arg1, Arg2, Out].
+
+  get_column_width[Arg0, Out] :- reltool_utils:get_column_width[Arg0, Out].
+
+  get_item[Arg0, Out] :- reltool_utils:get_item[Arg0, Out].
+
+  get_items[Arg0, Out] :- reltool_utils:get_items[Arg0, Out].
+
+  get_latest_resize[Arg0, Out] :- reltool_utils:get_latest_resize[Arg0, Out].
+
+  get_selected_items[Arg0, Arg1, Arg2, Out] :- reltool_utils:get_selected_items[Arg0, Arg1, Arg2, Out].
+
+  incl_cond_to_index[Arg0, Out] :- reltool_utils:incl_cond_to_index[Arg0, Out].
+
+  incl_conds[Out] :- reltool_utils:incl_conds[Out].
+
+  lib_dirs[Arg0, Out] :- reltool_utils:lib_dirs[Arg0, Out].
+
+  list_dir[Arg0, Out] :- reltool_utils:list_dir[Arg0, Out].
+
+  list_to_incl_cond[Arg0, Out] :- reltool_utils:list_to_incl_cond[Arg0, Out].
+
+  list_to_mod_cond[Arg0, Out] :- reltool_utils:list_to_mod_cond[Arg0, Out].
+
+  mod_cond_to_index[Arg0, Out] :- reltool_utils:mod_cond_to_index[Arg0, Out].
+
+  mod_conds[Out] :- reltool_utils:mod_conds[Out].
+
+  normalize_dir[Arg0, Out] :- reltool_utils:normalize_dir[Arg0, Out].
+
+  prim_consult[Arg0, Out] :- reltool_utils:prim_consult[Arg0, Out].
+
+  print[Arg0, Arg1, Arg2, Arg3, Out] :- reltool_utils:print[Arg0, Arg1, Arg2, Arg3, Out].
+
+  read_file[Arg0, Out] :- reltool_utils:read_file[Arg0, Out].
+
+  read_file_info[Arg0, Out] :- reltool_utils:read_file_info[Arg0, Out].
+
+  recursive_copy_file[Arg0, Arg1, Out] :- reltool_utils:recursive_copy_file[Arg0, Arg1, Out].
+
+  recursive_delete[Arg0, Out] :- reltool_utils:recursive_delete[Arg0, Out].
+
+  reply[Arg0, Arg1, Arg2, Out] :- reltool_utils:reply[Arg0, Arg1, Arg2, Out].
+
+  root_dir[Out] :- reltool_utils:root_dir[Out].
+
+  safe_keysearch[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- reltool_utils:safe_keysearch[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  select_item[Arg0, Arg1, Out] :- reltool_utils:select_item[Arg0, Arg1, Out].
+
+  select_items[Arg0, Arg1, Arg2, Out] :- reltool_utils:select_items[Arg0, Arg1, Arg2, Out].
+
+  split_app_dir[Arg0, Out] :- reltool_utils:split_app_dir[Arg0, Out].
+
+  split_app_name[Arg0, Out] :- reltool_utils:split_app_name[Arg0, Out].
+
+  throw_error[Arg0, Arg1, Out] :- reltool_utils:throw_error[Arg0, Arg1, Out].
+
+  wait_for_stop_motion[Arg0, Arg1, Out] :- reltool_utils:wait_for_stop_motion[Arg0, Arg1, Out].
+
+  write_file[Arg0, Arg1, Out] :- reltool_utils:write_file[Arg0, Arg1, Out].
+
+  write_file_info[Arg0, Arg1, Out] :- reltool_utils:write_file_info[Arg0, Arg1, Out].
+
+}.

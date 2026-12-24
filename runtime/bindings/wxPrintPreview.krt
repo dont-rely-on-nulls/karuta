@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPrintPreview] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPrintPreview, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getCanvas[_, _].
+    getCurrentPage[_, _].
+    getFrame[_, _].
+    getMaxPage[_, _].
+    getMinPage[_, _].
+    getPrintout[_, _].
+    getPrintoutForPrinting[_, _].
+    isOk[_, _].
+    new[_, _].
+    new[_, _, _].
+    new[_, _, _, _].
+    paintPage[_, _, _, _].
+    parent_class[_, _].
+    print[_, _, _].
+    renderPage[_, _, _].
+    setCanvas[_, _, _].
+    setCurrentPage[_, _, _].
+    setFrame[_, _, _].
+    setPrintout[_, _, _].
+    setZoom[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxPrintPreview:destroy[Arg0, Out].
+
+  getCanvas[Arg0, Out] :- wxPrintPreview:getCanvas[Arg0, Out].
+
+  getCurrentPage[Arg0, Out] :- wxPrintPreview:getCurrentPage[Arg0, Out].
+
+  getFrame[Arg0, Out] :- wxPrintPreview:getFrame[Arg0, Out].
+
+  getMaxPage[Arg0, Out] :- wxPrintPreview:getMaxPage[Arg0, Out].
+
+  getMinPage[Arg0, Out] :- wxPrintPreview:getMinPage[Arg0, Out].
+
+  getPrintout[Arg0, Out] :- wxPrintPreview:getPrintout[Arg0, Out].
+
+  getPrintoutForPrinting[Arg0, Out] :- wxPrintPreview:getPrintoutForPrinting[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxPrintPreview:isOk[Arg0, Out].
+
+  new[Arg0, Out] :- wxPrintPreview:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxPrintPreview:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxPrintPreview:new[Arg0, Arg1, Arg2, Out].
+
+  paintPage[Arg0, Arg1, Arg2, Out] :- wxPrintPreview:paintPage[Arg0, Arg1, Arg2, Out].
+
+  parent_class[Arg0, Out] :- wxPrintPreview:parent_class[Arg0, Out].
+
+  print[Arg0, Arg1, Out] :- wxPrintPreview:print[Arg0, Arg1, Out].
+
+  renderPage[Arg0, Arg1, Out] :- wxPrintPreview:renderPage[Arg0, Arg1, Out].
+
+  setCanvas[Arg0, Arg1, Out] :- wxPrintPreview:setCanvas[Arg0, Arg1, Out].
+
+  setCurrentPage[Arg0, Arg1, Out] :- wxPrintPreview:setCurrentPage[Arg0, Arg1, Out].
+
+  setFrame[Arg0, Arg1, Out] :- wxPrintPreview:setFrame[Arg0, Arg1, Out].
+
+  setPrintout[Arg0, Arg1, Out] :- wxPrintPreview:setPrintout[Arg0, Arg1, Out].
+
+  setZoom[Arg0, Arg1, Out] :- wxPrintPreview:setZoom[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_app] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_app, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    config_change[_, _, _, _].
+    start[_, _, _].
+    start_agent[_].
+    start_agent[_, _].
+    start_agent[_, _, _].
+    start_manager[_].
+    start_manager[_, _].
+    start_manager[_, _, _].
+    stop[_].
+    stop[_, _].
+  }.
+
+  config_change[Arg0, Arg1, Arg2, Out] :- snmp_app:config_change[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Out] :- snmp_app:start[Arg0, Arg1, Out].
+
+  start_agent[Out] :- snmp_app:start_agent[Out].
+
+  start_agent[Arg0, Out] :- snmp_app:start_agent[Arg0, Out].
+
+  start_agent[Arg0, Arg1, Out] :- snmp_app:start_agent[Arg0, Arg1, Out].
+
+  start_manager[Out] :- snmp_app:start_manager[Out].
+
+  start_manager[Arg0, Out] :- snmp_app:start_manager[Arg0, Out].
+
+  start_manager[Arg0, Arg1, Out] :- snmp_app:start_manager[Arg0, Arg1, Out].
+
+  stop[Out] :- snmp_app:stop[Out].
+
+  stop[Arg0, Out] :- snmp_app:stop[Arg0, Out].
+
+}.

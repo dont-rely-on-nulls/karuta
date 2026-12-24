@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_data] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_data, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    get_all_tags[_, _].
+    get_entry[_, _, _].
+    get_tags[_, _, _].
+    hidden_filter[_, _, _].
+    module[_, _, _, _, _].
+    overview[_, _, _, _, _].
+    type[_, _, _, _].
+  }.
+
+  get_all_tags[Arg0, Out] :- edoc_data:get_all_tags[Arg0, Out].
+
+  get_entry[Arg0, Arg1, Out] :- edoc_data:get_entry[Arg0, Arg1, Out].
+
+  get_tags[Arg0, Arg1, Out] :- edoc_data:get_tags[Arg0, Arg1, Out].
+
+  hidden_filter[Arg0, Arg1, Out] :- edoc_data:hidden_filter[Arg0, Arg1, Out].
+
+  module[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_data:module[Arg0, Arg1, Arg2, Arg3, Out].
+
+  overview[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_data:overview[Arg0, Arg1, Arg2, Arg3, Out].
+
+  type[Arg0, Arg1, Arg2, Out] :- edoc_data:type[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pubkey_os_cacerts] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pubkey_os_cacerts, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    clear[_].
+    format_error[_, _, _].
+    get[_].
+    load[_].
+    load[_, _].
+  }.
+
+  clear[Out] :- pubkey_os_cacerts:clear[Out].
+
+  format_error[Arg0, Arg1, Out] :- pubkey_os_cacerts:format_error[Arg0, Arg1, Out].
+
+  get[Out] :- pubkey_os_cacerts:get[Out].
+
+  load[Out] :- pubkey_os_cacerts:load[Out].
+
+  load[Arg0, Out] :- pubkey_os_cacerts:load[Arg0, Out].
+
+}.

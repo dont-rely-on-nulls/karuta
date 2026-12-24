@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_wx_mon_win] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_wx_mon_win, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    add_break[_, _, _, _].
+    add_module[_, _, _, _].
+    add_process[_, _, _, _, _, _, _].
+    clear_breaks[_, _].
+    clear_breaks[_, _, _].
+    clear_processes[_, _].
+    create_win[_, _, _, _].
+    delete_break[_, _, _].
+    delete_module[_, _, _].
+    enable[_, _, _].
+    get_window[_, _].
+    handle_event[_, _, _].
+    init[_].
+    is_enabled[_, _].
+    select[_, _, _].
+    show_option[_, _, _, _].
+    update_break[_, _, _].
+    update_process[_, _, _, _, _].
+  }.
+
+  add_break[Arg0, Arg1, Arg2, Out] :- dbg_wx_mon_win:add_break[Arg0, Arg1, Arg2, Out].
+
+  add_module[Arg0, Arg1, Arg2, Out] :- dbg_wx_mon_win:add_module[Arg0, Arg1, Arg2, Out].
+
+  add_process[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- dbg_wx_mon_win:add_process[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  clear_breaks[Arg0, Out] :- dbg_wx_mon_win:clear_breaks[Arg0, Out].
+
+  clear_breaks[Arg0, Arg1, Out] :- dbg_wx_mon_win:clear_breaks[Arg0, Arg1, Out].
+
+  clear_processes[Arg0, Out] :- dbg_wx_mon_win:clear_processes[Arg0, Out].
+
+  create_win[Arg0, Arg1, Arg2, Out] :- dbg_wx_mon_win:create_win[Arg0, Arg1, Arg2, Out].
+
+  delete_break[Arg0, Arg1, Out] :- dbg_wx_mon_win:delete_break[Arg0, Arg1, Out].
+
+  delete_module[Arg0, Arg1, Out] :- dbg_wx_mon_win:delete_module[Arg0, Arg1, Out].
+
+  enable[Arg0, Arg1, Out] :- dbg_wx_mon_win:enable[Arg0, Arg1, Out].
+
+  get_window[Arg0, Out] :- dbg_wx_mon_win:get_window[Arg0, Out].
+
+  handle_event[Arg0, Arg1, Out] :- dbg_wx_mon_win:handle_event[Arg0, Arg1, Out].
+
+  init[Out] :- dbg_wx_mon_win:init[Out].
+
+  is_enabled[Arg0, Out] :- dbg_wx_mon_win:is_enabled[Arg0, Out].
+
+  select[Arg0, Arg1, Out] :- dbg_wx_mon_win:select[Arg0, Arg1, Out].
+
+  show_option[Arg0, Arg1, Arg2, Out] :- dbg_wx_mon_win:show_option[Arg0, Arg1, Arg2, Out].
+
+  update_break[Arg0, Arg1, Out] :- dbg_wx_mon_win:update_break[Arg0, Arg1, Out].
+
+  update_process[Arg0, Arg1, Arg2, Arg3, Out] :- dbg_wx_mon_win:update_process[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxe_util] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxe_util, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    color[_, _].
+    connect_cb[_, _, _].
+    debug_driver[_, _].
+    debug_ping[_].
+    delete_env[_, _].
+    disconnect_cb[_, _, _].
+    get_cbId[_, _].
+    get_const[_, _].
+    get_consts[_].
+    get_name[_, _, _].
+    init_nif[_, _].
+    init_opengl[_, _, _].
+    make_env[_].
+    opt_error_log[_, _, _, _].
+    priv_dir[_, _, _].
+    queue_cmd[_, _].
+    queue_cmd[_, _, _].
+    queue_cmd[_, _, _, _].
+    queue_cmd[_, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _, _, _, _, _, _, _, _].
+    queue_cmd[_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _].
+    rec[_, _].
+    register_pid[_, _].
+    setup_consts[_].
+  }.
+
+  color[Arg0, Out] :- wxe_util:color[Arg0, Out].
+
+  connect_cb[Arg0, Arg1, Out] :- wxe_util:connect_cb[Arg0, Arg1, Out].
+
+  debug_driver[Arg0, Out] :- wxe_util:debug_driver[Arg0, Out].
+
+  debug_ping[Out] :- wxe_util:debug_ping[Out].
+
+  delete_env[Arg0, Out] :- wxe_util:delete_env[Arg0, Out].
+
+  disconnect_cb[Arg0, Arg1, Out] :- wxe_util:disconnect_cb[Arg0, Arg1, Out].
+
+  get_cbId[Arg0, Out] :- wxe_util:get_cbId[Arg0, Out].
+
+  get_const[Arg0, Out] :- wxe_util:get_const[Arg0, Out].
+
+  get_consts[Out] :- wxe_util:get_consts[Out].
+
+  get_name[Arg0, Arg1, Out] :- wxe_util:get_name[Arg0, Arg1, Out].
+
+  init_nif[Arg0, Out] :- wxe_util:init_nif[Arg0, Out].
+
+  init_opengl[Arg0, Arg1, Out] :- wxe_util:init_opengl[Arg0, Arg1, Out].
+
+  make_env[Out] :- wxe_util:make_env[Out].
+
+  opt_error_log[Arg0, Arg1, Arg2, Out] :- wxe_util:opt_error_log[Arg0, Arg1, Arg2, Out].
+
+  priv_dir[Arg0, Arg1, Out] :- wxe_util:priv_dir[Arg0, Arg1, Out].
+
+  queue_cmd[Arg0, Out] :- wxe_util:queue_cmd[Arg0, Out].
+
+  queue_cmd[Arg0, Arg1, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Arg13, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Arg13, Out].
+
+  queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Arg13, Arg14, Out] :- wxe_util:queue_cmd[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Arg13, Arg14, Out].
+
+  rec[Arg0, Out] :- wxe_util:rec[Arg0, Out].
+
+  register_pid[Arg0, Out] :- wxe_util:register_pid[Arg0, Out].
+
+  setup_consts[Out] :- wxe_util:setup_consts[Out].
+
+}.

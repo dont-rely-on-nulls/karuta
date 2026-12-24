@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_index] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_index, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    delete[_, _].
+    delete[_, _, _].
+    get[_, _, _].
+    get_last[_, _].
+    get_next[_, _, _].
+    insert[_, _, _, _].
+    key_to_oid[_, _, _].
+    new[_, _].
+    new[_, _, _].
+  }.
+
+  delete[Arg0, Out] :- snmp_index:delete[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- snmp_index:delete[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Out] :- snmp_index:get[Arg0, Arg1, Out].
+
+  get_last[Arg0, Out] :- snmp_index:get_last[Arg0, Out].
+
+  get_next[Arg0, Arg1, Out] :- snmp_index:get_next[Arg0, Arg1, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- snmp_index:insert[Arg0, Arg1, Arg2, Out].
+
+  key_to_oid[Arg0, Arg1, Out] :- snmp_index:key_to_oid[Arg0, Arg1, Out].
+
+  new[Arg0, Out] :- snmp_index:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- snmp_index:new[Arg0, Arg1, Out].
+
+}.

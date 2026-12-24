@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[debugger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[debugger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    auto_attach[_, _].
+    quick[_, _, _, _].
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    stop[_].
+  }.
+
+  auto_attach[Arg0, Out] :- debugger:auto_attach[Arg0, Out].
+
+  quick[Arg0, Arg1, Arg2, Out] :- debugger:quick[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- debugger:start[Out].
+
+  start[Arg0, Out] :- debugger:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- debugger:start[Arg0, Arg1, Out].
+
+  stop[Out] :- debugger:stop[Out].
+
+}.

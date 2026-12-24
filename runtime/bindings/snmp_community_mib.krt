@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_community_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_community_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    add_community[_, _, _, _, _, _].
+    add_community[_, _, _, _, _, _, _].
+    check_community[_, _].
+    community2vacm[_, _, _].
+    configure[_, _].
+    delete_community[_, _].
+    get_target_addr_ext_mms[_, _, _].
+    reconfigure[_, _].
+    snmpCommunityTable[_, _].
+    snmpCommunityTable[_, _, _, _].
+    snmpTargetAddrExtTable[_, _, _, _].
+    vacm2community[_, _, _].
+  }.
+
+  add_community[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_community_mib:add_community[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  add_community[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_community_mib:add_community[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  check_community[Arg0, Out] :- snmp_community_mib:check_community[Arg0, Out].
+
+  community2vacm[Arg0, Arg1, Out] :- snmp_community_mib:community2vacm[Arg0, Arg1, Out].
+
+  configure[Arg0, Out] :- snmp_community_mib:configure[Arg0, Out].
+
+  delete_community[Arg0, Out] :- snmp_community_mib:delete_community[Arg0, Out].
+
+  get_target_addr_ext_mms[Arg0, Arg1, Out] :- snmp_community_mib:get_target_addr_ext_mms[Arg0, Arg1, Out].
+
+  reconfigure[Arg0, Out] :- snmp_community_mib:reconfigure[Arg0, Out].
+
+  snmpCommunityTable[Arg0, Out] :- snmp_community_mib:snmpCommunityTable[Arg0, Out].
+
+  snmpCommunityTable[Arg0, Arg1, Arg2, Out] :- snmp_community_mib:snmpCommunityTable[Arg0, Arg1, Arg2, Out].
+
+  snmpTargetAddrExtTable[Arg0, Arg1, Arg2, Out] :- snmp_community_mib:snmpTargetAddrExtTable[Arg0, Arg1, Arg2, Out].
+
+  vacm2community[Arg0, Arg1, Out] :- snmp_community_mib:vacm2community[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_codegen] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_codegen, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    from_dict[_, _, _, _, _].
+    is_printable_ascii[_, _].
+  }.
+
+  from_dict[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_codegen:from_dict[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_printable_ascii[Arg0, Out] :- diameter_codegen:is_printable_ascii[Arg0, Out].
+
+}.

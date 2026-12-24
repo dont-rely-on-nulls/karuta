@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[disksup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[disksup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/os_mon-2.10.1/ebin"]] {
+    dummy_reply[_, _].
+    format_status[_, _].
+    get_almost_full_threshold[_].
+    get_check_interval[_].
+    get_disk_data[_].
+    get_disk_info[_].
+    get_disk_info[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    param_default[_, _].
+    param_type[_, _, _].
+    parse_df[_, _, _].
+    set_almost_full_threshold[_, _].
+    set_check_interval[_, _].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  dummy_reply[Arg0, Out] :- disksup:dummy_reply[Arg0, Out].
+
+  format_status[Arg0, Out] :- disksup:format_status[Arg0, Out].
+
+  get_almost_full_threshold[Out] :- disksup:get_almost_full_threshold[Out].
+
+  get_check_interval[Out] :- disksup:get_check_interval[Out].
+
+  get_disk_data[Out] :- disksup:get_disk_data[Out].
+
+  get_disk_info[Out] :- disksup:get_disk_info[Out].
+
+  get_disk_info[Arg0, Out] :- disksup:get_disk_info[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- disksup:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- disksup:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- disksup:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- disksup:init[Arg0, Out].
+
+  param_default[Arg0, Out] :- disksup:param_default[Arg0, Out].
+
+  param_type[Arg0, Arg1, Out] :- disksup:param_type[Arg0, Arg1, Out].
+
+  parse_df[Arg0, Arg1, Out] :- disksup:parse_df[Arg0, Arg1, Out].
+
+  set_almost_full_threshold[Arg0, Out] :- disksup:set_almost_full_threshold[Arg0, Out].
+
+  set_check_interval[Arg0, Out] :- disksup:set_check_interval[Arg0, Out].
+
+  start_link[Out] :- disksup:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- disksup:terminate[Arg0, Arg1, Out].
+
+}.

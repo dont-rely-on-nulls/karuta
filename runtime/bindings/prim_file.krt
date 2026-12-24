@@ -1,0 +1,162 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[prim_file] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[prim_file, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    advise[_, _, _, _, _].
+    allocate[_, _, _, _].
+    altname[_, _].
+    close[_, _].
+    copy[_, _, _, _].
+    datasync[_, _].
+    del_dir[_, _].
+    delete[_, _].
+    file_desc_to_ref[_, _, _].
+    get_cwd[_].
+    get_cwd[_, _].
+    get_handle[_, _].
+    internal_get_nif_resource[_, _].
+    internal_name2native[_, _].
+    internal_native2name[_, _].
+    internal_normalize_utf8[_, _].
+    ipread_s32bu_p32bu[_, _, _, _].
+    is_translatable[_, _].
+    list_dir[_, _].
+    list_dir_all[_, _].
+    make_dir[_, _].
+    make_link[_, _, _].
+    make_symlink[_, _, _].
+    on_load[_].
+    open[_, _, _].
+    position[_, _, _].
+    pread[_, _, _].
+    pread[_, _, _, _].
+    pwrite[_, _, _].
+    pwrite[_, _, _, _].
+    read[_, _, _].
+    read_file[_, _].
+    read_file_info[_, _].
+    read_file_info[_, _, _].
+    read_handle_info[_, _].
+    read_handle_info[_, _, _].
+    read_line[_, _].
+    read_link[_, _].
+    read_link_all[_, _].
+    read_link_info[_, _].
+    read_link_info[_, _, _].
+    rename[_, _, _].
+    sendfile[_, _, _, _, _, _, _, _, _].
+    set_cwd[_, _].
+    start[_].
+    sync[_, _].
+    truncate[_, _].
+    write[_, _, _].
+    write_file[_, _, _].
+    write_file_info[_, _, _].
+    write_file_info[_, _, _, _].
+  }.
+
+  advise[Arg0, Arg1, Arg2, Arg3, Out] :- prim_file:advise[Arg0, Arg1, Arg2, Arg3, Out].
+
+  allocate[Arg0, Arg1, Arg2, Out] :- prim_file:allocate[Arg0, Arg1, Arg2, Out].
+
+  altname[Arg0, Out] :- prim_file:altname[Arg0, Out].
+
+  close[Arg0, Out] :- prim_file:close[Arg0, Out].
+
+  copy[Arg0, Arg1, Arg2, Out] :- prim_file:copy[Arg0, Arg1, Arg2, Out].
+
+  datasync[Arg0, Out] :- prim_file:datasync[Arg0, Out].
+
+  del_dir[Arg0, Out] :- prim_file:del_dir[Arg0, Out].
+
+  delete[Arg0, Out] :- prim_file:delete[Arg0, Out].
+
+  file_desc_to_ref[Arg0, Arg1, Out] :- prim_file:file_desc_to_ref[Arg0, Arg1, Out].
+
+  get_cwd[Out] :- prim_file:get_cwd[Out].
+
+  get_cwd[Arg0, Out] :- prim_file:get_cwd[Arg0, Out].
+
+  get_handle[Arg0, Out] :- prim_file:get_handle[Arg0, Out].
+
+  internal_get_nif_resource[Arg0, Out] :- prim_file:internal_get_nif_resource[Arg0, Out].
+
+  internal_name2native[Arg0, Out] :- prim_file:internal_name2native[Arg0, Out].
+
+  internal_native2name[Arg0, Out] :- prim_file:internal_native2name[Arg0, Out].
+
+  internal_normalize_utf8[Arg0, Out] :- prim_file:internal_normalize_utf8[Arg0, Out].
+
+  ipread_s32bu_p32bu[Arg0, Arg1, Arg2, Out] :- prim_file:ipread_s32bu_p32bu[Arg0, Arg1, Arg2, Out].
+
+  is_translatable[Arg0, Out] :- prim_file:is_translatable[Arg0, Out].
+
+  list_dir[Arg0, Out] :- prim_file:list_dir[Arg0, Out].
+
+  list_dir_all[Arg0, Out] :- prim_file:list_dir_all[Arg0, Out].
+
+  make_dir[Arg0, Out] :- prim_file:make_dir[Arg0, Out].
+
+  make_link[Arg0, Arg1, Out] :- prim_file:make_link[Arg0, Arg1, Out].
+
+  make_symlink[Arg0, Arg1, Out] :- prim_file:make_symlink[Arg0, Arg1, Out].
+
+  on_load[Out] :- prim_file:on_load[Out].
+
+  open[Arg0, Arg1, Out] :- prim_file:open[Arg0, Arg1, Out].
+
+  position[Arg0, Arg1, Out] :- prim_file:position[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Out] :- prim_file:pread[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Arg2, Out] :- prim_file:pread[Arg0, Arg1, Arg2, Out].
+
+  pwrite[Arg0, Arg1, Out] :- prim_file:pwrite[Arg0, Arg1, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Out] :- prim_file:pwrite[Arg0, Arg1, Arg2, Out].
+
+  read[Arg0, Arg1, Out] :- prim_file:read[Arg0, Arg1, Out].
+
+  read_file[Arg0, Out] :- prim_file:read_file[Arg0, Out].
+
+  read_file_info[Arg0, Out] :- prim_file:read_file_info[Arg0, Out].
+
+  read_file_info[Arg0, Arg1, Out] :- prim_file:read_file_info[Arg0, Arg1, Out].
+
+  read_handle_info[Arg0, Out] :- prim_file:read_handle_info[Arg0, Out].
+
+  read_handle_info[Arg0, Arg1, Out] :- prim_file:read_handle_info[Arg0, Arg1, Out].
+
+  read_line[Arg0, Out] :- prim_file:read_line[Arg0, Out].
+
+  read_link[Arg0, Out] :- prim_file:read_link[Arg0, Out].
+
+  read_link_all[Arg0, Out] :- prim_file:read_link_all[Arg0, Out].
+
+  read_link_info[Arg0, Out] :- prim_file:read_link_info[Arg0, Out].
+
+  read_link_info[Arg0, Arg1, Out] :- prim_file:read_link_info[Arg0, Arg1, Out].
+
+  rename[Arg0, Arg1, Out] :- prim_file:rename[Arg0, Arg1, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- prim_file:sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  set_cwd[Arg0, Out] :- prim_file:set_cwd[Arg0, Out].
+
+  start[Out] :- prim_file:start[Out].
+
+  sync[Arg0, Out] :- prim_file:sync[Arg0, Out].
+
+  truncate[Arg0, Out] :- prim_file:truncate[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- prim_file:write[Arg0, Arg1, Out].
+
+  write_file[Arg0, Arg1, Out] :- prim_file:write_file[Arg0, Arg1, Out].
+
+  write_file_info[Arg0, Arg1, Out] :- prim_file:write_file_info[Arg0, Arg1, Out].
+
+  write_file_info[Arg0, Arg1, Arg2, Out] :- prim_file:write_file_info[Arg0, Arg1, Arg2, Out].
+
+}.

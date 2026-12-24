@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[base64] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[base64, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    decode[_, _].
+    decode[_, _, _].
+    decode_to_string[_, _].
+    decode_to_string[_, _, _].
+    encode[_, _].
+    encode[_, _, _].
+    encode_to_string[_, _].
+    encode_to_string[_, _, _].
+    format_error[_, _, _].
+    mime_decode[_, _].
+    mime_decode[_, _, _].
+    mime_decode_to_string[_, _].
+    mime_decode_to_string[_, _, _].
+  }.
+
+  decode[Arg0, Out] :- base64:decode[Arg0, Out].
+
+  decode[Arg0, Arg1, Out] :- base64:decode[Arg0, Arg1, Out].
+
+  decode_to_string[Arg0, Out] :- base64:decode_to_string[Arg0, Out].
+
+  decode_to_string[Arg0, Arg1, Out] :- base64:decode_to_string[Arg0, Arg1, Out].
+
+  encode[Arg0, Out] :- base64:encode[Arg0, Out].
+
+  encode[Arg0, Arg1, Out] :- base64:encode[Arg0, Arg1, Out].
+
+  encode_to_string[Arg0, Out] :- base64:encode_to_string[Arg0, Out].
+
+  encode_to_string[Arg0, Arg1, Out] :- base64:encode_to_string[Arg0, Arg1, Out].
+
+  format_error[Arg0, Arg1, Out] :- base64:format_error[Arg0, Arg1, Out].
+
+  mime_decode[Arg0, Out] :- base64:mime_decode[Arg0, Out].
+
+  mime_decode[Arg0, Arg1, Out] :- base64:mime_decode[Arg0, Arg1, Out].
+
+  mime_decode_to_string[Arg0, Out] :- base64:mime_decode_to_string[Arg0, Out].
+
+  mime_decode_to_string[Arg0, Arg1, Out] :- base64:mime_decode_to_string[Arg0, Arg1, Out].
+
+}.

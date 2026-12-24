@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxBitmapDataObject] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxBitmapDataObject, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getBitmap[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setBitmap[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxBitmapDataObject:destroy[Arg0, Out].
+
+  getBitmap[Arg0, Out] :- wxBitmapDataObject:getBitmap[Arg0, Out].
+
+  new[Out] :- wxBitmapDataObject:new[Out].
+
+  new[Arg0, Out] :- wxBitmapDataObject:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxBitmapDataObject:parent_class[Arg0, Out].
+
+  setBitmap[Arg0, Arg1, Out] :- wxBitmapDataObject:setBitmap[Arg0, Arg1, Out].
+
+}.

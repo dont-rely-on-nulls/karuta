@@ -1,0 +1,237 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ets] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ets, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    all[_].
+    delete[_, _].
+    delete[_, _, _].
+    delete_all_objects[_, _].
+    delete_object[_, _, _].
+    file2tab[_, _].
+    file2tab[_, _, _].
+    first[_, _].
+    first_lookup[_, _].
+    foldl[_, _, _, _].
+    foldr[_, _, _, _].
+    from_dets[_, _, _].
+    fun2ms[_, _].
+    give_away[_, _, _, _].
+    i[_].
+    i[_, _].
+    i[_, _, _].
+    i[_, _, _, _].
+    info[_, _].
+    info[_, _, _].
+    init_table[_, _, _].
+    insert[_, _, _].
+    insert_new[_, _, _].
+    internal_delete_all[_, _, _].
+    internal_request_all[_].
+    internal_select_delete[_, _, _].
+    is_compiled_ms[_, _].
+    last[_, _].
+    last_lookup[_, _].
+    lookup[_, _, _].
+    lookup_element[_, _, _, _].
+    lookup_element[_, _, _, _, _].
+    match[_, _].
+    match[_, _, _].
+    match[_, _, _, _].
+    match_delete[_, _, _].
+    match_object[_, _].
+    match_object[_, _, _].
+    match_object[_, _, _, _].
+    match_spec_compile[_, _].
+    match_spec_run[_, _, _].
+    match_spec_run_r[_, _, _, _].
+    member[_, _, _].
+    new[_, _, _].
+    next[_, _, _].
+    next_lookup[_, _, _].
+    prev[_, _, _].
+    prev_lookup[_, _, _].
+    rename[_, _, _].
+    repair_continuation[_, _, _].
+    safe_fixtable[_, _, _].
+    select[_, _].
+    select[_, _, _].
+    select[_, _, _, _].
+    select_count[_, _, _].
+    select_delete[_, _, _].
+    select_replace[_, _, _].
+    select_reverse[_, _].
+    select_reverse[_, _, _].
+    select_reverse[_, _, _, _].
+    setopts[_, _, _].
+    slot[_, _, _].
+    tab2file[_, _, _].
+    tab2file[_, _, _, _].
+    tab2list[_, _].
+    tabfile_info[_, _].
+    table[_, _].
+    table[_, _, _].
+    take[_, _, _].
+    test_ms[_, _, _].
+    to_dets[_, _, _].
+    update_counter[_, _, _, _].
+    update_counter[_, _, _, _, _].
+    update_element[_, _, _, _].
+    update_element[_, _, _, _, _].
+    whereis[_, _].
+  }.
+
+  all[Out] :- ets:all[Out].
+
+  delete[Arg0, Out] :- ets:delete[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- ets:delete[Arg0, Arg1, Out].
+
+  delete_all_objects[Arg0, Out] :- ets:delete_all_objects[Arg0, Out].
+
+  delete_object[Arg0, Arg1, Out] :- ets:delete_object[Arg0, Arg1, Out].
+
+  file2tab[Arg0, Out] :- ets:file2tab[Arg0, Out].
+
+  file2tab[Arg0, Arg1, Out] :- ets:file2tab[Arg0, Arg1, Out].
+
+  first[Arg0, Out] :- ets:first[Arg0, Out].
+
+  first_lookup[Arg0, Out] :- ets:first_lookup[Arg0, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- ets:foldl[Arg0, Arg1, Arg2, Out].
+
+  foldr[Arg0, Arg1, Arg2, Out] :- ets:foldr[Arg0, Arg1, Arg2, Out].
+
+  from_dets[Arg0, Arg1, Out] :- ets:from_dets[Arg0, Arg1, Out].
+
+  fun2ms[Arg0, Out] :- ets:fun2ms[Arg0, Out].
+
+  give_away[Arg0, Arg1, Arg2, Out] :- ets:give_away[Arg0, Arg1, Arg2, Out].
+
+  i[Out] :- ets:i[Out].
+
+  i[Arg0, Out] :- ets:i[Arg0, Out].
+
+  i[Arg0, Arg1, Out] :- ets:i[Arg0, Arg1, Out].
+
+  i[Arg0, Arg1, Arg2, Out] :- ets:i[Arg0, Arg1, Arg2, Out].
+
+  info[Arg0, Out] :- ets:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- ets:info[Arg0, Arg1, Out].
+
+  init_table[Arg0, Arg1, Out] :- ets:init_table[Arg0, Arg1, Out].
+
+  insert[Arg0, Arg1, Out] :- ets:insert[Arg0, Arg1, Out].
+
+  insert_new[Arg0, Arg1, Out] :- ets:insert_new[Arg0, Arg1, Out].
+
+  internal_delete_all[Arg0, Arg1, Out] :- ets:internal_delete_all[Arg0, Arg1, Out].
+
+  internal_request_all[Out] :- ets:internal_request_all[Out].
+
+  internal_select_delete[Arg0, Arg1, Out] :- ets:internal_select_delete[Arg0, Arg1, Out].
+
+  is_compiled_ms[Arg0, Out] :- ets:is_compiled_ms[Arg0, Out].
+
+  last[Arg0, Out] :- ets:last[Arg0, Out].
+
+  last_lookup[Arg0, Out] :- ets:last_lookup[Arg0, Out].
+
+  lookup[Arg0, Arg1, Out] :- ets:lookup[Arg0, Arg1, Out].
+
+  lookup_element[Arg0, Arg1, Arg2, Out] :- ets:lookup_element[Arg0, Arg1, Arg2, Out].
+
+  lookup_element[Arg0, Arg1, Arg2, Arg3, Out] :- ets:lookup_element[Arg0, Arg1, Arg2, Arg3, Out].
+
+  match[Arg0, Out] :- ets:match[Arg0, Out].
+
+  match[Arg0, Arg1, Out] :- ets:match[Arg0, Arg1, Out].
+
+  match[Arg0, Arg1, Arg2, Out] :- ets:match[Arg0, Arg1, Arg2, Out].
+
+  match_delete[Arg0, Arg1, Out] :- ets:match_delete[Arg0, Arg1, Out].
+
+  match_object[Arg0, Out] :- ets:match_object[Arg0, Out].
+
+  match_object[Arg0, Arg1, Out] :- ets:match_object[Arg0, Arg1, Out].
+
+  match_object[Arg0, Arg1, Arg2, Out] :- ets:match_object[Arg0, Arg1, Arg2, Out].
+
+  match_spec_compile[Arg0, Out] :- ets:match_spec_compile[Arg0, Out].
+
+  match_spec_run[Arg0, Arg1, Out] :- ets:match_spec_run[Arg0, Arg1, Out].
+
+  match_spec_run_r[Arg0, Arg1, Arg2, Out] :- ets:match_spec_run_r[Arg0, Arg1, Arg2, Out].
+
+  member[Arg0, Arg1, Out] :- ets:member[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Out] :- ets:new[Arg0, Arg1, Out].
+
+  next[Arg0, Arg1, Out] :- ets:next[Arg0, Arg1, Out].
+
+  next_lookup[Arg0, Arg1, Out] :- ets:next_lookup[Arg0, Arg1, Out].
+
+  prev[Arg0, Arg1, Out] :- ets:prev[Arg0, Arg1, Out].
+
+  prev_lookup[Arg0, Arg1, Out] :- ets:prev_lookup[Arg0, Arg1, Out].
+
+  rename[Arg0, Arg1, Out] :- ets:rename[Arg0, Arg1, Out].
+
+  repair_continuation[Arg0, Arg1, Out] :- ets:repair_continuation[Arg0, Arg1, Out].
+
+  safe_fixtable[Arg0, Arg1, Out] :- ets:safe_fixtable[Arg0, Arg1, Out].
+
+  select[Arg0, Out] :- ets:select[Arg0, Out].
+
+  select[Arg0, Arg1, Out] :- ets:select[Arg0, Arg1, Out].
+
+  select[Arg0, Arg1, Arg2, Out] :- ets:select[Arg0, Arg1, Arg2, Out].
+
+  select_count[Arg0, Arg1, Out] :- ets:select_count[Arg0, Arg1, Out].
+
+  select_delete[Arg0, Arg1, Out] :- ets:select_delete[Arg0, Arg1, Out].
+
+  select_replace[Arg0, Arg1, Out] :- ets:select_replace[Arg0, Arg1, Out].
+
+  select_reverse[Arg0, Out] :- ets:select_reverse[Arg0, Out].
+
+  select_reverse[Arg0, Arg1, Out] :- ets:select_reverse[Arg0, Arg1, Out].
+
+  select_reverse[Arg0, Arg1, Arg2, Out] :- ets:select_reverse[Arg0, Arg1, Arg2, Out].
+
+  setopts[Arg0, Arg1, Out] :- ets:setopts[Arg0, Arg1, Out].
+
+  slot[Arg0, Arg1, Out] :- ets:slot[Arg0, Arg1, Out].
+
+  tab2file[Arg0, Arg1, Out] :- ets:tab2file[Arg0, Arg1, Out].
+
+  tab2file[Arg0, Arg1, Arg2, Out] :- ets:tab2file[Arg0, Arg1, Arg2, Out].
+
+  tab2list[Arg0, Out] :- ets:tab2list[Arg0, Out].
+
+  tabfile_info[Arg0, Out] :- ets:tabfile_info[Arg0, Out].
+
+  table[Arg0, Out] :- ets:table[Arg0, Out].
+
+  table[Arg0, Arg1, Out] :- ets:table[Arg0, Arg1, Out].
+
+  take[Arg0, Arg1, Out] :- ets:take[Arg0, Arg1, Out].
+
+  test_ms[Arg0, Arg1, Out] :- ets:test_ms[Arg0, Arg1, Out].
+
+  to_dets[Arg0, Arg1, Out] :- ets:to_dets[Arg0, Arg1, Out].
+
+  update_counter[Arg0, Arg1, Arg2, Out] :- ets:update_counter[Arg0, Arg1, Arg2, Out].
+
+  update_counter[Arg0, Arg1, Arg2, Arg3, Out] :- ets:update_counter[Arg0, Arg1, Arg2, Arg3, Out].
+
+  update_element[Arg0, Arg1, Arg2, Out] :- ets:update_element[Arg0, Arg1, Arg2, Out].
+
+  update_element[Arg0, Arg1, Arg2, Arg3, Out] :- ets:update_element[Arg0, Arg1, Arg2, Arg3, Out].
+
+  whereis[Arg0, Out] :- ets:whereis[Arg0, Out].
+
+}.

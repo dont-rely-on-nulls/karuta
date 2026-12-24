@@ -1,0 +1,114 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_recover] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_recover, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    allow_garb[_].
+    call[_, _].
+    code_change[_, _, _, _].
+    connect_nodes[_, _].
+    disconnect[_, _].
+    dump_decision_tab[_].
+    get_master_node_info[_].
+    get_master_node_tables[_].
+    get_master_nodes[_, _].
+    get_mnesia_downs[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    has_mnesia_down[_, _].
+    incr_trans_tid_serial[_].
+    init[_].
+    init[_, _].
+    log_decision[_, _].
+    log_dump_overload[_, _].
+    log_master_nodes[_, _, _, _].
+    log_mnesia_down[_, _].
+    log_mnesia_up[_, _].
+    mnesia_down[_, _].
+    next_check_overload[_].
+    next_garb[_].
+    note_decision[_, _, _].
+    note_log_decision[_, _, _].
+    outcome[_, _, _].
+    start[_].
+    still_pending[_, _].
+    sync[_].
+    sync_trans_tid_serial[_, _].
+    terminate[_, _, _].
+    wait_for_decision[_, _, _].
+    what_happened[_, _, _, _].
+  }.
+
+  allow_garb[Out] :- mnesia_recover:allow_garb[Out].
+
+  call[Arg0, Out] :- mnesia_recover:call[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- mnesia_recover:code_change[Arg0, Arg1, Arg2, Out].
+
+  connect_nodes[Arg0, Out] :- mnesia_recover:connect_nodes[Arg0, Out].
+
+  disconnect[Arg0, Out] :- mnesia_recover:disconnect[Arg0, Out].
+
+  dump_decision_tab[Out] :- mnesia_recover:dump_decision_tab[Out].
+
+  get_master_node_info[Out] :- mnesia_recover:get_master_node_info[Out].
+
+  get_master_node_tables[Out] :- mnesia_recover:get_master_node_tables[Out].
+
+  get_master_nodes[Arg0, Out] :- mnesia_recover:get_master_nodes[Arg0, Out].
+
+  get_mnesia_downs[Out] :- mnesia_recover:get_mnesia_downs[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- mnesia_recover:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- mnesia_recover:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- mnesia_recover:handle_info[Arg0, Arg1, Out].
+
+  has_mnesia_down[Arg0, Out] :- mnesia_recover:has_mnesia_down[Arg0, Out].
+
+  incr_trans_tid_serial[Out] :- mnesia_recover:incr_trans_tid_serial[Out].
+
+  init[Out] :- mnesia_recover:init[Out].
+
+  init[Arg0, Out] :- mnesia_recover:init[Arg0, Out].
+
+  log_decision[Arg0, Out] :- mnesia_recover:log_decision[Arg0, Out].
+
+  log_dump_overload[Arg0, Out] :- mnesia_recover:log_dump_overload[Arg0, Out].
+
+  log_master_nodes[Arg0, Arg1, Arg2, Out] :- mnesia_recover:log_master_nodes[Arg0, Arg1, Arg2, Out].
+
+  log_mnesia_down[Arg0, Out] :- mnesia_recover:log_mnesia_down[Arg0, Out].
+
+  log_mnesia_up[Arg0, Out] :- mnesia_recover:log_mnesia_up[Arg0, Out].
+
+  mnesia_down[Arg0, Out] :- mnesia_recover:mnesia_down[Arg0, Out].
+
+  next_check_overload[Out] :- mnesia_recover:next_check_overload[Out].
+
+  next_garb[Out] :- mnesia_recover:next_garb[Out].
+
+  note_decision[Arg0, Arg1, Out] :- mnesia_recover:note_decision[Arg0, Arg1, Out].
+
+  note_log_decision[Arg0, Arg1, Out] :- mnesia_recover:note_log_decision[Arg0, Arg1, Out].
+
+  outcome[Arg0, Arg1, Out] :- mnesia_recover:outcome[Arg0, Arg1, Out].
+
+  start[Out] :- mnesia_recover:start[Out].
+
+  still_pending[Arg0, Out] :- mnesia_recover:still_pending[Arg0, Out].
+
+  sync[Out] :- mnesia_recover:sync[Out].
+
+  sync_trans_tid_serial[Arg0, Out] :- mnesia_recover:sync_trans_tid_serial[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- mnesia_recover:terminate[Arg0, Arg1, Out].
+
+  wait_for_decision[Arg0, Arg1, Out] :- mnesia_recover:wait_for_decision[Arg0, Arg1, Out].
+
+  what_happened[Arg0, Arg1, Arg2, Out] :- mnesia_recover:what_happened[Arg0, Arg1, Arg2, Out].
+
+}.

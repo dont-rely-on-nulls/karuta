@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_tcp_connection] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_tcp_connection, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    handle_received_message[_, _, _, _, _, _].
+    init[_, _].
+    start_link[_, _].
+    stop[_, _].
+    terminate[_, _, _].
+    upgrade_receive_handle[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- megaco_tcp_connection:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- megaco_tcp_connection:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- megaco_tcp_connection:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- megaco_tcp_connection:handle_info[Arg0, Arg1, Out].
+
+  handle_received_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_tcp_connection:handle_received_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  init[Arg0, Out] :- megaco_tcp_connection:init[Arg0, Out].
+
+  start_link[Arg0, Out] :- megaco_tcp_connection:start_link[Arg0, Out].
+
+  stop[Arg0, Out] :- megaco_tcp_connection:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- megaco_tcp_connection:terminate[Arg0, Arg1, Out].
+
+  upgrade_receive_handle[Arg0, Arg1, Out] :- megaco_tcp_connection:upgrade_receive_handle[Arg0, Arg1, Out].
+
+}.

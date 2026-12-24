@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[group] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[group, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    format_io_request_log[_, _].
+    log_io_request[_, _, _, _].
+    server[_, _, _, _, _].
+    server_loop[_, _, _, _].
+    start[_, _, _].
+    start[_, _, _, _].
+    whereis_shell[_].
+  }.
+
+  format_io_request_log[Arg0, Out] :- group:format_io_request_log[Arg0, Out].
+
+  log_io_request[Arg0, Arg1, Arg2, Out] :- group:log_io_request[Arg0, Arg1, Arg2, Out].
+
+  server[Arg0, Arg1, Arg2, Arg3, Out] :- group:server[Arg0, Arg1, Arg2, Arg3, Out].
+
+  server_loop[Arg0, Arg1, Arg2, Out] :- group:server_loop[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Out] :- group:start[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- group:start[Arg0, Arg1, Arg2, Out].
+
+  whereis_shell[Out] :- group:whereis_shell[Out].
+
+}.

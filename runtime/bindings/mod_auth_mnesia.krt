@@ -1,0 +1,87 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mod_auth_mnesia] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mod_auth_mnesia, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    add_group_member[_, _, _, _].
+    add_user[_, _, _].
+    delete_group[_, _, _].
+    delete_group_member[_, _, _, _].
+    delete_user[_, _, _].
+    get_user[_, _, _].
+    list_group_members[_, _, _].
+    list_group_members[_, _, _, _].
+    list_group_members[_, _, _, _, _].
+    list_groups[_, _].
+    list_groups[_, _, _].
+    list_groups[_, _, _, _].
+    list_users[_, _].
+    list_users[_, _, _].
+    list_users[_, _, _, _].
+    remove_group[_, _, _, _, _].
+    remove_group[_, _, _, _, _, _].
+    remove_group_member[_, _, _, _, _, _].
+    remove_group_member[_, _, _, _, _, _, _].
+    remove_user[_, _, _, _, _].
+    remove_user[_, _, _, _, _, _].
+    store_directory_data[_, _, _, _].
+    store_group_member[_, _, _, _, _, _].
+    store_group_member[_, _, _, _, _, _, _].
+    store_user[_, _, _, _, _, _].
+    store_user[_, _, _, _, _, _, _].
+  }.
+
+  add_group_member[Arg0, Arg1, Arg2, Out] :- mod_auth_mnesia:add_group_member[Arg0, Arg1, Arg2, Out].
+
+  add_user[Arg0, Arg1, Out] :- mod_auth_mnesia:add_user[Arg0, Arg1, Out].
+
+  delete_group[Arg0, Arg1, Out] :- mod_auth_mnesia:delete_group[Arg0, Arg1, Out].
+
+  delete_group_member[Arg0, Arg1, Arg2, Out] :- mod_auth_mnesia:delete_group_member[Arg0, Arg1, Arg2, Out].
+
+  delete_user[Arg0, Arg1, Out] :- mod_auth_mnesia:delete_user[Arg0, Arg1, Out].
+
+  get_user[Arg0, Arg1, Out] :- mod_auth_mnesia:get_user[Arg0, Arg1, Out].
+
+  list_group_members[Arg0, Arg1, Out] :- mod_auth_mnesia:list_group_members[Arg0, Arg1, Out].
+
+  list_group_members[Arg0, Arg1, Arg2, Out] :- mod_auth_mnesia:list_group_members[Arg0, Arg1, Arg2, Out].
+
+  list_group_members[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth_mnesia:list_group_members[Arg0, Arg1, Arg2, Arg3, Out].
+
+  list_groups[Arg0, Out] :- mod_auth_mnesia:list_groups[Arg0, Out].
+
+  list_groups[Arg0, Arg1, Out] :- mod_auth_mnesia:list_groups[Arg0, Arg1, Out].
+
+  list_groups[Arg0, Arg1, Arg2, Out] :- mod_auth_mnesia:list_groups[Arg0, Arg1, Arg2, Out].
+
+  list_users[Arg0, Out] :- mod_auth_mnesia:list_users[Arg0, Out].
+
+  list_users[Arg0, Arg1, Out] :- mod_auth_mnesia:list_users[Arg0, Arg1, Out].
+
+  list_users[Arg0, Arg1, Arg2, Out] :- mod_auth_mnesia:list_users[Arg0, Arg1, Arg2, Out].
+
+  remove_group[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth_mnesia:remove_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  remove_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth_mnesia:remove_group[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  remove_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth_mnesia:remove_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  remove_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mod_auth_mnesia:remove_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  remove_user[Arg0, Arg1, Arg2, Arg3, Out] :- mod_auth_mnesia:remove_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+  remove_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth_mnesia:remove_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  store_directory_data[Arg0, Arg1, Arg2, Out] :- mod_auth_mnesia:store_directory_data[Arg0, Arg1, Arg2, Out].
+
+  store_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth_mnesia:store_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  store_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mod_auth_mnesia:store_group_member[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  store_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mod_auth_mnesia:store_user[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  store_user[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mod_auth_mnesia:store_user[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+}.

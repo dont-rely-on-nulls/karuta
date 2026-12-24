@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_signal_handler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_signal_handler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    start[_].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- erl_signal_handler:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Out] :- erl_signal_handler:handle_call[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- erl_signal_handler:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- erl_signal_handler:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- erl_signal_handler:init[Arg0, Out].
+
+  start[Out] :- erl_signal_handler:start[Out].
+
+  terminate[Arg0, Arg1, Out] :- erl_signal_handler:terminate[Arg0, Arg1, Out].
+
+}.

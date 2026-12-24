@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGraphicsMatrix] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGraphicsMatrix, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    concat[_, _, _].
+    get[_, _].
+    getRenderer[_, _].
+    invert[_, _].
+    isEqual[_, _, _].
+    isIdentity[_, _].
+    isNull[_, _].
+    parent_class[_, _].
+    rotate[_, _, _].
+    scale[_, _, _, _].
+    set[_, _].
+    set[_, _, _].
+    transformDistance[_, _].
+    transformPoint[_, _].
+    translate[_, _, _, _].
+  }.
+
+  concat[Arg0, Arg1, Out] :- wxGraphicsMatrix:concat[Arg0, Arg1, Out].
+
+  get[Arg0, Out] :- wxGraphicsMatrix:get[Arg0, Out].
+
+  getRenderer[Arg0, Out] :- wxGraphicsMatrix:getRenderer[Arg0, Out].
+
+  invert[Arg0, Out] :- wxGraphicsMatrix:invert[Arg0, Out].
+
+  isEqual[Arg0, Arg1, Out] :- wxGraphicsMatrix:isEqual[Arg0, Arg1, Out].
+
+  isIdentity[Arg0, Out] :- wxGraphicsMatrix:isIdentity[Arg0, Out].
+
+  isNull[Arg0, Out] :- wxGraphicsMatrix:isNull[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGraphicsMatrix:parent_class[Arg0, Out].
+
+  rotate[Arg0, Arg1, Out] :- wxGraphicsMatrix:rotate[Arg0, Arg1, Out].
+
+  scale[Arg0, Arg1, Arg2, Out] :- wxGraphicsMatrix:scale[Arg0, Arg1, Arg2, Out].
+
+  set[Arg0, Out] :- wxGraphicsMatrix:set[Arg0, Out].
+
+  set[Arg0, Arg1, Out] :- wxGraphicsMatrix:set[Arg0, Arg1, Out].
+
+  transformDistance[Arg0, Out] :- wxGraphicsMatrix:transformDistance[Arg0, Out].
+
+  transformPoint[Arg0, Out] :- wxGraphicsMatrix:transformPoint[Arg0, Out].
+
+  translate[Arg0, Arg1, Arg2, Out] :- wxGraphicsMatrix:translate[Arg0, Arg1, Arg2, Out].
+
+}.

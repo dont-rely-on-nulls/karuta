@@ -1,0 +1,144 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[net_kernel] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[net_kernel, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    allow[_, _].
+    allowed[_].
+    async_disconnect[_, _].
+    aux_ticker[_, _, _, _, _].
+    code_change[_, _, _, _].
+    connect_node[_, _].
+    connecttime[_].
+    dflag_unicode_io[_, _].
+    disconnect[_, _].
+    do_spawn[_, _, _, _].
+    epmd_module[_].
+    get_net_ticktime[_].
+    get_state[_].
+    getopts[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    hidden_connect_node[_, _].
+    i[_].
+    i[_, _].
+    init[_, _].
+    kernel_apply[_, _, _, _].
+    longnames[_].
+    monitor_nodes[_, _].
+    monitor_nodes[_, _, _].
+    node_info[_, _].
+    node_info[_, _, _].
+    nodename[_].
+    nodes_info[_].
+    passive_cnct[_, _].
+    passive_connect_monitor[_, _, _].
+    protocol_childspecs[_].
+    publish_on_node[_, _].
+    set_net_ticktime[_, _].
+    set_net_ticktime[_, _, _].
+    setopts[_, _, _].
+    spawn_func[_, _, _, _, _, _, _].
+    start[_, _].
+    start[_, _, _].
+    start_link[_, _].
+    stop[_].
+    terminate[_, _, _].
+    ticker[_, _, _].
+    ticker_loop[_, _, _].
+    verbose[_, _].
+  }.
+
+  allow[Arg0, Out] :- net_kernel:allow[Arg0, Out].
+
+  allowed[Out] :- net_kernel:allowed[Out].
+
+  async_disconnect[Arg0, Out] :- net_kernel:async_disconnect[Arg0, Out].
+
+  aux_ticker[Arg0, Arg1, Arg2, Arg3, Out] :- net_kernel:aux_ticker[Arg0, Arg1, Arg2, Arg3, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- net_kernel:code_change[Arg0, Arg1, Arg2, Out].
+
+  connect_node[Arg0, Out] :- net_kernel:connect_node[Arg0, Out].
+
+  connecttime[Out] :- net_kernel:connecttime[Out].
+
+  dflag_unicode_io[Arg0, Out] :- net_kernel:dflag_unicode_io[Arg0, Out].
+
+  disconnect[Arg0, Out] :- net_kernel:disconnect[Arg0, Out].
+
+  do_spawn[Arg0, Arg1, Arg2, Out] :- net_kernel:do_spawn[Arg0, Arg1, Arg2, Out].
+
+  epmd_module[Out] :- net_kernel:epmd_module[Out].
+
+  get_net_ticktime[Out] :- net_kernel:get_net_ticktime[Out].
+
+  get_state[Out] :- net_kernel:get_state[Out].
+
+  getopts[Arg0, Arg1, Out] :- net_kernel:getopts[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- net_kernel:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- net_kernel:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- net_kernel:handle_info[Arg0, Arg1, Out].
+
+  hidden_connect_node[Arg0, Out] :- net_kernel:hidden_connect_node[Arg0, Out].
+
+  i[Out] :- net_kernel:i[Out].
+
+  i[Arg0, Out] :- net_kernel:i[Arg0, Out].
+
+  init[Arg0, Out] :- net_kernel:init[Arg0, Out].
+
+  kernel_apply[Arg0, Arg1, Arg2, Out] :- net_kernel:kernel_apply[Arg0, Arg1, Arg2, Out].
+
+  longnames[Out] :- net_kernel:longnames[Out].
+
+  monitor_nodes[Arg0, Out] :- net_kernel:monitor_nodes[Arg0, Out].
+
+  monitor_nodes[Arg0, Arg1, Out] :- net_kernel:monitor_nodes[Arg0, Arg1, Out].
+
+  node_info[Arg0, Out] :- net_kernel:node_info[Arg0, Out].
+
+  node_info[Arg0, Arg1, Out] :- net_kernel:node_info[Arg0, Arg1, Out].
+
+  nodename[Out] :- net_kernel:nodename[Out].
+
+  nodes_info[Out] :- net_kernel:nodes_info[Out].
+
+  passive_cnct[Arg0, Out] :- net_kernel:passive_cnct[Arg0, Out].
+
+  passive_connect_monitor[Arg0, Arg1, Out] :- net_kernel:passive_connect_monitor[Arg0, Arg1, Out].
+
+  protocol_childspecs[Out] :- net_kernel:protocol_childspecs[Out].
+
+  publish_on_node[Arg0, Out] :- net_kernel:publish_on_node[Arg0, Out].
+
+  set_net_ticktime[Arg0, Out] :- net_kernel:set_net_ticktime[Arg0, Out].
+
+  set_net_ticktime[Arg0, Arg1, Out] :- net_kernel:set_net_ticktime[Arg0, Arg1, Out].
+
+  setopts[Arg0, Arg1, Out] :- net_kernel:setopts[Arg0, Arg1, Out].
+
+  spawn_func[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- net_kernel:spawn_func[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  start[Arg0, Out] :- net_kernel:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- net_kernel:start[Arg0, Arg1, Out].
+
+  start_link[Arg0, Out] :- net_kernel:start_link[Arg0, Out].
+
+  stop[Out] :- net_kernel:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- net_kernel:terminate[Arg0, Arg1, Out].
+
+  ticker[Arg0, Arg1, Out] :- net_kernel:ticker[Arg0, Arg1, Out].
+
+  ticker_loop[Arg0, Arg1, Out] :- net_kernel:ticker_loop[Arg0, Arg1, Out].
+
+  verbose[Arg0, Out] :- net_kernel:verbose[Arg0, Out].
+
+}.

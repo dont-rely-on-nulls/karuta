@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_transport_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_transport_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    init[_, _].
+    start_child[_, _, _].
+    start_link[_].
+  }.
+
+  init[Arg0, Out] :- diameter_transport_sup:init[Arg0, Out].
+
+  start_child[Arg0, Arg1, Out] :- diameter_transport_sup:start_child[Arg0, Arg1, Out].
+
+  start_link[Out] :- diameter_transport_sup:start_link[Out].
+
+}.

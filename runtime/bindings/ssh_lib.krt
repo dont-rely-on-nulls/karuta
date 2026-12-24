@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    comp[_, _, _].
+    format_address[_, _].
+    format_address_port[_, _].
+    format_address_port[_, _, _].
+    format_time_ms[_, _].
+    max_log_len[_, _].
+    set_label[_, _].
+    set_label[_, _, _].
+    trim_reason[_, _].
+  }.
+
+  comp[Arg0, Arg1, Out] :- ssh_lib:comp[Arg0, Arg1, Out].
+
+  format_address[Arg0, Out] :- ssh_lib:format_address[Arg0, Out].
+
+  format_address_port[Arg0, Out] :- ssh_lib:format_address_port[Arg0, Out].
+
+  format_address_port[Arg0, Arg1, Out] :- ssh_lib:format_address_port[Arg0, Arg1, Out].
+
+  format_time_ms[Arg0, Out] :- ssh_lib:format_time_ms[Arg0, Out].
+
+  max_log_len[Arg0, Out] :- ssh_lib:max_log_len[Arg0, Out].
+
+  set_label[Arg0, Out] :- ssh_lib:set_label[Arg0, Out].
+
+  set_label[Arg0, Arg1, Out] :- ssh_lib:set_label[Arg0, Arg1, Out].
+
+  trim_reason[Arg0, Out] :- ssh_lib:trim_reason[Arg0, Out].
+
+}.

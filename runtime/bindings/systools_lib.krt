@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[systools_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[systools_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    file_term2binary[_, _, _].
+    get_dirs[_, _].
+    get_path[_, _].
+    read_term[_, _].
+    read_term_from_stream[_, _, _].
+    werror[_, _, _].
+  }.
+
+  file_term2binary[Arg0, Arg1, Out] :- systools_lib:file_term2binary[Arg0, Arg1, Out].
+
+  get_dirs[Arg0, Out] :- systools_lib:get_dirs[Arg0, Out].
+
+  get_path[Arg0, Out] :- systools_lib:get_path[Arg0, Out].
+
+  read_term[Arg0, Out] :- systools_lib:read_term[Arg0, Out].
+
+  read_term_from_stream[Arg0, Arg1, Out] :- systools_lib:read_term_from_stream[Arg0, Arg1, Out].
+
+  werror[Arg0, Arg1, Out] :- systools_lib:werror[Arg0, Arg1, Out].
+
+}.

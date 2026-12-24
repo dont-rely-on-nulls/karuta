@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[raw_file_io_list] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[raw_file_io_list, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    advise[_, _, _, _, _].
+    allocate[_, _, _, _].
+    close[_, _].
+    datasync[_, _].
+    internal_get_nif_resource[_, _].
+    ipread_s32bu_p32bu[_, _, _, _].
+    open_layer[_, _, _, _].
+    position[_, _, _].
+    pread[_, _, _].
+    pread[_, _, _, _].
+    pwrite[_, _, _].
+    pwrite[_, _, _, _].
+    read[_, _, _].
+    read_handle_info[_, _, _].
+    read_line[_, _].
+    sendfile[_, _, _, _, _, _, _, _, _].
+    sync[_, _].
+    truncate[_, _].
+    write[_, _, _].
+  }.
+
+  advise[Arg0, Arg1, Arg2, Arg3, Out] :- raw_file_io_list:advise[Arg0, Arg1, Arg2, Arg3, Out].
+
+  allocate[Arg0, Arg1, Arg2, Out] :- raw_file_io_list:allocate[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- raw_file_io_list:close[Arg0, Out].
+
+  datasync[Arg0, Out] :- raw_file_io_list:datasync[Arg0, Out].
+
+  internal_get_nif_resource[Arg0, Out] :- raw_file_io_list:internal_get_nif_resource[Arg0, Out].
+
+  ipread_s32bu_p32bu[Arg0, Arg1, Arg2, Out] :- raw_file_io_list:ipread_s32bu_p32bu[Arg0, Arg1, Arg2, Out].
+
+  open_layer[Arg0, Arg1, Arg2, Out] :- raw_file_io_list:open_layer[Arg0, Arg1, Arg2, Out].
+
+  position[Arg0, Arg1, Out] :- raw_file_io_list:position[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Out] :- raw_file_io_list:pread[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Arg2, Out] :- raw_file_io_list:pread[Arg0, Arg1, Arg2, Out].
+
+  pwrite[Arg0, Arg1, Out] :- raw_file_io_list:pwrite[Arg0, Arg1, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Out] :- raw_file_io_list:pwrite[Arg0, Arg1, Arg2, Out].
+
+  read[Arg0, Arg1, Out] :- raw_file_io_list:read[Arg0, Arg1, Out].
+
+  read_handle_info[Arg0, Arg1, Out] :- raw_file_io_list:read_handle_info[Arg0, Arg1, Out].
+
+  read_line[Arg0, Out] :- raw_file_io_list:read_line[Arg0, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- raw_file_io_list:sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  sync[Arg0, Out] :- raw_file_io_list:sync[Arg0, Out].
+
+  truncate[Arg0, Out] :- raw_file_io_list:truncate[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- raw_file_io_list:write[Arg0, Arg1, Out].
+
+}.

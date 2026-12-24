@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[hdlt_slave] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[hdlt_slave, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/examples/httpd_load_test"]] {
+    slave_start[_, _].
+    start_link[_, _, _, _, _].
+    start_link[_, _, _, _, _, _].
+    start_link[_, _, _, _, _, _, _].
+    stop[_, _].
+    wait_for_master_to_die[_, _, _, _].
+    wait_for_slave[_, _, _, _, _, _, _, _, _, _].
+  }.
+
+  slave_start[Arg0, Out] :- hdlt_slave:slave_start[Arg0, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- hdlt_slave:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- hdlt_slave:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- hdlt_slave:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  stop[Arg0, Out] :- hdlt_slave:stop[Arg0, Out].
+
+  wait_for_master_to_die[Arg0, Arg1, Arg2, Out] :- hdlt_slave:wait_for_master_to_die[Arg0, Arg1, Arg2, Out].
+
+  wait_for_slave[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- hdlt_slave:wait_for_slave[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+}.

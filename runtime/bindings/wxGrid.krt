@@ -1,0 +1,1224 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGrid] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGrid, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    appendCols[_, _].
+    appendCols[_, _, _].
+    appendRows[_, _].
+    appendRows[_, _, _].
+    autoSize[_, _].
+    autoSizeColumn[_, _, _].
+    autoSizeColumn[_, _, _, _].
+    autoSizeColumns[_, _].
+    autoSizeColumns[_, _, _].
+    autoSizeRow[_, _, _].
+    autoSizeRow[_, _, _, _].
+    autoSizeRows[_, _].
+    autoSizeRows[_, _, _].
+    beginBatch[_, _].
+    blockToDeviceRect[_, _, _, _].
+    cacheBestSize[_, _, _].
+    calcScrolledPosition[_, _, _].
+    calcScrolledPosition[_, _, _, _].
+    calcUnscrolledPosition[_, _, _].
+    calcUnscrolledPosition[_, _, _, _].
+    canDragCell[_, _].
+    canDragColMove[_, _].
+    canDragColSize[_, _, _].
+    canDragGridRowEdges[_, _].
+    canDragGridSize[_, _].
+    canDragRowSize[_, _, _].
+    canEnableCellControl[_, _].
+    canSetTransparent[_, _].
+    captureMouse[_, _].
+    cellToRect[_, _, _].
+    cellToRect[_, _, _, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    clearBackground[_, _].
+    clearGrid[_, _].
+    clearSelection[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    createGrid[_, _, _, _].
+    createGrid[_, _, _, _, _].
+    deleteCols[_, _].
+    deleteCols[_, _, _].
+    deleteRows[_, _].
+    deleteRows[_, _, _].
+    destroy[_, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disableCellEditControl[_, _].
+    disableDragColSize[_, _].
+    disableDragGridSize[_, _].
+    disableDragRowSize[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    doPrepareDC[_, _, _].
+    dragAcceptFiles[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    enableCellEditControl[_, _].
+    enableCellEditControl[_, _, _].
+    enableDragColSize[_, _].
+    enableDragColSize[_, _, _].
+    enableDragGridSize[_, _].
+    enableDragGridSize[_, _, _].
+    enableDragRowSize[_, _].
+    enableDragRowSize[_, _, _].
+    enableEditing[_, _, _].
+    enableGridLines[_, _].
+    enableGridLines[_, _, _].
+    enableScrolling[_, _, _, _].
+    endBatch[_, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    forceRefresh[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBatchCount[_, _].
+    getBestSize[_, _].
+    getCaret[_, _].
+    getCellAlignment[_, _, _, _].
+    getCellBackgroundColour[_, _, _, _].
+    getCellEditor[_, _, _, _].
+    getCellFont[_, _, _, _].
+    getCellRenderer[_, _, _, _].
+    getCellTextColour[_, _, _, _].
+    getCellValue[_, _, _].
+    getCellValue[_, _, _, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientSize[_, _].
+    getColLabelAlignment[_, _].
+    getColLabelSize[_, _].
+    getColLabelValue[_, _, _].
+    getColMinimalAcceptableWidth[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDefaultCellAlignment[_, _].
+    getDefaultCellBackgroundColour[_, _].
+    getDefaultCellFont[_, _].
+    getDefaultCellTextColour[_, _].
+    getDefaultColLabelSize[_, _].
+    getDefaultColSize[_, _].
+    getDefaultEditor[_, _].
+    getDefaultEditorForCell[_, _, _].
+    getDefaultEditorForCell[_, _, _, _].
+    getDefaultEditorForType[_, _, _].
+    getDefaultRenderer[_, _].
+    getDefaultRendererForCell[_, _, _, _].
+    getDefaultRendererForType[_, _, _].
+    getDefaultRowLabelSize[_, _].
+    getDefaultRowSize[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getGridColLabelWindow[_, _].
+    getGridCornerLabelWindow[_, _].
+    getGridCursorCol[_, _].
+    getGridCursorRow[_, _].
+    getGridLineColour[_, _].
+    getGridRowLabelWindow[_, _].
+    getGridWindow[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getId[_, _].
+    getLabel[_, _].
+    getLabelBackgroundColour[_, _].
+    getLabelFont[_, _].
+    getLabelTextColour[_, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getNumberCols[_, _].
+    getNumberRows[_, _].
+    getOrCreateCellAttr[_, _, _, _].
+    getParent[_, _].
+    getPosition[_, _].
+    getRect[_, _].
+    getRowLabelAlignment[_, _].
+    getRowLabelSize[_, _].
+    getRowLabelValue[_, _, _].
+    getRowMinimalAcceptableHeight[_, _].
+    getRowSize[_, _, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollLineX[_, _].
+    getScrollLineY[_, _].
+    getScrollPixelsPerUnit[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSelectedCells[_, _].
+    getSelectedCols[_, _].
+    getSelectedRows[_, _].
+    getSelectionBackground[_, _].
+    getSelectionBlockBottomRight[_, _].
+    getSelectionBlockTopLeft[_, _].
+    getSelectionForeground[_, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getViewStart[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    gridLinesEnabled[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    hideCellEditControl[_, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    insertCols[_, _].
+    insertCols[_, _, _].
+    insertRows[_, _].
+    insertRows[_, _, _].
+    invalidateBestSize[_, _].
+    isCellEditControlEnabled[_, _].
+    isCurrentCellReadOnly[_, _].
+    isDoubleBuffered[_, _].
+    isEditable[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isInSelection[_, _, _].
+    isInSelection[_, _, _, _].
+    isReadOnly[_, _, _, _].
+    isRetained[_, _].
+    isSelection[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTopLevel[_, _].
+    isVisible[_, _, _].
+    isVisible[_, _, _, _].
+    isVisible[_, _, _, _, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    lower[_, _].
+    makeCellVisible[_, _, _].
+    makeCellVisible[_, _, _, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    moveCursorDown[_, _, _].
+    moveCursorDownBlock[_, _, _].
+    moveCursorLeft[_, _, _].
+    moveCursorLeftBlock[_, _, _].
+    moveCursorRight[_, _, _].
+    moveCursorRightBlock[_, _, _].
+    moveCursorUp[_, _, _].
+    moveCursorUpBlock[_, _, _].
+    movePageDown[_, _].
+    movePageUp[_, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    new[_].
+    new[_, _, _].
+    new[_, _, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    prepareDC[_, _, _].
+    raise[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    registerDataType[_, _, _, _, _].
+    releaseMouse[_, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    saveEditControlValue[_, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scroll[_, _, _].
+    scroll[_, _, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    selectAll[_, _].
+    selectBlock[_, _, _, _].
+    selectBlock[_, _, _, _, _].
+    selectBlock[_, _, _, _, _, _].
+    selectBlock[_, _, _, _, _, _, _].
+    selectCol[_, _, _].
+    selectCol[_, _, _, _].
+    selectRow[_, _, _].
+    selectRow[_, _, _, _].
+    setAcceleratorTable[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setCaret[_, _, _].
+    setCellAlignment[_, _, _, _, _, _].
+    setCellBackgroundColour[_, _, _, _, _].
+    setCellEditor[_, _, _, _, _].
+    setCellFont[_, _, _, _, _].
+    setCellRenderer[_, _, _, _, _].
+    setCellTextColour[_, _, _, _, _].
+    setCellValue[_, _, _, _].
+    setCellValue[_, _, _, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setColAttr[_, _, _, _].
+    setColFormatBool[_, _, _].
+    setColFormatCustom[_, _, _, _].
+    setColFormatFloat[_, _, _].
+    setColFormatFloat[_, _, _, _].
+    setColFormatNumber[_, _, _].
+    setColLabelAlignment[_, _, _, _].
+    setColLabelSize[_, _, _].
+    setColLabelValue[_, _, _, _].
+    setColMinimalAcceptableWidth[_, _, _].
+    setColMinimalWidth[_, _, _, _].
+    setColSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDefaultCellAlignment[_, _, _, _].
+    setDefaultCellBackgroundColour[_, _, _].
+    setDefaultCellFont[_, _, _].
+    setDefaultCellTextColour[_, _, _].
+    setDefaultColSize[_, _, _].
+    setDefaultColSize[_, _, _, _].
+    setDefaultEditor[_, _, _].
+    setDefaultRenderer[_, _, _].
+    setDefaultRowSize[_, _, _].
+    setDefaultRowSize[_, _, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFocusIgnoringChildren[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setGridCursor[_, _, _].
+    setGridCursor[_, _, _, _].
+    setGridLineColour[_, _, _].
+    setHelpText[_, _, _].
+    setId[_, _, _].
+    setLabel[_, _, _].
+    setLabelBackgroundColour[_, _, _].
+    setLabelFont[_, _, _].
+    setLabelTextColour[_, _, _].
+    setMargins[_, _, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPalette[_, _, _].
+    setReadOnly[_, _, _, _].
+    setReadOnly[_, _, _, _, _].
+    setRowAttr[_, _, _, _].
+    setRowLabelAlignment[_, _, _, _].
+    setRowLabelSize[_, _, _].
+    setRowLabelValue[_, _, _, _].
+    setRowMinimalAcceptableHeight[_, _, _].
+    setRowMinimalHeight[_, _, _, _].
+    setRowSize[_, _, _, _].
+    setScrollLineX[_, _, _].
+    setScrollLineY[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollRate[_, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setScrollbars[_, _, _, _, _, _].
+    setScrollbars[_, _, _, _, _, _, _].
+    setSelectionBackground[_, _, _].
+    setSelectionForeground[_, _, _].
+    setSelectionMode[_, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setTargetWindow[_, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    showCellEditControl[_, _].
+    thaw[_, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+    xToCol[_, _, _].
+    xToCol[_, _, _, _].
+    xToEdgeOfCol[_, _, _].
+    yToEdgeOfRow[_, _, _].
+    yToRow[_, _, _].
+    yToRow[_, _, _, _].
+  }.
+
+  appendCols[Arg0, Out] :- wxGrid:appendCols[Arg0, Out].
+
+  appendCols[Arg0, Arg1, Out] :- wxGrid:appendCols[Arg0, Arg1, Out].
+
+  appendRows[Arg0, Out] :- wxGrid:appendRows[Arg0, Out].
+
+  appendRows[Arg0, Arg1, Out] :- wxGrid:appendRows[Arg0, Arg1, Out].
+
+  autoSize[Arg0, Out] :- wxGrid:autoSize[Arg0, Out].
+
+  autoSizeColumn[Arg0, Arg1, Out] :- wxGrid:autoSizeColumn[Arg0, Arg1, Out].
+
+  autoSizeColumn[Arg0, Arg1, Arg2, Out] :- wxGrid:autoSizeColumn[Arg0, Arg1, Arg2, Out].
+
+  autoSizeColumns[Arg0, Out] :- wxGrid:autoSizeColumns[Arg0, Out].
+
+  autoSizeColumns[Arg0, Arg1, Out] :- wxGrid:autoSizeColumns[Arg0, Arg1, Out].
+
+  autoSizeRow[Arg0, Arg1, Out] :- wxGrid:autoSizeRow[Arg0, Arg1, Out].
+
+  autoSizeRow[Arg0, Arg1, Arg2, Out] :- wxGrid:autoSizeRow[Arg0, Arg1, Arg2, Out].
+
+  autoSizeRows[Arg0, Out] :- wxGrid:autoSizeRows[Arg0, Out].
+
+  autoSizeRows[Arg0, Arg1, Out] :- wxGrid:autoSizeRows[Arg0, Arg1, Out].
+
+  beginBatch[Arg0, Out] :- wxGrid:beginBatch[Arg0, Out].
+
+  blockToDeviceRect[Arg0, Arg1, Arg2, Out] :- wxGrid:blockToDeviceRect[Arg0, Arg1, Arg2, Out].
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxGrid:cacheBestSize[Arg0, Arg1, Out].
+
+  calcScrolledPosition[Arg0, Arg1, Out] :- wxGrid:calcScrolledPosition[Arg0, Arg1, Out].
+
+  calcScrolledPosition[Arg0, Arg1, Arg2, Out] :- wxGrid:calcScrolledPosition[Arg0, Arg1, Arg2, Out].
+
+  calcUnscrolledPosition[Arg0, Arg1, Out] :- wxGrid:calcUnscrolledPosition[Arg0, Arg1, Out].
+
+  calcUnscrolledPosition[Arg0, Arg1, Arg2, Out] :- wxGrid:calcUnscrolledPosition[Arg0, Arg1, Arg2, Out].
+
+  canDragCell[Arg0, Out] :- wxGrid:canDragCell[Arg0, Out].
+
+  canDragColMove[Arg0, Out] :- wxGrid:canDragColMove[Arg0, Out].
+
+  canDragColSize[Arg0, Arg1, Out] :- wxGrid:canDragColSize[Arg0, Arg1, Out].
+
+  canDragGridRowEdges[Arg0, Out] :- wxGrid:canDragGridRowEdges[Arg0, Out].
+
+  canDragGridSize[Arg0, Out] :- wxGrid:canDragGridSize[Arg0, Out].
+
+  canDragRowSize[Arg0, Arg1, Out] :- wxGrid:canDragRowSize[Arg0, Arg1, Out].
+
+  canEnableCellControl[Arg0, Out] :- wxGrid:canEnableCellControl[Arg0, Out].
+
+  canSetTransparent[Arg0, Out] :- wxGrid:canSetTransparent[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxGrid:captureMouse[Arg0, Out].
+
+  cellToRect[Arg0, Arg1, Out] :- wxGrid:cellToRect[Arg0, Arg1, Out].
+
+  cellToRect[Arg0, Arg1, Arg2, Out] :- wxGrid:cellToRect[Arg0, Arg1, Arg2, Out].
+
+  center[Arg0, Out] :- wxGrid:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxGrid:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxGrid:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxGrid:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxGrid:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxGrid:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxGrid:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxGrid:centreOnParent[Arg0, Arg1, Out].
+
+  clearBackground[Arg0, Out] :- wxGrid:clearBackground[Arg0, Out].
+
+  clearGrid[Arg0, Out] :- wxGrid:clearGrid[Arg0, Out].
+
+  clearSelection[Arg0, Out] :- wxGrid:clearSelection[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxGrid:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxGrid:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxGrid:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxGrid:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxGrid:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxGrid:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxGrid:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxGrid:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  createGrid[Arg0, Arg1, Arg2, Out] :- wxGrid:createGrid[Arg0, Arg1, Arg2, Out].
+
+  createGrid[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:createGrid[Arg0, Arg1, Arg2, Arg3, Out].
+
+  deleteCols[Arg0, Out] :- wxGrid:deleteCols[Arg0, Out].
+
+  deleteCols[Arg0, Arg1, Out] :- wxGrid:deleteCols[Arg0, Arg1, Out].
+
+  deleteRows[Arg0, Out] :- wxGrid:deleteRows[Arg0, Out].
+
+  deleteRows[Arg0, Arg1, Out] :- wxGrid:deleteRows[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxGrid:destroy[Arg0, Out].
+
+  destroyChildren[Arg0, Out] :- wxGrid:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxGrid:disable[Arg0, Out].
+
+  disableCellEditControl[Arg0, Out] :- wxGrid:disableCellEditControl[Arg0, Out].
+
+  disableDragColSize[Arg0, Out] :- wxGrid:disableDragColSize[Arg0, Out].
+
+  disableDragGridSize[Arg0, Out] :- wxGrid:disableDragGridSize[Arg0, Out].
+
+  disableDragRowSize[Arg0, Out] :- wxGrid:disableDragRowSize[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxGrid:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxGrid:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxGrid:disconnect[Arg0, Arg1, Arg2, Out].
+
+  doPrepareDC[Arg0, Arg1, Out] :- wxGrid:doPrepareDC[Arg0, Arg1, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxGrid:dragAcceptFiles[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxGrid:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxGrid:enable[Arg0, Arg1, Out].
+
+  enableCellEditControl[Arg0, Out] :- wxGrid:enableCellEditControl[Arg0, Out].
+
+  enableCellEditControl[Arg0, Arg1, Out] :- wxGrid:enableCellEditControl[Arg0, Arg1, Out].
+
+  enableDragColSize[Arg0, Out] :- wxGrid:enableDragColSize[Arg0, Out].
+
+  enableDragColSize[Arg0, Arg1, Out] :- wxGrid:enableDragColSize[Arg0, Arg1, Out].
+
+  enableDragGridSize[Arg0, Out] :- wxGrid:enableDragGridSize[Arg0, Out].
+
+  enableDragGridSize[Arg0, Arg1, Out] :- wxGrid:enableDragGridSize[Arg0, Arg1, Out].
+
+  enableDragRowSize[Arg0, Out] :- wxGrid:enableDragRowSize[Arg0, Out].
+
+  enableDragRowSize[Arg0, Arg1, Out] :- wxGrid:enableDragRowSize[Arg0, Arg1, Out].
+
+  enableEditing[Arg0, Arg1, Out] :- wxGrid:enableEditing[Arg0, Arg1, Out].
+
+  enableGridLines[Arg0, Out] :- wxGrid:enableGridLines[Arg0, Out].
+
+  enableGridLines[Arg0, Arg1, Out] :- wxGrid:enableGridLines[Arg0, Arg1, Out].
+
+  enableScrolling[Arg0, Arg1, Arg2, Out] :- wxGrid:enableScrolling[Arg0, Arg1, Arg2, Out].
+
+  endBatch[Arg0, Out] :- wxGrid:endBatch[Arg0, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxGrid:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxGrid:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxGrid:fitInside[Arg0, Out].
+
+  forceRefresh[Arg0, Out] :- wxGrid:forceRefresh[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxGrid:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxGrid:getAcceleratorTable[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxGrid:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxGrid:getBackgroundStyle[Arg0, Out].
+
+  getBatchCount[Arg0, Out] :- wxGrid:getBatchCount[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxGrid:getBestSize[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxGrid:getCaret[Arg0, Out].
+
+  getCellAlignment[Arg0, Arg1, Arg2, Out] :- wxGrid:getCellAlignment[Arg0, Arg1, Arg2, Out].
+
+  getCellBackgroundColour[Arg0, Arg1, Arg2, Out] :- wxGrid:getCellBackgroundColour[Arg0, Arg1, Arg2, Out].
+
+  getCellEditor[Arg0, Arg1, Arg2, Out] :- wxGrid:getCellEditor[Arg0, Arg1, Arg2, Out].
+
+  getCellFont[Arg0, Arg1, Arg2, Out] :- wxGrid:getCellFont[Arg0, Arg1, Arg2, Out].
+
+  getCellRenderer[Arg0, Arg1, Arg2, Out] :- wxGrid:getCellRenderer[Arg0, Arg1, Arg2, Out].
+
+  getCellTextColour[Arg0, Arg1, Arg2, Out] :- wxGrid:getCellTextColour[Arg0, Arg1, Arg2, Out].
+
+  getCellValue[Arg0, Arg1, Out] :- wxGrid:getCellValue[Arg0, Arg1, Out].
+
+  getCellValue[Arg0, Arg1, Arg2, Out] :- wxGrid:getCellValue[Arg0, Arg1, Arg2, Out].
+
+  getCharHeight[Arg0, Out] :- wxGrid:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxGrid:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxGrid:getChildren[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxGrid:getClientSize[Arg0, Out].
+
+  getColLabelAlignment[Arg0, Out] :- wxGrid:getColLabelAlignment[Arg0, Out].
+
+  getColLabelSize[Arg0, Out] :- wxGrid:getColLabelSize[Arg0, Out].
+
+  getColLabelValue[Arg0, Arg1, Out] :- wxGrid:getColLabelValue[Arg0, Arg1, Out].
+
+  getColMinimalAcceptableWidth[Arg0, Out] :- wxGrid:getColMinimalAcceptableWidth[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxGrid:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxGrid:getContentScaleFactor[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxGrid:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxGrid:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxGrid:getDPIScaleFactor[Arg0, Out].
+
+  getDefaultCellAlignment[Arg0, Out] :- wxGrid:getDefaultCellAlignment[Arg0, Out].
+
+  getDefaultCellBackgroundColour[Arg0, Out] :- wxGrid:getDefaultCellBackgroundColour[Arg0, Out].
+
+  getDefaultCellFont[Arg0, Out] :- wxGrid:getDefaultCellFont[Arg0, Out].
+
+  getDefaultCellTextColour[Arg0, Out] :- wxGrid:getDefaultCellTextColour[Arg0, Out].
+
+  getDefaultColLabelSize[Arg0, Out] :- wxGrid:getDefaultColLabelSize[Arg0, Out].
+
+  getDefaultColSize[Arg0, Out] :- wxGrid:getDefaultColSize[Arg0, Out].
+
+  getDefaultEditor[Arg0, Out] :- wxGrid:getDefaultEditor[Arg0, Out].
+
+  getDefaultEditorForCell[Arg0, Arg1, Out] :- wxGrid:getDefaultEditorForCell[Arg0, Arg1, Out].
+
+  getDefaultEditorForCell[Arg0, Arg1, Arg2, Out] :- wxGrid:getDefaultEditorForCell[Arg0, Arg1, Arg2, Out].
+
+  getDefaultEditorForType[Arg0, Arg1, Out] :- wxGrid:getDefaultEditorForType[Arg0, Arg1, Out].
+
+  getDefaultRenderer[Arg0, Out] :- wxGrid:getDefaultRenderer[Arg0, Out].
+
+  getDefaultRendererForCell[Arg0, Arg1, Arg2, Out] :- wxGrid:getDefaultRendererForCell[Arg0, Arg1, Arg2, Out].
+
+  getDefaultRendererForType[Arg0, Arg1, Out] :- wxGrid:getDefaultRendererForType[Arg0, Arg1, Out].
+
+  getDefaultRowLabelSize[Arg0, Out] :- wxGrid:getDefaultRowLabelSize[Arg0, Out].
+
+  getDefaultRowSize[Arg0, Out] :- wxGrid:getDefaultRowSize[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxGrid:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxGrid:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxGrid:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxGrid:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxGrid:getGrandParent[Arg0, Out].
+
+  getGridColLabelWindow[Arg0, Out] :- wxGrid:getGridColLabelWindow[Arg0, Out].
+
+  getGridCornerLabelWindow[Arg0, Out] :- wxGrid:getGridCornerLabelWindow[Arg0, Out].
+
+  getGridCursorCol[Arg0, Out] :- wxGrid:getGridCursorCol[Arg0, Out].
+
+  getGridCursorRow[Arg0, Out] :- wxGrid:getGridCursorRow[Arg0, Out].
+
+  getGridLineColour[Arg0, Out] :- wxGrid:getGridLineColour[Arg0, Out].
+
+  getGridRowLabelWindow[Arg0, Out] :- wxGrid:getGridRowLabelWindow[Arg0, Out].
+
+  getGridWindow[Arg0, Out] :- wxGrid:getGridWindow[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxGrid:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxGrid:getHelpText[Arg0, Out].
+
+  getId[Arg0, Out] :- wxGrid:getId[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxGrid:getLabel[Arg0, Out].
+
+  getLabelBackgroundColour[Arg0, Out] :- wxGrid:getLabelBackgroundColour[Arg0, Out].
+
+  getLabelFont[Arg0, Out] :- wxGrid:getLabelFont[Arg0, Out].
+
+  getLabelTextColour[Arg0, Out] :- wxGrid:getLabelTextColour[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxGrid:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxGrid:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxGrid:getName[Arg0, Out].
+
+  getNumberCols[Arg0, Out] :- wxGrid:getNumberCols[Arg0, Out].
+
+  getNumberRows[Arg0, Out] :- wxGrid:getNumberRows[Arg0, Out].
+
+  getOrCreateCellAttr[Arg0, Arg1, Arg2, Out] :- wxGrid:getOrCreateCellAttr[Arg0, Arg1, Arg2, Out].
+
+  getParent[Arg0, Out] :- wxGrid:getParent[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxGrid:getPosition[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxGrid:getRect[Arg0, Out].
+
+  getRowLabelAlignment[Arg0, Out] :- wxGrid:getRowLabelAlignment[Arg0, Out].
+
+  getRowLabelSize[Arg0, Out] :- wxGrid:getRowLabelSize[Arg0, Out].
+
+  getRowLabelValue[Arg0, Arg1, Out] :- wxGrid:getRowLabelValue[Arg0, Arg1, Out].
+
+  getRowMinimalAcceptableHeight[Arg0, Out] :- wxGrid:getRowMinimalAcceptableHeight[Arg0, Out].
+
+  getRowSize[Arg0, Arg1, Out] :- wxGrid:getRowSize[Arg0, Arg1, Out].
+
+  getScreenPosition[Arg0, Out] :- wxGrid:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxGrid:getScreenRect[Arg0, Out].
+
+  getScrollLineX[Arg0, Out] :- wxGrid:getScrollLineX[Arg0, Out].
+
+  getScrollLineY[Arg0, Out] :- wxGrid:getScrollLineY[Arg0, Out].
+
+  getScrollPixelsPerUnit[Arg0, Out] :- wxGrid:getScrollPixelsPerUnit[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxGrid:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxGrid:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxGrid:getScrollThumb[Arg0, Arg1, Out].
+
+  getSelectedCells[Arg0, Out] :- wxGrid:getSelectedCells[Arg0, Out].
+
+  getSelectedCols[Arg0, Out] :- wxGrid:getSelectedCols[Arg0, Out].
+
+  getSelectedRows[Arg0, Out] :- wxGrid:getSelectedRows[Arg0, Out].
+
+  getSelectionBackground[Arg0, Out] :- wxGrid:getSelectionBackground[Arg0, Out].
+
+  getSelectionBlockBottomRight[Arg0, Out] :- wxGrid:getSelectionBlockBottomRight[Arg0, Out].
+
+  getSelectionBlockTopLeft[Arg0, Out] :- wxGrid:getSelectionBlockTopLeft[Arg0, Out].
+
+  getSelectionForeground[Arg0, Out] :- wxGrid:getSelectionForeground[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxGrid:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxGrid:getSizer[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxGrid:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxGrid:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxGrid:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxGrid:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxGrid:getUpdateRegion[Arg0, Out].
+
+  getViewStart[Arg0, Out] :- wxGrid:getViewStart[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxGrid:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxGrid:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxGrid:getWindowVariant[Arg0, Out].
+
+  gridLinesEnabled[Arg0, Out] :- wxGrid:gridLinesEnabled[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxGrid:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxGrid:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxGrid:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxGrid:hide[Arg0, Out].
+
+  hideCellEditControl[Arg0, Out] :- wxGrid:hideCellEditControl[Arg0, Out].
+
+  inheritAttributes[Arg0, Out] :- wxGrid:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxGrid:initDialog[Arg0, Out].
+
+  insertCols[Arg0, Out] :- wxGrid:insertCols[Arg0, Out].
+
+  insertCols[Arg0, Arg1, Out] :- wxGrid:insertCols[Arg0, Arg1, Out].
+
+  insertRows[Arg0, Out] :- wxGrid:insertRows[Arg0, Out].
+
+  insertRows[Arg0, Arg1, Out] :- wxGrid:insertRows[Arg0, Arg1, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxGrid:invalidateBestSize[Arg0, Out].
+
+  isCellEditControlEnabled[Arg0, Out] :- wxGrid:isCellEditControlEnabled[Arg0, Out].
+
+  isCurrentCellReadOnly[Arg0, Out] :- wxGrid:isCurrentCellReadOnly[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxGrid:isDoubleBuffered[Arg0, Out].
+
+  isEditable[Arg0, Out] :- wxGrid:isEditable[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxGrid:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxGrid:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxGrid:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGrid:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxGrid:isFrozen[Arg0, Out].
+
+  isInSelection[Arg0, Arg1, Out] :- wxGrid:isInSelection[Arg0, Arg1, Out].
+
+  isInSelection[Arg0, Arg1, Arg2, Out] :- wxGrid:isInSelection[Arg0, Arg1, Arg2, Out].
+
+  isReadOnly[Arg0, Arg1, Arg2, Out] :- wxGrid:isReadOnly[Arg0, Arg1, Arg2, Out].
+
+  isRetained[Arg0, Out] :- wxGrid:isRetained[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxGrid:isSelection[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxGrid:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxGrid:isShownOnScreen[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxGrid:isTopLevel[Arg0, Out].
+
+  isVisible[Arg0, Arg1, Out] :- wxGrid:isVisible[Arg0, Arg1, Out].
+
+  isVisible[Arg0, Arg1, Arg2, Out] :- wxGrid:isVisible[Arg0, Arg1, Arg2, Out].
+
+  isVisible[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:isVisible[Arg0, Arg1, Arg2, Arg3, Out].
+
+  layout[Arg0, Out] :- wxGrid:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxGrid:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxGrid:lineUp[Arg0, Out].
+
+  lower[Arg0, Out] :- wxGrid:lower[Arg0, Out].
+
+  makeCellVisible[Arg0, Arg1, Out] :- wxGrid:makeCellVisible[Arg0, Arg1, Out].
+
+  makeCellVisible[Arg0, Arg1, Arg2, Out] :- wxGrid:makeCellVisible[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Out] :- wxGrid:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxGrid:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxGrid:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxGrid:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  moveCursorDown[Arg0, Arg1, Out] :- wxGrid:moveCursorDown[Arg0, Arg1, Out].
+
+  moveCursorDownBlock[Arg0, Arg1, Out] :- wxGrid:moveCursorDownBlock[Arg0, Arg1, Out].
+
+  moveCursorLeft[Arg0, Arg1, Out] :- wxGrid:moveCursorLeft[Arg0, Arg1, Out].
+
+  moveCursorLeftBlock[Arg0, Arg1, Out] :- wxGrid:moveCursorLeftBlock[Arg0, Arg1, Out].
+
+  moveCursorRight[Arg0, Arg1, Out] :- wxGrid:moveCursorRight[Arg0, Arg1, Out].
+
+  moveCursorRightBlock[Arg0, Arg1, Out] :- wxGrid:moveCursorRightBlock[Arg0, Arg1, Out].
+
+  moveCursorUp[Arg0, Arg1, Out] :- wxGrid:moveCursorUp[Arg0, Arg1, Out].
+
+  moveCursorUpBlock[Arg0, Arg1, Out] :- wxGrid:moveCursorUpBlock[Arg0, Arg1, Out].
+
+  movePageDown[Arg0, Out] :- wxGrid:movePageDown[Arg0, Out].
+
+  movePageUp[Arg0, Out] :- wxGrid:movePageUp[Arg0, Out].
+
+  navigate[Arg0, Out] :- wxGrid:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxGrid:navigate[Arg0, Arg1, Out].
+
+  new[Out] :- wxGrid:new[Out].
+
+  new[Arg0, Arg1, Out] :- wxGrid:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxGrid:new[Arg0, Arg1, Arg2, Out].
+
+  pageDown[Arg0, Out] :- wxGrid:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxGrid:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGrid:parent_class[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxGrid:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxGrid:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prepareDC[Arg0, Arg1, Out] :- wxGrid:prepareDC[Arg0, Arg1, Out].
+
+  raise[Arg0, Out] :- wxGrid:raise[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxGrid:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxGrid:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxGrid:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxGrid:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  registerDataType[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:registerDataType[Arg0, Arg1, Arg2, Arg3, Out].
+
+  releaseMouse[Arg0, Out] :- wxGrid:releaseMouse[Arg0, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxGrid:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxGrid:reparent[Arg0, Arg1, Out].
+
+  saveEditControlValue[Arg0, Out] :- wxGrid:saveEditControlValue[Arg0, Out].
+
+  screenToClient[Arg0, Out] :- wxGrid:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxGrid:screenToClient[Arg0, Arg1, Out].
+
+  scroll[Arg0, Arg1, Out] :- wxGrid:scroll[Arg0, Arg1, Out].
+
+  scroll[Arg0, Arg1, Arg2, Out] :- wxGrid:scroll[Arg0, Arg1, Arg2, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxGrid:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxGrid:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxGrid:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  selectAll[Arg0, Out] :- wxGrid:selectAll[Arg0, Out].
+
+  selectBlock[Arg0, Arg1, Arg2, Out] :- wxGrid:selectBlock[Arg0, Arg1, Arg2, Out].
+
+  selectBlock[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:selectBlock[Arg0, Arg1, Arg2, Arg3, Out].
+
+  selectBlock[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGrid:selectBlock[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  selectBlock[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGrid:selectBlock[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  selectCol[Arg0, Arg1, Out] :- wxGrid:selectCol[Arg0, Arg1, Out].
+
+  selectCol[Arg0, Arg1, Arg2, Out] :- wxGrid:selectCol[Arg0, Arg1, Arg2, Out].
+
+  selectRow[Arg0, Arg1, Out] :- wxGrid:selectRow[Arg0, Arg1, Out].
+
+  selectRow[Arg0, Arg1, Arg2, Out] :- wxGrid:selectRow[Arg0, Arg1, Arg2, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxGrid:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxGrid:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxGrid:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxGrid:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxGrid:setCaret[Arg0, Arg1, Out].
+
+  setCellAlignment[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGrid:setCellAlignment[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setCellBackgroundColour[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setCellBackgroundColour[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setCellEditor[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setCellEditor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setCellFont[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setCellFont[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setCellRenderer[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setCellRenderer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setCellTextColour[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setCellTextColour[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setCellValue[Arg0, Arg1, Arg2, Out] :- wxGrid:setCellValue[Arg0, Arg1, Arg2, Out].
+
+  setCellValue[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setCellValue[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxGrid:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxGrid:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setColAttr[Arg0, Arg1, Arg2, Out] :- wxGrid:setColAttr[Arg0, Arg1, Arg2, Out].
+
+  setColFormatBool[Arg0, Arg1, Out] :- wxGrid:setColFormatBool[Arg0, Arg1, Out].
+
+  setColFormatCustom[Arg0, Arg1, Arg2, Out] :- wxGrid:setColFormatCustom[Arg0, Arg1, Arg2, Out].
+
+  setColFormatFloat[Arg0, Arg1, Out] :- wxGrid:setColFormatFloat[Arg0, Arg1, Out].
+
+  setColFormatFloat[Arg0, Arg1, Arg2, Out] :- wxGrid:setColFormatFloat[Arg0, Arg1, Arg2, Out].
+
+  setColFormatNumber[Arg0, Arg1, Out] :- wxGrid:setColFormatNumber[Arg0, Arg1, Out].
+
+  setColLabelAlignment[Arg0, Arg1, Arg2, Out] :- wxGrid:setColLabelAlignment[Arg0, Arg1, Arg2, Out].
+
+  setColLabelSize[Arg0, Arg1, Out] :- wxGrid:setColLabelSize[Arg0, Arg1, Out].
+
+  setColLabelValue[Arg0, Arg1, Arg2, Out] :- wxGrid:setColLabelValue[Arg0, Arg1, Arg2, Out].
+
+  setColMinimalAcceptableWidth[Arg0, Arg1, Out] :- wxGrid:setColMinimalAcceptableWidth[Arg0, Arg1, Out].
+
+  setColMinimalWidth[Arg0, Arg1, Arg2, Out] :- wxGrid:setColMinimalWidth[Arg0, Arg1, Arg2, Out].
+
+  setColSize[Arg0, Arg1, Arg2, Out] :- wxGrid:setColSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxGrid:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxGrid:setCursor[Arg0, Arg1, Out].
+
+  setDefaultCellAlignment[Arg0, Arg1, Arg2, Out] :- wxGrid:setDefaultCellAlignment[Arg0, Arg1, Arg2, Out].
+
+  setDefaultCellBackgroundColour[Arg0, Arg1, Out] :- wxGrid:setDefaultCellBackgroundColour[Arg0, Arg1, Out].
+
+  setDefaultCellFont[Arg0, Arg1, Out] :- wxGrid:setDefaultCellFont[Arg0, Arg1, Out].
+
+  setDefaultCellTextColour[Arg0, Arg1, Out] :- wxGrid:setDefaultCellTextColour[Arg0, Arg1, Out].
+
+  setDefaultColSize[Arg0, Arg1, Out] :- wxGrid:setDefaultColSize[Arg0, Arg1, Out].
+
+  setDefaultColSize[Arg0, Arg1, Arg2, Out] :- wxGrid:setDefaultColSize[Arg0, Arg1, Arg2, Out].
+
+  setDefaultEditor[Arg0, Arg1, Out] :- wxGrid:setDefaultEditor[Arg0, Arg1, Out].
+
+  setDefaultRenderer[Arg0, Arg1, Out] :- wxGrid:setDefaultRenderer[Arg0, Arg1, Out].
+
+  setDefaultRowSize[Arg0, Arg1, Out] :- wxGrid:setDefaultRowSize[Arg0, Arg1, Out].
+
+  setDefaultRowSize[Arg0, Arg1, Arg2, Out] :- wxGrid:setDefaultRowSize[Arg0, Arg1, Arg2, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxGrid:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxGrid:setDropTarget[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxGrid:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxGrid:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxGrid:setFocusFromKbd[Arg0, Out].
+
+  setFocusIgnoringChildren[Arg0, Out] :- wxGrid:setFocusIgnoringChildren[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxGrid:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxGrid:setForegroundColour[Arg0, Arg1, Out].
+
+  setGridCursor[Arg0, Arg1, Out] :- wxGrid:setGridCursor[Arg0, Arg1, Out].
+
+  setGridCursor[Arg0, Arg1, Arg2, Out] :- wxGrid:setGridCursor[Arg0, Arg1, Arg2, Out].
+
+  setGridLineColour[Arg0, Arg1, Out] :- wxGrid:setGridLineColour[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxGrid:setHelpText[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxGrid:setId[Arg0, Arg1, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxGrid:setLabel[Arg0, Arg1, Out].
+
+  setLabelBackgroundColour[Arg0, Arg1, Out] :- wxGrid:setLabelBackgroundColour[Arg0, Arg1, Out].
+
+  setLabelFont[Arg0, Arg1, Out] :- wxGrid:setLabelFont[Arg0, Arg1, Out].
+
+  setLabelTextColour[Arg0, Arg1, Out] :- wxGrid:setLabelTextColour[Arg0, Arg1, Out].
+
+  setMargins[Arg0, Arg1, Arg2, Out] :- wxGrid:setMargins[Arg0, Arg1, Arg2, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxGrid:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxGrid:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxGrid:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxGrid:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxGrid:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxGrid:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxGrid:setPalette[Arg0, Arg1, Out].
+
+  setReadOnly[Arg0, Arg1, Arg2, Out] :- wxGrid:setReadOnly[Arg0, Arg1, Arg2, Out].
+
+  setReadOnly[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setReadOnly[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setRowAttr[Arg0, Arg1, Arg2, Out] :- wxGrid:setRowAttr[Arg0, Arg1, Arg2, Out].
+
+  setRowLabelAlignment[Arg0, Arg1, Arg2, Out] :- wxGrid:setRowLabelAlignment[Arg0, Arg1, Arg2, Out].
+
+  setRowLabelSize[Arg0, Arg1, Out] :- wxGrid:setRowLabelSize[Arg0, Arg1, Out].
+
+  setRowLabelValue[Arg0, Arg1, Arg2, Out] :- wxGrid:setRowLabelValue[Arg0, Arg1, Arg2, Out].
+
+  setRowMinimalAcceptableHeight[Arg0, Arg1, Out] :- wxGrid:setRowMinimalAcceptableHeight[Arg0, Arg1, Out].
+
+  setRowMinimalHeight[Arg0, Arg1, Arg2, Out] :- wxGrid:setRowMinimalHeight[Arg0, Arg1, Arg2, Out].
+
+  setRowSize[Arg0, Arg1, Arg2, Out] :- wxGrid:setRowSize[Arg0, Arg1, Arg2, Out].
+
+  setScrollLineX[Arg0, Arg1, Out] :- wxGrid:setScrollLineX[Arg0, Arg1, Out].
+
+  setScrollLineY[Arg0, Arg1, Out] :- wxGrid:setScrollLineY[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxGrid:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollRate[Arg0, Arg1, Arg2, Out] :- wxGrid:setScrollRate[Arg0, Arg1, Arg2, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGrid:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGrid:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setScrollbars[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGrid:setScrollbars[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbars[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGrid:setScrollbars[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSelectionBackground[Arg0, Arg1, Out] :- wxGrid:setSelectionBackground[Arg0, Arg1, Out].
+
+  setSelectionForeground[Arg0, Arg1, Out] :- wxGrid:setSelectionForeground[Arg0, Arg1, Out].
+
+  setSelectionMode[Arg0, Arg1, Out] :- wxGrid:setSelectionMode[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxGrid:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxGrid:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGrid:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxGrid:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxGrid:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxGrid:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxGrid:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxGrid:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxGrid:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxGrid:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxGrid:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setTargetWindow[Arg0, Arg1, Out] :- wxGrid:setTargetWindow[Arg0, Arg1, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxGrid:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxGrid:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxGrid:setTransparent[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxGrid:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxGrid:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxGrid:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxGrid:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxGrid:setWindowVariant[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxGrid:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxGrid:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxGrid:show[Arg0, Arg1, Out].
+
+  showCellEditControl[Arg0, Out] :- wxGrid:showCellEditControl[Arg0, Out].
+
+  thaw[Arg0, Out] :- wxGrid:thaw[Arg0, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxGrid:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxGrid:transferDataToWindow[Arg0, Out].
+
+  update[Arg0, Out] :- wxGrid:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxGrid:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxGrid:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxGrid:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxGrid:warpPointer[Arg0, Arg1, Arg2, Out].
+
+  xToCol[Arg0, Arg1, Out] :- wxGrid:xToCol[Arg0, Arg1, Out].
+
+  xToCol[Arg0, Arg1, Arg2, Out] :- wxGrid:xToCol[Arg0, Arg1, Arg2, Out].
+
+  xToEdgeOfCol[Arg0, Arg1, Out] :- wxGrid:xToEdgeOfCol[Arg0, Arg1, Out].
+
+  yToEdgeOfRow[Arg0, Arg1, Out] :- wxGrid:yToEdgeOfRow[Arg0, Arg1, Out].
+
+  yToRow[Arg0, Arg1, Out] :- wxGrid:yToRow[Arg0, Arg1, Out].
+
+  yToRow[Arg0, Arg1, Arg2, Out] :- wxGrid:yToRow[Arg0, Arg1, Arg2, Out].
+
+}.

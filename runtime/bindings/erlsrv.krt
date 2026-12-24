@@ -1,0 +1,54 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erlsrv] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erlsrv, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    disable_service[_, _].
+    disable_service[_, _, _].
+    enable_service[_, _].
+    enable_service[_, _, _].
+    erlsrv[_, _].
+    get_all_services[_].
+    get_service[_, _].
+    get_service[_, _, _].
+    new_service[_, _, _, _].
+    new_service[_, _, _, _, _].
+    remove_service[_, _].
+    rename_service[_, _, _].
+    rename_service[_, _, _, _].
+    store_service[_, _].
+    store_service[_, _, _].
+  }.
+
+  disable_service[Arg0, Out] :- erlsrv:disable_service[Arg0, Out].
+
+  disable_service[Arg0, Arg1, Out] :- erlsrv:disable_service[Arg0, Arg1, Out].
+
+  enable_service[Arg0, Out] :- erlsrv:enable_service[Arg0, Out].
+
+  enable_service[Arg0, Arg1, Out] :- erlsrv:enable_service[Arg0, Arg1, Out].
+
+  erlsrv[Arg0, Out] :- erlsrv:erlsrv[Arg0, Out].
+
+  get_all_services[Out] :- erlsrv:get_all_services[Out].
+
+  get_service[Arg0, Out] :- erlsrv:get_service[Arg0, Out].
+
+  get_service[Arg0, Arg1, Out] :- erlsrv:get_service[Arg0, Arg1, Out].
+
+  new_service[Arg0, Arg1, Arg2, Out] :- erlsrv:new_service[Arg0, Arg1, Arg2, Out].
+
+  new_service[Arg0, Arg1, Arg2, Arg3, Out] :- erlsrv:new_service[Arg0, Arg1, Arg2, Arg3, Out].
+
+  remove_service[Arg0, Out] :- erlsrv:remove_service[Arg0, Out].
+
+  rename_service[Arg0, Arg1, Out] :- erlsrv:rename_service[Arg0, Arg1, Out].
+
+  rename_service[Arg0, Arg1, Arg2, Out] :- erlsrv:rename_service[Arg0, Arg1, Arg2, Out].
+
+  store_service[Arg0, Out] :- erlsrv:store_service[Arg0, Out].
+
+  store_service[Arg0, Arg1, Out] :- erlsrv:store_service[Arg0, Arg1, Out].
+
+}.

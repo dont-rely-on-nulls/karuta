@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_types] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_types, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    arg_descs[_, _].
+    arg_names[_, _].
+    is_new_predefined[_, _, _].
+    is_predefined[_, _, _].
+    range_desc[_, _].
+    set_arg_names[_, _, _].
+    to_label[_, _].
+    to_ref[_, _].
+    to_xml[_, _, _, _].
+  }.
+
+  arg_descs[Arg0, Out] :- edoc_types:arg_descs[Arg0, Out].
+
+  arg_names[Arg0, Out] :- edoc_types:arg_names[Arg0, Out].
+
+  is_new_predefined[Arg0, Arg1, Out] :- edoc_types:is_new_predefined[Arg0, Arg1, Out].
+
+  is_predefined[Arg0, Arg1, Out] :- edoc_types:is_predefined[Arg0, Arg1, Out].
+
+  range_desc[Arg0, Out] :- edoc_types:range_desc[Arg0, Out].
+
+  set_arg_names[Arg0, Arg1, Out] :- edoc_types:set_arg_names[Arg0, Arg1, Out].
+
+  to_label[Arg0, Out] :- edoc_types:to_label[Arg0, Out].
+
+  to_ref[Arg0, Out] :- edoc_types:to_ref[Arg0, Out].
+
+  to_xml[Arg0, Arg1, Arg2, Out] :- edoc_types:to_xml[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,90 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_types] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_types, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    convert_ext[_, _, _].
+    decode_ext[_, _].
+    encode_ext[_, _].
+    get_bs_matchable_unit[_, _].
+    get_singleton_value[_, _].
+    get_tuple_element[_, _, _].
+    is_boolean_type[_, _].
+    is_bs_matchable_type[_, _].
+    is_numerical_type[_, _].
+    is_singleton_type[_, _].
+    join[_, _].
+    join[_, _, _].
+    limit_depth[_, _].
+    make_atom[_, _].
+    make_boolean[_].
+    make_cons[_, _, _].
+    make_float[_, _].
+    make_integer[_, _].
+    make_integer[_, _, _].
+    make_type_from_value[_, _].
+    meet[_, _].
+    meet[_, _, _].
+    normalize[_, _].
+    set_tuple_element[_, _, _, _].
+    subtract[_, _, _].
+    update_tuple[_, _, _].
+    verified_type[_, _].
+  }.
+
+  convert_ext[Arg0, Arg1, Out] :- beam_types:convert_ext[Arg0, Arg1, Out].
+
+  decode_ext[Arg0, Out] :- beam_types:decode_ext[Arg0, Out].
+
+  encode_ext[Arg0, Out] :- beam_types:encode_ext[Arg0, Out].
+
+  get_bs_matchable_unit[Arg0, Out] :- beam_types:get_bs_matchable_unit[Arg0, Out].
+
+  get_singleton_value[Arg0, Out] :- beam_types:get_singleton_value[Arg0, Out].
+
+  get_tuple_element[Arg0, Arg1, Out] :- beam_types:get_tuple_element[Arg0, Arg1, Out].
+
+  is_boolean_type[Arg0, Out] :- beam_types:is_boolean_type[Arg0, Out].
+
+  is_bs_matchable_type[Arg0, Out] :- beam_types:is_bs_matchable_type[Arg0, Out].
+
+  is_numerical_type[Arg0, Out] :- beam_types:is_numerical_type[Arg0, Out].
+
+  is_singleton_type[Arg0, Out] :- beam_types:is_singleton_type[Arg0, Out].
+
+  join[Arg0, Out] :- beam_types:join[Arg0, Out].
+
+  join[Arg0, Arg1, Out] :- beam_types:join[Arg0, Arg1, Out].
+
+  limit_depth[Arg0, Out] :- beam_types:limit_depth[Arg0, Out].
+
+  make_atom[Arg0, Out] :- beam_types:make_atom[Arg0, Out].
+
+  make_boolean[Out] :- beam_types:make_boolean[Out].
+
+  make_cons[Arg0, Arg1, Out] :- beam_types:make_cons[Arg0, Arg1, Out].
+
+  make_float[Arg0, Out] :- beam_types:make_float[Arg0, Out].
+
+  make_integer[Arg0, Out] :- beam_types:make_integer[Arg0, Out].
+
+  make_integer[Arg0, Arg1, Out] :- beam_types:make_integer[Arg0, Arg1, Out].
+
+  make_type_from_value[Arg0, Out] :- beam_types:make_type_from_value[Arg0, Out].
+
+  meet[Arg0, Out] :- beam_types:meet[Arg0, Out].
+
+  meet[Arg0, Arg1, Out] :- beam_types:meet[Arg0, Arg1, Out].
+
+  normalize[Arg0, Out] :- beam_types:normalize[Arg0, Out].
+
+  set_tuple_element[Arg0, Arg1, Arg2, Out] :- beam_types:set_tuple_element[Arg0, Arg1, Arg2, Out].
+
+  subtract[Arg0, Arg1, Out] :- beam_types:subtract[Arg0, Arg1, Out].
+
+  update_tuple[Arg0, Arg1, Out] :- beam_types:update_tuple[Arg0, Arg1, Out].
+
+  verified_type[Arg0, Out] :- beam_types:verified_type[Arg0, Out].
+
+}.

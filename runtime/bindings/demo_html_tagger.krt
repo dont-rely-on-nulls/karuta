@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[demo_html_tagger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[demo_html_tagger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/examples/demo"]] {
+    erl2htmlfile[_, _].
+    erl2htmltext[_, _].
+  }.
+
+  erl2htmlfile[Arg0, Out] :- demo_html_tagger:erl2htmlfile[Arg0, Out].
+
+  erl2htmltext[Arg0, Out] :- demo_html_tagger:erl2htmltext[Arg0, Out].
+
+}.

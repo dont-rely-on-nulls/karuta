@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpc_tok] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpc_tok, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    format_error[_, _].
+    get_all_tokens[_, _].
+    get_token[_, _].
+    handle_call[_, _, _, _].
+    init[_, _].
+    null_get_line[_].
+    start_link[_, _, _].
+    stop[_, _].
+    terminate[_, _, _].
+    test[_].
+    tokenize[_, _, _].
+  }.
+
+  format_error[Arg0, Out] :- snmpc_tok:format_error[Arg0, Out].
+
+  get_all_tokens[Arg0, Out] :- snmpc_tok:get_all_tokens[Arg0, Out].
+
+  get_token[Arg0, Out] :- snmpc_tok:get_token[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmpc_tok:handle_call[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- snmpc_tok:init[Arg0, Out].
+
+  null_get_line[Out] :- snmpc_tok:null_get_line[Out].
+
+  start_link[Arg0, Arg1, Out] :- snmpc_tok:start_link[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- snmpc_tok:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- snmpc_tok:terminate[Arg0, Arg1, Out].
+
+  test[Out] :- snmpc_tok:test[Out].
+
+  tokenize[Arg0, Arg1, Out] :- snmpc_tok:tokenize[Arg0, Arg1, Out].
+
+}.

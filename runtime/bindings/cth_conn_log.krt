@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cth_conn_log] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cth_conn_log, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    init[_, _, _].
+    post_end_per_testcase[_, _, _, _, _, _].
+    pre_init_per_testcase[_, _, _, _, _].
+  }.
+
+  init[Arg0, Arg1, Out] :- cth_conn_log:init[Arg0, Arg1, Out].
+
+  post_end_per_testcase[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- cth_conn_log:post_end_per_testcase[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  pre_init_per_testcase[Arg0, Arg1, Arg2, Arg3, Out] :- cth_conn_log:pre_init_per_testcase[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

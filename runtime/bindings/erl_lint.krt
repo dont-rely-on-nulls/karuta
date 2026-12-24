@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_lint] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_lint, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    bool_option[_, _, _, _, _].
+    check_format_string[_, _].
+    check_format_string[_, _, _].
+    exprs[_, _, _].
+    exprs_opt[_, _, _, _].
+    format_error[_, _].
+    is_guard_expr[_, _].
+    is_guard_test[_, _].
+    is_guard_test[_, _, _].
+    is_guard_test[_, _, _, _].
+    is_pattern_expr[_, _].
+    module[_, _].
+    module[_, _, _].
+    module[_, _, _, _].
+    used_vars[_, _, _].
+    value_option[_, _, _, _].
+    value_option[_, _, _, _, _, _, _, _].
+  }.
+
+  bool_option[Arg0, Arg1, Arg2, Arg3, Out] :- erl_lint:bool_option[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_format_string[Arg0, Out] :- erl_lint:check_format_string[Arg0, Out].
+
+  check_format_string[Arg0, Arg1, Out] :- erl_lint:check_format_string[Arg0, Arg1, Out].
+
+  exprs[Arg0, Arg1, Out] :- erl_lint:exprs[Arg0, Arg1, Out].
+
+  exprs_opt[Arg0, Arg1, Arg2, Out] :- erl_lint:exprs_opt[Arg0, Arg1, Arg2, Out].
+
+  format_error[Arg0, Out] :- erl_lint:format_error[Arg0, Out].
+
+  is_guard_expr[Arg0, Out] :- erl_lint:is_guard_expr[Arg0, Out].
+
+  is_guard_test[Arg0, Out] :- erl_lint:is_guard_test[Arg0, Out].
+
+  is_guard_test[Arg0, Arg1, Out] :- erl_lint:is_guard_test[Arg0, Arg1, Out].
+
+  is_guard_test[Arg0, Arg1, Arg2, Out] :- erl_lint:is_guard_test[Arg0, Arg1, Arg2, Out].
+
+  is_pattern_expr[Arg0, Out] :- erl_lint:is_pattern_expr[Arg0, Out].
+
+  module[Arg0, Out] :- erl_lint:module[Arg0, Out].
+
+  module[Arg0, Arg1, Out] :- erl_lint:module[Arg0, Arg1, Out].
+
+  module[Arg0, Arg1, Arg2, Out] :- erl_lint:module[Arg0, Arg1, Arg2, Out].
+
+  used_vars[Arg0, Arg1, Out] :- erl_lint:used_vars[Arg0, Arg1, Out].
+
+  value_option[Arg0, Arg1, Arg2, Out] :- erl_lint:value_option[Arg0, Arg1, Arg2, Out].
+
+  value_option[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- erl_lint:value_option[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+}.

@@ -1,0 +1,186 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[public_key] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[public_key, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/public_key-1.17.1.2/ebin"]] {
+    cacerts_clear[_].
+    cacerts_get[_].
+    cacerts_load[_].
+    cacerts_load[_, _].
+    compute_key[_, _, _].
+    compute_key[_, _, _, _].
+    decrypt_private[_, _, _].
+    decrypt_private[_, _, _, _].
+    decrypt_public[_, _, _].
+    decrypt_public[_, _, _, _].
+    der_decode[_, _, _].
+    der_encode[_, _, _].
+    dh_gex_group[_, _, _, _, _].
+    dh_gex_group_sizes[_].
+    encrypt_private[_, _, _].
+    encrypt_private[_, _, _, _].
+    encrypt_public[_, _, _].
+    encrypt_public[_, _, _, _].
+    generate_key[_, _].
+    handle_trace[_, _, _, _].
+    ocsp_extensions[_, _].
+    oid2ssh_curvename[_, _].
+    pem_decode[_, _].
+    pem_encode[_, _].
+    pem_entry_decode[_, _].
+    pem_entry_decode[_, _, _].
+    pem_entry_encode[_, _, _].
+    pem_entry_encode[_, _, _, _].
+    pkix_crl_issuer[_, _].
+    pkix_crl_verify[_, _, _].
+    pkix_crls_validate[_, _, _, _].
+    pkix_decode_cert[_, _, _].
+    pkix_dist_point[_, _].
+    pkix_dist_points[_, _].
+    pkix_encode[_, _, _, _].
+    pkix_hash_type[_, _].
+    pkix_is_fixed_dh_cert[_, _].
+    pkix_is_issuer[_, _, _].
+    pkix_is_self_signed[_, _].
+    pkix_issuer_id[_, _, _].
+    pkix_match_dist_point[_, _, _].
+    pkix_normalize_name[_, _].
+    pkix_ocsp_validate[_, _, _, _, _, _].
+    pkix_path_validation[_, _, _, _].
+    pkix_sign[_, _, _].
+    pkix_sign_types[_, _].
+    pkix_subject_id[_, _].
+    pkix_test_data[_, _].
+    pkix_test_root_cert[_, _, _].
+    pkix_verify[_, _, _].
+    pkix_verify_hostname[_, _, _].
+    pkix_verify_hostname[_, _, _, _].
+    pkix_verify_hostname_match_fun[_, _].
+    short_name_hash[_, _].
+    sign[_, _, _, _].
+    sign[_, _, _, _, _].
+    ssh_curvename2oid[_, _].
+    verify[_, _, _, _, _].
+    verify[_, _, _, _, _, _].
+  }.
+
+  cacerts_clear[Out] :- public_key:cacerts_clear[Out].
+
+  cacerts_get[Out] :- public_key:cacerts_get[Out].
+
+  cacerts_load[Out] :- public_key:cacerts_load[Out].
+
+  cacerts_load[Arg0, Out] :- public_key:cacerts_load[Arg0, Out].
+
+  compute_key[Arg0, Arg1, Out] :- public_key:compute_key[Arg0, Arg1, Out].
+
+  compute_key[Arg0, Arg1, Arg2, Out] :- public_key:compute_key[Arg0, Arg1, Arg2, Out].
+
+  decrypt_private[Arg0, Arg1, Out] :- public_key:decrypt_private[Arg0, Arg1, Out].
+
+  decrypt_private[Arg0, Arg1, Arg2, Out] :- public_key:decrypt_private[Arg0, Arg1, Arg2, Out].
+
+  decrypt_public[Arg0, Arg1, Out] :- public_key:decrypt_public[Arg0, Arg1, Out].
+
+  decrypt_public[Arg0, Arg1, Arg2, Out] :- public_key:decrypt_public[Arg0, Arg1, Arg2, Out].
+
+  der_decode[Arg0, Arg1, Out] :- public_key:der_decode[Arg0, Arg1, Out].
+
+  der_encode[Arg0, Arg1, Out] :- public_key:der_encode[Arg0, Arg1, Out].
+
+  dh_gex_group[Arg0, Arg1, Arg2, Arg3, Out] :- public_key:dh_gex_group[Arg0, Arg1, Arg2, Arg3, Out].
+
+  dh_gex_group_sizes[Out] :- public_key:dh_gex_group_sizes[Out].
+
+  encrypt_private[Arg0, Arg1, Out] :- public_key:encrypt_private[Arg0, Arg1, Out].
+
+  encrypt_private[Arg0, Arg1, Arg2, Out] :- public_key:encrypt_private[Arg0, Arg1, Arg2, Out].
+
+  encrypt_public[Arg0, Arg1, Out] :- public_key:encrypt_public[Arg0, Arg1, Out].
+
+  encrypt_public[Arg0, Arg1, Arg2, Out] :- public_key:encrypt_public[Arg0, Arg1, Arg2, Out].
+
+  generate_key[Arg0, Out] :- public_key:generate_key[Arg0, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- public_key:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  ocsp_extensions[Arg0, Out] :- public_key:ocsp_extensions[Arg0, Out].
+
+  oid2ssh_curvename[Arg0, Out] :- public_key:oid2ssh_curvename[Arg0, Out].
+
+  pem_decode[Arg0, Out] :- public_key:pem_decode[Arg0, Out].
+
+  pem_encode[Arg0, Out] :- public_key:pem_encode[Arg0, Out].
+
+  pem_entry_decode[Arg0, Out] :- public_key:pem_entry_decode[Arg0, Out].
+
+  pem_entry_decode[Arg0, Arg1, Out] :- public_key:pem_entry_decode[Arg0, Arg1, Out].
+
+  pem_entry_encode[Arg0, Arg1, Out] :- public_key:pem_entry_encode[Arg0, Arg1, Out].
+
+  pem_entry_encode[Arg0, Arg1, Arg2, Out] :- public_key:pem_entry_encode[Arg0, Arg1, Arg2, Out].
+
+  pkix_crl_issuer[Arg0, Out] :- public_key:pkix_crl_issuer[Arg0, Out].
+
+  pkix_crl_verify[Arg0, Arg1, Out] :- public_key:pkix_crl_verify[Arg0, Arg1, Out].
+
+  pkix_crls_validate[Arg0, Arg1, Arg2, Out] :- public_key:pkix_crls_validate[Arg0, Arg1, Arg2, Out].
+
+  pkix_decode_cert[Arg0, Arg1, Out] :- public_key:pkix_decode_cert[Arg0, Arg1, Out].
+
+  pkix_dist_point[Arg0, Out] :- public_key:pkix_dist_point[Arg0, Out].
+
+  pkix_dist_points[Arg0, Out] :- public_key:pkix_dist_points[Arg0, Out].
+
+  pkix_encode[Arg0, Arg1, Arg2, Out] :- public_key:pkix_encode[Arg0, Arg1, Arg2, Out].
+
+  pkix_hash_type[Arg0, Out] :- public_key:pkix_hash_type[Arg0, Out].
+
+  pkix_is_fixed_dh_cert[Arg0, Out] :- public_key:pkix_is_fixed_dh_cert[Arg0, Out].
+
+  pkix_is_issuer[Arg0, Arg1, Out] :- public_key:pkix_is_issuer[Arg0, Arg1, Out].
+
+  pkix_is_self_signed[Arg0, Out] :- public_key:pkix_is_self_signed[Arg0, Out].
+
+  pkix_issuer_id[Arg0, Arg1, Out] :- public_key:pkix_issuer_id[Arg0, Arg1, Out].
+
+  pkix_match_dist_point[Arg0, Arg1, Out] :- public_key:pkix_match_dist_point[Arg0, Arg1, Out].
+
+  pkix_normalize_name[Arg0, Out] :- public_key:pkix_normalize_name[Arg0, Out].
+
+  pkix_ocsp_validate[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- public_key:pkix_ocsp_validate[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  pkix_path_validation[Arg0, Arg1, Arg2, Out] :- public_key:pkix_path_validation[Arg0, Arg1, Arg2, Out].
+
+  pkix_sign[Arg0, Arg1, Out] :- public_key:pkix_sign[Arg0, Arg1, Out].
+
+  pkix_sign_types[Arg0, Out] :- public_key:pkix_sign_types[Arg0, Out].
+
+  pkix_subject_id[Arg0, Out] :- public_key:pkix_subject_id[Arg0, Out].
+
+  pkix_test_data[Arg0, Out] :- public_key:pkix_test_data[Arg0, Out].
+
+  pkix_test_root_cert[Arg0, Arg1, Out] :- public_key:pkix_test_root_cert[Arg0, Arg1, Out].
+
+  pkix_verify[Arg0, Arg1, Out] :- public_key:pkix_verify[Arg0, Arg1, Out].
+
+  pkix_verify_hostname[Arg0, Arg1, Out] :- public_key:pkix_verify_hostname[Arg0, Arg1, Out].
+
+  pkix_verify_hostname[Arg0, Arg1, Arg2, Out] :- public_key:pkix_verify_hostname[Arg0, Arg1, Arg2, Out].
+
+  pkix_verify_hostname_match_fun[Arg0, Out] :- public_key:pkix_verify_hostname_match_fun[Arg0, Out].
+
+  short_name_hash[Arg0, Out] :- public_key:short_name_hash[Arg0, Out].
+
+  sign[Arg0, Arg1, Arg2, Out] :- public_key:sign[Arg0, Arg1, Arg2, Out].
+
+  sign[Arg0, Arg1, Arg2, Arg3, Out] :- public_key:sign[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ssh_curvename2oid[Arg0, Out] :- public_key:ssh_curvename2oid[Arg0, Out].
+
+  verify[Arg0, Arg1, Arg2, Arg3, Out] :- public_key:verify[Arg0, Arg1, Arg2, Arg3, Out].
+
+  verify[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- public_key:verify[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

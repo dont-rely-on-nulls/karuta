@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_user_default] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_user_default, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    handle_agent[_, _, _, _, _, _].
+    handle_error[_, _, _, _].
+    handle_inform[_, _, _, _].
+    handle_pdu[_, _, _, _, _].
+    handle_report[_, _, _, _].
+    handle_trap[_, _, _, _].
+  }.
+
+  handle_agent[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpm_user_default:handle_agent[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  handle_error[Arg0, Arg1, Arg2, Out] :- snmpm_user_default:handle_error[Arg0, Arg1, Arg2, Out].
+
+  handle_inform[Arg0, Arg1, Arg2, Out] :- snmpm_user_default:handle_inform[Arg0, Arg1, Arg2, Out].
+
+  handle_pdu[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_user_default:handle_pdu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_report[Arg0, Arg1, Arg2, Out] :- snmpm_user_default:handle_report[Arg0, Arg1, Arg2, Out].
+
+  handle_trap[Arg0, Arg1, Arg2, Out] :- snmpm_user_default:handle_trap[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_client_session_cache_db] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_client_session_cache_db, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    delete[_, _, _].
+    foldl[_, _, _, _].
+    init[_, _].
+    lookup[_, _, _].
+    select_session[_, _, _].
+    size[_, _].
+    terminate[_, _].
+    update[_, _, _, _].
+  }.
+
+  delete[Arg0, Arg1, Out] :- ssl_client_session_cache_db:delete[Arg0, Arg1, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- ssl_client_session_cache_db:foldl[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- ssl_client_session_cache_db:init[Arg0, Out].
+
+  lookup[Arg0, Arg1, Out] :- ssl_client_session_cache_db:lookup[Arg0, Arg1, Out].
+
+  select_session[Arg0, Arg1, Out] :- ssl_client_session_cache_db:select_session[Arg0, Arg1, Out].
+
+  size[Arg0, Out] :- ssl_client_session_cache_db:size[Arg0, Out].
+
+  terminate[Arg0, Out] :- ssl_client_session_cache_db:terminate[Arg0, Out].
+
+  update[Arg0, Arg1, Arg2, Out] :- ssl_client_session_cache_db:update[Arg0, Arg1, Arg2, Out].
+
+}.

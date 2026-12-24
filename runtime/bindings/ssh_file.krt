@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_file] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_file, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    add_host_key[_, _, _, _, _].
+    decode[_, _, _].
+    decode_ssh_file[_, _, _, _, _].
+    encode[_, _, _].
+    extract_public_key[_, _].
+    host_key[_, _, _].
+    is_auth_key[_, _, _, _].
+    is_host_key[_, _, _, _, _, _].
+    user_key[_, _, _].
+  }.
+
+  add_host_key[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_file:add_host_key[Arg0, Arg1, Arg2, Arg3, Out].
+
+  decode[Arg0, Arg1, Out] :- ssh_file:decode[Arg0, Arg1, Out].
+
+  decode_ssh_file[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_file:decode_ssh_file[Arg0, Arg1, Arg2, Arg3, Out].
+
+  encode[Arg0, Arg1, Out] :- ssh_file:encode[Arg0, Arg1, Out].
+
+  extract_public_key[Arg0, Out] :- ssh_file:extract_public_key[Arg0, Out].
+
+  host_key[Arg0, Arg1, Out] :- ssh_file:host_key[Arg0, Arg1, Out].
+
+  is_auth_key[Arg0, Arg1, Arg2, Out] :- ssh_file:is_auth_key[Arg0, Arg1, Arg2, Out].
+
+  is_host_key[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh_file:is_host_key[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  user_key[Arg0, Arg1, Out] :- ssh_file:user_key[Arg0, Arg1, Out].
+
+}.

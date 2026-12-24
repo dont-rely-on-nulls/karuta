@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_ieval] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_ieval, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    check_exit_msg[_, _, _, _].
+    eval[_, _, _, _].
+    eval_expr[_, _, _, _].
+    exception[_, _, _, _, _].
+    exit_info[_, _, _, _, _, _].
+  }.
+
+  check_exit_msg[Arg0, Arg1, Arg2, Out] :- dbg_ieval:check_exit_msg[Arg0, Arg1, Arg2, Out].
+
+  eval[Arg0, Arg1, Arg2, Out] :- dbg_ieval:eval[Arg0, Arg1, Arg2, Out].
+
+  eval_expr[Arg0, Arg1, Arg2, Out] :- dbg_ieval:eval_expr[Arg0, Arg1, Arg2, Out].
+
+  exception[Arg0, Arg1, Arg2, Arg3, Out] :- dbg_ieval:exception[Arg0, Arg1, Arg2, Arg3, Out].
+
+  exit_info[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dbg_ieval:exit_info[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

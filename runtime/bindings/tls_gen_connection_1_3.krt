@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_gen_connection_1_3] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_gen_connection_1_3, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    connection[_, _, _, _].
+    do_maybe[_].
+    downgrade[_, _, _, _].
+    handle_change_cipher_spec[_, _, _, _, _].
+    handle_middlebox[_, _].
+    handle_resumption[_, _, _].
+    initial_state[_, _, _, _, _, _, _, _, _].
+    maybe_append_change_cipher_spec[_, _, _].
+    maybe_forget_hs_secrets[_, _, _].
+    maybe_prepend_change_cipher_spec[_, _, _].
+    maybe_queue_change_cipher_spec[_, _, _].
+    maybe_traffic_keylog_1_3[_, _, _, _, _].
+    send_key_update[_, _, _].
+    update_cipher_key[_, _, _].
+    user_hello[_, _, _, _].
+    wait_cert[_, _, _, _].
+    wait_cv[_, _, _, _].
+  }.
+
+  connection[Arg0, Arg1, Arg2, Out] :- tls_gen_connection_1_3:connection[Arg0, Arg1, Arg2, Out].
+
+  do_maybe[Out] :- tls_gen_connection_1_3:do_maybe[Out].
+
+  downgrade[Arg0, Arg1, Arg2, Out] :- tls_gen_connection_1_3:downgrade[Arg0, Arg1, Arg2, Out].
+
+  handle_change_cipher_spec[Arg0, Arg1, Arg2, Arg3, Out] :- tls_gen_connection_1_3:handle_change_cipher_spec[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_middlebox[Arg0, Out] :- tls_gen_connection_1_3:handle_middlebox[Arg0, Out].
+
+  handle_resumption[Arg0, Arg1, Out] :- tls_gen_connection_1_3:handle_resumption[Arg0, Arg1, Out].
+
+  initial_state[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- tls_gen_connection_1_3:initial_state[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  maybe_append_change_cipher_spec[Arg0, Arg1, Out] :- tls_gen_connection_1_3:maybe_append_change_cipher_spec[Arg0, Arg1, Out].
+
+  maybe_forget_hs_secrets[Arg0, Arg1, Out] :- tls_gen_connection_1_3:maybe_forget_hs_secrets[Arg0, Arg1, Out].
+
+  maybe_prepend_change_cipher_spec[Arg0, Arg1, Out] :- tls_gen_connection_1_3:maybe_prepend_change_cipher_spec[Arg0, Arg1, Out].
+
+  maybe_queue_change_cipher_spec[Arg0, Arg1, Out] :- tls_gen_connection_1_3:maybe_queue_change_cipher_spec[Arg0, Arg1, Out].
+
+  maybe_traffic_keylog_1_3[Arg0, Arg1, Arg2, Arg3, Out] :- tls_gen_connection_1_3:maybe_traffic_keylog_1_3[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send_key_update[Arg0, Arg1, Out] :- tls_gen_connection_1_3:send_key_update[Arg0, Arg1, Out].
+
+  update_cipher_key[Arg0, Arg1, Out] :- tls_gen_connection_1_3:update_cipher_key[Arg0, Arg1, Out].
+
+  user_hello[Arg0, Arg1, Arg2, Out] :- tls_gen_connection_1_3:user_hello[Arg0, Arg1, Arg2, Out].
+
+  wait_cert[Arg0, Arg1, Arg2, Out] :- tls_gen_connection_1_3:wait_cert[Arg0, Arg1, Arg2, Out].
+
+  wait_cv[Arg0, Arg1, Arg2, Out] :- tls_gen_connection_1_3:wait_cv[Arg0, Arg1, Arg2, Out].
+
+}.

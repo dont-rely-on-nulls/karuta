@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_mpd] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_mpd, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    generate_msg[_, _, _, _, _, _].
+    generate_response_msg[_, _, _, _, _].
+    inc[_, _].
+    init[_, _].
+    next_msg_id[_].
+    next_req_id[_].
+    process_msg[_, _, _, _, _, _, _].
+    process_msg[_, _, _, _, _, _, _, _].
+    reset[_, _].
+  }.
+
+  generate_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpm_mpd:generate_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  generate_response_msg[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_mpd:generate_response_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  inc[Arg0, Out] :- snmpm_mpd:inc[Arg0, Out].
+
+  init[Arg0, Out] :- snmpm_mpd:init[Arg0, Out].
+
+  next_msg_id[Out] :- snmpm_mpd:next_msg_id[Out].
+
+  next_req_id[Out] :- snmpm_mpd:next_req_id[Out].
+
+  process_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm_mpd:process_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  process_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpm_mpd:process_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  reset[Arg0, Out] :- snmpm_mpd:reset[Arg0, Out].
+
+}.

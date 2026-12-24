@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1ct_constructed_ber_bin_v2] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1ct_constructed_ber_bin_v2, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    gen_decode_choice[_, _, _, _].
+    gen_decode_sequence[_, _, _, _].
+    gen_decode_set[_, _, _, _].
+    gen_decode_sof[_, _, _, _, _].
+    gen_encode_choice[_, _, _, _].
+    gen_encode_sequence[_, _, _, _].
+    gen_encode_set[_, _, _, _].
+    gen_encode_sof[_, _, _, _, _].
+  }.
+
+  gen_decode_choice[Arg0, Arg1, Arg2, Out] :- asn1ct_constructed_ber_bin_v2:gen_decode_choice[Arg0, Arg1, Arg2, Out].
+
+  gen_decode_sequence[Arg0, Arg1, Arg2, Out] :- asn1ct_constructed_ber_bin_v2:gen_decode_sequence[Arg0, Arg1, Arg2, Out].
+
+  gen_decode_set[Arg0, Arg1, Arg2, Out] :- asn1ct_constructed_ber_bin_v2:gen_decode_set[Arg0, Arg1, Arg2, Out].
+
+  gen_decode_sof[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_constructed_ber_bin_v2:gen_decode_sof[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gen_encode_choice[Arg0, Arg1, Arg2, Out] :- asn1ct_constructed_ber_bin_v2:gen_encode_choice[Arg0, Arg1, Arg2, Out].
+
+  gen_encode_sequence[Arg0, Arg1, Arg2, Out] :- asn1ct_constructed_ber_bin_v2:gen_encode_sequence[Arg0, Arg1, Arg2, Out].
+
+  gen_encode_set[Arg0, Arg1, Arg2, Out] :- asn1ct_constructed_ber_bin_v2:gen_encode_set[Arg0, Arg1, Arg2, Out].
+
+  gen_encode_sof[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_constructed_ber_bin_v2:gen_encode_sof[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

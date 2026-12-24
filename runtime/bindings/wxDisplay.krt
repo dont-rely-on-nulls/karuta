@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxDisplay] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxDisplay, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getClientArea[_, _].
+    getCount[_].
+    getFromPoint[_, _].
+    getFromWindow[_, _].
+    getGeometry[_, _].
+    getName[_, _].
+    getPPI[_, _].
+    isOk[_, _].
+    isPrimary[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+  }.
+
+  destroy[Arg0, Out] :- wxDisplay:destroy[Arg0, Out].
+
+  getClientArea[Arg0, Out] :- wxDisplay:getClientArea[Arg0, Out].
+
+  getCount[Out] :- wxDisplay:getCount[Out].
+
+  getFromPoint[Arg0, Out] :- wxDisplay:getFromPoint[Arg0, Out].
+
+  getFromWindow[Arg0, Out] :- wxDisplay:getFromWindow[Arg0, Out].
+
+  getGeometry[Arg0, Out] :- wxDisplay:getGeometry[Arg0, Out].
+
+  getName[Arg0, Out] :- wxDisplay:getName[Arg0, Out].
+
+  getPPI[Arg0, Out] :- wxDisplay:getPPI[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxDisplay:isOk[Arg0, Out].
+
+  isPrimary[Arg0, Out] :- wxDisplay:isPrimary[Arg0, Out].
+
+  new[Out] :- wxDisplay:new[Out].
+
+  new[Arg0, Out] :- wxDisplay:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxDisplay:parent_class[Arg0, Out].
+
+}.

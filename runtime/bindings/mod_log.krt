@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mod_log] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mod_log, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    do[_, _].
+    error_log[_, _, _].
+    load[_, _, _].
+    remove[_, _].
+    report_error[_, _, _].
+    security_log[_, _, _].
+    store[_, _, _].
+  }.
+
+  do[Arg0, Out] :- mod_log:do[Arg0, Out].
+
+  error_log[Arg0, Arg1, Out] :- mod_log:error_log[Arg0, Arg1, Out].
+
+  load[Arg0, Arg1, Out] :- mod_log:load[Arg0, Arg1, Out].
+
+  remove[Arg0, Out] :- mod_log:remove[Arg0, Out].
+
+  report_error[Arg0, Arg1, Out] :- mod_log:report_error[Arg0, Arg1, Out].
+
+  security_log[Arg0, Arg1, Out] :- mod_log:security_log[Arg0, Arg1, Out].
+
+  store[Arg0, Arg1, Out] :- mod_log:store[Arg0, Arg1, Out].
+
+}.

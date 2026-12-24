@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_dns] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_dns, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    decode[_, _].
+    decode[_, _, _].
+    decode_algname[_, _].
+    decode_reply[_, _, _, _].
+    dns_query[_, _].
+    dns_query[_, _, _].
+    encode[_, _].
+    encode[_, _, _].
+    encode_algname[_, _].
+    header[_, _].
+    header[_, _, _].
+    make_dns_query[_].
+    make_dns_query[_, _].
+    make_dns_query[_, _, _].
+    make_dns_query[_, _, _, _].
+    make_header[_].
+    make_header[_, _].
+    make_header[_, _, _].
+    make_header[_, _, _, _].
+    make_msg[_].
+    make_msg[_, _].
+    make_msg[_, _, _].
+    make_msg[_, _, _, _].
+    make_rr[_].
+    make_rr[_, _].
+    make_rr[_, _, _].
+    make_rr[_, _, _, _].
+    msg[_, _].
+    msg[_, _, _].
+    record_type[_, _].
+    rr[_, _].
+    rr[_, _, _].
+    update_id[_, _, _].
+  }.
+
+  decode[Arg0, Out] :- inet_dns:decode[Arg0, Out].
+
+  decode[Arg0, Arg1, Out] :- inet_dns:decode[Arg0, Arg1, Out].
+
+  decode_algname[Arg0, Out] :- inet_dns:decode_algname[Arg0, Out].
+
+  decode_reply[Arg0, Arg1, Arg2, Out] :- inet_dns:decode_reply[Arg0, Arg1, Arg2, Out].
+
+  dns_query[Arg0, Out] :- inet_dns:dns_query[Arg0, Out].
+
+  dns_query[Arg0, Arg1, Out] :- inet_dns:dns_query[Arg0, Arg1, Out].
+
+  encode[Arg0, Out] :- inet_dns:encode[Arg0, Out].
+
+  encode[Arg0, Arg1, Out] :- inet_dns:encode[Arg0, Arg1, Out].
+
+  encode_algname[Arg0, Out] :- inet_dns:encode_algname[Arg0, Out].
+
+  header[Arg0, Out] :- inet_dns:header[Arg0, Out].
+
+  header[Arg0, Arg1, Out] :- inet_dns:header[Arg0, Arg1, Out].
+
+  make_dns_query[Out] :- inet_dns:make_dns_query[Out].
+
+  make_dns_query[Arg0, Out] :- inet_dns:make_dns_query[Arg0, Out].
+
+  make_dns_query[Arg0, Arg1, Out] :- inet_dns:make_dns_query[Arg0, Arg1, Out].
+
+  make_dns_query[Arg0, Arg1, Arg2, Out] :- inet_dns:make_dns_query[Arg0, Arg1, Arg2, Out].
+
+  make_header[Out] :- inet_dns:make_header[Out].
+
+  make_header[Arg0, Out] :- inet_dns:make_header[Arg0, Out].
+
+  make_header[Arg0, Arg1, Out] :- inet_dns:make_header[Arg0, Arg1, Out].
+
+  make_header[Arg0, Arg1, Arg2, Out] :- inet_dns:make_header[Arg0, Arg1, Arg2, Out].
+
+  make_msg[Out] :- inet_dns:make_msg[Out].
+
+  make_msg[Arg0, Out] :- inet_dns:make_msg[Arg0, Out].
+
+  make_msg[Arg0, Arg1, Out] :- inet_dns:make_msg[Arg0, Arg1, Out].
+
+  make_msg[Arg0, Arg1, Arg2, Out] :- inet_dns:make_msg[Arg0, Arg1, Arg2, Out].
+
+  make_rr[Out] :- inet_dns:make_rr[Out].
+
+  make_rr[Arg0, Out] :- inet_dns:make_rr[Arg0, Out].
+
+  make_rr[Arg0, Arg1, Out] :- inet_dns:make_rr[Arg0, Arg1, Out].
+
+  make_rr[Arg0, Arg1, Arg2, Out] :- inet_dns:make_rr[Arg0, Arg1, Arg2, Out].
+
+  msg[Arg0, Out] :- inet_dns:msg[Arg0, Out].
+
+  msg[Arg0, Arg1, Out] :- inet_dns:msg[Arg0, Arg1, Out].
+
+  record_type[Arg0, Out] :- inet_dns:record_type[Arg0, Out].
+
+  rr[Arg0, Out] :- inet_dns:rr[Arg0, Out].
+
+  rr[Arg0, Arg1, Out] :- inet_dns:rr[Arg0, Arg1, Out].
+
+  update_id[Arg0, Arg1, Out] :- inet_dns:update_id[Arg0, Arg1, Out].
+
+}.

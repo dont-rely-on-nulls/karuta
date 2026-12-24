@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[unicode] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[unicode, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    bin_is_7bit[_, _].
+    bom_to_encoding[_, _].
+    characters_to_binary[_, _].
+    characters_to_binary[_, _, _].
+    characters_to_binary[_, _, _, _].
+    characters_to_binary_int[_, _, _].
+    characters_to_list[_, _].
+    characters_to_list[_, _, _].
+    characters_to_list_int[_, _, _].
+    characters_to_nfc_binary[_, _].
+    characters_to_nfc_list[_, _].
+    characters_to_nfd_binary[_, _].
+    characters_to_nfd_list[_, _].
+    characters_to_nfkc_binary[_, _].
+    characters_to_nfkc_list[_, _].
+    characters_to_nfkd_binary[_, _].
+    characters_to_nfkd_list[_, _].
+    encoding_to_bom[_, _].
+  }.
+
+  bin_is_7bit[Arg0, Out] :- unicode:bin_is_7bit[Arg0, Out].
+
+  bom_to_encoding[Arg0, Out] :- unicode:bom_to_encoding[Arg0, Out].
+
+  characters_to_binary[Arg0, Out] :- unicode:characters_to_binary[Arg0, Out].
+
+  characters_to_binary[Arg0, Arg1, Out] :- unicode:characters_to_binary[Arg0, Arg1, Out].
+
+  characters_to_binary[Arg0, Arg1, Arg2, Out] :- unicode:characters_to_binary[Arg0, Arg1, Arg2, Out].
+
+  characters_to_binary_int[Arg0, Arg1, Out] :- unicode:characters_to_binary_int[Arg0, Arg1, Out].
+
+  characters_to_list[Arg0, Out] :- unicode:characters_to_list[Arg0, Out].
+
+  characters_to_list[Arg0, Arg1, Out] :- unicode:characters_to_list[Arg0, Arg1, Out].
+
+  characters_to_list_int[Arg0, Arg1, Out] :- unicode:characters_to_list_int[Arg0, Arg1, Out].
+
+  characters_to_nfc_binary[Arg0, Out] :- unicode:characters_to_nfc_binary[Arg0, Out].
+
+  characters_to_nfc_list[Arg0, Out] :- unicode:characters_to_nfc_list[Arg0, Out].
+
+  characters_to_nfd_binary[Arg0, Out] :- unicode:characters_to_nfd_binary[Arg0, Out].
+
+  characters_to_nfd_list[Arg0, Out] :- unicode:characters_to_nfd_list[Arg0, Out].
+
+  characters_to_nfkc_binary[Arg0, Out] :- unicode:characters_to_nfkc_binary[Arg0, Out].
+
+  characters_to_nfkc_list[Arg0, Out] :- unicode:characters_to_nfkc_list[Arg0, Out].
+
+  characters_to_nfkd_binary[Arg0, Out] :- unicode:characters_to_nfkd_binary[Arg0, Out].
+
+  characters_to_nfkd_list[Arg0, Out] :- unicode:characters_to_nfkd_list[Arg0, Out].
+
+  encoding_to_bom[Arg0, Out] :- unicode:encoding_to_bom[Arg0, Out].
+
+}.

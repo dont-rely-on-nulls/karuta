@@ -1,0 +1,294 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxClientDC] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxClientDC, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    blit[_, _, _, _, _, _].
+    blit[_, _, _, _, _, _, _].
+    calcBoundingBox[_, _, _, _].
+    clear[_, _].
+    crossHair[_, _, _].
+    destroy[_, _].
+    destroyClippingRegion[_, _].
+    deviceToLogicalX[_, _, _].
+    deviceToLogicalXRel[_, _, _].
+    deviceToLogicalY[_, _, _].
+    deviceToLogicalYRel[_, _, _].
+    drawArc[_, _, _, _, _].
+    drawBitmap[_, _, _, _].
+    drawBitmap[_, _, _, _, _].
+    drawCheckMark[_, _, _].
+    drawCircle[_, _, _, _].
+    drawEllipse[_, _, _].
+    drawEllipse[_, _, _, _].
+    drawEllipticArc[_, _, _, _, _, _].
+    drawIcon[_, _, _, _].
+    drawLabel[_, _, _, _].
+    drawLabel[_, _, _, _, _].
+    drawLine[_, _, _, _].
+    drawLines[_, _, _].
+    drawLines[_, _, _, _].
+    drawPoint[_, _, _].
+    drawPolygon[_, _, _].
+    drawPolygon[_, _, _, _].
+    drawRectangle[_, _, _].
+    drawRectangle[_, _, _, _].
+    drawRotatedText[_, _, _, _, _].
+    drawRoundedRectangle[_, _, _, _].
+    drawRoundedRectangle[_, _, _, _, _].
+    drawText[_, _, _, _].
+    endDoc[_, _].
+    endPage[_, _].
+    floodFill[_, _, _, _].
+    floodFill[_, _, _, _, _].
+    getBackground[_, _].
+    getBackgroundMode[_, _].
+    getBrush[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getClippingBox[_, _].
+    getFont[_, _].
+    getLayoutDirection[_, _].
+    getLogicalFunction[_, _].
+    getMapMode[_, _].
+    getMultiLineTextExtent[_, _, _].
+    getMultiLineTextExtent[_, _, _, _].
+    getPPI[_, _].
+    getPartialTextExtents[_, _, _].
+    getPen[_, _].
+    getPixel[_, _, _].
+    getSize[_, _].
+    getSizeMM[_, _].
+    getTextBackground[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getTextForeground[_, _].
+    getUserScale[_, _].
+    gradientFillConcentric[_, _, _, _, _].
+    gradientFillConcentric[_, _, _, _, _, _].
+    gradientFillLinear[_, _, _, _, _].
+    gradientFillLinear[_, _, _, _, _, _].
+    isOk[_, _].
+    logicalToDeviceX[_, _, _].
+    logicalToDeviceXRel[_, _, _].
+    logicalToDeviceY[_, _, _].
+    logicalToDeviceYRel[_, _, _].
+    maxX[_, _].
+    maxY[_, _].
+    minX[_, _].
+    minY[_, _].
+    new[_, _].
+    parent_class[_, _].
+    resetBoundingBox[_, _].
+    setAxisOrientation[_, _, _, _].
+    setBackground[_, _, _].
+    setBackgroundMode[_, _, _].
+    setBrush[_, _, _].
+    setClippingRegion[_, _, _].
+    setClippingRegion[_, _, _, _].
+    setDeviceOrigin[_, _, _, _].
+    setFont[_, _, _].
+    setLayoutDirection[_, _, _].
+    setLogicalFunction[_, _, _].
+    setMapMode[_, _, _].
+    setPalette[_, _, _].
+    setPen[_, _, _].
+    setTextBackground[_, _, _].
+    setTextForeground[_, _, _].
+    setUserScale[_, _, _, _].
+    startDoc[_, _, _].
+    startPage[_, _].
+  }.
+
+  blit[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxClientDC:blit[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  blit[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxClientDC:blit[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  calcBoundingBox[Arg0, Arg1, Arg2, Out] :- wxClientDC:calcBoundingBox[Arg0, Arg1, Arg2, Out].
+
+  clear[Arg0, Out] :- wxClientDC:clear[Arg0, Out].
+
+  crossHair[Arg0, Arg1, Out] :- wxClientDC:crossHair[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxClientDC:destroy[Arg0, Out].
+
+  destroyClippingRegion[Arg0, Out] :- wxClientDC:destroyClippingRegion[Arg0, Out].
+
+  deviceToLogicalX[Arg0, Arg1, Out] :- wxClientDC:deviceToLogicalX[Arg0, Arg1, Out].
+
+  deviceToLogicalXRel[Arg0, Arg1, Out] :- wxClientDC:deviceToLogicalXRel[Arg0, Arg1, Out].
+
+  deviceToLogicalY[Arg0, Arg1, Out] :- wxClientDC:deviceToLogicalY[Arg0, Arg1, Out].
+
+  deviceToLogicalYRel[Arg0, Arg1, Out] :- wxClientDC:deviceToLogicalYRel[Arg0, Arg1, Out].
+
+  drawArc[Arg0, Arg1, Arg2, Arg3, Out] :- wxClientDC:drawArc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawBitmap[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawBitmap[Arg0, Arg1, Arg2, Out].
+
+  drawBitmap[Arg0, Arg1, Arg2, Arg3, Out] :- wxClientDC:drawBitmap[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawCheckMark[Arg0, Arg1, Out] :- wxClientDC:drawCheckMark[Arg0, Arg1, Out].
+
+  drawCircle[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawCircle[Arg0, Arg1, Arg2, Out].
+
+  drawEllipse[Arg0, Arg1, Out] :- wxClientDC:drawEllipse[Arg0, Arg1, Out].
+
+  drawEllipse[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawEllipse[Arg0, Arg1, Arg2, Out].
+
+  drawEllipticArc[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxClientDC:drawEllipticArc[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawIcon[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawIcon[Arg0, Arg1, Arg2, Out].
+
+  drawLabel[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawLabel[Arg0, Arg1, Arg2, Out].
+
+  drawLabel[Arg0, Arg1, Arg2, Arg3, Out] :- wxClientDC:drawLabel[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawLine[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawLine[Arg0, Arg1, Arg2, Out].
+
+  drawLines[Arg0, Arg1, Out] :- wxClientDC:drawLines[Arg0, Arg1, Out].
+
+  drawLines[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawLines[Arg0, Arg1, Arg2, Out].
+
+  drawPoint[Arg0, Arg1, Out] :- wxClientDC:drawPoint[Arg0, Arg1, Out].
+
+  drawPolygon[Arg0, Arg1, Out] :- wxClientDC:drawPolygon[Arg0, Arg1, Out].
+
+  drawPolygon[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawPolygon[Arg0, Arg1, Arg2, Out].
+
+  drawRectangle[Arg0, Arg1, Out] :- wxClientDC:drawRectangle[Arg0, Arg1, Out].
+
+  drawRectangle[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawRectangle[Arg0, Arg1, Arg2, Out].
+
+  drawRotatedText[Arg0, Arg1, Arg2, Arg3, Out] :- wxClientDC:drawRotatedText[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawRoundedRectangle[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawRoundedRectangle[Arg0, Arg1, Arg2, Out].
+
+  drawRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Out] :- wxClientDC:drawRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawText[Arg0, Arg1, Arg2, Out] :- wxClientDC:drawText[Arg0, Arg1, Arg2, Out].
+
+  endDoc[Arg0, Out] :- wxClientDC:endDoc[Arg0, Out].
+
+  endPage[Arg0, Out] :- wxClientDC:endPage[Arg0, Out].
+
+  floodFill[Arg0, Arg1, Arg2, Out] :- wxClientDC:floodFill[Arg0, Arg1, Arg2, Out].
+
+  floodFill[Arg0, Arg1, Arg2, Arg3, Out] :- wxClientDC:floodFill[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getBackground[Arg0, Out] :- wxClientDC:getBackground[Arg0, Out].
+
+  getBackgroundMode[Arg0, Out] :- wxClientDC:getBackgroundMode[Arg0, Out].
+
+  getBrush[Arg0, Out] :- wxClientDC:getBrush[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxClientDC:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxClientDC:getCharWidth[Arg0, Out].
+
+  getClippingBox[Arg0, Out] :- wxClientDC:getClippingBox[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxClientDC:getFont[Arg0, Out].
+
+  getLayoutDirection[Arg0, Out] :- wxClientDC:getLayoutDirection[Arg0, Out].
+
+  getLogicalFunction[Arg0, Out] :- wxClientDC:getLogicalFunction[Arg0, Out].
+
+  getMapMode[Arg0, Out] :- wxClientDC:getMapMode[Arg0, Out].
+
+  getMultiLineTextExtent[Arg0, Arg1, Out] :- wxClientDC:getMultiLineTextExtent[Arg0, Arg1, Out].
+
+  getMultiLineTextExtent[Arg0, Arg1, Arg2, Out] :- wxClientDC:getMultiLineTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getPPI[Arg0, Out] :- wxClientDC:getPPI[Arg0, Out].
+
+  getPartialTextExtents[Arg0, Arg1, Out] :- wxClientDC:getPartialTextExtents[Arg0, Arg1, Out].
+
+  getPen[Arg0, Out] :- wxClientDC:getPen[Arg0, Out].
+
+  getPixel[Arg0, Arg1, Out] :- wxClientDC:getPixel[Arg0, Arg1, Out].
+
+  getSize[Arg0, Out] :- wxClientDC:getSize[Arg0, Out].
+
+  getSizeMM[Arg0, Out] :- wxClientDC:getSizeMM[Arg0, Out].
+
+  getTextBackground[Arg0, Out] :- wxClientDC:getTextBackground[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxClientDC:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxClientDC:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getTextForeground[Arg0, Out] :- wxClientDC:getTextForeground[Arg0, Out].
+
+  getUserScale[Arg0, Out] :- wxClientDC:getUserScale[Arg0, Out].
+
+  gradientFillConcentric[Arg0, Arg1, Arg2, Arg3, Out] :- wxClientDC:gradientFillConcentric[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gradientFillConcentric[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxClientDC:gradientFillConcentric[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  gradientFillLinear[Arg0, Arg1, Arg2, Arg3, Out] :- wxClientDC:gradientFillLinear[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gradientFillLinear[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxClientDC:gradientFillLinear[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isOk[Arg0, Out] :- wxClientDC:isOk[Arg0, Out].
+
+  logicalToDeviceX[Arg0, Arg1, Out] :- wxClientDC:logicalToDeviceX[Arg0, Arg1, Out].
+
+  logicalToDeviceXRel[Arg0, Arg1, Out] :- wxClientDC:logicalToDeviceXRel[Arg0, Arg1, Out].
+
+  logicalToDeviceY[Arg0, Arg1, Out] :- wxClientDC:logicalToDeviceY[Arg0, Arg1, Out].
+
+  logicalToDeviceYRel[Arg0, Arg1, Out] :- wxClientDC:logicalToDeviceYRel[Arg0, Arg1, Out].
+
+  maxX[Arg0, Out] :- wxClientDC:maxX[Arg0, Out].
+
+  maxY[Arg0, Out] :- wxClientDC:maxY[Arg0, Out].
+
+  minX[Arg0, Out] :- wxClientDC:minX[Arg0, Out].
+
+  minY[Arg0, Out] :- wxClientDC:minY[Arg0, Out].
+
+  new[Arg0, Out] :- wxClientDC:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxClientDC:parent_class[Arg0, Out].
+
+  resetBoundingBox[Arg0, Out] :- wxClientDC:resetBoundingBox[Arg0, Out].
+
+  setAxisOrientation[Arg0, Arg1, Arg2, Out] :- wxClientDC:setAxisOrientation[Arg0, Arg1, Arg2, Out].
+
+  setBackground[Arg0, Arg1, Out] :- wxClientDC:setBackground[Arg0, Arg1, Out].
+
+  setBackgroundMode[Arg0, Arg1, Out] :- wxClientDC:setBackgroundMode[Arg0, Arg1, Out].
+
+  setBrush[Arg0, Arg1, Out] :- wxClientDC:setBrush[Arg0, Arg1, Out].
+
+  setClippingRegion[Arg0, Arg1, Out] :- wxClientDC:setClippingRegion[Arg0, Arg1, Out].
+
+  setClippingRegion[Arg0, Arg1, Arg2, Out] :- wxClientDC:setClippingRegion[Arg0, Arg1, Arg2, Out].
+
+  setDeviceOrigin[Arg0, Arg1, Arg2, Out] :- wxClientDC:setDeviceOrigin[Arg0, Arg1, Arg2, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxClientDC:setFont[Arg0, Arg1, Out].
+
+  setLayoutDirection[Arg0, Arg1, Out] :- wxClientDC:setLayoutDirection[Arg0, Arg1, Out].
+
+  setLogicalFunction[Arg0, Arg1, Out] :- wxClientDC:setLogicalFunction[Arg0, Arg1, Out].
+
+  setMapMode[Arg0, Arg1, Out] :- wxClientDC:setMapMode[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxClientDC:setPalette[Arg0, Arg1, Out].
+
+  setPen[Arg0, Arg1, Out] :- wxClientDC:setPen[Arg0, Arg1, Out].
+
+  setTextBackground[Arg0, Arg1, Out] :- wxClientDC:setTextBackground[Arg0, Arg1, Out].
+
+  setTextForeground[Arg0, Arg1, Out] :- wxClientDC:setTextForeground[Arg0, Arg1, Out].
+
+  setUserScale[Arg0, Arg1, Arg2, Out] :- wxClientDC:setUserScale[Arg0, Arg1, Arg2, Out].
+
+  startDoc[Arg0, Arg1, Out] :- wxClientDC:startDoc[Arg0, Arg1, Out].
+
+  startPage[Arg0, Out] :- wxClientDC:startPage[Arg0, Out].
+
+}.

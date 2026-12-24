@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_set] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_set, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    do_set[_, _, _].
+    do_subagent_set[_, _].
+  }.
+
+  do_set[Arg0, Arg1, Out] :- snmpa_set:do_set[Arg0, Arg1, Out].
+
+  do_subagent_set[Arg0, Out] :- snmpa_set:do_subagent_set[Arg0, Out].
+
+}.

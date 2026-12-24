@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxBrush] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxBrush, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getColour[_, _].
+    getStipple[_, _].
+    getStyle[_, _].
+    isHatch[_, _].
+    isOk[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    parent_class[_, _].
+    setColour[_, _, _].
+    setColour[_, _, _, _, _].
+    setStipple[_, _, _].
+    setStyle[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxBrush:destroy[Arg0, Out].
+
+  getColour[Arg0, Out] :- wxBrush:getColour[Arg0, Out].
+
+  getStipple[Arg0, Out] :- wxBrush:getStipple[Arg0, Out].
+
+  getStyle[Arg0, Out] :- wxBrush:getStyle[Arg0, Out].
+
+  isHatch[Arg0, Out] :- wxBrush:isHatch[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxBrush:isOk[Arg0, Out].
+
+  new[Out] :- wxBrush:new[Out].
+
+  new[Arg0, Out] :- wxBrush:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxBrush:new[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxBrush:parent_class[Arg0, Out].
+
+  setColour[Arg0, Arg1, Out] :- wxBrush:setColour[Arg0, Arg1, Out].
+
+  setColour[Arg0, Arg1, Arg2, Arg3, Out] :- wxBrush:setColour[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setStipple[Arg0, Arg1, Out] :- wxBrush:setStipple[Arg0, Arg1, Out].
+
+  setStyle[Arg0, Arg1, Out] :- wxBrush:setStyle[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,144 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[application_controller] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[application_controller, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    change_application_data[_, _, _].
+    code_change[_, _, _, _].
+    config_change[_, _].
+    control_application[_, _].
+    do_config_diff[_, _, _].
+    format_log[_, _].
+    format_log[_, _, _].
+    get_all_env[_, _].
+    get_all_key[_, _].
+    get_application[_, _].
+    get_application_module[_, _].
+    get_env[_, _, _].
+    get_env[_, _, _, _].
+    get_key[_, _, _].
+    get_loaded[_, _].
+    get_master[_, _].
+    get_pid_all_env[_, _].
+    get_pid_all_key[_, _].
+    get_pid_env[_, _, _].
+    get_pid_key[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_].
+    is_running[_, _].
+    load_application[_, _].
+    loaded_applications[_].
+    permit_application[_, _, _].
+    prep_config_change[_].
+    set_env[_, _, _].
+    set_env[_, _, _, _].
+    set_env[_, _, _, _, _].
+    start[_, _].
+    start_application[_, _, _].
+    start_application_request[_, _, _].
+    start_boot_application[_, _, _].
+    start_type[_, _].
+    stop_application[_, _].
+    terminate[_, _, _].
+    test_change_apps[_, _, _].
+    unload_application[_, _].
+    unset_env[_, _, _].
+    unset_env[_, _, _, _].
+    which_applications[_].
+    which_applications[_, _].
+  }.
+
+  change_application_data[Arg0, Arg1, Out] :- application_controller:change_application_data[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- application_controller:code_change[Arg0, Arg1, Arg2, Out].
+
+  config_change[Arg0, Out] :- application_controller:config_change[Arg0, Out].
+
+  control_application[Arg0, Out] :- application_controller:control_application[Arg0, Out].
+
+  do_config_diff[Arg0, Arg1, Out] :- application_controller:do_config_diff[Arg0, Arg1, Out].
+
+  format_log[Arg0, Out] :- application_controller:format_log[Arg0, Out].
+
+  format_log[Arg0, Arg1, Out] :- application_controller:format_log[Arg0, Arg1, Out].
+
+  get_all_env[Arg0, Out] :- application_controller:get_all_env[Arg0, Out].
+
+  get_all_key[Arg0, Out] :- application_controller:get_all_key[Arg0, Out].
+
+  get_application[Arg0, Out] :- application_controller:get_application[Arg0, Out].
+
+  get_application_module[Arg0, Out] :- application_controller:get_application_module[Arg0, Out].
+
+  get_env[Arg0, Arg1, Out] :- application_controller:get_env[Arg0, Arg1, Out].
+
+  get_env[Arg0, Arg1, Arg2, Out] :- application_controller:get_env[Arg0, Arg1, Arg2, Out].
+
+  get_key[Arg0, Arg1, Out] :- application_controller:get_key[Arg0, Arg1, Out].
+
+  get_loaded[Arg0, Out] :- application_controller:get_loaded[Arg0, Out].
+
+  get_master[Arg0, Out] :- application_controller:get_master[Arg0, Out].
+
+  get_pid_all_env[Arg0, Out] :- application_controller:get_pid_all_env[Arg0, Out].
+
+  get_pid_all_key[Arg0, Out] :- application_controller:get_pid_all_key[Arg0, Out].
+
+  get_pid_env[Arg0, Arg1, Out] :- application_controller:get_pid_env[Arg0, Arg1, Out].
+
+  get_pid_key[Arg0, Arg1, Out] :- application_controller:get_pid_key[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- application_controller:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- application_controller:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- application_controller:handle_info[Arg0, Arg1, Out].
+
+  info[Out] :- application_controller:info[Out].
+
+  is_running[Arg0, Out] :- application_controller:is_running[Arg0, Out].
+
+  load_application[Arg0, Out] :- application_controller:load_application[Arg0, Out].
+
+  loaded_applications[Out] :- application_controller:loaded_applications[Out].
+
+  permit_application[Arg0, Arg1, Out] :- application_controller:permit_application[Arg0, Arg1, Out].
+
+  prep_config_change[Out] :- application_controller:prep_config_change[Out].
+
+  set_env[Arg0, Arg1, Out] :- application_controller:set_env[Arg0, Arg1, Out].
+
+  set_env[Arg0, Arg1, Arg2, Out] :- application_controller:set_env[Arg0, Arg1, Arg2, Out].
+
+  set_env[Arg0, Arg1, Arg2, Arg3, Out] :- application_controller:set_env[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Arg0, Out] :- application_controller:start[Arg0, Out].
+
+  start_application[Arg0, Arg1, Out] :- application_controller:start_application[Arg0, Arg1, Out].
+
+  start_application_request[Arg0, Arg1, Out] :- application_controller:start_application_request[Arg0, Arg1, Out].
+
+  start_boot_application[Arg0, Arg1, Out] :- application_controller:start_boot_application[Arg0, Arg1, Out].
+
+  start_type[Arg0, Out] :- application_controller:start_type[Arg0, Out].
+
+  stop_application[Arg0, Out] :- application_controller:stop_application[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- application_controller:terminate[Arg0, Arg1, Out].
+
+  test_change_apps[Arg0, Arg1, Out] :- application_controller:test_change_apps[Arg0, Arg1, Out].
+
+  unload_application[Arg0, Out] :- application_controller:unload_application[Arg0, Out].
+
+  unset_env[Arg0, Arg1, Out] :- application_controller:unset_env[Arg0, Arg1, Out].
+
+  unset_env[Arg0, Arg1, Arg2, Out] :- application_controller:unset_env[Arg0, Arg1, Arg2, Out].
+
+  which_applications[Out] :- application_controller:which_applications[Out].
+
+  which_applications[Arg0, Out] :- application_controller:which_applications[Arg0, Out].
+
+}.

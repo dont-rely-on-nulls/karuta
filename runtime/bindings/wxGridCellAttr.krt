@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGridCellAttr] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGridCellAttr, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getAlignment[_, _].
+    getBackgroundColour[_, _].
+    getEditor[_, _, _, _, _].
+    getFont[_, _].
+    getRenderer[_, _, _, _, _].
+    getTextColour[_, _].
+    hasAlignment[_, _].
+    hasBackgroundColour[_, _].
+    hasEditor[_, _].
+    hasFont[_, _].
+    hasRenderer[_, _].
+    hasTextColour[_, _].
+    isReadOnly[_, _].
+    parent_class[_, _].
+    setAlignment[_, _, _, _].
+    setBackgroundColour[_, _, _].
+    setDefAttr[_, _, _].
+    setEditor[_, _, _].
+    setFont[_, _, _].
+    setReadOnly[_, _].
+    setReadOnly[_, _, _].
+    setRenderer[_, _, _].
+    setTextColour[_, _, _].
+  }.
+
+  getAlignment[Arg0, Out] :- wxGridCellAttr:getAlignment[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxGridCellAttr:getBackgroundColour[Arg0, Out].
+
+  getEditor[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridCellAttr:getEditor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getFont[Arg0, Out] :- wxGridCellAttr:getFont[Arg0, Out].
+
+  getRenderer[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridCellAttr:getRenderer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getTextColour[Arg0, Out] :- wxGridCellAttr:getTextColour[Arg0, Out].
+
+  hasAlignment[Arg0, Out] :- wxGridCellAttr:hasAlignment[Arg0, Out].
+
+  hasBackgroundColour[Arg0, Out] :- wxGridCellAttr:hasBackgroundColour[Arg0, Out].
+
+  hasEditor[Arg0, Out] :- wxGridCellAttr:hasEditor[Arg0, Out].
+
+  hasFont[Arg0, Out] :- wxGridCellAttr:hasFont[Arg0, Out].
+
+  hasRenderer[Arg0, Out] :- wxGridCellAttr:hasRenderer[Arg0, Out].
+
+  hasTextColour[Arg0, Out] :- wxGridCellAttr:hasTextColour[Arg0, Out].
+
+  isReadOnly[Arg0, Out] :- wxGridCellAttr:isReadOnly[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGridCellAttr:parent_class[Arg0, Out].
+
+  setAlignment[Arg0, Arg1, Arg2, Out] :- wxGridCellAttr:setAlignment[Arg0, Arg1, Arg2, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxGridCellAttr:setBackgroundColour[Arg0, Arg1, Out].
+
+  setDefAttr[Arg0, Arg1, Out] :- wxGridCellAttr:setDefAttr[Arg0, Arg1, Out].
+
+  setEditor[Arg0, Arg1, Out] :- wxGridCellAttr:setEditor[Arg0, Arg1, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxGridCellAttr:setFont[Arg0, Arg1, Out].
+
+  setReadOnly[Arg0, Out] :- wxGridCellAttr:setReadOnly[Arg0, Out].
+
+  setReadOnly[Arg0, Arg1, Out] :- wxGridCellAttr:setReadOnly[Arg0, Arg1, Out].
+
+  setRenderer[Arg0, Arg1, Out] :- wxGridCellAttr:setRenderer[Arg0, Arg1, Out].
+
+  setTextColour[Arg0, Arg1, Out] :- wxGridCellAttr:setTextColour[Arg0, Arg1, Out].
+
+}.

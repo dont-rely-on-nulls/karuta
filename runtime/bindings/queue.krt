@@ -1,0 +1,123 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[queue] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[queue, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    all[_, _, _].
+    any[_, _, _].
+    cons[_, _, _].
+    daeh[_, _].
+    delete[_, _, _].
+    delete_r[_, _, _].
+    delete_with[_, _, _].
+    delete_with_r[_, _, _].
+    drop[_, _].
+    drop_r[_, _].
+    filter[_, _, _].
+    filtermap[_, _, _].
+    fold[_, _, _, _].
+    from_list[_, _].
+    get[_, _].
+    get_r[_, _].
+    head[_, _].
+    in[_, _, _].
+    in_r[_, _, _].
+    init[_, _].
+    is_empty[_, _].
+    is_queue[_, _].
+    join[_, _, _].
+    lait[_, _].
+    last[_, _].
+    len[_, _].
+    liat[_, _].
+    member[_, _, _].
+    new[_].
+    out[_, _].
+    out_r[_, _].
+    peek[_, _].
+    peek_r[_, _].
+    reverse[_, _].
+    snoc[_, _, _].
+    split[_, _, _].
+    tail[_, _].
+    to_list[_, _].
+  }.
+
+  all[Arg0, Arg1, Out] :- queue:all[Arg0, Arg1, Out].
+
+  any[Arg0, Arg1, Out] :- queue:any[Arg0, Arg1, Out].
+
+  cons[Arg0, Arg1, Out] :- queue:cons[Arg0, Arg1, Out].
+
+  daeh[Arg0, Out] :- queue:daeh[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- queue:delete[Arg0, Arg1, Out].
+
+  delete_r[Arg0, Arg1, Out] :- queue:delete_r[Arg0, Arg1, Out].
+
+  delete_with[Arg0, Arg1, Out] :- queue:delete_with[Arg0, Arg1, Out].
+
+  delete_with_r[Arg0, Arg1, Out] :- queue:delete_with_r[Arg0, Arg1, Out].
+
+  drop[Arg0, Out] :- queue:drop[Arg0, Out].
+
+  drop_r[Arg0, Out] :- queue:drop_r[Arg0, Out].
+
+  filter[Arg0, Arg1, Out] :- queue:filter[Arg0, Arg1, Out].
+
+  filtermap[Arg0, Arg1, Out] :- queue:filtermap[Arg0, Arg1, Out].
+
+  fold[Arg0, Arg1, Arg2, Out] :- queue:fold[Arg0, Arg1, Arg2, Out].
+
+  from_list[Arg0, Out] :- queue:from_list[Arg0, Out].
+
+  get[Arg0, Out] :- queue:get[Arg0, Out].
+
+  get_r[Arg0, Out] :- queue:get_r[Arg0, Out].
+
+  head[Arg0, Out] :- queue:head[Arg0, Out].
+
+  in[Arg0, Arg1, Out] :- queue:in[Arg0, Arg1, Out].
+
+  in_r[Arg0, Arg1, Out] :- queue:in_r[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- queue:init[Arg0, Out].
+
+  is_empty[Arg0, Out] :- queue:is_empty[Arg0, Out].
+
+  is_queue[Arg0, Out] :- queue:is_queue[Arg0, Out].
+
+  join[Arg0, Arg1, Out] :- queue:join[Arg0, Arg1, Out].
+
+  lait[Arg0, Out] :- queue:lait[Arg0, Out].
+
+  last[Arg0, Out] :- queue:last[Arg0, Out].
+
+  len[Arg0, Out] :- queue:len[Arg0, Out].
+
+  liat[Arg0, Out] :- queue:liat[Arg0, Out].
+
+  member[Arg0, Arg1, Out] :- queue:member[Arg0, Arg1, Out].
+
+  new[Out] :- queue:new[Out].
+
+  out[Arg0, Out] :- queue:out[Arg0, Out].
+
+  out_r[Arg0, Out] :- queue:out_r[Arg0, Out].
+
+  peek[Arg0, Out] :- queue:peek[Arg0, Out].
+
+  peek_r[Arg0, Out] :- queue:peek_r[Arg0, Out].
+
+  reverse[Arg0, Out] :- queue:reverse[Arg0, Out].
+
+  snoc[Arg0, Arg1, Out] :- queue:snoc[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Out] :- queue:split[Arg0, Arg1, Out].
+
+  tail[Arg0, Out] :- queue:tail[Arg0, Out].
+
+  to_list[Arg0, Out] :- queue:to_list[Arg0, Out].
+
+}.

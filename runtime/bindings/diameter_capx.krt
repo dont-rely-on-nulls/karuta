@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_capx] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_capx, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    binary_caps[_, _].
+    build_CER[_, _, _].
+    make_caps[_, _, _].
+    recv_CEA[_, _, _, _].
+    recv_CER[_, _, _, _].
+  }.
+
+  binary_caps[Arg0, Out] :- diameter_capx:binary_caps[Arg0, Out].
+
+  build_CER[Arg0, Arg1, Out] :- diameter_capx:build_CER[Arg0, Arg1, Out].
+
+  make_caps[Arg0, Arg1, Out] :- diameter_capx:make_caps[Arg0, Arg1, Out].
+
+  recv_CEA[Arg0, Arg1, Arg2, Out] :- diameter_capx:recv_CEA[Arg0, Arg1, Arg2, Out].
+
+  recv_CER[Arg0, Arg1, Arg2, Out] :- diameter_capx:recv_CER[Arg0, Arg1, Arg2, Out].
+
+}.

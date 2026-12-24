@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd_response] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd_response, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    cache_headers[_, _, _].
+    generate_and_send_response[_, _].
+    handle_continuation[_, _].
+    is_disable_chunked_send[_, _].
+    map_status_code[_, _, _].
+    send_body[_, _, _, _].
+    send_chunk[_, _, _, _].
+    send_final_chunk[_, _, _].
+    send_final_chunk[_, _, _, _].
+    send_header[_, _, _, _].
+    send_status[_, _, _, _].
+    send_status[_, _, _, _, _].
+    split_header[_, _, _].
+  }.
+
+  cache_headers[Arg0, Arg1, Out] :- httpd_response:cache_headers[Arg0, Arg1, Out].
+
+  generate_and_send_response[Arg0, Out] :- httpd_response:generate_and_send_response[Arg0, Out].
+
+  handle_continuation[Arg0, Out] :- httpd_response:handle_continuation[Arg0, Out].
+
+  is_disable_chunked_send[Arg0, Out] :- httpd_response:is_disable_chunked_send[Arg0, Out].
+
+  map_status_code[Arg0, Arg1, Out] :- httpd_response:map_status_code[Arg0, Arg1, Out].
+
+  send_body[Arg0, Arg1, Arg2, Out] :- httpd_response:send_body[Arg0, Arg1, Arg2, Out].
+
+  send_chunk[Arg0, Arg1, Arg2, Out] :- httpd_response:send_chunk[Arg0, Arg1, Arg2, Out].
+
+  send_final_chunk[Arg0, Arg1, Out] :- httpd_response:send_final_chunk[Arg0, Arg1, Out].
+
+  send_final_chunk[Arg0, Arg1, Arg2, Out] :- httpd_response:send_final_chunk[Arg0, Arg1, Arg2, Out].
+
+  send_header[Arg0, Arg1, Arg2, Out] :- httpd_response:send_header[Arg0, Arg1, Arg2, Out].
+
+  send_status[Arg0, Arg1, Arg2, Out] :- httpd_response:send_status[Arg0, Arg1, Arg2, Out].
+
+  send_status[Arg0, Arg1, Arg2, Arg3, Out] :- httpd_response:send_status[Arg0, Arg1, Arg2, Arg3, Out].
+
+  split_header[Arg0, Arg1, Out] :- httpd_response:split_header[Arg0, Arg1, Out].
+
+}.

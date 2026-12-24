@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_recomment] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_recomment, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/syntax_tools-3.2.2.2/ebin"]] {
+    quick_recomment_forms[_, _, _].
+    recomment_forms[_, _, _].
+    recomment_tree[_, _, _].
+  }.
+
+  quick_recomment_forms[Arg0, Arg1, Out] :- erl_recomment:quick_recomment_forms[Arg0, Arg1, Out].
+
+  recomment_forms[Arg0, Arg1, Out] :- erl_recomment:recomment_forms[Arg0, Arg1, Out].
+
+  recomment_tree[Arg0, Arg1, Out] :- erl_recomment:recomment_tree[Arg0, Arg1, Out].
+
+}.

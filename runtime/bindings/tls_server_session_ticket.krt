@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_server_session_ticket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_server_session_ticket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    code_change[_, _, _, _].
+    format_status[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    handle_trace[_, _, _, _].
+    init[_, _].
+    new[_, _, _, _, _].
+    start_link[_, _, _, _, _, _, _, _].
+    terminate[_, _, _].
+    use[_, _, _, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- tls_server_session_ticket:code_change[Arg0, Arg1, Arg2, Out].
+
+  format_status[Arg0, Arg1, Out] :- tls_server_session_ticket:format_status[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- tls_server_session_ticket:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- tls_server_session_ticket:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- tls_server_session_ticket:handle_info[Arg0, Arg1, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- tls_server_session_ticket:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- tls_server_session_ticket:init[Arg0, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Out] :- tls_server_session_ticket:new[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- tls_server_session_ticket:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  terminate[Arg0, Arg1, Out] :- tls_server_session_ticket:terminate[Arg0, Arg1, Out].
+
+  use[Arg0, Arg1, Arg2, Arg3, Out] :- tls_server_session_ticket:use[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

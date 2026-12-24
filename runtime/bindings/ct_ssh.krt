@@ -1,0 +1,249 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_ssh] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_ssh, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    apread[_, _, _, _, _].
+    apread[_, _, _, _, _, _].
+    apwrite[_, _, _, _, _].
+    apwrite[_, _, _, _, _, _].
+    aread[_, _, _, _].
+    aread[_, _, _, _, _].
+    awrite[_, _, _, _].
+    awrite[_, _, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    close[_, _, _, _].
+    connect[_, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    del_dir[_, _, _].
+    del_dir[_, _, _, _].
+    delete[_, _, _].
+    delete[_, _, _, _].
+    disconnect[_, _].
+    exec[_, _, _].
+    exec[_, _, _, _].
+    exec[_, _, _, _, _].
+    get_file_info[_, _, _].
+    get_file_info[_, _, _, _].
+    handle_msg[_, _, _].
+    init[_, _, _, _].
+    list_dir[_, _, _].
+    list_dir[_, _, _, _].
+    make_dir[_, _, _].
+    make_dir[_, _, _, _].
+    make_symlink[_, _, _, _].
+    make_symlink[_, _, _, _, _].
+    open[_, _, _, _].
+    open[_, _, _, _, _].
+    opendir[_, _, _].
+    opendir[_, _, _, _].
+    position[_, _, _, _].
+    position[_, _, _, _, _].
+    pread[_, _, _, _, _].
+    pread[_, _, _, _, _, _].
+    pwrite[_, _, _, _, _].
+    pwrite[_, _, _, _, _, _].
+    read[_, _, _, _].
+    read[_, _, _, _, _].
+    read_file[_, _, _].
+    read_file[_, _, _, _].
+    read_file_info[_, _, _].
+    read_file_info[_, _, _, _].
+    read_link[_, _, _].
+    read_link[_, _, _, _].
+    read_link_info[_, _, _].
+    read_link_info[_, _, _, _].
+    receive_response[_, _, _].
+    receive_response[_, _, _, _].
+    receive_response[_, _, _, _, _].
+    reconnect[_, _, _].
+    rename[_, _, _, _].
+    rename[_, _, _, _, _].
+    send[_, _, _, _].
+    send[_, _, _, _, _].
+    send[_, _, _, _, _, _].
+    send_and_receive[_, _, _, _].
+    send_and_receive[_, _, _, _, _].
+    send_and_receive[_, _, _, _, _, _].
+    send_and_receive[_, _, _, _, _, _, _].
+    session_close[_, _, _].
+    session_open[_, _].
+    session_open[_, _, _].
+    sftp_connect[_, _].
+    shell[_, _, _].
+    shell[_, _, _, _].
+    subsystem[_, _, _, _].
+    subsystem[_, _, _, _, _].
+    terminate[_, _, _].
+    write[_, _, _, _].
+    write[_, _, _, _, _].
+    write_file[_, _, _, _].
+    write_file[_, _, _, _, _].
+    write_file_info[_, _, _, _].
+    write_file_info[_, _, _, _, _].
+  }.
+
+  apread[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:apread[Arg0, Arg1, Arg2, Arg3, Out].
+
+  apread[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_ssh:apread[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  apwrite[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:apwrite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  apwrite[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_ssh:apwrite[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  aread[Arg0, Arg1, Arg2, Out] :- ct_ssh:aread[Arg0, Arg1, Arg2, Out].
+
+  aread[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:aread[Arg0, Arg1, Arg2, Arg3, Out].
+
+  awrite[Arg0, Arg1, Arg2, Out] :- ct_ssh:awrite[Arg0, Arg1, Arg2, Out].
+
+  awrite[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:awrite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  close[Arg0, Out] :- ct_ssh:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- ct_ssh:close[Arg0, Arg1, Out].
+
+  close[Arg0, Arg1, Arg2, Out] :- ct_ssh:close[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Out] :- ct_ssh:connect[Arg0, Out].
+
+  connect[Arg0, Arg1, Out] :- ct_ssh:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- ct_ssh:connect[Arg0, Arg1, Arg2, Out].
+
+  del_dir[Arg0, Arg1, Out] :- ct_ssh:del_dir[Arg0, Arg1, Out].
+
+  del_dir[Arg0, Arg1, Arg2, Out] :- ct_ssh:del_dir[Arg0, Arg1, Arg2, Out].
+
+  delete[Arg0, Arg1, Out] :- ct_ssh:delete[Arg0, Arg1, Out].
+
+  delete[Arg0, Arg1, Arg2, Out] :- ct_ssh:delete[Arg0, Arg1, Arg2, Out].
+
+  disconnect[Arg0, Out] :- ct_ssh:disconnect[Arg0, Out].
+
+  exec[Arg0, Arg1, Out] :- ct_ssh:exec[Arg0, Arg1, Out].
+
+  exec[Arg0, Arg1, Arg2, Out] :- ct_ssh:exec[Arg0, Arg1, Arg2, Out].
+
+  exec[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:exec[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_file_info[Arg0, Arg1, Out] :- ct_ssh:get_file_info[Arg0, Arg1, Out].
+
+  get_file_info[Arg0, Arg1, Arg2, Out] :- ct_ssh:get_file_info[Arg0, Arg1, Arg2, Out].
+
+  handle_msg[Arg0, Arg1, Out] :- ct_ssh:handle_msg[Arg0, Arg1, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- ct_ssh:init[Arg0, Arg1, Arg2, Out].
+
+  list_dir[Arg0, Arg1, Out] :- ct_ssh:list_dir[Arg0, Arg1, Out].
+
+  list_dir[Arg0, Arg1, Arg2, Out] :- ct_ssh:list_dir[Arg0, Arg1, Arg2, Out].
+
+  make_dir[Arg0, Arg1, Out] :- ct_ssh:make_dir[Arg0, Arg1, Out].
+
+  make_dir[Arg0, Arg1, Arg2, Out] :- ct_ssh:make_dir[Arg0, Arg1, Arg2, Out].
+
+  make_symlink[Arg0, Arg1, Arg2, Out] :- ct_ssh:make_symlink[Arg0, Arg1, Arg2, Out].
+
+  make_symlink[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:make_symlink[Arg0, Arg1, Arg2, Arg3, Out].
+
+  open[Arg0, Arg1, Arg2, Out] :- ct_ssh:open[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  opendir[Arg0, Arg1, Out] :- ct_ssh:opendir[Arg0, Arg1, Out].
+
+  opendir[Arg0, Arg1, Arg2, Out] :- ct_ssh:opendir[Arg0, Arg1, Arg2, Out].
+
+  position[Arg0, Arg1, Arg2, Out] :- ct_ssh:position[Arg0, Arg1, Arg2, Out].
+
+  position[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:position[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pread[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:pread[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pread[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_ssh:pread[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:pwrite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_ssh:pwrite[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  read[Arg0, Arg1, Arg2, Out] :- ct_ssh:read[Arg0, Arg1, Arg2, Out].
+
+  read[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:read[Arg0, Arg1, Arg2, Arg3, Out].
+
+  read_file[Arg0, Arg1, Out] :- ct_ssh:read_file[Arg0, Arg1, Out].
+
+  read_file[Arg0, Arg1, Arg2, Out] :- ct_ssh:read_file[Arg0, Arg1, Arg2, Out].
+
+  read_file_info[Arg0, Arg1, Out] :- ct_ssh:read_file_info[Arg0, Arg1, Out].
+
+  read_file_info[Arg0, Arg1, Arg2, Out] :- ct_ssh:read_file_info[Arg0, Arg1, Arg2, Out].
+
+  read_link[Arg0, Arg1, Out] :- ct_ssh:read_link[Arg0, Arg1, Out].
+
+  read_link[Arg0, Arg1, Arg2, Out] :- ct_ssh:read_link[Arg0, Arg1, Arg2, Out].
+
+  read_link_info[Arg0, Arg1, Out] :- ct_ssh:read_link_info[Arg0, Arg1, Out].
+
+  read_link_info[Arg0, Arg1, Arg2, Out] :- ct_ssh:read_link_info[Arg0, Arg1, Arg2, Out].
+
+  receive_response[Arg0, Arg1, Out] :- ct_ssh:receive_response[Arg0, Arg1, Out].
+
+  receive_response[Arg0, Arg1, Arg2, Out] :- ct_ssh:receive_response[Arg0, Arg1, Arg2, Out].
+
+  receive_response[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:receive_response[Arg0, Arg1, Arg2, Arg3, Out].
+
+  reconnect[Arg0, Arg1, Out] :- ct_ssh:reconnect[Arg0, Arg1, Out].
+
+  rename[Arg0, Arg1, Arg2, Out] :- ct_ssh:rename[Arg0, Arg1, Arg2, Out].
+
+  rename[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:rename[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- ct_ssh:send[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:send[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_ssh:send[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  send_and_receive[Arg0, Arg1, Arg2, Out] :- ct_ssh:send_and_receive[Arg0, Arg1, Arg2, Out].
+
+  send_and_receive[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:send_and_receive[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send_and_receive[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_ssh:send_and_receive[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  send_and_receive[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ct_ssh:send_and_receive[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  session_close[Arg0, Arg1, Out] :- ct_ssh:session_close[Arg0, Arg1, Out].
+
+  session_open[Arg0, Out] :- ct_ssh:session_open[Arg0, Out].
+
+  session_open[Arg0, Arg1, Out] :- ct_ssh:session_open[Arg0, Arg1, Out].
+
+  sftp_connect[Arg0, Out] :- ct_ssh:sftp_connect[Arg0, Out].
+
+  shell[Arg0, Arg1, Out] :- ct_ssh:shell[Arg0, Arg1, Out].
+
+  shell[Arg0, Arg1, Arg2, Out] :- ct_ssh:shell[Arg0, Arg1, Arg2, Out].
+
+  subsystem[Arg0, Arg1, Arg2, Out] :- ct_ssh:subsystem[Arg0, Arg1, Arg2, Out].
+
+  subsystem[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:subsystem[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_ssh:terminate[Arg0, Arg1, Out].
+
+  write[Arg0, Arg1, Arg2, Out] :- ct_ssh:write[Arg0, Arg1, Arg2, Out].
+
+  write[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:write[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_file[Arg0, Arg1, Arg2, Out] :- ct_ssh:write_file[Arg0, Arg1, Arg2, Out].
+
+  write_file[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:write_file[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_file_info[Arg0, Arg1, Arg2, Out] :- ct_ssh:write_file_info[Arg0, Arg1, Arg2, Out].
+
+  write_file_info[Arg0, Arg1, Arg2, Arg3, Out] :- ct_ssh:write_file_info[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

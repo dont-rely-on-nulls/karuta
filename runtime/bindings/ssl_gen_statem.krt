@@ -1,0 +1,153 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_gen_statem] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_gen_statem, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    call[_, _, _].
+    close[_, _, _].
+    config_error[_, _, _, _].
+    connect[_, _, _, _, _, _, _, _, _].
+    connection[_, _, _, _].
+    connection_information[_, _, _].
+    dist_handshake_complete[_, _, _].
+    downgrade[_, _, _, _].
+    format_status[_, _, _].
+    get_opts[_, _, _].
+    handle_alert[_, _, _, _].
+    handle_call[_, _, _, _, _].
+    handle_common_event[_, _, _, _, _].
+    handle_info[_, _, _, _].
+    handle_normal_shutdown[_, _, _, _].
+    handle_own_alert[_, _, _, _].
+    handle_sni_extension[_, _, _].
+    handle_trace[_, _, _, _].
+    handle_trusted_certs_db[_, _].
+    handshake[_, _, _].
+    handshake[_, _, _, _].
+    handshake[_, _, _, _, _, _, _, _].
+    handshake_cancel[_, _].
+    handshake_continue[_, _, _, _].
+    hibernate_after[_, _, _, _].
+    init[_, _].
+    init_ssl_config[_, _, _, _].
+    initial_hello[_, _, _, _].
+    ktls_handover[_, _].
+    maybe_invalidate_session[_, _, _, _, _, _].
+    maybe_invalidate_session[_, _, _, _, _, _, _].
+    negotiated_protocol[_, _].
+    new_user[_, _, _].
+    opposite_role[_, _].
+    peer_certificate[_, _].
+    prepare_connection[_, _, _].
+    read_application_data[_, _, _].
+    recv[_, _, _, _].
+    send[_, _, _].
+    send_alert[_, _, _, _].
+    set_opts[_, _, _].
+    shutdown[_, _, _].
+    socket_control[_, _, _, _, _].
+    socket_control[_, _, _, _, _, _].
+    ssl_config[_, _, _, _].
+    start_link[_, _, _, _, _, _, _, _].
+    start_link[_, _, _, _, _, _, _, _, _].
+    terminate[_, _, _, _].
+  }.
+
+  call[Arg0, Arg1, Out] :- ssl_gen_statem:call[Arg0, Arg1, Out].
+
+  close[Arg0, Arg1, Out] :- ssl_gen_statem:close[Arg0, Arg1, Out].
+
+  config_error[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:config_error[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- ssl_gen_statem:connect[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  connection[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:connection[Arg0, Arg1, Arg2, Out].
+
+  connection_information[Arg0, Arg1, Out] :- ssl_gen_statem:connection_information[Arg0, Arg1, Out].
+
+  dist_handshake_complete[Arg0, Arg1, Out] :- ssl_gen_statem:dist_handshake_complete[Arg0, Arg1, Out].
+
+  downgrade[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:downgrade[Arg0, Arg1, Arg2, Out].
+
+  format_status[Arg0, Arg1, Out] :- ssl_gen_statem:format_status[Arg0, Arg1, Out].
+
+  get_opts[Arg0, Arg1, Out] :- ssl_gen_statem:get_opts[Arg0, Arg1, Out].
+
+  handle_alert[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:handle_alert[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_gen_statem:handle_call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_common_event[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_gen_statem:handle_common_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_info[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:handle_info[Arg0, Arg1, Arg2, Out].
+
+  handle_normal_shutdown[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:handle_normal_shutdown[Arg0, Arg1, Arg2, Out].
+
+  handle_own_alert[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:handle_own_alert[Arg0, Arg1, Arg2, Out].
+
+  handle_sni_extension[Arg0, Arg1, Out] :- ssl_gen_statem:handle_sni_extension[Arg0, Arg1, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  handle_trusted_certs_db[Arg0, Out] :- ssl_gen_statem:handle_trusted_certs_db[Arg0, Out].
+
+  handshake[Arg0, Arg1, Out] :- ssl_gen_statem:handshake[Arg0, Arg1, Out].
+
+  handshake[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:handshake[Arg0, Arg1, Arg2, Out].
+
+  handshake[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- ssl_gen_statem:handshake[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  handshake_cancel[Arg0, Out] :- ssl_gen_statem:handshake_cancel[Arg0, Out].
+
+  handshake_continue[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:handshake_continue[Arg0, Arg1, Arg2, Out].
+
+  hibernate_after[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:hibernate_after[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- ssl_gen_statem:init[Arg0, Out].
+
+  init_ssl_config[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:init_ssl_config[Arg0, Arg1, Arg2, Out].
+
+  initial_hello[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:initial_hello[Arg0, Arg1, Arg2, Out].
+
+  ktls_handover[Arg0, Out] :- ssl_gen_statem:ktls_handover[Arg0, Out].
+
+  maybe_invalidate_session[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_gen_statem:maybe_invalidate_session[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  maybe_invalidate_session[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssl_gen_statem:maybe_invalidate_session[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  negotiated_protocol[Arg0, Out] :- ssl_gen_statem:negotiated_protocol[Arg0, Out].
+
+  new_user[Arg0, Arg1, Out] :- ssl_gen_statem:new_user[Arg0, Arg1, Out].
+
+  opposite_role[Arg0, Out] :- ssl_gen_statem:opposite_role[Arg0, Out].
+
+  peer_certificate[Arg0, Out] :- ssl_gen_statem:peer_certificate[Arg0, Out].
+
+  prepare_connection[Arg0, Arg1, Out] :- ssl_gen_statem:prepare_connection[Arg0, Arg1, Out].
+
+  read_application_data[Arg0, Arg1, Out] :- ssl_gen_statem:read_application_data[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:recv[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Out] :- ssl_gen_statem:send[Arg0, Arg1, Out].
+
+  send_alert[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:send_alert[Arg0, Arg1, Arg2, Out].
+
+  set_opts[Arg0, Arg1, Out] :- ssl_gen_statem:set_opts[Arg0, Arg1, Out].
+
+  shutdown[Arg0, Arg1, Out] :- ssl_gen_statem:shutdown[Arg0, Arg1, Out].
+
+  socket_control[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_gen_statem:socket_control[Arg0, Arg1, Arg2, Arg3, Out].
+
+  socket_control[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_gen_statem:socket_control[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  ssl_config[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:ssl_config[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- ssl_gen_statem:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- ssl_gen_statem:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- ssl_gen_statem:terminate[Arg0, Arg1, Arg2, Out].
+
+}.

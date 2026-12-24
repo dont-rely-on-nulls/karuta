@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_run] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_run, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    install[_, _].
+    install[_, _, _].
+    refresh_logs[_, _, _].
+    run[_, _].
+    run[_, _, _].
+    run[_, _, _, _].
+    run_make[_, _, _, _].
+    run_test[_, _].
+    run_test2[_, _].
+    run_testspec[_, _].
+    script_start[_].
+    script_start1[_, _, _].
+    script_usage[_].
+    step[_, _, _, _].
+    step[_, _, _, _, _].
+    variables_file_name[_, _].
+  }.
+
+  install[Arg0, Out] :- ct_run:install[Arg0, Out].
+
+  install[Arg0, Arg1, Out] :- ct_run:install[Arg0, Arg1, Out].
+
+  refresh_logs[Arg0, Arg1, Out] :- ct_run:refresh_logs[Arg0, Arg1, Out].
+
+  run[Arg0, Out] :- ct_run:run[Arg0, Out].
+
+  run[Arg0, Arg1, Out] :- ct_run:run[Arg0, Arg1, Out].
+
+  run[Arg0, Arg1, Arg2, Out] :- ct_run:run[Arg0, Arg1, Arg2, Out].
+
+  run_make[Arg0, Arg1, Arg2, Out] :- ct_run:run_make[Arg0, Arg1, Arg2, Out].
+
+  run_test[Arg0, Out] :- ct_run:run_test[Arg0, Out].
+
+  run_test2[Arg0, Out] :- ct_run:run_test2[Arg0, Out].
+
+  run_testspec[Arg0, Out] :- ct_run:run_testspec[Arg0, Out].
+
+  script_start[Out] :- ct_run:script_start[Out].
+
+  script_start1[Arg0, Arg1, Out] :- ct_run:script_start1[Arg0, Arg1, Out].
+
+  script_usage[Out] :- ct_run:script_usage[Out].
+
+  step[Arg0, Arg1, Arg2, Out] :- ct_run:step[Arg0, Arg1, Arg2, Out].
+
+  step[Arg0, Arg1, Arg2, Arg3, Out] :- ct_run:step[Arg0, Arg1, Arg2, Arg3, Out].
+
+  variables_file_name[Arg0, Out] :- ct_run:variables_file_name[Arg0, Out].
+
+}.

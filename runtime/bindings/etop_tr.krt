@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[etop_tr] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[etop_tr, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    reader[_, _].
+    setup_tracer[_, _].
+    stop_tracer[_, _].
+  }.
+
+  reader[Arg0, Out] :- etop_tr:reader[Arg0, Out].
+
+  setup_tracer[Arg0, Out] :- etop_tr:setup_tracer[Arg0, Out].
+
+  stop_tracer[Arg0, Out] :- etop_tr:stop_tracer[Arg0, Out].
+
+}.

@@ -1,0 +1,603 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPickerBase] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPickerBase, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    cacheBestSize[_, _, _].
+    canSetTransparent[_, _].
+    captureMouse[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    clearBackground[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    dragAcceptFiles[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getCaret[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientSize[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getId[_, _].
+    getInternalMargin[_, _].
+    getLabel[_, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getParent[_, _].
+    getPickerCtrlProportion[_, _].
+    getPosition[_, _].
+    getRect[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getTextCtrl[_, _].
+    getTextCtrlProportion[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTextCtrl[_, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    invalidateBestSize[_, _].
+    isDoubleBuffered[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isPickerCtrlGrowable[_, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTextCtrlGrowable[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    lower[_, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    raise[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    releaseMouse[_, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    setAcceleratorTable[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setCaret[_, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHelpText[_, _, _].
+    setId[_, _, _].
+    setInternalMargin[_, _, _].
+    setLabel[_, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPalette[_, _, _].
+    setPickerCtrlGrowable[_, _].
+    setPickerCtrlGrowable[_, _, _].
+    setPickerCtrlProportion[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setTextCtrlGrowable[_, _].
+    setTextCtrlGrowable[_, _, _].
+    setTextCtrlProportion[_, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    thaw[_, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+  }.
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxPickerBase:cacheBestSize[Arg0, Arg1, Out].
+
+  canSetTransparent[Arg0, Out] :- wxPickerBase:canSetTransparent[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxPickerBase:captureMouse[Arg0, Out].
+
+  center[Arg0, Out] :- wxPickerBase:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxPickerBase:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxPickerBase:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxPickerBase:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxPickerBase:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxPickerBase:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxPickerBase:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxPickerBase:centreOnParent[Arg0, Arg1, Out].
+
+  clearBackground[Arg0, Out] :- wxPickerBase:clearBackground[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxPickerBase:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxPickerBase:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxPickerBase:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxPickerBase:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxPickerBase:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxPickerBase:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxPickerBase:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxPickerBase:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  destroyChildren[Arg0, Out] :- wxPickerBase:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxPickerBase:disable[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxPickerBase:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxPickerBase:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxPickerBase:disconnect[Arg0, Arg1, Arg2, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxPickerBase:dragAcceptFiles[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxPickerBase:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxPickerBase:enable[Arg0, Arg1, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxPickerBase:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxPickerBase:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxPickerBase:fitInside[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxPickerBase:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxPickerBase:getAcceleratorTable[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxPickerBase:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxPickerBase:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxPickerBase:getBestSize[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxPickerBase:getCaret[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxPickerBase:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxPickerBase:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxPickerBase:getChildren[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxPickerBase:getClientSize[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxPickerBase:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxPickerBase:getContentScaleFactor[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxPickerBase:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxPickerBase:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxPickerBase:getDPIScaleFactor[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxPickerBase:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxPickerBase:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxPickerBase:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxPickerBase:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxPickerBase:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxPickerBase:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxPickerBase:getHelpText[Arg0, Out].
+
+  getId[Arg0, Out] :- wxPickerBase:getId[Arg0, Out].
+
+  getInternalMargin[Arg0, Out] :- wxPickerBase:getInternalMargin[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxPickerBase:getLabel[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxPickerBase:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxPickerBase:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxPickerBase:getName[Arg0, Out].
+
+  getParent[Arg0, Out] :- wxPickerBase:getParent[Arg0, Out].
+
+  getPickerCtrlProportion[Arg0, Out] :- wxPickerBase:getPickerCtrlProportion[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxPickerBase:getPosition[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxPickerBase:getRect[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxPickerBase:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxPickerBase:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxPickerBase:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxPickerBase:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxPickerBase:getScrollThumb[Arg0, Arg1, Out].
+
+  getSize[Arg0, Out] :- wxPickerBase:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxPickerBase:getSizer[Arg0, Out].
+
+  getTextCtrl[Arg0, Out] :- wxPickerBase:getTextCtrl[Arg0, Out].
+
+  getTextCtrlProportion[Arg0, Out] :- wxPickerBase:getTextCtrlProportion[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxPickerBase:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxPickerBase:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxPickerBase:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxPickerBase:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxPickerBase:getUpdateRegion[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxPickerBase:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxPickerBase:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxPickerBase:getWindowVariant[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxPickerBase:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxPickerBase:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTextCtrl[Arg0, Out] :- wxPickerBase:hasTextCtrl[Arg0, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxPickerBase:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxPickerBase:hide[Arg0, Out].
+
+  inheritAttributes[Arg0, Out] :- wxPickerBase:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxPickerBase:initDialog[Arg0, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxPickerBase:invalidateBestSize[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxPickerBase:isDoubleBuffered[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxPickerBase:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxPickerBase:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxPickerBase:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxPickerBase:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxPickerBase:isFrozen[Arg0, Out].
+
+  isPickerCtrlGrowable[Arg0, Out] :- wxPickerBase:isPickerCtrlGrowable[Arg0, Out].
+
+  isRetained[Arg0, Out] :- wxPickerBase:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxPickerBase:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxPickerBase:isShownOnScreen[Arg0, Out].
+
+  isTextCtrlGrowable[Arg0, Out] :- wxPickerBase:isTextCtrlGrowable[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxPickerBase:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxPickerBase:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxPickerBase:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxPickerBase:lineUp[Arg0, Out].
+
+  lower[Arg0, Out] :- wxPickerBase:lower[Arg0, Out].
+
+  move[Arg0, Arg1, Out] :- wxPickerBase:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxPickerBase:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxPickerBase:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxPickerBase:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxPickerBase:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  navigate[Arg0, Out] :- wxPickerBase:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxPickerBase:navigate[Arg0, Arg1, Out].
+
+  pageDown[Arg0, Out] :- wxPickerBase:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxPickerBase:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxPickerBase:parent_class[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxPickerBase:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxPickerBase:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxPickerBase:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  raise[Arg0, Out] :- wxPickerBase:raise[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxPickerBase:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxPickerBase:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxPickerBase:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxPickerBase:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxPickerBase:releaseMouse[Arg0, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxPickerBase:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxPickerBase:reparent[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxPickerBase:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxPickerBase:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxPickerBase:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxPickerBase:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxPickerBase:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxPickerBase:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxPickerBase:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxPickerBase:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxPickerBase:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxPickerBase:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxPickerBase:setCaret[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxPickerBase:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxPickerBase:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxPickerBase:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxPickerBase:setCursor[Arg0, Arg1, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxPickerBase:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxPickerBase:setDropTarget[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxPickerBase:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxPickerBase:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxPickerBase:setFocusFromKbd[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxPickerBase:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxPickerBase:setForegroundColour[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxPickerBase:setHelpText[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxPickerBase:setId[Arg0, Arg1, Out].
+
+  setInternalMargin[Arg0, Arg1, Out] :- wxPickerBase:setInternalMargin[Arg0, Arg1, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxPickerBase:setLabel[Arg0, Arg1, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxPickerBase:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxPickerBase:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxPickerBase:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxPickerBase:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxPickerBase:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxPickerBase:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxPickerBase:setPalette[Arg0, Arg1, Out].
+
+  setPickerCtrlGrowable[Arg0, Out] :- wxPickerBase:setPickerCtrlGrowable[Arg0, Out].
+
+  setPickerCtrlGrowable[Arg0, Arg1, Out] :- wxPickerBase:setPickerCtrlGrowable[Arg0, Arg1, Out].
+
+  setPickerCtrlProportion[Arg0, Arg1, Out] :- wxPickerBase:setPickerCtrlProportion[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxPickerBase:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxPickerBase:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxPickerBase:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxPickerBase:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxPickerBase:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxPickerBase:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxPickerBase:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxPickerBase:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxPickerBase:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxPickerBase:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxPickerBase:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxPickerBase:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxPickerBase:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxPickerBase:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxPickerBase:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setTextCtrlGrowable[Arg0, Out] :- wxPickerBase:setTextCtrlGrowable[Arg0, Out].
+
+  setTextCtrlGrowable[Arg0, Arg1, Out] :- wxPickerBase:setTextCtrlGrowable[Arg0, Arg1, Out].
+
+  setTextCtrlProportion[Arg0, Arg1, Out] :- wxPickerBase:setTextCtrlProportion[Arg0, Arg1, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxPickerBase:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxPickerBase:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxPickerBase:setTransparent[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxPickerBase:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxPickerBase:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxPickerBase:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxPickerBase:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxPickerBase:setWindowVariant[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxPickerBase:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxPickerBase:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxPickerBase:show[Arg0, Arg1, Out].
+
+  thaw[Arg0, Out] :- wxPickerBase:thaw[Arg0, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxPickerBase:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxPickerBase:transferDataToWindow[Arg0, Out].
+
+  update[Arg0, Out] :- wxPickerBase:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxPickerBase:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxPickerBase:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxPickerBase:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxPickerBase:warpPointer[Arg0, Arg1, Arg2, Out].
+
+}.

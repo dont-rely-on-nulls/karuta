@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_parse] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_parse, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    abstract[_, _].
+    abstract[_, _, _].
+    anno_from_term[_, _].
+    anno_to_term[_, _].
+    first_anno[_, _].
+    fold_anno[_, _, _, _].
+    format_error[_, _].
+    func_prec[_].
+    inop_prec[_, _].
+    map_anno[_, _, _].
+    mapfold_anno[_, _, _, _].
+    max_prec[_].
+    new_anno[_, _].
+    normalise[_, _].
+    parse[_, _].
+    parse_and_scan[_, _].
+    parse_exprs[_, _].
+    parse_form[_, _].
+    parse_term[_, _].
+    preop_prec[_, _].
+    tokens[_, _].
+    tokens[_, _, _].
+    type_inop_prec[_, _].
+    type_preop_prec[_, _].
+  }.
+
+  abstract[Arg0, Out] :- erl_parse:abstract[Arg0, Out].
+
+  abstract[Arg0, Arg1, Out] :- erl_parse:abstract[Arg0, Arg1, Out].
+
+  anno_from_term[Arg0, Out] :- erl_parse:anno_from_term[Arg0, Out].
+
+  anno_to_term[Arg0, Out] :- erl_parse:anno_to_term[Arg0, Out].
+
+  first_anno[Arg0, Out] :- erl_parse:first_anno[Arg0, Out].
+
+  fold_anno[Arg0, Arg1, Arg2, Out] :- erl_parse:fold_anno[Arg0, Arg1, Arg2, Out].
+
+  format_error[Arg0, Out] :- erl_parse:format_error[Arg0, Out].
+
+  func_prec[Out] :- erl_parse:func_prec[Out].
+
+  inop_prec[Arg0, Out] :- erl_parse:inop_prec[Arg0, Out].
+
+  map_anno[Arg0, Arg1, Out] :- erl_parse:map_anno[Arg0, Arg1, Out].
+
+  mapfold_anno[Arg0, Arg1, Arg2, Out] :- erl_parse:mapfold_anno[Arg0, Arg1, Arg2, Out].
+
+  max_prec[Out] :- erl_parse:max_prec[Out].
+
+  new_anno[Arg0, Out] :- erl_parse:new_anno[Arg0, Out].
+
+  normalise[Arg0, Out] :- erl_parse:normalise[Arg0, Out].
+
+  parse[Arg0, Out] :- erl_parse:parse[Arg0, Out].
+
+  parse_and_scan[Arg0, Out] :- erl_parse:parse_and_scan[Arg0, Out].
+
+  parse_exprs[Arg0, Out] :- erl_parse:parse_exprs[Arg0, Out].
+
+  parse_form[Arg0, Out] :- erl_parse:parse_form[Arg0, Out].
+
+  parse_term[Arg0, Out] :- erl_parse:parse_term[Arg0, Out].
+
+  preop_prec[Arg0, Out] :- erl_parse:preop_prec[Arg0, Out].
+
+  tokens[Arg0, Out] :- erl_parse:tokens[Arg0, Out].
+
+  tokens[Arg0, Arg1, Out] :- erl_parse:tokens[Arg0, Arg1, Out].
+
+  type_inop_prec[Arg0, Out] :- erl_parse:type_inop_prec[Arg0, Out].
+
+  type_preop_prec[Arg0, Out] :- erl_parse:type_preop_prec[Arg0, Out].
+
+}.

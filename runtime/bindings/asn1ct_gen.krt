@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1ct_gen] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1ct_gen, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    close_output_file[_].
+    complist_as_tuple[_, _].
+    conform_value[_, _, _].
+    constructed_suffix[_, _, _].
+    ct_gen_module[_, _].
+    def_to_tag[_, _].
+    emit[_, _].
+    gen_decode_constructed[_, _, _, _, _].
+    gen_encode_constructed[_, _, _, _, _].
+    get_constraint[_, _, _].
+    get_inner[_, _].
+    get_record_name_prefix[_, _].
+    index2suffix[_, _].
+    insert_once[_, _, _].
+    list2name[_, _].
+    list2rname[_, _].
+    mk_var[_, _].
+    named_bitstring_value[_, _, _].
+    open_output_file[_, _].
+    pgen[_, _, _, _].
+    prim_bif[_, _].
+    type[_, _].
+    un_hyphen_var[_, _].
+    unify_if_string[_, _].
+  }.
+
+  close_output_file[Out] :- asn1ct_gen:close_output_file[Out].
+
+  complist_as_tuple[Arg0, Out] :- asn1ct_gen:complist_as_tuple[Arg0, Out].
+
+  conform_value[Arg0, Arg1, Out] :- asn1ct_gen:conform_value[Arg0, Arg1, Out].
+
+  constructed_suffix[Arg0, Arg1, Out] :- asn1ct_gen:constructed_suffix[Arg0, Arg1, Out].
+
+  ct_gen_module[Arg0, Out] :- asn1ct_gen:ct_gen_module[Arg0, Out].
+
+  def_to_tag[Arg0, Out] :- asn1ct_gen:def_to_tag[Arg0, Out].
+
+  emit[Arg0, Out] :- asn1ct_gen:emit[Arg0, Out].
+
+  gen_decode_constructed[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_gen:gen_decode_constructed[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gen_encode_constructed[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_gen:gen_encode_constructed[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_constraint[Arg0, Arg1, Out] :- asn1ct_gen:get_constraint[Arg0, Arg1, Out].
+
+  get_inner[Arg0, Out] :- asn1ct_gen:get_inner[Arg0, Out].
+
+  get_record_name_prefix[Arg0, Out] :- asn1ct_gen:get_record_name_prefix[Arg0, Out].
+
+  index2suffix[Arg0, Out] :- asn1ct_gen:index2suffix[Arg0, Out].
+
+  insert_once[Arg0, Arg1, Out] :- asn1ct_gen:insert_once[Arg0, Arg1, Out].
+
+  list2name[Arg0, Out] :- asn1ct_gen:list2name[Arg0, Out].
+
+  list2rname[Arg0, Out] :- asn1ct_gen:list2rname[Arg0, Out].
+
+  mk_var[Arg0, Out] :- asn1ct_gen:mk_var[Arg0, Out].
+
+  named_bitstring_value[Arg0, Arg1, Out] :- asn1ct_gen:named_bitstring_value[Arg0, Arg1, Out].
+
+  open_output_file[Arg0, Out] :- asn1ct_gen:open_output_file[Arg0, Out].
+
+  pgen[Arg0, Arg1, Arg2, Out] :- asn1ct_gen:pgen[Arg0, Arg1, Arg2, Out].
+
+  prim_bif[Arg0, Out] :- asn1ct_gen:prim_bif[Arg0, Out].
+
+  type[Arg0, Out] :- asn1ct_gen:type[Arg0, Out].
+
+  un_hyphen_var[Arg0, Out] :- asn1ct_gen:un_hyphen_var[Arg0, Out].
+
+  unify_if_string[Arg0, Out] :- asn1ct_gen:unify_if_string[Arg0, Out].
+
+}.

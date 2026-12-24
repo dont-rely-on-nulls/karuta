@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edlin] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edlin, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    current_chars[_, _].
+    current_line[_, _].
+    edit_line[_, _, _].
+    edit_line1[_, _, _].
+    erase_inp[_, _].
+    erase_line[_].
+    init[_].
+    init[_, _].
+    keymap[_].
+    length_after[_, _].
+    length_before[_, _].
+    over_word[_, _, _, _].
+    prompt[_, _].
+    redraw_line[_, _].
+    start[_, _].
+    start[_, _, _].
+  }.
+
+  current_chars[Arg0, Out] :- edlin:current_chars[Arg0, Out].
+
+  current_line[Arg0, Out] :- edlin:current_line[Arg0, Out].
+
+  edit_line[Arg0, Arg1, Out] :- edlin:edit_line[Arg0, Arg1, Out].
+
+  edit_line1[Arg0, Arg1, Out] :- edlin:edit_line1[Arg0, Arg1, Out].
+
+  erase_inp[Arg0, Out] :- edlin:erase_inp[Arg0, Out].
+
+  erase_line[Out] :- edlin:erase_line[Out].
+
+  init[Out] :- edlin:init[Out].
+
+  init[Arg0, Out] :- edlin:init[Arg0, Out].
+
+  keymap[Out] :- edlin:keymap[Out].
+
+  length_after[Arg0, Out] :- edlin:length_after[Arg0, Out].
+
+  length_before[Arg0, Out] :- edlin:length_before[Arg0, Out].
+
+  over_word[Arg0, Arg1, Arg2, Out] :- edlin:over_word[Arg0, Arg1, Arg2, Out].
+
+  prompt[Arg0, Out] :- edlin:prompt[Arg0, Out].
+
+  redraw_line[Arg0, Out] :- edlin:redraw_line[Arg0, Out].
+
+  start[Arg0, Out] :- edlin:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- edlin:start[Arg0, Arg1, Out].
+
+}.

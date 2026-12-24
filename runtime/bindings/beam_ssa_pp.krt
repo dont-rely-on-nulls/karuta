@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_ssa_pp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_ssa_pp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    format_function[_, _].
+    format_instr[_, _].
+    format_type[_, _].
+    format_var[_, _].
+  }.
+
+  format_function[Arg0, Out] :- beam_ssa_pp:format_function[Arg0, Out].
+
+  format_instr[Arg0, Out] :- beam_ssa_pp:format_instr[Arg0, Out].
+
+  format_type[Arg0, Out] :- beam_ssa_pp:format_type[Arg0, Out].
+
+  format_var[Arg0, Out] :- beam_ssa_pp:format_var[Arg0, Out].
+
+}.

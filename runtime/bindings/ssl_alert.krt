@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_alert] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_alert, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    alert_format[_, _, _, _, _].
+    decode[_, _].
+    own_alert_format[_, _, _, _, _].
+    reason_code[_, _, _, _, _].
+  }.
+
+  alert_format[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_alert:alert_format[Arg0, Arg1, Arg2, Arg3, Out].
+
+  decode[Arg0, Out] :- ssl_alert:decode[Arg0, Out].
+
+  own_alert_format[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_alert:own_alert_format[Arg0, Arg1, Arg2, Arg3, Out].
+
+  reason_code[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_alert:reason_code[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

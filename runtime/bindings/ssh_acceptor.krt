@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_acceptor] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_acceptor, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    acceptor_init[_, _, _, _, _].
+    acceptor_loop[_, _, _, _, _, _, _].
+    listen[_, _, _].
+    number_of_connections[_, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _].
+    ssh_dbg_format[_, _, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+    start_link[_, _, _, _].
+  }.
+
+  acceptor_init[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_acceptor:acceptor_init[Arg0, Arg1, Arg2, Arg3, Out].
+
+  acceptor_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssh_acceptor:acceptor_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  listen[Arg0, Arg1, Out] :- ssh_acceptor:listen[Arg0, Arg1, Out].
+
+  number_of_connections[Arg0, Out] :- ssh_acceptor:number_of_connections[Arg0, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh_acceptor:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Out] :- ssh_acceptor:ssh_dbg_format[Arg0, Arg1, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Arg2, Out] :- ssh_acceptor:ssh_dbg_format[Arg0, Arg1, Arg2, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh_acceptor:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh_acceptor:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh_acceptor:ssh_dbg_trace_points[Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- ssh_acceptor:start_link[Arg0, Arg1, Arg2, Out].
+
+}.

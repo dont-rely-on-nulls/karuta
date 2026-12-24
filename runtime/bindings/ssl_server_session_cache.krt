@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_server_session_cache] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_server_session_cache, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    new_session_id[_, _].
+    register_session[_, _, _].
+    reuse_session[_, _, _].
+    start_link[_, _, _].
+    terminate[_, _, _].
+  }.
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ssl_server_session_cache:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ssl_server_session_cache:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ssl_server_session_cache:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ssl_server_session_cache:init[Arg0, Out].
+
+  new_session_id[Arg0, Out] :- ssl_server_session_cache:new_session_id[Arg0, Out].
+
+  register_session[Arg0, Arg1, Out] :- ssl_server_session_cache:register_session[Arg0, Arg1, Out].
+
+  reuse_session[Arg0, Arg1, Out] :- ssl_server_session_cache:reuse_session[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Out] :- ssl_server_session_cache:start_link[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- ssl_server_session_cache:terminate[Arg0, Arg1, Out].
+
+}.

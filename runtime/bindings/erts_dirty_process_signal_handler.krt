@@ -1,0 +1,12 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erts_dirty_process_signal_handler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erts_dirty_process_signal_handler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    start[_].
+  }.
+
+  start[Out] :- erts_dirty_process_signal_handler:start[Out].
+
+}.

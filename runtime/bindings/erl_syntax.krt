@@ -1,0 +1,885 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_syntax] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_syntax, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/syntax_tools-3.2.2.2/ebin"]] {
+    abstract[_, _].
+    add_ann[_, _, _].
+    add_postcomments[_, _, _].
+    add_precomments[_, _, _].
+    annotated_type[_, _, _].
+    annotated_type_body[_, _].
+    annotated_type_name[_, _].
+    application[_, _, _].
+    application[_, _, _, _].
+    application_arguments[_, _].
+    application_operator[_, _].
+    arity_qualifier[_, _, _].
+    arity_qualifier_argument[_, _].
+    arity_qualifier_body[_, _].
+    atom[_, _].
+    atom_literal[_, _].
+    atom_literal[_, _, _].
+    atom_name[_, _].
+    atom_value[_, _].
+    attribute[_, _].
+    attribute[_, _, _].
+    attribute_arguments[_, _].
+    attribute_name[_, _].
+    binary[_, _].
+    binary_comp[_, _, _].
+    binary_comp_body[_, _].
+    binary_comp_template[_, _].
+    binary_field[_, _].
+    binary_field[_, _, _].
+    binary_field[_, _, _, _].
+    binary_field_body[_, _].
+    binary_field_size[_, _].
+    binary_field_types[_, _].
+    binary_fields[_, _].
+    binary_generator[_, _, _].
+    binary_generator_body[_, _].
+    binary_generator_pattern[_, _].
+    bitstring_type[_, _, _].
+    bitstring_type_m[_, _].
+    bitstring_type_n[_, _].
+    block_expr[_, _].
+    block_expr_body[_, _].
+    case_expr[_, _, _].
+    case_expr_argument[_, _].
+    case_expr_clauses[_, _].
+    catch_expr[_, _].
+    catch_expr_body[_, _].
+    char[_, _].
+    char_literal[_, _].
+    char_literal[_, _, _].
+    char_value[_, _].
+    class_qualifier[_, _, _].
+    class_qualifier[_, _, _, _].
+    class_qualifier_argument[_, _].
+    class_qualifier_body[_, _].
+    class_qualifier_stacktrace[_, _].
+    clause[_, _, _].
+    clause[_, _, _, _].
+    clause_body[_, _].
+    clause_guard[_, _].
+    clause_patterns[_, _].
+    comment[_, _].
+    comment[_, _, _].
+    comment_padding[_, _].
+    comment_text[_, _].
+    compact_list[_, _].
+    concrete[_, _].
+    conjunction[_, _].
+    conjunction_body[_, _].
+    cons[_, _, _].
+    constrained_function_type[_, _, _].
+    constrained_function_type_argument[_, _].
+    constrained_function_type_body[_, _].
+    constraint[_, _, _].
+    constraint_argument[_, _].
+    constraint_body[_, _].
+    copy_ann[_, _, _].
+    copy_attrs[_, _, _].
+    copy_comments[_, _, _].
+    copy_pos[_, _, _].
+    data[_, _].
+    disjunction[_, _].
+    disjunction_body[_, _].
+    else_expr[_, _].
+    else_expr_clauses[_, _].
+    eof_marker[_].
+    error_marker[_, _].
+    error_marker_info[_, _].
+    flatten_form_list[_, _].
+    float[_, _].
+    float_literal[_, _].
+    float_value[_, _].
+    form_list[_, _].
+    form_list_elements[_, _].
+    fun_expr[_, _].
+    fun_expr_arity[_, _].
+    fun_expr_clauses[_, _].
+    fun_type[_].
+    function[_, _, _].
+    function_arity[_, _].
+    function_clauses[_, _].
+    function_name[_, _].
+    function_type[_, _].
+    function_type[_, _, _].
+    function_type_arguments[_, _].
+    function_type_return[_, _].
+    generator[_, _, _].
+    generator_body[_, _].
+    generator_pattern[_, _].
+    get_ann[_, _].
+    get_attrs[_, _].
+    get_pos[_, _].
+    get_postcomments[_, _].
+    get_precomments[_, _].
+    has_comments[_, _].
+    if_expr[_, _].
+    if_expr_clauses[_, _].
+    implicit_fun[_, _].
+    implicit_fun[_, _, _].
+    implicit_fun[_, _, _, _].
+    implicit_fun_name[_, _].
+    infix_expr[_, _, _, _].
+    infix_expr_left[_, _].
+    infix_expr_operator[_, _].
+    infix_expr_right[_, _].
+    integer[_, _].
+    integer_literal[_, _].
+    integer_range_type[_, _, _].
+    integer_range_type_high[_, _].
+    integer_range_type_low[_, _].
+    integer_value[_, _].
+    is_atom[_, _, _].
+    is_char[_, _, _].
+    is_form[_, _].
+    is_integer[_, _, _].
+    is_leaf[_, _].
+    is_list_skeleton[_, _].
+    is_literal[_, _].
+    is_proper_list[_, _].
+    is_string[_, _, _].
+    is_tree[_, _].
+    join_comments[_, _, _].
+    list[_, _].
+    list[_, _, _].
+    list_comp[_, _, _].
+    list_comp_body[_, _].
+    list_comp_template[_, _].
+    list_elements[_, _].
+    list_head[_, _].
+    list_length[_, _].
+    list_prefix[_, _].
+    list_suffix[_, _].
+    list_tail[_, _].
+    macro[_, _].
+    macro[_, _, _].
+    macro_arguments[_, _].
+    macro_name[_, _].
+    make_tree[_, _, _].
+    map_comp[_, _, _].
+    map_comp_body[_, _].
+    map_comp_template[_, _].
+    map_expr[_, _].
+    map_expr[_, _, _].
+    map_expr_argument[_, _].
+    map_expr_fields[_, _].
+    map_field_assoc[_, _, _].
+    map_field_assoc_name[_, _].
+    map_field_assoc_value[_, _].
+    map_field_exact[_, _, _].
+    map_field_exact_name[_, _].
+    map_field_exact_value[_, _].
+    map_generator[_, _, _].
+    map_generator_body[_, _].
+    map_generator_pattern[_, _].
+    map_type[_].
+    map_type[_, _].
+    map_type_assoc[_, _, _].
+    map_type_assoc_name[_, _].
+    map_type_assoc_value[_, _].
+    map_type_exact[_, _, _].
+    map_type_exact_name[_, _].
+    map_type_exact_value[_, _].
+    map_type_fields[_, _].
+    match_expr[_, _, _].
+    match_expr_body[_, _].
+    match_expr_pattern[_, _].
+    maybe_expr[_, _].
+    maybe_expr[_, _, _].
+    maybe_expr_body[_, _].
+    maybe_expr_else[_, _].
+    maybe_match_expr[_, _, _].
+    maybe_match_expr_body[_, _].
+    maybe_match_expr_pattern[_, _].
+    meta[_, _].
+    module_qualifier[_, _, _].
+    module_qualifier_argument[_, _].
+    module_qualifier_body[_, _].
+    named_fun_expr[_, _, _].
+    named_fun_expr_arity[_, _].
+    named_fun_expr_clauses[_, _].
+    named_fun_expr_name[_, _].
+    nil[_].
+    normalize_list[_, _].
+    operator[_, _].
+    operator_literal[_, _].
+    operator_name[_, _].
+    parentheses[_, _].
+    parentheses_body[_, _].
+    prefix_expr[_, _, _].
+    prefix_expr_argument[_, _].
+    prefix_expr_operator[_, _].
+    receive_expr[_, _].
+    receive_expr[_, _, _, _].
+    receive_expr_action[_, _].
+    receive_expr_clauses[_, _].
+    receive_expr_timeout[_, _].
+    record_access[_, _, _, _].
+    record_access_argument[_, _].
+    record_access_field[_, _].
+    record_access_type[_, _].
+    record_expr[_, _, _].
+    record_expr[_, _, _, _].
+    record_expr_argument[_, _].
+    record_expr_fields[_, _].
+    record_expr_type[_, _].
+    record_field[_, _].
+    record_field[_, _, _].
+    record_field_name[_, _].
+    record_field_value[_, _].
+    record_index_expr[_, _, _].
+    record_index_expr_field[_, _].
+    record_index_expr_type[_, _].
+    record_type[_, _, _].
+    record_type_field[_, _, _].
+    record_type_field_name[_, _].
+    record_type_field_type[_, _].
+    record_type_fields[_, _].
+    record_type_name[_, _].
+    remove_comments[_, _].
+    revert[_, _].
+    revert_forms[_, _].
+    set_ann[_, _, _].
+    set_attrs[_, _, _].
+    set_pos[_, _, _].
+    set_postcomments[_, _, _].
+    set_precomments[_, _, _].
+    size_qualifier[_, _, _].
+    size_qualifier_argument[_, _].
+    size_qualifier_body[_, _].
+    string[_, _].
+    string_literal[_, _].
+    string_literal[_, _, _].
+    string_value[_, _].
+    subtrees[_, _].
+    text[_, _].
+    text_string[_, _].
+    tree[_, _].
+    tree[_, _, _].
+    try_after_expr[_, _, _].
+    try_expr[_, _, _].
+    try_expr[_, _, _, _].
+    try_expr[_, _, _, _, _].
+    try_expr_after[_, _].
+    try_expr_body[_, _].
+    try_expr_clauses[_, _].
+    try_expr_handlers[_, _].
+    tuple[_, _].
+    tuple_elements[_, _].
+    tuple_size[_, _].
+    tuple_type[_].
+    tuple_type[_, _].
+    tuple_type_elements[_, _].
+    type[_, _].
+    type_application[_, _, _].
+    type_application[_, _, _, _].
+    type_application_arguments[_, _].
+    type_application_name[_, _].
+    type_union[_, _].
+    type_union_types[_, _].
+    typed_record_field[_, _, _].
+    typed_record_field_body[_, _].
+    typed_record_field_type[_, _].
+    underscore[_].
+    update_tree[_, _, _].
+    user_type_application[_, _, _].
+    user_type_application_arguments[_, _].
+    user_type_application_name[_, _].
+    variable[_, _].
+    variable_literal[_, _].
+    variable_name[_, _].
+    warning_marker[_, _].
+    warning_marker_info[_, _].
+  }.
+
+  abstract[Arg0, Out] :- erl_syntax:abstract[Arg0, Out].
+
+  add_ann[Arg0, Arg1, Out] :- erl_syntax:add_ann[Arg0, Arg1, Out].
+
+  add_postcomments[Arg0, Arg1, Out] :- erl_syntax:add_postcomments[Arg0, Arg1, Out].
+
+  add_precomments[Arg0, Arg1, Out] :- erl_syntax:add_precomments[Arg0, Arg1, Out].
+
+  annotated_type[Arg0, Arg1, Out] :- erl_syntax:annotated_type[Arg0, Arg1, Out].
+
+  annotated_type_body[Arg0, Out] :- erl_syntax:annotated_type_body[Arg0, Out].
+
+  annotated_type_name[Arg0, Out] :- erl_syntax:annotated_type_name[Arg0, Out].
+
+  application[Arg0, Arg1, Out] :- erl_syntax:application[Arg0, Arg1, Out].
+
+  application[Arg0, Arg1, Arg2, Out] :- erl_syntax:application[Arg0, Arg1, Arg2, Out].
+
+  application_arguments[Arg0, Out] :- erl_syntax:application_arguments[Arg0, Out].
+
+  application_operator[Arg0, Out] :- erl_syntax:application_operator[Arg0, Out].
+
+  arity_qualifier[Arg0, Arg1, Out] :- erl_syntax:arity_qualifier[Arg0, Arg1, Out].
+
+  arity_qualifier_argument[Arg0, Out] :- erl_syntax:arity_qualifier_argument[Arg0, Out].
+
+  arity_qualifier_body[Arg0, Out] :- erl_syntax:arity_qualifier_body[Arg0, Out].
+
+  atom[Arg0, Out] :- erl_syntax:atom[Arg0, Out].
+
+  atom_literal[Arg0, Out] :- erl_syntax:atom_literal[Arg0, Out].
+
+  atom_literal[Arg0, Arg1, Out] :- erl_syntax:atom_literal[Arg0, Arg1, Out].
+
+  atom_name[Arg0, Out] :- erl_syntax:atom_name[Arg0, Out].
+
+  atom_value[Arg0, Out] :- erl_syntax:atom_value[Arg0, Out].
+
+  attribute[Arg0, Out] :- erl_syntax:attribute[Arg0, Out].
+
+  attribute[Arg0, Arg1, Out] :- erl_syntax:attribute[Arg0, Arg1, Out].
+
+  attribute_arguments[Arg0, Out] :- erl_syntax:attribute_arguments[Arg0, Out].
+
+  attribute_name[Arg0, Out] :- erl_syntax:attribute_name[Arg0, Out].
+
+  binary[Arg0, Out] :- erl_syntax:binary[Arg0, Out].
+
+  binary_comp[Arg0, Arg1, Out] :- erl_syntax:binary_comp[Arg0, Arg1, Out].
+
+  binary_comp_body[Arg0, Out] :- erl_syntax:binary_comp_body[Arg0, Out].
+
+  binary_comp_template[Arg0, Out] :- erl_syntax:binary_comp_template[Arg0, Out].
+
+  binary_field[Arg0, Out] :- erl_syntax:binary_field[Arg0, Out].
+
+  binary_field[Arg0, Arg1, Out] :- erl_syntax:binary_field[Arg0, Arg1, Out].
+
+  binary_field[Arg0, Arg1, Arg2, Out] :- erl_syntax:binary_field[Arg0, Arg1, Arg2, Out].
+
+  binary_field_body[Arg0, Out] :- erl_syntax:binary_field_body[Arg0, Out].
+
+  binary_field_size[Arg0, Out] :- erl_syntax:binary_field_size[Arg0, Out].
+
+  binary_field_types[Arg0, Out] :- erl_syntax:binary_field_types[Arg0, Out].
+
+  binary_fields[Arg0, Out] :- erl_syntax:binary_fields[Arg0, Out].
+
+  binary_generator[Arg0, Arg1, Out] :- erl_syntax:binary_generator[Arg0, Arg1, Out].
+
+  binary_generator_body[Arg0, Out] :- erl_syntax:binary_generator_body[Arg0, Out].
+
+  binary_generator_pattern[Arg0, Out] :- erl_syntax:binary_generator_pattern[Arg0, Out].
+
+  bitstring_type[Arg0, Arg1, Out] :- erl_syntax:bitstring_type[Arg0, Arg1, Out].
+
+  bitstring_type_m[Arg0, Out] :- erl_syntax:bitstring_type_m[Arg0, Out].
+
+  bitstring_type_n[Arg0, Out] :- erl_syntax:bitstring_type_n[Arg0, Out].
+
+  block_expr[Arg0, Out] :- erl_syntax:block_expr[Arg0, Out].
+
+  block_expr_body[Arg0, Out] :- erl_syntax:block_expr_body[Arg0, Out].
+
+  case_expr[Arg0, Arg1, Out] :- erl_syntax:case_expr[Arg0, Arg1, Out].
+
+  case_expr_argument[Arg0, Out] :- erl_syntax:case_expr_argument[Arg0, Out].
+
+  case_expr_clauses[Arg0, Out] :- erl_syntax:case_expr_clauses[Arg0, Out].
+
+  catch_expr[Arg0, Out] :- erl_syntax:catch_expr[Arg0, Out].
+
+  catch_expr_body[Arg0, Out] :- erl_syntax:catch_expr_body[Arg0, Out].
+
+  char[Arg0, Out] :- erl_syntax:char[Arg0, Out].
+
+  char_literal[Arg0, Out] :- erl_syntax:char_literal[Arg0, Out].
+
+  char_literal[Arg0, Arg1, Out] :- erl_syntax:char_literal[Arg0, Arg1, Out].
+
+  char_value[Arg0, Out] :- erl_syntax:char_value[Arg0, Out].
+
+  class_qualifier[Arg0, Arg1, Out] :- erl_syntax:class_qualifier[Arg0, Arg1, Out].
+
+  class_qualifier[Arg0, Arg1, Arg2, Out] :- erl_syntax:class_qualifier[Arg0, Arg1, Arg2, Out].
+
+  class_qualifier_argument[Arg0, Out] :- erl_syntax:class_qualifier_argument[Arg0, Out].
+
+  class_qualifier_body[Arg0, Out] :- erl_syntax:class_qualifier_body[Arg0, Out].
+
+  class_qualifier_stacktrace[Arg0, Out] :- erl_syntax:class_qualifier_stacktrace[Arg0, Out].
+
+  clause[Arg0, Arg1, Out] :- erl_syntax:clause[Arg0, Arg1, Out].
+
+  clause[Arg0, Arg1, Arg2, Out] :- erl_syntax:clause[Arg0, Arg1, Arg2, Out].
+
+  clause_body[Arg0, Out] :- erl_syntax:clause_body[Arg0, Out].
+
+  clause_guard[Arg0, Out] :- erl_syntax:clause_guard[Arg0, Out].
+
+  clause_patterns[Arg0, Out] :- erl_syntax:clause_patterns[Arg0, Out].
+
+  comment[Arg0, Out] :- erl_syntax:comment[Arg0, Out].
+
+  comment[Arg0, Arg1, Out] :- erl_syntax:comment[Arg0, Arg1, Out].
+
+  comment_padding[Arg0, Out] :- erl_syntax:comment_padding[Arg0, Out].
+
+  comment_text[Arg0, Out] :- erl_syntax:comment_text[Arg0, Out].
+
+  compact_list[Arg0, Out] :- erl_syntax:compact_list[Arg0, Out].
+
+  concrete[Arg0, Out] :- erl_syntax:concrete[Arg0, Out].
+
+  conjunction[Arg0, Out] :- erl_syntax:conjunction[Arg0, Out].
+
+  conjunction_body[Arg0, Out] :- erl_syntax:conjunction_body[Arg0, Out].
+
+  cons[Arg0, Arg1, Out] :- erl_syntax:cons[Arg0, Arg1, Out].
+
+  constrained_function_type[Arg0, Arg1, Out] :- erl_syntax:constrained_function_type[Arg0, Arg1, Out].
+
+  constrained_function_type_argument[Arg0, Out] :- erl_syntax:constrained_function_type_argument[Arg0, Out].
+
+  constrained_function_type_body[Arg0, Out] :- erl_syntax:constrained_function_type_body[Arg0, Out].
+
+  constraint[Arg0, Arg1, Out] :- erl_syntax:constraint[Arg0, Arg1, Out].
+
+  constraint_argument[Arg0, Out] :- erl_syntax:constraint_argument[Arg0, Out].
+
+  constraint_body[Arg0, Out] :- erl_syntax:constraint_body[Arg0, Out].
+
+  copy_ann[Arg0, Arg1, Out] :- erl_syntax:copy_ann[Arg0, Arg1, Out].
+
+  copy_attrs[Arg0, Arg1, Out] :- erl_syntax:copy_attrs[Arg0, Arg1, Out].
+
+  copy_comments[Arg0, Arg1, Out] :- erl_syntax:copy_comments[Arg0, Arg1, Out].
+
+  copy_pos[Arg0, Arg1, Out] :- erl_syntax:copy_pos[Arg0, Arg1, Out].
+
+  data[Arg0, Out] :- erl_syntax:data[Arg0, Out].
+
+  disjunction[Arg0, Out] :- erl_syntax:disjunction[Arg0, Out].
+
+  disjunction_body[Arg0, Out] :- erl_syntax:disjunction_body[Arg0, Out].
+
+  else_expr[Arg0, Out] :- erl_syntax:else_expr[Arg0, Out].
+
+  else_expr_clauses[Arg0, Out] :- erl_syntax:else_expr_clauses[Arg0, Out].
+
+  eof_marker[Out] :- erl_syntax:eof_marker[Out].
+
+  error_marker[Arg0, Out] :- erl_syntax:error_marker[Arg0, Out].
+
+  error_marker_info[Arg0, Out] :- erl_syntax:error_marker_info[Arg0, Out].
+
+  flatten_form_list[Arg0, Out] :- erl_syntax:flatten_form_list[Arg0, Out].
+
+  float[Arg0, Out] :- erl_syntax:float[Arg0, Out].
+
+  float_literal[Arg0, Out] :- erl_syntax:float_literal[Arg0, Out].
+
+  float_value[Arg0, Out] :- erl_syntax:float_value[Arg0, Out].
+
+  form_list[Arg0, Out] :- erl_syntax:form_list[Arg0, Out].
+
+  form_list_elements[Arg0, Out] :- erl_syntax:form_list_elements[Arg0, Out].
+
+  fun_expr[Arg0, Out] :- erl_syntax:fun_expr[Arg0, Out].
+
+  fun_expr_arity[Arg0, Out] :- erl_syntax:fun_expr_arity[Arg0, Out].
+
+  fun_expr_clauses[Arg0, Out] :- erl_syntax:fun_expr_clauses[Arg0, Out].
+
+  fun_type[Out] :- erl_syntax:fun_type[Out].
+
+  function[Arg0, Arg1, Out] :- erl_syntax:function[Arg0, Arg1, Out].
+
+  function_arity[Arg0, Out] :- erl_syntax:function_arity[Arg0, Out].
+
+  function_clauses[Arg0, Out] :- erl_syntax:function_clauses[Arg0, Out].
+
+  function_name[Arg0, Out] :- erl_syntax:function_name[Arg0, Out].
+
+  function_type[Arg0, Out] :- erl_syntax:function_type[Arg0, Out].
+
+  function_type[Arg0, Arg1, Out] :- erl_syntax:function_type[Arg0, Arg1, Out].
+
+  function_type_arguments[Arg0, Out] :- erl_syntax:function_type_arguments[Arg0, Out].
+
+  function_type_return[Arg0, Out] :- erl_syntax:function_type_return[Arg0, Out].
+
+  generator[Arg0, Arg1, Out] :- erl_syntax:generator[Arg0, Arg1, Out].
+
+  generator_body[Arg0, Out] :- erl_syntax:generator_body[Arg0, Out].
+
+  generator_pattern[Arg0, Out] :- erl_syntax:generator_pattern[Arg0, Out].
+
+  get_ann[Arg0, Out] :- erl_syntax:get_ann[Arg0, Out].
+
+  get_attrs[Arg0, Out] :- erl_syntax:get_attrs[Arg0, Out].
+
+  get_pos[Arg0, Out] :- erl_syntax:get_pos[Arg0, Out].
+
+  get_postcomments[Arg0, Out] :- erl_syntax:get_postcomments[Arg0, Out].
+
+  get_precomments[Arg0, Out] :- erl_syntax:get_precomments[Arg0, Out].
+
+  has_comments[Arg0, Out] :- erl_syntax:has_comments[Arg0, Out].
+
+  if_expr[Arg0, Out] :- erl_syntax:if_expr[Arg0, Out].
+
+  if_expr_clauses[Arg0, Out] :- erl_syntax:if_expr_clauses[Arg0, Out].
+
+  implicit_fun[Arg0, Out] :- erl_syntax:implicit_fun[Arg0, Out].
+
+  implicit_fun[Arg0, Arg1, Out] :- erl_syntax:implicit_fun[Arg0, Arg1, Out].
+
+  implicit_fun[Arg0, Arg1, Arg2, Out] :- erl_syntax:implicit_fun[Arg0, Arg1, Arg2, Out].
+
+  implicit_fun_name[Arg0, Out] :- erl_syntax:implicit_fun_name[Arg0, Out].
+
+  infix_expr[Arg0, Arg1, Arg2, Out] :- erl_syntax:infix_expr[Arg0, Arg1, Arg2, Out].
+
+  infix_expr_left[Arg0, Out] :- erl_syntax:infix_expr_left[Arg0, Out].
+
+  infix_expr_operator[Arg0, Out] :- erl_syntax:infix_expr_operator[Arg0, Out].
+
+  infix_expr_right[Arg0, Out] :- erl_syntax:infix_expr_right[Arg0, Out].
+
+  integer[Arg0, Out] :- erl_syntax:integer[Arg0, Out].
+
+  integer_literal[Arg0, Out] :- erl_syntax:integer_literal[Arg0, Out].
+
+  integer_range_type[Arg0, Arg1, Out] :- erl_syntax:integer_range_type[Arg0, Arg1, Out].
+
+  integer_range_type_high[Arg0, Out] :- erl_syntax:integer_range_type_high[Arg0, Out].
+
+  integer_range_type_low[Arg0, Out] :- erl_syntax:integer_range_type_low[Arg0, Out].
+
+  integer_value[Arg0, Out] :- erl_syntax:integer_value[Arg0, Out].
+
+  is_atom[Arg0, Arg1, Out] :- erl_syntax:is_atom[Arg0, Arg1, Out].
+
+  is_char[Arg0, Arg1, Out] :- erl_syntax:is_char[Arg0, Arg1, Out].
+
+  is_form[Arg0, Out] :- erl_syntax:is_form[Arg0, Out].
+
+  is_integer[Arg0, Arg1, Out] :- erl_syntax:is_integer[Arg0, Arg1, Out].
+
+  is_leaf[Arg0, Out] :- erl_syntax:is_leaf[Arg0, Out].
+
+  is_list_skeleton[Arg0, Out] :- erl_syntax:is_list_skeleton[Arg0, Out].
+
+  is_literal[Arg0, Out] :- erl_syntax:is_literal[Arg0, Out].
+
+  is_proper_list[Arg0, Out] :- erl_syntax:is_proper_list[Arg0, Out].
+
+  is_string[Arg0, Arg1, Out] :- erl_syntax:is_string[Arg0, Arg1, Out].
+
+  is_tree[Arg0, Out] :- erl_syntax:is_tree[Arg0, Out].
+
+  join_comments[Arg0, Arg1, Out] :- erl_syntax:join_comments[Arg0, Arg1, Out].
+
+  list[Arg0, Out] :- erl_syntax:list[Arg0, Out].
+
+  list[Arg0, Arg1, Out] :- erl_syntax:list[Arg0, Arg1, Out].
+
+  list_comp[Arg0, Arg1, Out] :- erl_syntax:list_comp[Arg0, Arg1, Out].
+
+  list_comp_body[Arg0, Out] :- erl_syntax:list_comp_body[Arg0, Out].
+
+  list_comp_template[Arg0, Out] :- erl_syntax:list_comp_template[Arg0, Out].
+
+  list_elements[Arg0, Out] :- erl_syntax:list_elements[Arg0, Out].
+
+  list_head[Arg0, Out] :- erl_syntax:list_head[Arg0, Out].
+
+  list_length[Arg0, Out] :- erl_syntax:list_length[Arg0, Out].
+
+  list_prefix[Arg0, Out] :- erl_syntax:list_prefix[Arg0, Out].
+
+  list_suffix[Arg0, Out] :- erl_syntax:list_suffix[Arg0, Out].
+
+  list_tail[Arg0, Out] :- erl_syntax:list_tail[Arg0, Out].
+
+  macro[Arg0, Out] :- erl_syntax:macro[Arg0, Out].
+
+  macro[Arg0, Arg1, Out] :- erl_syntax:macro[Arg0, Arg1, Out].
+
+  macro_arguments[Arg0, Out] :- erl_syntax:macro_arguments[Arg0, Out].
+
+  macro_name[Arg0, Out] :- erl_syntax:macro_name[Arg0, Out].
+
+  make_tree[Arg0, Arg1, Out] :- erl_syntax:make_tree[Arg0, Arg1, Out].
+
+  map_comp[Arg0, Arg1, Out] :- erl_syntax:map_comp[Arg0, Arg1, Out].
+
+  map_comp_body[Arg0, Out] :- erl_syntax:map_comp_body[Arg0, Out].
+
+  map_comp_template[Arg0, Out] :- erl_syntax:map_comp_template[Arg0, Out].
+
+  map_expr[Arg0, Out] :- erl_syntax:map_expr[Arg0, Out].
+
+  map_expr[Arg0, Arg1, Out] :- erl_syntax:map_expr[Arg0, Arg1, Out].
+
+  map_expr_argument[Arg0, Out] :- erl_syntax:map_expr_argument[Arg0, Out].
+
+  map_expr_fields[Arg0, Out] :- erl_syntax:map_expr_fields[Arg0, Out].
+
+  map_field_assoc[Arg0, Arg1, Out] :- erl_syntax:map_field_assoc[Arg0, Arg1, Out].
+
+  map_field_assoc_name[Arg0, Out] :- erl_syntax:map_field_assoc_name[Arg0, Out].
+
+  map_field_assoc_value[Arg0, Out] :- erl_syntax:map_field_assoc_value[Arg0, Out].
+
+  map_field_exact[Arg0, Arg1, Out] :- erl_syntax:map_field_exact[Arg0, Arg1, Out].
+
+  map_field_exact_name[Arg0, Out] :- erl_syntax:map_field_exact_name[Arg0, Out].
+
+  map_field_exact_value[Arg0, Out] :- erl_syntax:map_field_exact_value[Arg0, Out].
+
+  map_generator[Arg0, Arg1, Out] :- erl_syntax:map_generator[Arg0, Arg1, Out].
+
+  map_generator_body[Arg0, Out] :- erl_syntax:map_generator_body[Arg0, Out].
+
+  map_generator_pattern[Arg0, Out] :- erl_syntax:map_generator_pattern[Arg0, Out].
+
+  map_type[Out] :- erl_syntax:map_type[Out].
+
+  map_type[Arg0, Out] :- erl_syntax:map_type[Arg0, Out].
+
+  map_type_assoc[Arg0, Arg1, Out] :- erl_syntax:map_type_assoc[Arg0, Arg1, Out].
+
+  map_type_assoc_name[Arg0, Out] :- erl_syntax:map_type_assoc_name[Arg0, Out].
+
+  map_type_assoc_value[Arg0, Out] :- erl_syntax:map_type_assoc_value[Arg0, Out].
+
+  map_type_exact[Arg0, Arg1, Out] :- erl_syntax:map_type_exact[Arg0, Arg1, Out].
+
+  map_type_exact_name[Arg0, Out] :- erl_syntax:map_type_exact_name[Arg0, Out].
+
+  map_type_exact_value[Arg0, Out] :- erl_syntax:map_type_exact_value[Arg0, Out].
+
+  map_type_fields[Arg0, Out] :- erl_syntax:map_type_fields[Arg0, Out].
+
+  match_expr[Arg0, Arg1, Out] :- erl_syntax:match_expr[Arg0, Arg1, Out].
+
+  match_expr_body[Arg0, Out] :- erl_syntax:match_expr_body[Arg0, Out].
+
+  match_expr_pattern[Arg0, Out] :- erl_syntax:match_expr_pattern[Arg0, Out].
+
+  maybe_expr[Arg0, Out] :- erl_syntax:maybe_expr[Arg0, Out].
+
+  maybe_expr[Arg0, Arg1, Out] :- erl_syntax:maybe_expr[Arg0, Arg1, Out].
+
+  maybe_expr_body[Arg0, Out] :- erl_syntax:maybe_expr_body[Arg0, Out].
+
+  maybe_expr_else[Arg0, Out] :- erl_syntax:maybe_expr_else[Arg0, Out].
+
+  maybe_match_expr[Arg0, Arg1, Out] :- erl_syntax:maybe_match_expr[Arg0, Arg1, Out].
+
+  maybe_match_expr_body[Arg0, Out] :- erl_syntax:maybe_match_expr_body[Arg0, Out].
+
+  maybe_match_expr_pattern[Arg0, Out] :- erl_syntax:maybe_match_expr_pattern[Arg0, Out].
+
+  meta[Arg0, Out] :- erl_syntax:meta[Arg0, Out].
+
+  module_qualifier[Arg0, Arg1, Out] :- erl_syntax:module_qualifier[Arg0, Arg1, Out].
+
+  module_qualifier_argument[Arg0, Out] :- erl_syntax:module_qualifier_argument[Arg0, Out].
+
+  module_qualifier_body[Arg0, Out] :- erl_syntax:module_qualifier_body[Arg0, Out].
+
+  named_fun_expr[Arg0, Arg1, Out] :- erl_syntax:named_fun_expr[Arg0, Arg1, Out].
+
+  named_fun_expr_arity[Arg0, Out] :- erl_syntax:named_fun_expr_arity[Arg0, Out].
+
+  named_fun_expr_clauses[Arg0, Out] :- erl_syntax:named_fun_expr_clauses[Arg0, Out].
+
+  named_fun_expr_name[Arg0, Out] :- erl_syntax:named_fun_expr_name[Arg0, Out].
+
+  nil[Out] :- erl_syntax:nil[Out].
+
+  normalize_list[Arg0, Out] :- erl_syntax:normalize_list[Arg0, Out].
+
+  operator[Arg0, Out] :- erl_syntax:operator[Arg0, Out].
+
+  operator_literal[Arg0, Out] :- erl_syntax:operator_literal[Arg0, Out].
+
+  operator_name[Arg0, Out] :- erl_syntax:operator_name[Arg0, Out].
+
+  parentheses[Arg0, Out] :- erl_syntax:parentheses[Arg0, Out].
+
+  parentheses_body[Arg0, Out] :- erl_syntax:parentheses_body[Arg0, Out].
+
+  prefix_expr[Arg0, Arg1, Out] :- erl_syntax:prefix_expr[Arg0, Arg1, Out].
+
+  prefix_expr_argument[Arg0, Out] :- erl_syntax:prefix_expr_argument[Arg0, Out].
+
+  prefix_expr_operator[Arg0, Out] :- erl_syntax:prefix_expr_operator[Arg0, Out].
+
+  receive_expr[Arg0, Out] :- erl_syntax:receive_expr[Arg0, Out].
+
+  receive_expr[Arg0, Arg1, Arg2, Out] :- erl_syntax:receive_expr[Arg0, Arg1, Arg2, Out].
+
+  receive_expr_action[Arg0, Out] :- erl_syntax:receive_expr_action[Arg0, Out].
+
+  receive_expr_clauses[Arg0, Out] :- erl_syntax:receive_expr_clauses[Arg0, Out].
+
+  receive_expr_timeout[Arg0, Out] :- erl_syntax:receive_expr_timeout[Arg0, Out].
+
+  record_access[Arg0, Arg1, Arg2, Out] :- erl_syntax:record_access[Arg0, Arg1, Arg2, Out].
+
+  record_access_argument[Arg0, Out] :- erl_syntax:record_access_argument[Arg0, Out].
+
+  record_access_field[Arg0, Out] :- erl_syntax:record_access_field[Arg0, Out].
+
+  record_access_type[Arg0, Out] :- erl_syntax:record_access_type[Arg0, Out].
+
+  record_expr[Arg0, Arg1, Out] :- erl_syntax:record_expr[Arg0, Arg1, Out].
+
+  record_expr[Arg0, Arg1, Arg2, Out] :- erl_syntax:record_expr[Arg0, Arg1, Arg2, Out].
+
+  record_expr_argument[Arg0, Out] :- erl_syntax:record_expr_argument[Arg0, Out].
+
+  record_expr_fields[Arg0, Out] :- erl_syntax:record_expr_fields[Arg0, Out].
+
+  record_expr_type[Arg0, Out] :- erl_syntax:record_expr_type[Arg0, Out].
+
+  record_field[Arg0, Out] :- erl_syntax:record_field[Arg0, Out].
+
+  record_field[Arg0, Arg1, Out] :- erl_syntax:record_field[Arg0, Arg1, Out].
+
+  record_field_name[Arg0, Out] :- erl_syntax:record_field_name[Arg0, Out].
+
+  record_field_value[Arg0, Out] :- erl_syntax:record_field_value[Arg0, Out].
+
+  record_index_expr[Arg0, Arg1, Out] :- erl_syntax:record_index_expr[Arg0, Arg1, Out].
+
+  record_index_expr_field[Arg0, Out] :- erl_syntax:record_index_expr_field[Arg0, Out].
+
+  record_index_expr_type[Arg0, Out] :- erl_syntax:record_index_expr_type[Arg0, Out].
+
+  record_type[Arg0, Arg1, Out] :- erl_syntax:record_type[Arg0, Arg1, Out].
+
+  record_type_field[Arg0, Arg1, Out] :- erl_syntax:record_type_field[Arg0, Arg1, Out].
+
+  record_type_field_name[Arg0, Out] :- erl_syntax:record_type_field_name[Arg0, Out].
+
+  record_type_field_type[Arg0, Out] :- erl_syntax:record_type_field_type[Arg0, Out].
+
+  record_type_fields[Arg0, Out] :- erl_syntax:record_type_fields[Arg0, Out].
+
+  record_type_name[Arg0, Out] :- erl_syntax:record_type_name[Arg0, Out].
+
+  remove_comments[Arg0, Out] :- erl_syntax:remove_comments[Arg0, Out].
+
+  revert[Arg0, Out] :- erl_syntax:revert[Arg0, Out].
+
+  revert_forms[Arg0, Out] :- erl_syntax:revert_forms[Arg0, Out].
+
+  set_ann[Arg0, Arg1, Out] :- erl_syntax:set_ann[Arg0, Arg1, Out].
+
+  set_attrs[Arg0, Arg1, Out] :- erl_syntax:set_attrs[Arg0, Arg1, Out].
+
+  set_pos[Arg0, Arg1, Out] :- erl_syntax:set_pos[Arg0, Arg1, Out].
+
+  set_postcomments[Arg0, Arg1, Out] :- erl_syntax:set_postcomments[Arg0, Arg1, Out].
+
+  set_precomments[Arg0, Arg1, Out] :- erl_syntax:set_precomments[Arg0, Arg1, Out].
+
+  size_qualifier[Arg0, Arg1, Out] :- erl_syntax:size_qualifier[Arg0, Arg1, Out].
+
+  size_qualifier_argument[Arg0, Out] :- erl_syntax:size_qualifier_argument[Arg0, Out].
+
+  size_qualifier_body[Arg0, Out] :- erl_syntax:size_qualifier_body[Arg0, Out].
+
+  string[Arg0, Out] :- erl_syntax:string[Arg0, Out].
+
+  string_literal[Arg0, Out] :- erl_syntax:string_literal[Arg0, Out].
+
+  string_literal[Arg0, Arg1, Out] :- erl_syntax:string_literal[Arg0, Arg1, Out].
+
+  string_value[Arg0, Out] :- erl_syntax:string_value[Arg0, Out].
+
+  subtrees[Arg0, Out] :- erl_syntax:subtrees[Arg0, Out].
+
+  text[Arg0, Out] :- erl_syntax:text[Arg0, Out].
+
+  text_string[Arg0, Out] :- erl_syntax:text_string[Arg0, Out].
+
+  tree[Arg0, Out] :- erl_syntax:tree[Arg0, Out].
+
+  tree[Arg0, Arg1, Out] :- erl_syntax:tree[Arg0, Arg1, Out].
+
+  try_after_expr[Arg0, Arg1, Out] :- erl_syntax:try_after_expr[Arg0, Arg1, Out].
+
+  try_expr[Arg0, Arg1, Out] :- erl_syntax:try_expr[Arg0, Arg1, Out].
+
+  try_expr[Arg0, Arg1, Arg2, Out] :- erl_syntax:try_expr[Arg0, Arg1, Arg2, Out].
+
+  try_expr[Arg0, Arg1, Arg2, Arg3, Out] :- erl_syntax:try_expr[Arg0, Arg1, Arg2, Arg3, Out].
+
+  try_expr_after[Arg0, Out] :- erl_syntax:try_expr_after[Arg0, Out].
+
+  try_expr_body[Arg0, Out] :- erl_syntax:try_expr_body[Arg0, Out].
+
+  try_expr_clauses[Arg0, Out] :- erl_syntax:try_expr_clauses[Arg0, Out].
+
+  try_expr_handlers[Arg0, Out] :- erl_syntax:try_expr_handlers[Arg0, Out].
+
+  tuple[Arg0, Out] :- erl_syntax:tuple[Arg0, Out].
+
+  tuple_elements[Arg0, Out] :- erl_syntax:tuple_elements[Arg0, Out].
+
+  tuple_size[Arg0, Out] :- erl_syntax:tuple_size[Arg0, Out].
+
+  tuple_type[Out] :- erl_syntax:tuple_type[Out].
+
+  tuple_type[Arg0, Out] :- erl_syntax:tuple_type[Arg0, Out].
+
+  tuple_type_elements[Arg0, Out] :- erl_syntax:tuple_type_elements[Arg0, Out].
+
+  type[Arg0, Out] :- erl_syntax:type[Arg0, Out].
+
+  type_application[Arg0, Arg1, Out] :- erl_syntax:type_application[Arg0, Arg1, Out].
+
+  type_application[Arg0, Arg1, Arg2, Out] :- erl_syntax:type_application[Arg0, Arg1, Arg2, Out].
+
+  type_application_arguments[Arg0, Out] :- erl_syntax:type_application_arguments[Arg0, Out].
+
+  type_application_name[Arg0, Out] :- erl_syntax:type_application_name[Arg0, Out].
+
+  type_union[Arg0, Out] :- erl_syntax:type_union[Arg0, Out].
+
+  type_union_types[Arg0, Out] :- erl_syntax:type_union_types[Arg0, Out].
+
+  typed_record_field[Arg0, Arg1, Out] :- erl_syntax:typed_record_field[Arg0, Arg1, Out].
+
+  typed_record_field_body[Arg0, Out] :- erl_syntax:typed_record_field_body[Arg0, Out].
+
+  typed_record_field_type[Arg0, Out] :- erl_syntax:typed_record_field_type[Arg0, Out].
+
+  underscore[Out] :- erl_syntax:underscore[Out].
+
+  update_tree[Arg0, Arg1, Out] :- erl_syntax:update_tree[Arg0, Arg1, Out].
+
+  user_type_application[Arg0, Arg1, Out] :- erl_syntax:user_type_application[Arg0, Arg1, Out].
+
+  user_type_application_arguments[Arg0, Out] :- erl_syntax:user_type_application_arguments[Arg0, Out].
+
+  user_type_application_name[Arg0, Out] :- erl_syntax:user_type_application_name[Arg0, Out].
+
+  variable[Arg0, Out] :- erl_syntax:variable[Arg0, Out].
+
+  variable_literal[Arg0, Out] :- erl_syntax:variable_literal[Arg0, Out].
+
+  variable_name[Arg0, Out] :- erl_syntax:variable_name[Arg0, Out].
+
+  warning_marker[Arg0, Out] :- erl_syntax:warning_marker[Arg0, Out].
+
+  warning_marker_info[Arg0, Out] :- erl_syntax:warning_marker_info[Arg0, Out].
+
+}.

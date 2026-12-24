@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_sftpd_file] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_sftpd_file, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    close[_, _, _].
+    del_dir[_, _, _].
+    delete[_, _, _].
+    get_cwd[_, _].
+    is_dir[_, _, _].
+    list_dir[_, _, _].
+    make_dir[_, _, _].
+    make_symlink[_, _, _, _].
+    open[_, _, _, _].
+    position[_, _, _, _].
+    read[_, _, _, _].
+    read_file_info[_, _, _].
+    read_link[_, _, _].
+    read_link_info[_, _, _].
+    rename[_, _, _, _].
+    write[_, _, _, _].
+    write_file_info[_, _, _, _].
+  }.
+
+  close[Arg0, Arg1, Out] :- ssh_sftpd_file:close[Arg0, Arg1, Out].
+
+  del_dir[Arg0, Arg1, Out] :- ssh_sftpd_file:del_dir[Arg0, Arg1, Out].
+
+  delete[Arg0, Arg1, Out] :- ssh_sftpd_file:delete[Arg0, Arg1, Out].
+
+  get_cwd[Arg0, Out] :- ssh_sftpd_file:get_cwd[Arg0, Out].
+
+  is_dir[Arg0, Arg1, Out] :- ssh_sftpd_file:is_dir[Arg0, Arg1, Out].
+
+  list_dir[Arg0, Arg1, Out] :- ssh_sftpd_file:list_dir[Arg0, Arg1, Out].
+
+  make_dir[Arg0, Arg1, Out] :- ssh_sftpd_file:make_dir[Arg0, Arg1, Out].
+
+  make_symlink[Arg0, Arg1, Arg2, Out] :- ssh_sftpd_file:make_symlink[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Arg2, Out] :- ssh_sftpd_file:open[Arg0, Arg1, Arg2, Out].
+
+  position[Arg0, Arg1, Arg2, Out] :- ssh_sftpd_file:position[Arg0, Arg1, Arg2, Out].
+
+  read[Arg0, Arg1, Arg2, Out] :- ssh_sftpd_file:read[Arg0, Arg1, Arg2, Out].
+
+  read_file_info[Arg0, Arg1, Out] :- ssh_sftpd_file:read_file_info[Arg0, Arg1, Out].
+
+  read_link[Arg0, Arg1, Out] :- ssh_sftpd_file:read_link[Arg0, Arg1, Out].
+
+  read_link_info[Arg0, Arg1, Out] :- ssh_sftpd_file:read_link_info[Arg0, Arg1, Out].
+
+  rename[Arg0, Arg1, Arg2, Out] :- ssh_sftpd_file:rename[Arg0, Arg1, Arg2, Out].
+
+  write[Arg0, Arg1, Arg2, Out] :- ssh_sftpd_file:write[Arg0, Arg1, Arg2, Out].
+
+  write_file_info[Arg0, Arg1, Arg2, Out] :- ssh_sftpd_file:write_file_info[Arg0, Arg1, Arg2, Out].
+
+}.

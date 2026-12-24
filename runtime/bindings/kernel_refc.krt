@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[kernel_refc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[kernel_refc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    scheduler_wall_time[_, _].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- kernel_refc:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- kernel_refc:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- kernel_refc:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- kernel_refc:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- kernel_refc:init[Arg0, Out].
+
+  scheduler_wall_time[Arg0, Out] :- kernel_refc:scheduler_wall_time[Arg0, Out].
+
+  start_link[Out] :- kernel_refc:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- kernel_refc:terminate[Arg0, Arg1, Out].
+
+}.

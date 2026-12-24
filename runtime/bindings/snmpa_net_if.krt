@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_net_if] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_net_if, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    filter_reset[_, _].
+    get_log_type[_, _].
+    get_request_limit[_, _].
+    info[_, _].
+    init[_, _, _, _, _, _].
+    set_log_type[_, _, _].
+    set_request_limit[_, _, _].
+    start_link[_, _, _, _, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    verbosity[_, _, _].
+  }.
+
+  filter_reset[Arg0, Out] :- snmpa_net_if:filter_reset[Arg0, Out].
+
+  get_log_type[Arg0, Out] :- snmpa_net_if:get_log_type[Arg0, Out].
+
+  get_request_limit[Arg0, Out] :- snmpa_net_if:get_request_limit[Arg0, Out].
+
+  info[Arg0, Out] :- snmpa_net_if:info[Arg0, Out].
+
+  init[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_net_if:init[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  set_log_type[Arg0, Arg1, Out] :- snmpa_net_if:set_log_type[Arg0, Arg1, Out].
+
+  set_request_limit[Arg0, Arg1, Out] :- snmpa_net_if:set_request_limit[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_net_if:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_net_if:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- snmpa_net_if:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_net_if:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  verbosity[Arg0, Arg1, Out] :- snmpa_net_if:verbosity[Arg0, Arg1, Out].
+
+}.

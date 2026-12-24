@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_types] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_types, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    'Address'[_, _, _, _].
+    'DiameterIdentity'[_, _, _, _].
+    'DiameterURI'[_, _, _, _].
+    'Float32'[_, _, _, _].
+    'Float64'[_, _, _, _].
+    'IPFilterRule'[_, _, _, _].
+    'Integer32'[_, _, _, _].
+    'Integer64'[_, _, _, _].
+    'OctetString'[_, _, _, _].
+    'QoSFilterRule'[_, _, _, _].
+    'Time'[_, _, _, _].
+    'UTF8String'[_, _, _, _].
+    'Unsigned32'[_, _, _, _].
+    'Unsigned64'[_, _, _, _].
+  }.
+
+  'Address'[Arg0, Arg1, Arg2, Out] :- diameter_types:'Address'[Arg0, Arg1, Arg2, Out].
+
+  'DiameterIdentity'[Arg0, Arg1, Arg2, Out] :- diameter_types:'DiameterIdentity'[Arg0, Arg1, Arg2, Out].
+
+  'DiameterURI'[Arg0, Arg1, Arg2, Out] :- diameter_types:'DiameterURI'[Arg0, Arg1, Arg2, Out].
+
+  'Float32'[Arg0, Arg1, Arg2, Out] :- diameter_types:'Float32'[Arg0, Arg1, Arg2, Out].
+
+  'Float64'[Arg0, Arg1, Arg2, Out] :- diameter_types:'Float64'[Arg0, Arg1, Arg2, Out].
+
+  'IPFilterRule'[Arg0, Arg1, Arg2, Out] :- diameter_types:'IPFilterRule'[Arg0, Arg1, Arg2, Out].
+
+  'Integer32'[Arg0, Arg1, Arg2, Out] :- diameter_types:'Integer32'[Arg0, Arg1, Arg2, Out].
+
+  'Integer64'[Arg0, Arg1, Arg2, Out] :- diameter_types:'Integer64'[Arg0, Arg1, Arg2, Out].
+
+  'OctetString'[Arg0, Arg1, Arg2, Out] :- diameter_types:'OctetString'[Arg0, Arg1, Arg2, Out].
+
+  'QoSFilterRule'[Arg0, Arg1, Arg2, Out] :- diameter_types:'QoSFilterRule'[Arg0, Arg1, Arg2, Out].
+
+  'Time'[Arg0, Arg1, Arg2, Out] :- diameter_types:'Time'[Arg0, Arg1, Arg2, Out].
+
+  'UTF8String'[Arg0, Arg1, Arg2, Out] :- diameter_types:'UTF8String'[Arg0, Arg1, Arg2, Out].
+
+  'Unsigned32'[Arg0, Arg1, Arg2, Out] :- diameter_types:'Unsigned32'[Arg0, Arg1, Arg2, Out].
+
+  'Unsigned64'[Arg0, Arg1, Arg2, Out] :- diameter_types:'Unsigned64'[Arg0, Arg1, Arg2, Out].
+
+}.

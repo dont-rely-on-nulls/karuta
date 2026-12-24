@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[et_viewer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[et_viewer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/et-1.7.1/ebin"]] {
+    file[_, _].
+    get_collector_pid[_, _].
+    open_event[_, _, _].
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    start_link[_, _].
+    start_link[_, _, _].
+    stop[_, _].
+  }.
+
+  file[Arg0, Out] :- et_viewer:file[Arg0, Out].
+
+  get_collector_pid[Arg0, Out] :- et_viewer:get_collector_pid[Arg0, Out].
+
+  open_event[Arg0, Arg1, Out] :- et_viewer:open_event[Arg0, Arg1, Out].
+
+  start[Out] :- et_viewer:start[Out].
+
+  start[Arg0, Out] :- et_viewer:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- et_viewer:start[Arg0, Arg1, Out].
+
+  start_link[Arg0, Out] :- et_viewer:start_link[Arg0, Out].
+
+  start_link[Arg0, Arg1, Out] :- et_viewer:start_link[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- et_viewer:stop[Arg0, Out].
+
+}.

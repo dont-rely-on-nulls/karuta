@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_info] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_info, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    attrs[_, _, _].
+    collect[_, _, _].
+    format[_, _].
+    format[_, _, _].
+    format[_, _, _, _].
+    format[_, _, _, _, _].
+    list[_, _].
+    modules[_, _].
+    p[_, _].
+    p[_, _, _, _].
+    procs[_, _].
+    sep[_].
+    sep[_, _].
+    split[_, _, _].
+    split[_, _, _, _].
+    tab2list[_, _].
+    table[_, _, _].
+    tables[_, _].
+    tables[_, _, _].
+    usage[_, _].
+    version_info[_, _].
+    versions[_, _].
+    widest[_, _].
+  }.
+
+  attrs[Arg0, Arg1, Out] :- diameter_info:attrs[Arg0, Arg1, Out].
+
+  collect[Arg0, Arg1, Out] :- diameter_info:collect[Arg0, Arg1, Out].
+
+  format[Arg0, Out] :- diameter_info:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- diameter_info:format[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- diameter_info:format[Arg0, Arg1, Arg2, Out].
+
+  format[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_info:format[Arg0, Arg1, Arg2, Arg3, Out].
+
+  list[Arg0, Out] :- diameter_info:list[Arg0, Out].
+
+  modules[Arg0, Out] :- diameter_info:modules[Arg0, Out].
+
+  p[Arg0, Out] :- diameter_info:p[Arg0, Out].
+
+  p[Arg0, Arg1, Arg2, Out] :- diameter_info:p[Arg0, Arg1, Arg2, Out].
+
+  procs[Arg0, Out] :- diameter_info:procs[Arg0, Out].
+
+  sep[Out] :- diameter_info:sep[Out].
+
+  sep[Arg0, Out] :- diameter_info:sep[Arg0, Out].
+
+  split[Arg0, Arg1, Out] :- diameter_info:split[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Arg2, Out] :- diameter_info:split[Arg0, Arg1, Arg2, Out].
+
+  tab2list[Arg0, Out] :- diameter_info:tab2list[Arg0, Out].
+
+  table[Arg0, Arg1, Out] :- diameter_info:table[Arg0, Arg1, Out].
+
+  tables[Arg0, Out] :- diameter_info:tables[Arg0, Out].
+
+  tables[Arg0, Arg1, Out] :- diameter_info:tables[Arg0, Arg1, Out].
+
+  usage[Arg0, Out] :- diameter_info:usage[Arg0, Out].
+
+  version_info[Arg0, Out] :- diameter_info:version_info[Arg0, Out].
+
+  versions[Arg0, Out] :- diameter_info:versions[Arg0, Out].
+
+  widest[Arg0, Out] :- diameter_info:widest[Arg0, Out].
+
+}.

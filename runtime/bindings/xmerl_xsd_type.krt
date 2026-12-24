@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_xsd_type] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_xsd_type, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    add_duration2dateTime[_, _, _].
+    check_simpleType[_, _, _, _].
+    collapse_ws[_, _].
+    compare_dateTime[_, _, _].
+    compare_durations[_, _, _].
+    compare_floats[_, _, _].
+    dateTime_atoms[_, _].
+    duration_atoms[_, _].
+    fQuotient[_, _, _].
+    fQuotient[_, _, _, _].
+    facet_fun[_, _, _].
+    maximumDayInMonthFor[_, _, _].
+    modulo[_, _, _].
+    modulo[_, _, _, _].
+    normalize_dateTime[_, _].
+    replace_ws[_, _, _].
+  }.
+
+  add_duration2dateTime[Arg0, Arg1, Out] :- xmerl_xsd_type:add_duration2dateTime[Arg0, Arg1, Out].
+
+  check_simpleType[Arg0, Arg1, Arg2, Out] :- xmerl_xsd_type:check_simpleType[Arg0, Arg1, Arg2, Out].
+
+  collapse_ws[Arg0, Out] :- xmerl_xsd_type:collapse_ws[Arg0, Out].
+
+  compare_dateTime[Arg0, Arg1, Out] :- xmerl_xsd_type:compare_dateTime[Arg0, Arg1, Out].
+
+  compare_durations[Arg0, Arg1, Out] :- xmerl_xsd_type:compare_durations[Arg0, Arg1, Out].
+
+  compare_floats[Arg0, Arg1, Out] :- xmerl_xsd_type:compare_floats[Arg0, Arg1, Out].
+
+  dateTime_atoms[Arg0, Out] :- xmerl_xsd_type:dateTime_atoms[Arg0, Out].
+
+  duration_atoms[Arg0, Out] :- xmerl_xsd_type:duration_atoms[Arg0, Out].
+
+  fQuotient[Arg0, Arg1, Out] :- xmerl_xsd_type:fQuotient[Arg0, Arg1, Out].
+
+  fQuotient[Arg0, Arg1, Arg2, Out] :- xmerl_xsd_type:fQuotient[Arg0, Arg1, Arg2, Out].
+
+  facet_fun[Arg0, Arg1, Out] :- xmerl_xsd_type:facet_fun[Arg0, Arg1, Out].
+
+  maximumDayInMonthFor[Arg0, Arg1, Out] :- xmerl_xsd_type:maximumDayInMonthFor[Arg0, Arg1, Out].
+
+  modulo[Arg0, Arg1, Out] :- xmerl_xsd_type:modulo[Arg0, Arg1, Out].
+
+  modulo[Arg0, Arg1, Arg2, Out] :- xmerl_xsd_type:modulo[Arg0, Arg1, Arg2, Out].
+
+  normalize_dateTime[Arg0, Out] :- xmerl_xsd_type:normalize_dateTime[Arg0, Out].
+
+  replace_ws[Arg0, Arg1, Out] :- xmerl_xsd_type:replace_ws[Arg0, Arg1, Out].
+
+}.

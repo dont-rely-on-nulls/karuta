@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[epp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[epp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    close[_, _].
+    default_encoding[_].
+    encoding_to_string[_, _].
+    format_error[_, _].
+    interpret_file_attribute[_, _].
+    macro_defs[_, _].
+    normalize_typed_record_fields[_, _].
+    open[_, _].
+    open[_, _, _].
+    open[_, _, _, _].
+    parse_erl_form[_, _].
+    parse_file[_, _].
+    parse_file[_, _, _].
+    parse_file[_, _, _, _].
+    read_encoding[_, _].
+    read_encoding[_, _, _].
+    read_encoding_from_binary[_, _].
+    read_encoding_from_binary[_, _, _].
+    restore_typed_record_fields[_, _].
+    scan_erl_form[_, _].
+    scan_file[_, _].
+    scan_file[_, _, _].
+    set_encoding[_, _].
+    set_encoding[_, _, _].
+  }.
+
+  close[Arg0, Out] :- epp:close[Arg0, Out].
+
+  default_encoding[Out] :- epp:default_encoding[Out].
+
+  encoding_to_string[Arg0, Out] :- epp:encoding_to_string[Arg0, Out].
+
+  format_error[Arg0, Out] :- epp:format_error[Arg0, Out].
+
+  interpret_file_attribute[Arg0, Out] :- epp:interpret_file_attribute[Arg0, Out].
+
+  macro_defs[Arg0, Out] :- epp:macro_defs[Arg0, Out].
+
+  normalize_typed_record_fields[Arg0, Out] :- epp:normalize_typed_record_fields[Arg0, Out].
+
+  open[Arg0, Out] :- epp:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- epp:open[Arg0, Arg1, Out].
+
+  open[Arg0, Arg1, Arg2, Out] :- epp:open[Arg0, Arg1, Arg2, Out].
+
+  parse_erl_form[Arg0, Out] :- epp:parse_erl_form[Arg0, Out].
+
+  parse_file[Arg0, Out] :- epp:parse_file[Arg0, Out].
+
+  parse_file[Arg0, Arg1, Out] :- epp:parse_file[Arg0, Arg1, Out].
+
+  parse_file[Arg0, Arg1, Arg2, Out] :- epp:parse_file[Arg0, Arg1, Arg2, Out].
+
+  read_encoding[Arg0, Out] :- epp:read_encoding[Arg0, Out].
+
+  read_encoding[Arg0, Arg1, Out] :- epp:read_encoding[Arg0, Arg1, Out].
+
+  read_encoding_from_binary[Arg0, Out] :- epp:read_encoding_from_binary[Arg0, Out].
+
+  read_encoding_from_binary[Arg0, Arg1, Out] :- epp:read_encoding_from_binary[Arg0, Arg1, Out].
+
+  restore_typed_record_fields[Arg0, Out] :- epp:restore_typed_record_fields[Arg0, Out].
+
+  scan_erl_form[Arg0, Out] :- epp:scan_erl_form[Arg0, Out].
+
+  scan_file[Arg0, Out] :- epp:scan_file[Arg0, Out].
+
+  scan_file[Arg0, Arg1, Out] :- epp:scan_file[Arg0, Arg1, Out].
+
+  set_encoding[Arg0, Out] :- epp:set_encoding[Arg0, Out].
+
+  set_encoding[Arg0, Arg1, Out] :- epp:set_encoding[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,183 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxStdDialogButtonSizer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxStdDialogButtonSizer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    add[_, _, _].
+    add[_, _, _, _].
+    add[_, _, _, _, _].
+    addButton[_, _, _].
+    addSpacer[_, _, _].
+    addStretchSpacer[_, _].
+    addStretchSpacer[_, _, _].
+    calcMin[_, _].
+    clear[_, _].
+    clear[_, _, _].
+    destroy[_, _].
+    detach[_, _, _].
+    fit[_, _, _].
+    fitInside[_, _, _].
+    getChildren[_, _].
+    getItem[_, _, _].
+    getItem[_, _, _, _].
+    getMinSize[_, _].
+    getOrientation[_, _].
+    getPosition[_, _].
+    getSize[_, _].
+    hide[_, _, _].
+    hide[_, _, _, _].
+    insert[_, _, _, _].
+    insert[_, _, _, _, _].
+    insert[_, _, _, _, _, _].
+    insertSpacer[_, _, _, _].
+    insertStretchSpacer[_, _, _].
+    insertStretchSpacer[_, _, _, _].
+    isShown[_, _, _].
+    layout[_, _].
+    new[_].
+    parent_class[_, _].
+    prepend[_, _, _].
+    prepend[_, _, _, _].
+    prepend[_, _, _, _, _].
+    prependSpacer[_, _, _].
+    prependStretchSpacer[_, _].
+    prependStretchSpacer[_, _, _].
+    realize[_, _].
+    recalcSizes[_, _].
+    remove[_, _, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    setAffirmativeButton[_, _, _].
+    setCancelButton[_, _, _].
+    setDimension[_, _, _, _].
+    setDimension[_, _, _, _, _, _].
+    setItemMinSize[_, _, _, _].
+    setItemMinSize[_, _, _, _, _].
+    setMinSize[_, _, _].
+    setMinSize[_, _, _, _].
+    setNegativeButton[_, _, _].
+    setSizeHints[_, _, _].
+    setVirtualSizeHints[_, _, _].
+    show[_, _, _].
+    show[_, _, _, _].
+    showItems[_, _, _].
+  }.
+
+  add[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:add[Arg0, Arg1, Out].
+
+  add[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:add[Arg0, Arg1, Arg2, Out].
+
+  add[Arg0, Arg1, Arg2, Arg3, Out] :- wxStdDialogButtonSizer:add[Arg0, Arg1, Arg2, Arg3, Out].
+
+  addButton[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:addButton[Arg0, Arg1, Out].
+
+  addSpacer[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:addSpacer[Arg0, Arg1, Out].
+
+  addStretchSpacer[Arg0, Out] :- wxStdDialogButtonSizer:addStretchSpacer[Arg0, Out].
+
+  addStretchSpacer[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:addStretchSpacer[Arg0, Arg1, Out].
+
+  calcMin[Arg0, Out] :- wxStdDialogButtonSizer:calcMin[Arg0, Out].
+
+  clear[Arg0, Out] :- wxStdDialogButtonSizer:clear[Arg0, Out].
+
+  clear[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:clear[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxStdDialogButtonSizer:destroy[Arg0, Out].
+
+  detach[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:detach[Arg0, Arg1, Out].
+
+  fit[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:fit[Arg0, Arg1, Out].
+
+  fitInside[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:fitInside[Arg0, Arg1, Out].
+
+  getChildren[Arg0, Out] :- wxStdDialogButtonSizer:getChildren[Arg0, Out].
+
+  getItem[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:getItem[Arg0, Arg1, Out].
+
+  getItem[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:getItem[Arg0, Arg1, Arg2, Out].
+
+  getMinSize[Arg0, Out] :- wxStdDialogButtonSizer:getMinSize[Arg0, Out].
+
+  getOrientation[Arg0, Out] :- wxStdDialogButtonSizer:getOrientation[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxStdDialogButtonSizer:getPosition[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxStdDialogButtonSizer:getSize[Arg0, Out].
+
+  hide[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:hide[Arg0, Arg1, Out].
+
+  hide[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:hide[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:insert[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Out] :- wxStdDialogButtonSizer:insert[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxStdDialogButtonSizer:insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  insertSpacer[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:insertSpacer[Arg0, Arg1, Arg2, Out].
+
+  insertStretchSpacer[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:insertStretchSpacer[Arg0, Arg1, Out].
+
+  insertStretchSpacer[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:insertStretchSpacer[Arg0, Arg1, Arg2, Out].
+
+  isShown[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:isShown[Arg0, Arg1, Out].
+
+  layout[Arg0, Out] :- wxStdDialogButtonSizer:layout[Arg0, Out].
+
+  new[Out] :- wxStdDialogButtonSizer:new[Out].
+
+  parent_class[Arg0, Out] :- wxStdDialogButtonSizer:parent_class[Arg0, Out].
+
+  prepend[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:prepend[Arg0, Arg1, Out].
+
+  prepend[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:prepend[Arg0, Arg1, Arg2, Out].
+
+  prepend[Arg0, Arg1, Arg2, Arg3, Out] :- wxStdDialogButtonSizer:prepend[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prependSpacer[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:prependSpacer[Arg0, Arg1, Out].
+
+  prependStretchSpacer[Arg0, Out] :- wxStdDialogButtonSizer:prependStretchSpacer[Arg0, Out].
+
+  prependStretchSpacer[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:prependStretchSpacer[Arg0, Arg1, Out].
+
+  realize[Arg0, Out] :- wxStdDialogButtonSizer:realize[Arg0, Out].
+
+  recalcSizes[Arg0, Out] :- wxStdDialogButtonSizer:recalcSizes[Arg0, Out].
+
+  remove[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:remove[Arg0, Arg1, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- wxStdDialogButtonSizer:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setAffirmativeButton[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:setAffirmativeButton[Arg0, Arg1, Out].
+
+  setCancelButton[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:setCancelButton[Arg0, Arg1, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:setDimension[Arg0, Arg1, Arg2, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxStdDialogButtonSizer:setDimension[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setItemMinSize[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:setItemMinSize[Arg0, Arg1, Arg2, Out].
+
+  setItemMinSize[Arg0, Arg1, Arg2, Arg3, Out] :- wxStdDialogButtonSizer:setItemMinSize[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:setMinSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:setMinSize[Arg0, Arg1, Arg2, Out].
+
+  setNegativeButton[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:setNegativeButton[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:setSizeHints[Arg0, Arg1, Out].
+
+  setVirtualSizeHints[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:setVirtualSizeHints[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:show[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Arg2, Out] :- wxStdDialogButtonSizer:show[Arg0, Arg1, Arg2, Out].
+
+  showItems[Arg0, Arg1, Out] :- wxStdDialogButtonSizer:showItems[Arg0, Arg1, Out].
+
+}.

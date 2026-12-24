@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[global_group] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[global_group, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    code_change[_, _, _, _].
+    get_own_nodes[_].
+    get_own_nodes_with_errors[_].
+    global_groups[_].
+    global_groups_added[_, _].
+    global_groups_changed[_, _].
+    global_groups_removed[_, _].
+    group_configured[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_].
+    init[_, _].
+    member[_, _].
+    monitor_nodes[_, _].
+    ng_add_check[_, _, _].
+    ng_add_check[_, _, _, _].
+    own_nodes[_].
+    participant[_, _].
+    publish[_, _, _].
+    registered_names[_, _].
+    registered_names_test[_, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    send_test[_, _, _].
+    start[_].
+    start_link[_].
+    stop[_].
+    sync[_].
+    terminate[_, _, _].
+    whereis_name[_, _].
+    whereis_name[_, _, _].
+    whereis_name_test[_, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- global_group:code_change[Arg0, Arg1, Arg2, Out].
+
+  get_own_nodes[Out] :- global_group:get_own_nodes[Out].
+
+  get_own_nodes_with_errors[Out] :- global_group:get_own_nodes_with_errors[Out].
+
+  global_groups[Out] :- global_group:global_groups[Out].
+
+  global_groups_added[Arg0, Out] :- global_group:global_groups_added[Arg0, Out].
+
+  global_groups_changed[Arg0, Out] :- global_group:global_groups_changed[Arg0, Out].
+
+  global_groups_removed[Arg0, Out] :- global_group:global_groups_removed[Arg0, Out].
+
+  group_configured[Out] :- global_group:group_configured[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- global_group:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- global_group:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- global_group:handle_info[Arg0, Arg1, Out].
+
+  info[Out] :- global_group:info[Out].
+
+  init[Arg0, Out] :- global_group:init[Arg0, Out].
+
+  member[Arg0, Out] :- global_group:member[Arg0, Out].
+
+  monitor_nodes[Arg0, Out] :- global_group:monitor_nodes[Arg0, Out].
+
+  ng_add_check[Arg0, Arg1, Out] :- global_group:ng_add_check[Arg0, Arg1, Out].
+
+  ng_add_check[Arg0, Arg1, Arg2, Out] :- global_group:ng_add_check[Arg0, Arg1, Arg2, Out].
+
+  own_nodes[Out] :- global_group:own_nodes[Out].
+
+  participant[Arg0, Out] :- global_group:participant[Arg0, Out].
+
+  publish[Arg0, Arg1, Out] :- global_group:publish[Arg0, Arg1, Out].
+
+  registered_names[Arg0, Out] :- global_group:registered_names[Arg0, Out].
+
+  registered_names_test[Arg0, Out] :- global_group:registered_names_test[Arg0, Out].
+
+  send[Arg0, Arg1, Out] :- global_group:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- global_group:send[Arg0, Arg1, Arg2, Out].
+
+  send_test[Arg0, Arg1, Out] :- global_group:send_test[Arg0, Arg1, Out].
+
+  start[Out] :- global_group:start[Out].
+
+  start_link[Out] :- global_group:start_link[Out].
+
+  stop[Out] :- global_group:stop[Out].
+
+  sync[Out] :- global_group:sync[Out].
+
+  terminate[Arg0, Arg1, Out] :- global_group:terminate[Arg0, Arg1, Out].
+
+  whereis_name[Arg0, Out] :- global_group:whereis_name[Arg0, Out].
+
+  whereis_name[Arg0, Arg1, Out] :- global_group:whereis_name[Arg0, Arg1, Out].
+
+  whereis_name_test[Arg0, Out] :- global_group:whereis_name_test[Arg0, Out].
+
+}.

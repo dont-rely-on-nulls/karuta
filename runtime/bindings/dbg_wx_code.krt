@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_wx_code] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_wx_code, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    add_break_to_code[_, _, _, _].
+    code_area[_, _].
+    current_pos[_, _].
+    del_break_from_code[_, _, _].
+    find[_, _, _, _, _].
+    get_no_lines[_, _].
+    goto_line[_, _, _].
+    goto_pos[_, _, _].
+    load_code[_, _, _].
+    mark_line[_, _, _, _].
+    unload_code[_, _].
+  }.
+
+  add_break_to_code[Arg0, Arg1, Arg2, Out] :- dbg_wx_code:add_break_to_code[Arg0, Arg1, Arg2, Out].
+
+  code_area[Arg0, Out] :- dbg_wx_code:code_area[Arg0, Out].
+
+  current_pos[Arg0, Out] :- dbg_wx_code:current_pos[Arg0, Out].
+
+  del_break_from_code[Arg0, Arg1, Out] :- dbg_wx_code:del_break_from_code[Arg0, Arg1, Out].
+
+  find[Arg0, Arg1, Arg2, Arg3, Out] :- dbg_wx_code:find[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_no_lines[Arg0, Out] :- dbg_wx_code:get_no_lines[Arg0, Out].
+
+  goto_line[Arg0, Arg1, Out] :- dbg_wx_code:goto_line[Arg0, Arg1, Out].
+
+  goto_pos[Arg0, Arg1, Out] :- dbg_wx_code:goto_pos[Arg0, Arg1, Out].
+
+  load_code[Arg0, Arg1, Out] :- dbg_wx_code:load_code[Arg0, Arg1, Out].
+
+  mark_line[Arg0, Arg1, Arg2, Out] :- dbg_wx_code:mark_line[Arg0, Arg1, Arg2, Out].
+
+  unload_code[Arg0, Out] :- dbg_wx_code:unload_code[Arg0, Out].
+
+}.

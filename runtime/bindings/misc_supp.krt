@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[misc_supp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[misc_supp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    assq[_, _, _].
+    format_pdict[_, _, _, _].
+    format_tuples[_, _, _].
+    is_string[_, _].
+    modifier[_, _].
+    multi_map[_, _, _].
+    passq[_, _, _].
+  }.
+
+  assq[Arg0, Arg1, Out] :- misc_supp:assq[Arg0, Arg1, Out].
+
+  format_pdict[Arg0, Arg1, Arg2, Out] :- misc_supp:format_pdict[Arg0, Arg1, Arg2, Out].
+
+  format_tuples[Arg0, Arg1, Out] :- misc_supp:format_tuples[Arg0, Arg1, Out].
+
+  is_string[Arg0, Out] :- misc_supp:is_string[Arg0, Out].
+
+  modifier[Arg0, Out] :- misc_supp:modifier[Arg0, Out].
+
+  multi_map[Arg0, Arg1, Out] :- misc_supp:multi_map[Arg0, Arg1, Out].
+
+  passq[Arg0, Arg1, Out] :- misc_supp:passq[Arg0, Arg1, Out].
+
+}.

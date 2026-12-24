@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wrap_log_reader] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wrap_log_reader, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    chunk[_, _].
+    chunk[_, _, _].
+    close[_, _].
+    open[_, _].
+    open[_, _, _].
+  }.
+
+  chunk[Arg0, Out] :- wrap_log_reader:chunk[Arg0, Out].
+
+  chunk[Arg0, Arg1, Out] :- wrap_log_reader:chunk[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- wrap_log_reader:close[Arg0, Out].
+
+  open[Arg0, Out] :- wrap_log_reader:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- wrap_log_reader:open[Arg0, Arg1, Out].
+
+}.

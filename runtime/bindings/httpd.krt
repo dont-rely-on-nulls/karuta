@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[httpd] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[httpd, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    behaviour_info[_, _].
+    info[_, _].
+    info[_, _, _].
+    info[_, _, _, _].
+    info[_, _, _, _, _].
+    parse_query[_, _].
+    reload_config[_, _, _].
+    serve[_, _].
+    service_info[_, _].
+    services[_].
+    start[_, _].
+    start_service[_, _].
+    start_standalone[_, _].
+    stop_service[_, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- httpd:behaviour_info[Arg0, Out].
+
+  info[Arg0, Out] :- httpd:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- httpd:info[Arg0, Arg1, Out].
+
+  info[Arg0, Arg1, Arg2, Out] :- httpd:info[Arg0, Arg1, Arg2, Out].
+
+  info[Arg0, Arg1, Arg2, Arg3, Out] :- httpd:info[Arg0, Arg1, Arg2, Arg3, Out].
+
+  parse_query[Arg0, Out] :- httpd:parse_query[Arg0, Out].
+
+  reload_config[Arg0, Arg1, Out] :- httpd:reload_config[Arg0, Arg1, Out].
+
+  serve[Arg0, Out] :- httpd:serve[Arg0, Out].
+
+  service_info[Arg0, Out] :- httpd:service_info[Arg0, Out].
+
+  services[Out] :- httpd:services[Out].
+
+  start[Arg0, Out] :- httpd:start[Arg0, Out].
+
+  start_service[Arg0, Out] :- httpd:start_service[Arg0, Out].
+
+  start_standalone[Arg0, Out] :- httpd:start_standalone[Arg0, Out].
+
+  stop_service[Arg0, Out] :- httpd:stop_service[Arg0, Out].
+
+}.

@@ -1,0 +1,138 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxTextAttr] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxTextAttr, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getAlignment[_, _].
+    getBackgroundColour[_, _].
+    getFlags[_, _].
+    getFont[_, _].
+    getFontEncoding[_, _].
+    getFontFaceName[_, _].
+    getFontSize[_, _].
+    getFontStyle[_, _].
+    getFontUnderlined[_, _].
+    getFontWeight[_, _].
+    getLeftIndent[_, _].
+    getLeftSubIndent[_, _].
+    getRightIndent[_, _].
+    getTabs[_, _].
+    getTextColour[_, _].
+    hasBackgroundColour[_, _].
+    hasFont[_, _].
+    hasTextColour[_, _].
+    isDefault[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    parent_class[_, _].
+    setAlignment[_, _, _].
+    setBackgroundColour[_, _, _].
+    setFlags[_, _, _].
+    setFont[_, _, _].
+    setFont[_, _, _, _].
+    setFontEncoding[_, _, _].
+    setFontFaceName[_, _, _].
+    setFontFamily[_, _, _].
+    setFontPixelSize[_, _, _].
+    setFontPointSize[_, _, _].
+    setFontSize[_, _, _].
+    setFontStyle[_, _, _].
+    setFontUnderlined[_, _, _].
+    setFontWeight[_, _, _].
+    setLeftIndent[_, _, _].
+    setLeftIndent[_, _, _, _].
+    setRightIndent[_, _, _].
+    setTabs[_, _, _].
+    setTextColour[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxTextAttr:destroy[Arg0, Out].
+
+  getAlignment[Arg0, Out] :- wxTextAttr:getAlignment[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxTextAttr:getBackgroundColour[Arg0, Out].
+
+  getFlags[Arg0, Out] :- wxTextAttr:getFlags[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxTextAttr:getFont[Arg0, Out].
+
+  getFontEncoding[Arg0, Out] :- wxTextAttr:getFontEncoding[Arg0, Out].
+
+  getFontFaceName[Arg0, Out] :- wxTextAttr:getFontFaceName[Arg0, Out].
+
+  getFontSize[Arg0, Out] :- wxTextAttr:getFontSize[Arg0, Out].
+
+  getFontStyle[Arg0, Out] :- wxTextAttr:getFontStyle[Arg0, Out].
+
+  getFontUnderlined[Arg0, Out] :- wxTextAttr:getFontUnderlined[Arg0, Out].
+
+  getFontWeight[Arg0, Out] :- wxTextAttr:getFontWeight[Arg0, Out].
+
+  getLeftIndent[Arg0, Out] :- wxTextAttr:getLeftIndent[Arg0, Out].
+
+  getLeftSubIndent[Arg0, Out] :- wxTextAttr:getLeftSubIndent[Arg0, Out].
+
+  getRightIndent[Arg0, Out] :- wxTextAttr:getRightIndent[Arg0, Out].
+
+  getTabs[Arg0, Out] :- wxTextAttr:getTabs[Arg0, Out].
+
+  getTextColour[Arg0, Out] :- wxTextAttr:getTextColour[Arg0, Out].
+
+  hasBackgroundColour[Arg0, Out] :- wxTextAttr:hasBackgroundColour[Arg0, Out].
+
+  hasFont[Arg0, Out] :- wxTextAttr:hasFont[Arg0, Out].
+
+  hasTextColour[Arg0, Out] :- wxTextAttr:hasTextColour[Arg0, Out].
+
+  isDefault[Arg0, Out] :- wxTextAttr:isDefault[Arg0, Out].
+
+  new[Out] :- wxTextAttr:new[Out].
+
+  new[Arg0, Out] :- wxTextAttr:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxTextAttr:new[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxTextAttr:parent_class[Arg0, Out].
+
+  setAlignment[Arg0, Arg1, Out] :- wxTextAttr:setAlignment[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxTextAttr:setBackgroundColour[Arg0, Arg1, Out].
+
+  setFlags[Arg0, Arg1, Out] :- wxTextAttr:setFlags[Arg0, Arg1, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxTextAttr:setFont[Arg0, Arg1, Out].
+
+  setFont[Arg0, Arg1, Arg2, Out] :- wxTextAttr:setFont[Arg0, Arg1, Arg2, Out].
+
+  setFontEncoding[Arg0, Arg1, Out] :- wxTextAttr:setFontEncoding[Arg0, Arg1, Out].
+
+  setFontFaceName[Arg0, Arg1, Out] :- wxTextAttr:setFontFaceName[Arg0, Arg1, Out].
+
+  setFontFamily[Arg0, Arg1, Out] :- wxTextAttr:setFontFamily[Arg0, Arg1, Out].
+
+  setFontPixelSize[Arg0, Arg1, Out] :- wxTextAttr:setFontPixelSize[Arg0, Arg1, Out].
+
+  setFontPointSize[Arg0, Arg1, Out] :- wxTextAttr:setFontPointSize[Arg0, Arg1, Out].
+
+  setFontSize[Arg0, Arg1, Out] :- wxTextAttr:setFontSize[Arg0, Arg1, Out].
+
+  setFontStyle[Arg0, Arg1, Out] :- wxTextAttr:setFontStyle[Arg0, Arg1, Out].
+
+  setFontUnderlined[Arg0, Arg1, Out] :- wxTextAttr:setFontUnderlined[Arg0, Arg1, Out].
+
+  setFontWeight[Arg0, Arg1, Out] :- wxTextAttr:setFontWeight[Arg0, Arg1, Out].
+
+  setLeftIndent[Arg0, Arg1, Out] :- wxTextAttr:setLeftIndent[Arg0, Arg1, Out].
+
+  setLeftIndent[Arg0, Arg1, Arg2, Out] :- wxTextAttr:setLeftIndent[Arg0, Arg1, Arg2, Out].
+
+  setRightIndent[Arg0, Arg1, Out] :- wxTextAttr:setRightIndent[Arg0, Arg1, Out].
+
+  setTabs[Arg0, Arg1, Out] :- wxTextAttr:setTabs[Arg0, Arg1, Out].
+
+  setTextColour[Arg0, Arg1, Out] :- wxTextAttr:setTextColour[Arg0, Arg1, Out].
+
+}.

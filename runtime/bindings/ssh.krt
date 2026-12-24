@@ -1,0 +1,135 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    channel_info[_, _, _, _].
+    chk_algos_opts[_, _].
+    close[_, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    connect[_, _, _, _, _].
+    connection_info[_, _].
+    connection_info[_, _, _].
+    daemon[_, _].
+    daemon[_, _, _].
+    daemon[_, _, _, _].
+    daemon_info[_, _].
+    daemon_info[_, _, _].
+    daemon_replace_options[_, _, _].
+    default_algorithms[_].
+    get_sock_opts[_, _, _].
+    hostkey_fingerprint[_, _].
+    hostkey_fingerprint[_, _, _].
+    is_host[_, _, _].
+    set_sock_opts[_, _, _].
+    shell[_, _].
+    shell[_, _, _].
+    shell[_, _, _, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _].
+    ssh_dbg_format[_, _, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+    start[_].
+    start[_, _].
+    stop[_].
+    stop_daemon[_, _].
+    stop_daemon[_, _, _].
+    stop_daemon[_, _, _, _].
+    stop_listener[_, _].
+    stop_listener[_, _, _].
+    stop_listener[_, _, _, _].
+    tcpip_tunnel_from_server[_, _, _, _, _, _].
+    tcpip_tunnel_from_server[_, _, _, _, _, _, _].
+    tcpip_tunnel_to_server[_, _, _, _, _, _].
+    tcpip_tunnel_to_server[_, _, _, _, _, _, _].
+  }.
+
+  channel_info[Arg0, Arg1, Arg2, Out] :- ssh:channel_info[Arg0, Arg1, Arg2, Out].
+
+  chk_algos_opts[Arg0, Out] :- ssh:chk_algos_opts[Arg0, Out].
+
+  close[Arg0, Out] :- ssh:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Out] :- ssh:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- ssh:connect[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- ssh:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connection_info[Arg0, Out] :- ssh:connection_info[Arg0, Out].
+
+  connection_info[Arg0, Arg1, Out] :- ssh:connection_info[Arg0, Arg1, Out].
+
+  daemon[Arg0, Out] :- ssh:daemon[Arg0, Out].
+
+  daemon[Arg0, Arg1, Out] :- ssh:daemon[Arg0, Arg1, Out].
+
+  daemon[Arg0, Arg1, Arg2, Out] :- ssh:daemon[Arg0, Arg1, Arg2, Out].
+
+  daemon_info[Arg0, Out] :- ssh:daemon_info[Arg0, Out].
+
+  daemon_info[Arg0, Arg1, Out] :- ssh:daemon_info[Arg0, Arg1, Out].
+
+  daemon_replace_options[Arg0, Arg1, Out] :- ssh:daemon_replace_options[Arg0, Arg1, Out].
+
+  default_algorithms[Out] :- ssh:default_algorithms[Out].
+
+  get_sock_opts[Arg0, Arg1, Out] :- ssh:get_sock_opts[Arg0, Arg1, Out].
+
+  hostkey_fingerprint[Arg0, Out] :- ssh:hostkey_fingerprint[Arg0, Out].
+
+  hostkey_fingerprint[Arg0, Arg1, Out] :- ssh:hostkey_fingerprint[Arg0, Arg1, Out].
+
+  is_host[Arg0, Arg1, Out] :- ssh:is_host[Arg0, Arg1, Out].
+
+  set_sock_opts[Arg0, Arg1, Out] :- ssh:set_sock_opts[Arg0, Arg1, Out].
+
+  shell[Arg0, Out] :- ssh:shell[Arg0, Out].
+
+  shell[Arg0, Arg1, Out] :- ssh:shell[Arg0, Arg1, Out].
+
+  shell[Arg0, Arg1, Arg2, Out] :- ssh:shell[Arg0, Arg1, Arg2, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Out] :- ssh:ssh_dbg_format[Arg0, Arg1, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Arg2, Out] :- ssh:ssh_dbg_format[Arg0, Arg1, Arg2, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh:ssh_dbg_trace_points[Out].
+
+  start[Out] :- ssh:start[Out].
+
+  start[Arg0, Out] :- ssh:start[Arg0, Out].
+
+  stop[Out] :- ssh:stop[Out].
+
+  stop_daemon[Arg0, Out] :- ssh:stop_daemon[Arg0, Out].
+
+  stop_daemon[Arg0, Arg1, Out] :- ssh:stop_daemon[Arg0, Arg1, Out].
+
+  stop_daemon[Arg0, Arg1, Arg2, Out] :- ssh:stop_daemon[Arg0, Arg1, Arg2, Out].
+
+  stop_listener[Arg0, Out] :- ssh:stop_listener[Arg0, Out].
+
+  stop_listener[Arg0, Arg1, Out] :- ssh:stop_listener[Arg0, Arg1, Out].
+
+  stop_listener[Arg0, Arg1, Arg2, Out] :- ssh:stop_listener[Arg0, Arg1, Arg2, Out].
+
+  tcpip_tunnel_from_server[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh:tcpip_tunnel_from_server[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  tcpip_tunnel_from_server[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssh:tcpip_tunnel_from_server[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  tcpip_tunnel_to_server[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssh:tcpip_tunnel_to_server[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  tcpip_tunnel_to_server[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ssh:tcpip_tunnel_to_server[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+}.

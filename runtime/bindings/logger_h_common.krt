@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_h_common] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_h_common, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    adding_handler[_, _].
+    changing_config[_, _, _, _].
+    code_change[_, _, _, _].
+    error_notify[_, _].
+    filesync[_, _, _].
+    filter_config[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    handle_load[_, _, _].
+    init[_, _].
+    log[_, _, _].
+    notify[_, _, _].
+    removing_handler[_, _].
+    reset_state[_, _].
+    terminate[_, _, _].
+  }.
+
+  adding_handler[Arg0, Out] :- logger_h_common:adding_handler[Arg0, Out].
+
+  changing_config[Arg0, Arg1, Arg2, Out] :- logger_h_common:changing_config[Arg0, Arg1, Arg2, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- logger_h_common:code_change[Arg0, Arg1, Arg2, Out].
+
+  error_notify[Arg0, Out] :- logger_h_common:error_notify[Arg0, Out].
+
+  filesync[Arg0, Arg1, Out] :- logger_h_common:filesync[Arg0, Arg1, Out].
+
+  filter_config[Arg0, Out] :- logger_h_common:filter_config[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- logger_h_common:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- logger_h_common:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- logger_h_common:handle_info[Arg0, Arg1, Out].
+
+  handle_load[Arg0, Arg1, Out] :- logger_h_common:handle_load[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- logger_h_common:init[Arg0, Out].
+
+  log[Arg0, Arg1, Out] :- logger_h_common:log[Arg0, Arg1, Out].
+
+  notify[Arg0, Arg1, Out] :- logger_h_common:notify[Arg0, Arg1, Out].
+
+  removing_handler[Arg0, Out] :- logger_h_common:removing_handler[Arg0, Out].
+
+  reset_state[Arg0, Out] :- logger_h_common:reset_state[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- logger_h_common:terminate[Arg0, Arg1, Out].
+
+}.

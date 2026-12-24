@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_repeat] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_repeat, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    log_loop_info[_, _].
+    loop_test[_, _, _].
+  }.
+
+  log_loop_info[Arg0, Out] :- ct_repeat:log_loop_info[Arg0, Out].
+
+  loop_test[Arg0, Arg1, Out] :- ct_repeat:loop_test[Arg0, Arg1, Out].
+
+}.

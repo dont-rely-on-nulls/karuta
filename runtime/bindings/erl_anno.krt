@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_anno] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_anno, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    column[_, _].
+    end_location[_, _].
+    file[_, _].
+    from_term[_, _].
+    generated[_, _].
+    is_anno[_, _].
+    line[_, _].
+    location[_, _].
+    new[_, _].
+    record[_, _].
+    set_file[_, _, _].
+    set_generated[_, _, _].
+    set_line[_, _, _].
+    set_location[_, _, _].
+    set_record[_, _, _].
+    set_text[_, _, _].
+    text[_, _].
+    to_term[_, _].
+  }.
+
+  column[Arg0, Out] :- erl_anno:column[Arg0, Out].
+
+  end_location[Arg0, Out] :- erl_anno:end_location[Arg0, Out].
+
+  file[Arg0, Out] :- erl_anno:file[Arg0, Out].
+
+  from_term[Arg0, Out] :- erl_anno:from_term[Arg0, Out].
+
+  generated[Arg0, Out] :- erl_anno:generated[Arg0, Out].
+
+  is_anno[Arg0, Out] :- erl_anno:is_anno[Arg0, Out].
+
+  line[Arg0, Out] :- erl_anno:line[Arg0, Out].
+
+  location[Arg0, Out] :- erl_anno:location[Arg0, Out].
+
+  new[Arg0, Out] :- erl_anno:new[Arg0, Out].
+
+  record[Arg0, Out] :- erl_anno:record[Arg0, Out].
+
+  set_file[Arg0, Arg1, Out] :- erl_anno:set_file[Arg0, Arg1, Out].
+
+  set_generated[Arg0, Arg1, Out] :- erl_anno:set_generated[Arg0, Arg1, Out].
+
+  set_line[Arg0, Arg1, Out] :- erl_anno:set_line[Arg0, Arg1, Out].
+
+  set_location[Arg0, Arg1, Out] :- erl_anno:set_location[Arg0, Arg1, Out].
+
+  set_record[Arg0, Arg1, Out] :- erl_anno:set_record[Arg0, Arg1, Out].
+
+  set_text[Arg0, Arg1, Out] :- erl_anno:set_text[Arg0, Arg1, Out].
+
+  text[Arg0, Out] :- erl_anno:text[Arg0, Out].
+
+  to_term[Arg0, Out] :- erl_anno:to_term[Arg0, Out].
+
+}.

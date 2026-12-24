@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_ssa] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_ssa, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    add_anno[_, _, _, _].
+    between[_, _, _, _, _].
+    clobbers_xregs[_, _].
+    common_dominators[_, _, _, _].
+    def[_, _, _].
+    def_unused[_, _, _, _].
+    definitions[_, _, _].
+    dominators[_, _, _].
+    dominators_from_predecessors[_, _, _].
+    eval_instr[_, _].
+    flatmapfold_instrs[_, _, _, _, _].
+    fold_blocks[_, _, _, _, _].
+    fold_instrs[_, _, _, _, _].
+    get_anno[_, _, _].
+    get_anno[_, _, _, _].
+    insert_on_edges[_, _, _, _].
+    is_loop_header[_, _].
+    linearize[_, _].
+    mapfold_blocks[_, _, _, _, _].
+    mapfold_instrs[_, _, _, _, _].
+    merge_blocks[_, _, _].
+    no_side_effect[_, _].
+    normalize[_, _].
+    predecessors[_, _].
+    rename_vars[_, _, _, _].
+    rpo[_, _].
+    rpo[_, _, _].
+    split_blocks[_, _, _, _, _].
+    successors[_, _].
+    successors[_, _, _].
+    trim_unreachable[_, _].
+    used[_, _].
+    uses[_, _, _].
+  }.
+
+  add_anno[Arg0, Arg1, Arg2, Out] :- beam_ssa:add_anno[Arg0, Arg1, Arg2, Out].
+
+  between[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa:between[Arg0, Arg1, Arg2, Arg3, Out].
+
+  clobbers_xregs[Arg0, Out] :- beam_ssa:clobbers_xregs[Arg0, Out].
+
+  common_dominators[Arg0, Arg1, Arg2, Out] :- beam_ssa:common_dominators[Arg0, Arg1, Arg2, Out].
+
+  def[Arg0, Arg1, Out] :- beam_ssa:def[Arg0, Arg1, Out].
+
+  def_unused[Arg0, Arg1, Arg2, Out] :- beam_ssa:def_unused[Arg0, Arg1, Arg2, Out].
+
+  definitions[Arg0, Arg1, Out] :- beam_ssa:definitions[Arg0, Arg1, Out].
+
+  dominators[Arg0, Arg1, Out] :- beam_ssa:dominators[Arg0, Arg1, Out].
+
+  dominators_from_predecessors[Arg0, Arg1, Out] :- beam_ssa:dominators_from_predecessors[Arg0, Arg1, Out].
+
+  eval_instr[Arg0, Out] :- beam_ssa:eval_instr[Arg0, Out].
+
+  flatmapfold_instrs[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa:flatmapfold_instrs[Arg0, Arg1, Arg2, Arg3, Out].
+
+  fold_blocks[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa:fold_blocks[Arg0, Arg1, Arg2, Arg3, Out].
+
+  fold_instrs[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa:fold_instrs[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_anno[Arg0, Arg1, Out] :- beam_ssa:get_anno[Arg0, Arg1, Out].
+
+  get_anno[Arg0, Arg1, Arg2, Out] :- beam_ssa:get_anno[Arg0, Arg1, Arg2, Out].
+
+  insert_on_edges[Arg0, Arg1, Arg2, Out] :- beam_ssa:insert_on_edges[Arg0, Arg1, Arg2, Out].
+
+  is_loop_header[Arg0, Out] :- beam_ssa:is_loop_header[Arg0, Out].
+
+  linearize[Arg0, Out] :- beam_ssa:linearize[Arg0, Out].
+
+  mapfold_blocks[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa:mapfold_blocks[Arg0, Arg1, Arg2, Arg3, Out].
+
+  mapfold_instrs[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa:mapfold_instrs[Arg0, Arg1, Arg2, Arg3, Out].
+
+  merge_blocks[Arg0, Arg1, Out] :- beam_ssa:merge_blocks[Arg0, Arg1, Out].
+
+  no_side_effect[Arg0, Out] :- beam_ssa:no_side_effect[Arg0, Out].
+
+  normalize[Arg0, Out] :- beam_ssa:normalize[Arg0, Out].
+
+  predecessors[Arg0, Out] :- beam_ssa:predecessors[Arg0, Out].
+
+  rename_vars[Arg0, Arg1, Arg2, Out] :- beam_ssa:rename_vars[Arg0, Arg1, Arg2, Out].
+
+  rpo[Arg0, Out] :- beam_ssa:rpo[Arg0, Out].
+
+  rpo[Arg0, Arg1, Out] :- beam_ssa:rpo[Arg0, Arg1, Out].
+
+  split_blocks[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa:split_blocks[Arg0, Arg1, Arg2, Arg3, Out].
+
+  successors[Arg0, Out] :- beam_ssa:successors[Arg0, Out].
+
+  successors[Arg0, Arg1, Out] :- beam_ssa:successors[Arg0, Arg1, Out].
+
+  trim_unreachable[Arg0, Out] :- beam_ssa:trim_unreachable[Arg0, Out].
+
+  used[Arg0, Out] :- beam_ssa:used[Arg0, Out].
+
+  uses[Arg0, Arg1, Out] :- beam_ssa:uses[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_text] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_text, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    dump_to_textfile[_, _].
+    file[_, _].
+    load_textfile[_, _].
+    parse[_, _].
+  }.
+
+  dump_to_textfile[Arg0, Out] :- mnesia_text:dump_to_textfile[Arg0, Out].
+
+  file[Arg0, Out] :- mnesia_text:file[Arg0, Out].
+
+  load_textfile[Arg0, Out] :- mnesia_text:load_textfile[Arg0, Out].
+
+  parse[Arg0, Out] :- mnesia_text:parse[Arg0, Out].
+
+}.

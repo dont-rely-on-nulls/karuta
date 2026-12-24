@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_conn_log_h] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_conn_log_h, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    handle_call[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    terminate[_, _, _].
+  }.
+
+  handle_call[Arg0, Arg1, Out] :- ct_conn_log_h:handle_call[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- ct_conn_log_h:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ct_conn_log_h:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ct_conn_log_h:init[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_conn_log_h:terminate[Arg0, Arg1, Out].
+
+}.

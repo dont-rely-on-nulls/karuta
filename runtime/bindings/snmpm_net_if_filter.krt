@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_net_if_filter] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_net_if_filter, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    accept_recv[_, _, _].
+    accept_recv_pdu[_, _, _, _].
+    accept_send[_, _, _].
+    accept_send_pdu[_, _, _, _].
+  }.
+
+  accept_recv[Arg0, Arg1, Out] :- snmpm_net_if_filter:accept_recv[Arg0, Arg1, Out].
+
+  accept_recv_pdu[Arg0, Arg1, Arg2, Out] :- snmpm_net_if_filter:accept_recv_pdu[Arg0, Arg1, Arg2, Out].
+
+  accept_send[Arg0, Arg1, Out] :- snmpm_net_if_filter:accept_send[Arg0, Arg1, Out].
+
+  accept_send_pdu[Arg0, Arg1, Arg2, Out] :- snmpm_net_if_filter:accept_send_pdu[Arg0, Arg1, Arg2, Out].
+
+}.

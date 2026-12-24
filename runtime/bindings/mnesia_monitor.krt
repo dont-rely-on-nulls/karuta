@@ -1,0 +1,123 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_monitor] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_monitor, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    call[_, _].
+    cast[_, _].
+    close_dets[_, _].
+    close_log[_, _].
+    code_change[_, _, _, _].
+    detect_inconcistency[_, _, _].
+    detect_partitioned_network[_, _, _].
+    disconnect[_, _].
+    do_check_type[_, _, _].
+    get_env[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    has_remote_mnesia_down[_, _].
+    init[_].
+    init[_, _].
+    mktab[_, _, _].
+    mnesia_down[_, _, _].
+    needs_protocol_conversion[_, _].
+    negotiate_protocol[_, _].
+    negotiate_protocol_impl[_, _, _].
+    open_dets[_, _, _].
+    open_log[_, _].
+    patch_env[_, _, _].
+    protocol_version[_].
+    reopen_log[_, _, _, _].
+    set_env[_, _, _].
+    start[_].
+    start_proc[_, _, _, _, _].
+    sync_log[_, _].
+    terminate[_, _, _].
+    terminate_proc[_, _, _, _].
+    unsafe_close_dets[_, _].
+    unsafe_close_log[_, _].
+    unsafe_create_external[_, _, _, _, _].
+    unsafe_mktab[_, _, _].
+    unsafe_open_dets[_, _, _].
+    use_dir[_].
+  }.
+
+  call[Arg0, Out] :- mnesia_monitor:call[Arg0, Out].
+
+  cast[Arg0, Out] :- mnesia_monitor:cast[Arg0, Out].
+
+  close_dets[Arg0, Out] :- mnesia_monitor:close_dets[Arg0, Out].
+
+  close_log[Arg0, Out] :- mnesia_monitor:close_log[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- mnesia_monitor:code_change[Arg0, Arg1, Arg2, Out].
+
+  detect_inconcistency[Arg0, Arg1, Out] :- mnesia_monitor:detect_inconcistency[Arg0, Arg1, Out].
+
+  detect_partitioned_network[Arg0, Arg1, Out] :- mnesia_monitor:detect_partitioned_network[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Out] :- mnesia_monitor:disconnect[Arg0, Out].
+
+  do_check_type[Arg0, Arg1, Out] :- mnesia_monitor:do_check_type[Arg0, Arg1, Out].
+
+  get_env[Arg0, Out] :- mnesia_monitor:get_env[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- mnesia_monitor:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- mnesia_monitor:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- mnesia_monitor:handle_info[Arg0, Arg1, Out].
+
+  has_remote_mnesia_down[Arg0, Out] :- mnesia_monitor:has_remote_mnesia_down[Arg0, Out].
+
+  init[Out] :- mnesia_monitor:init[Out].
+
+  init[Arg0, Out] :- mnesia_monitor:init[Arg0, Out].
+
+  mktab[Arg0, Arg1, Out] :- mnesia_monitor:mktab[Arg0, Arg1, Out].
+
+  mnesia_down[Arg0, Arg1, Out] :- mnesia_monitor:mnesia_down[Arg0, Arg1, Out].
+
+  needs_protocol_conversion[Arg0, Out] :- mnesia_monitor:needs_protocol_conversion[Arg0, Out].
+
+  negotiate_protocol[Arg0, Out] :- mnesia_monitor:negotiate_protocol[Arg0, Out].
+
+  negotiate_protocol_impl[Arg0, Arg1, Out] :- mnesia_monitor:negotiate_protocol_impl[Arg0, Arg1, Out].
+
+  open_dets[Arg0, Arg1, Out] :- mnesia_monitor:open_dets[Arg0, Arg1, Out].
+
+  open_log[Arg0, Out] :- mnesia_monitor:open_log[Arg0, Out].
+
+  patch_env[Arg0, Arg1, Out] :- mnesia_monitor:patch_env[Arg0, Arg1, Out].
+
+  protocol_version[Out] :- mnesia_monitor:protocol_version[Out].
+
+  reopen_log[Arg0, Arg1, Arg2, Out] :- mnesia_monitor:reopen_log[Arg0, Arg1, Arg2, Out].
+
+  set_env[Arg0, Arg1, Out] :- mnesia_monitor:set_env[Arg0, Arg1, Out].
+
+  start[Out] :- mnesia_monitor:start[Out].
+
+  start_proc[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_monitor:start_proc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sync_log[Arg0, Out] :- mnesia_monitor:sync_log[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- mnesia_monitor:terminate[Arg0, Arg1, Out].
+
+  terminate_proc[Arg0, Arg1, Arg2, Out] :- mnesia_monitor:terminate_proc[Arg0, Arg1, Arg2, Out].
+
+  unsafe_close_dets[Arg0, Out] :- mnesia_monitor:unsafe_close_dets[Arg0, Out].
+
+  unsafe_close_log[Arg0, Out] :- mnesia_monitor:unsafe_close_log[Arg0, Out].
+
+  unsafe_create_external[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_monitor:unsafe_create_external[Arg0, Arg1, Arg2, Arg3, Out].
+
+  unsafe_mktab[Arg0, Arg1, Out] :- mnesia_monitor:unsafe_mktab[Arg0, Arg1, Out].
+
+  unsafe_open_dets[Arg0, Arg1, Out] :- mnesia_monitor:unsafe_open_dets[Arg0, Arg1, Out].
+
+  use_dir[Out] :- mnesia_monitor:use_dir[Out].
+
+}.

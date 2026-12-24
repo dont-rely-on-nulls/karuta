@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[prim_buffer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[prim_buffer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    find_byte_index[_, _, _].
+    new[_].
+    on_load[_].
+    read[_, _, _].
+    read_iovec[_, _, _].
+    size[_, _].
+    skip[_, _, _].
+    try_lock[_, _].
+    unlock[_, _].
+    wipe[_, _].
+    write[_, _, _].
+  }.
+
+  find_byte_index[Arg0, Arg1, Out] :- prim_buffer:find_byte_index[Arg0, Arg1, Out].
+
+  new[Out] :- prim_buffer:new[Out].
+
+  on_load[Out] :- prim_buffer:on_load[Out].
+
+  read[Arg0, Arg1, Out] :- prim_buffer:read[Arg0, Arg1, Out].
+
+  read_iovec[Arg0, Arg1, Out] :- prim_buffer:read_iovec[Arg0, Arg1, Out].
+
+  size[Arg0, Out] :- prim_buffer:size[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- prim_buffer:skip[Arg0, Arg1, Out].
+
+  try_lock[Arg0, Out] :- prim_buffer:try_lock[Arg0, Out].
+
+  unlock[Arg0, Out] :- prim_buffer:unlock[Arg0, Out].
+
+  wipe[Arg0, Out] :- prim_buffer:wipe[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- prim_buffer:write[Arg0, Arg1, Out].
+
+}.

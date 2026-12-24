@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_user_based_sm_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_user_based_sm_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    add_user[_, _].
+    add_user[_, _, _, _, _, _, _, _, _, _, _, _, _, _].
+    check_usm[_, _].
+    configure[_, _].
+    delete_user[_, _].
+    extract_new_key[_, _, _, _].
+    get_user[_, _, _].
+    get_user_from_security_name[_, _, _].
+    is_engine_id_known[_, _].
+    mk_key_change[_, _, _, _].
+    mk_key_change[_, _, _, _, _, _].
+    mk_random[_, _].
+    reconfigure[_, _].
+    table_next[_, _, _].
+    usmStatsDecryptionErrors[_, _].
+    usmStatsNotInTimeWindows[_, _].
+    usmStatsUnknownEngineIDs[_, _].
+    usmStatsUnknownUserNames[_, _].
+    usmStatsUnsupportedSecLevels[_, _].
+    usmStatsWrongDigests[_, _].
+    usmUserSpinLock[_, _].
+    usmUserSpinLock[_, _, _].
+    usmUserTable[_, _].
+    usmUserTable[_, _, _, _].
+  }.
+
+  add_user[Arg0, Out] :- snmp_user_based_sm_mib:add_user[Arg0, Out].
+
+  add_user[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Out] :- snmp_user_based_sm_mib:add_user[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Out].
+
+  check_usm[Arg0, Out] :- snmp_user_based_sm_mib:check_usm[Arg0, Out].
+
+  configure[Arg0, Out] :- snmp_user_based_sm_mib:configure[Arg0, Out].
+
+  delete_user[Arg0, Out] :- snmp_user_based_sm_mib:delete_user[Arg0, Out].
+
+  extract_new_key[Arg0, Arg1, Arg2, Out] :- snmp_user_based_sm_mib:extract_new_key[Arg0, Arg1, Arg2, Out].
+
+  get_user[Arg0, Arg1, Out] :- snmp_user_based_sm_mib:get_user[Arg0, Arg1, Out].
+
+  get_user_from_security_name[Arg0, Arg1, Out] :- snmp_user_based_sm_mib:get_user_from_security_name[Arg0, Arg1, Out].
+
+  is_engine_id_known[Arg0, Out] :- snmp_user_based_sm_mib:is_engine_id_known[Arg0, Out].
+
+  mk_key_change[Arg0, Arg1, Arg2, Out] :- snmp_user_based_sm_mib:mk_key_change[Arg0, Arg1, Arg2, Out].
+
+  mk_key_change[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_user_based_sm_mib:mk_key_change[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  mk_random[Arg0, Out] :- snmp_user_based_sm_mib:mk_random[Arg0, Out].
+
+  reconfigure[Arg0, Out] :- snmp_user_based_sm_mib:reconfigure[Arg0, Out].
+
+  table_next[Arg0, Arg1, Out] :- snmp_user_based_sm_mib:table_next[Arg0, Arg1, Out].
+
+  usmStatsDecryptionErrors[Arg0, Out] :- snmp_user_based_sm_mib:usmStatsDecryptionErrors[Arg0, Out].
+
+  usmStatsNotInTimeWindows[Arg0, Out] :- snmp_user_based_sm_mib:usmStatsNotInTimeWindows[Arg0, Out].
+
+  usmStatsUnknownEngineIDs[Arg0, Out] :- snmp_user_based_sm_mib:usmStatsUnknownEngineIDs[Arg0, Out].
+
+  usmStatsUnknownUserNames[Arg0, Out] :- snmp_user_based_sm_mib:usmStatsUnknownUserNames[Arg0, Out].
+
+  usmStatsUnsupportedSecLevels[Arg0, Out] :- snmp_user_based_sm_mib:usmStatsUnsupportedSecLevels[Arg0, Out].
+
+  usmStatsWrongDigests[Arg0, Out] :- snmp_user_based_sm_mib:usmStatsWrongDigests[Arg0, Out].
+
+  usmUserSpinLock[Arg0, Out] :- snmp_user_based_sm_mib:usmUserSpinLock[Arg0, Out].
+
+  usmUserSpinLock[Arg0, Arg1, Out] :- snmp_user_based_sm_mib:usmUserSpinLock[Arg0, Arg1, Out].
+
+  usmUserTable[Arg0, Out] :- snmp_user_based_sm_mib:usmUserTable[Arg0, Out].
+
+  usmUserTable[Arg0, Arg1, Arg2, Out] :- snmp_user_based_sm_mib:usmUserTable[Arg0, Arg1, Arg2, Out].
+
+}.

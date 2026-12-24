@@ -1,0 +1,276 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    agent_info[_, _, _].
+    async_get2[_, _, _, _].
+    async_get2[_, _, _, _, _].
+    async_get_bulk2[_, _, _, _, _, _].
+    async_get_bulk2[_, _, _, _, _, _, _].
+    async_get_next2[_, _, _, _].
+    async_get_next2[_, _, _, _, _].
+    async_set2[_, _, _, _].
+    async_set2[_, _, _, _, _].
+    backup[_, _].
+    cancel_async_request[_, _, _].
+    cancel_notify_started[_, _].
+    change_log_size[_, _].
+    demonitor[_, _].
+    format_reason[_, _].
+    format_reason[_, _, _].
+    get_log_type[_].
+    info[_].
+    info[_, _].
+    load_mib[_, _].
+    log_to_io[_, _].
+    log_to_io[_, _, _].
+    log_to_io[_, _, _, _].
+    log_to_io[_, _, _, _, _].
+    log_to_io[_, _, _, _, _, _].
+    log_to_io[_, _, _, _, _, _, _].
+    log_to_io[_, _, _, _, _, _, _, _].
+    log_to_txt[_, _].
+    log_to_txt[_, _, _].
+    log_to_txt[_, _, _, _].
+    log_to_txt[_, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _, _].
+    log_to_txt[_, _, _, _, _, _, _, _, _].
+    monitor[_].
+    name_to_oid[_, _].
+    notify_started[_, _].
+    oid_to_name[_, _].
+    oid_to_type[_, _].
+    reconfigure[_].
+    register_agent[_, _, _].
+    register_agent[_, _, _, _].
+    register_agent[_, _, _, _, _].
+    register_user[_, _, _, _].
+    register_user[_, _, _, _, _].
+    register_user_monitor[_, _, _, _].
+    register_user_monitor[_, _, _, _, _].
+    register_usm_user[_, _, _, _].
+    restart[_, _].
+    set_log_type[_, _].
+    snmpm_start_verify[_, _, _].
+    snmpm_start_verify[_, _, _, _].
+    start[_].
+    start[_, _].
+    start_link[_].
+    start_link[_, _].
+    start_link[_, _, _, _].
+    stop[_].
+    stop[_, _].
+    sync_get2[_, _, _, _].
+    sync_get2[_, _, _, _, _].
+    sync_get_bulk2[_, _, _, _, _, _].
+    sync_get_bulk2[_, _, _, _, _, _, _].
+    sync_get_next2[_, _, _, _].
+    sync_get_next2[_, _, _, _, _].
+    sync_set2[_, _, _, _].
+    sync_set2[_, _, _, _, _].
+    sys_up_time[_].
+    system_start_time[_].
+    target_name[_, _].
+    target_name[_, _, _].
+    unload_mib[_, _].
+    unregister_agent[_, _, _].
+    unregister_agent[_, _, _, _].
+    unregister_user[_, _].
+    unregister_usm_user[_, _, _].
+    update_agent_info[_, _, _, _].
+    update_agent_info[_, _, _, _, _].
+    update_usm_user_info[_, _, _, _, _].
+    usm_user_info[_, _, _, _].
+    verbosity[_, _, _].
+    which_agents[_].
+    which_agents[_, _].
+    which_agents[_, _, _].
+    which_mibs[_].
+    which_users[_].
+    which_usm_users[_].
+    which_usm_users[_, _].
+  }.
+
+  agent_info[Arg0, Arg1, Out] :- snmpm:agent_info[Arg0, Arg1, Out].
+
+  async_get2[Arg0, Arg1, Arg2, Out] :- snmpm:async_get2[Arg0, Arg1, Arg2, Out].
+
+  async_get2[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:async_get2[Arg0, Arg1, Arg2, Arg3, Out].
+
+  async_get_bulk2[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpm:async_get_bulk2[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  async_get_bulk2[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm:async_get_bulk2[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  async_get_next2[Arg0, Arg1, Arg2, Out] :- snmpm:async_get_next2[Arg0, Arg1, Arg2, Out].
+
+  async_get_next2[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:async_get_next2[Arg0, Arg1, Arg2, Arg3, Out].
+
+  async_set2[Arg0, Arg1, Arg2, Out] :- snmpm:async_set2[Arg0, Arg1, Arg2, Out].
+
+  async_set2[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:async_set2[Arg0, Arg1, Arg2, Arg3, Out].
+
+  backup[Arg0, Out] :- snmpm:backup[Arg0, Out].
+
+  cancel_async_request[Arg0, Arg1, Out] :- snmpm:cancel_async_request[Arg0, Arg1, Out].
+
+  cancel_notify_started[Arg0, Out] :- snmpm:cancel_notify_started[Arg0, Out].
+
+  change_log_size[Arg0, Out] :- snmpm:change_log_size[Arg0, Out].
+
+  demonitor[Arg0, Out] :- snmpm:demonitor[Arg0, Out].
+
+  format_reason[Arg0, Out] :- snmpm:format_reason[Arg0, Out].
+
+  format_reason[Arg0, Arg1, Out] :- snmpm:format_reason[Arg0, Arg1, Out].
+
+  get_log_type[Out] :- snmpm:get_log_type[Out].
+
+  info[Out] :- snmpm:info[Out].
+
+  info[Arg0, Out] :- snmpm:info[Arg0, Out].
+
+  load_mib[Arg0, Out] :- snmpm:load_mib[Arg0, Out].
+
+  log_to_io[Arg0, Out] :- snmpm:log_to_io[Arg0, Out].
+
+  log_to_io[Arg0, Arg1, Out] :- snmpm:log_to_io[Arg0, Arg1, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Out] :- snmpm:log_to_io[Arg0, Arg1, Arg2, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:log_to_io[Arg0, Arg1, Arg2, Arg3, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpm:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpm:log_to_io[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  log_to_txt[Arg0, Out] :- snmpm:log_to_txt[Arg0, Out].
+
+  log_to_txt[Arg0, Arg1, Out] :- snmpm:log_to_txt[Arg0, Arg1, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Out] :- snmpm:log_to_txt[Arg0, Arg1, Arg2, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:log_to_txt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpm:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpm:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmpm:log_to_txt[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  monitor[Out] :- snmpm:monitor[Out].
+
+  name_to_oid[Arg0, Out] :- snmpm:name_to_oid[Arg0, Out].
+
+  notify_started[Arg0, Out] :- snmpm:notify_started[Arg0, Out].
+
+  oid_to_name[Arg0, Out] :- snmpm:oid_to_name[Arg0, Out].
+
+  oid_to_type[Arg0, Out] :- snmpm:oid_to_type[Arg0, Out].
+
+  reconfigure[Out] :- snmpm:reconfigure[Out].
+
+  register_agent[Arg0, Arg1, Out] :- snmpm:register_agent[Arg0, Arg1, Out].
+
+  register_agent[Arg0, Arg1, Arg2, Out] :- snmpm:register_agent[Arg0, Arg1, Arg2, Out].
+
+  register_agent[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:register_agent[Arg0, Arg1, Arg2, Arg3, Out].
+
+  register_user[Arg0, Arg1, Arg2, Out] :- snmpm:register_user[Arg0, Arg1, Arg2, Out].
+
+  register_user[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:register_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+  register_user_monitor[Arg0, Arg1, Arg2, Out] :- snmpm:register_user_monitor[Arg0, Arg1, Arg2, Out].
+
+  register_user_monitor[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:register_user_monitor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  register_usm_user[Arg0, Arg1, Arg2, Out] :- snmpm:register_usm_user[Arg0, Arg1, Arg2, Out].
+
+  restart[Arg0, Out] :- snmpm:restart[Arg0, Out].
+
+  set_log_type[Arg0, Out] :- snmpm:set_log_type[Arg0, Out].
+
+  snmpm_start_verify[Arg0, Arg1, Out] :- snmpm:snmpm_start_verify[Arg0, Arg1, Out].
+
+  snmpm_start_verify[Arg0, Arg1, Arg2, Out] :- snmpm:snmpm_start_verify[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- snmpm:start[Out].
+
+  start[Arg0, Out] :- snmpm:start[Arg0, Out].
+
+  start_link[Out] :- snmpm:start_link[Out].
+
+  start_link[Arg0, Out] :- snmpm:start_link[Arg0, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- snmpm:start_link[Arg0, Arg1, Arg2, Out].
+
+  stop[Out] :- snmpm:stop[Out].
+
+  stop[Arg0, Out] :- snmpm:stop[Arg0, Out].
+
+  sync_get2[Arg0, Arg1, Arg2, Out] :- snmpm:sync_get2[Arg0, Arg1, Arg2, Out].
+
+  sync_get2[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:sync_get2[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sync_get_bulk2[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpm:sync_get_bulk2[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  sync_get_bulk2[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm:sync_get_bulk2[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  sync_get_next2[Arg0, Arg1, Arg2, Out] :- snmpm:sync_get_next2[Arg0, Arg1, Arg2, Out].
+
+  sync_get_next2[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:sync_get_next2[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sync_set2[Arg0, Arg1, Arg2, Out] :- snmpm:sync_set2[Arg0, Arg1, Arg2, Out].
+
+  sync_set2[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:sync_set2[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sys_up_time[Out] :- snmpm:sys_up_time[Out].
+
+  system_start_time[Out] :- snmpm:system_start_time[Out].
+
+  target_name[Arg0, Out] :- snmpm:target_name[Arg0, Out].
+
+  target_name[Arg0, Arg1, Out] :- snmpm:target_name[Arg0, Arg1, Out].
+
+  unload_mib[Arg0, Out] :- snmpm:unload_mib[Arg0, Out].
+
+  unregister_agent[Arg0, Arg1, Out] :- snmpm:unregister_agent[Arg0, Arg1, Out].
+
+  unregister_agent[Arg0, Arg1, Arg2, Out] :- snmpm:unregister_agent[Arg0, Arg1, Arg2, Out].
+
+  unregister_user[Arg0, Out] :- snmpm:unregister_user[Arg0, Out].
+
+  unregister_usm_user[Arg0, Arg1, Out] :- snmpm:unregister_usm_user[Arg0, Arg1, Out].
+
+  update_agent_info[Arg0, Arg1, Arg2, Out] :- snmpm:update_agent_info[Arg0, Arg1, Arg2, Out].
+
+  update_agent_info[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:update_agent_info[Arg0, Arg1, Arg2, Arg3, Out].
+
+  update_usm_user_info[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm:update_usm_user_info[Arg0, Arg1, Arg2, Arg3, Out].
+
+  usm_user_info[Arg0, Arg1, Arg2, Out] :- snmpm:usm_user_info[Arg0, Arg1, Arg2, Out].
+
+  verbosity[Arg0, Arg1, Out] :- snmpm:verbosity[Arg0, Arg1, Out].
+
+  which_agents[Out] :- snmpm:which_agents[Out].
+
+  which_agents[Arg0, Out] :- snmpm:which_agents[Arg0, Out].
+
+  which_agents[Arg0, Arg1, Out] :- snmpm:which_agents[Arg0, Arg1, Out].
+
+  which_mibs[Out] :- snmpm:which_mibs[Out].
+
+  which_users[Out] :- snmpm:which_users[Out].
+
+  which_usm_users[Out] :- snmpm:which_usm_users[Out].
+
+  which_usm_users[Arg0, Out] :- snmpm:which_usm_users[Arg0, Out].
+
+}.

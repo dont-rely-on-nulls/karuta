@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_typesig] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_typesig, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    analyze_scc[_, _, _, _, _, _, _, _].
+    get_safe_underapprox[_, _, _].
+  }.
+
+  analyze_scc[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- dialyzer_typesig:analyze_scc[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  get_safe_underapprox[Arg0, Arg1, Out] :- dialyzer_typesig:get_safe_underapprox[Arg0, Arg1, Out].
+
+}.

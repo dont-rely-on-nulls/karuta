@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wx_misc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wx_misc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    beginBusyCursor[_].
+    beginBusyCursor[_, _].
+    bell[_].
+    displaySize[_].
+    endBusyCursor[_].
+    findMenuItemId[_, _, _, _].
+    findWindowAtPoint[_, _].
+    getCurrentId[_].
+    getEmailAddress[_].
+    getHomeDir[_].
+    getKeyState[_, _].
+    getMousePosition[_].
+    getMouseState[_].
+    getOsDescription[_].
+    getUserId[_].
+    isBusy[_].
+    isPlatform64Bit[_].
+    isPlatformLittleEndian[_].
+    launchDefaultBrowser[_, _].
+    launchDefaultBrowser[_, _, _].
+    mSWSetEmulationLevel[_, _].
+    mSWSetEmulationLevel[_, _, _].
+    newId[_].
+    registerId[_, _].
+    setCursor[_, _].
+    setDetectableAutoRepeat[_, _].
+    shell[_].
+    shell[_, _].
+    shutdown[_].
+    shutdown[_, _].
+  }.
+
+  beginBusyCursor[Out] :- wx_misc:beginBusyCursor[Out].
+
+  beginBusyCursor[Arg0, Out] :- wx_misc:beginBusyCursor[Arg0, Out].
+
+  bell[Out] :- wx_misc:bell[Out].
+
+  displaySize[Out] :- wx_misc:displaySize[Out].
+
+  endBusyCursor[Out] :- wx_misc:endBusyCursor[Out].
+
+  findMenuItemId[Arg0, Arg1, Arg2, Out] :- wx_misc:findMenuItemId[Arg0, Arg1, Arg2, Out].
+
+  findWindowAtPoint[Arg0, Out] :- wx_misc:findWindowAtPoint[Arg0, Out].
+
+  getCurrentId[Out] :- wx_misc:getCurrentId[Out].
+
+  getEmailAddress[Out] :- wx_misc:getEmailAddress[Out].
+
+  getHomeDir[Out] :- wx_misc:getHomeDir[Out].
+
+  getKeyState[Arg0, Out] :- wx_misc:getKeyState[Arg0, Out].
+
+  getMousePosition[Out] :- wx_misc:getMousePosition[Out].
+
+  getMouseState[Out] :- wx_misc:getMouseState[Out].
+
+  getOsDescription[Out] :- wx_misc:getOsDescription[Out].
+
+  getUserId[Out] :- wx_misc:getUserId[Out].
+
+  isBusy[Out] :- wx_misc:isBusy[Out].
+
+  isPlatform64Bit[Out] :- wx_misc:isPlatform64Bit[Out].
+
+  isPlatformLittleEndian[Out] :- wx_misc:isPlatformLittleEndian[Out].
+
+  launchDefaultBrowser[Arg0, Out] :- wx_misc:launchDefaultBrowser[Arg0, Out].
+
+  launchDefaultBrowser[Arg0, Arg1, Out] :- wx_misc:launchDefaultBrowser[Arg0, Arg1, Out].
+
+  mSWSetEmulationLevel[Arg0, Out] :- wx_misc:mSWSetEmulationLevel[Arg0, Out].
+
+  mSWSetEmulationLevel[Arg0, Arg1, Out] :- wx_misc:mSWSetEmulationLevel[Arg0, Arg1, Out].
+
+  newId[Out] :- wx_misc:newId[Out].
+
+  registerId[Arg0, Out] :- wx_misc:registerId[Arg0, Out].
+
+  setCursor[Arg0, Out] :- wx_misc:setCursor[Arg0, Out].
+
+  setDetectableAutoRepeat[Arg0, Out] :- wx_misc:setDetectableAutoRepeat[Arg0, Out].
+
+  shell[Out] :- wx_misc:shell[Out].
+
+  shell[Arg0, Out] :- wx_misc:shell[Arg0, Out].
+
+  shutdown[Out] :- wx_misc:shutdown[Out].
+
+  shutdown[Arg0, Out] :- wx_misc:shutdown[Arg0, Out].
+
+}.

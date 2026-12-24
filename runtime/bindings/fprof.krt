@@ -1,0 +1,117 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[fprof] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[fprof, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    '$code_change'[_, _].
+    analyse[_].
+    analyse[_, _].
+    analyse[_, _, _].
+    apply[_, _, _].
+    apply[_, _, _, _].
+    apply[_, _, _, _, _].
+    call[_, _].
+    code_change[_].
+    get_state[_].
+    getopts[_, _, _].
+    just_call[_, _].
+    load_profile[_].
+    load_profile[_, _].
+    load_profile[_, _, _].
+    parsify[_, _].
+    print_called[_, _, _].
+    print_callers[_, _, _].
+    print_func[_, _, _].
+    println[_, _, _, _, _, _].
+    profile[_].
+    profile[_, _].
+    profile[_, _, _].
+    reply[_, _, _].
+    save_profile[_].
+    save_profile[_, _].
+    save_profile[_, _, _].
+    setopts[_, _].
+    start[_].
+    stop[_].
+    stop[_, _].
+    trace[_, _].
+    trace[_, _, _].
+    trace_call_collapse[_, _].
+    trace_off[_].
+    trace_on[_, _, _, _].
+  }.
+
+  '$code_change'[Arg0, Out] :- fprof:'$code_change'[Arg0, Out].
+
+  analyse[Out] :- fprof:analyse[Out].
+
+  analyse[Arg0, Out] :- fprof:analyse[Arg0, Out].
+
+  analyse[Arg0, Arg1, Out] :- fprof:analyse[Arg0, Arg1, Out].
+
+  apply[Arg0, Arg1, Out] :- fprof:apply[Arg0, Arg1, Out].
+
+  apply[Arg0, Arg1, Arg2, Out] :- fprof:apply[Arg0, Arg1, Arg2, Out].
+
+  apply[Arg0, Arg1, Arg2, Arg3, Out] :- fprof:apply[Arg0, Arg1, Arg2, Arg3, Out].
+
+  call[Arg0, Out] :- fprof:call[Arg0, Out].
+
+  code_change[Out] :- fprof:code_change[Out].
+
+  get_state[Out] :- fprof:get_state[Out].
+
+  getopts[Arg0, Arg1, Out] :- fprof:getopts[Arg0, Arg1, Out].
+
+  just_call[Arg0, Out] :- fprof:just_call[Arg0, Out].
+
+  load_profile[Out] :- fprof:load_profile[Out].
+
+  load_profile[Arg0, Out] :- fprof:load_profile[Arg0, Out].
+
+  load_profile[Arg0, Arg1, Out] :- fprof:load_profile[Arg0, Arg1, Out].
+
+  parsify[Arg0, Out] :- fprof:parsify[Arg0, Out].
+
+  print_called[Arg0, Arg1, Out] :- fprof:print_called[Arg0, Arg1, Out].
+
+  print_callers[Arg0, Arg1, Out] :- fprof:print_callers[Arg0, Arg1, Out].
+
+  print_func[Arg0, Arg1, Out] :- fprof:print_func[Arg0, Arg1, Out].
+
+  println[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- fprof:println[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  profile[Out] :- fprof:profile[Out].
+
+  profile[Arg0, Out] :- fprof:profile[Arg0, Out].
+
+  profile[Arg0, Arg1, Out] :- fprof:profile[Arg0, Arg1, Out].
+
+  reply[Arg0, Arg1, Out] :- fprof:reply[Arg0, Arg1, Out].
+
+  save_profile[Out] :- fprof:save_profile[Out].
+
+  save_profile[Arg0, Out] :- fprof:save_profile[Arg0, Out].
+
+  save_profile[Arg0, Arg1, Out] :- fprof:save_profile[Arg0, Arg1, Out].
+
+  setopts[Arg0, Out] :- fprof:setopts[Arg0, Out].
+
+  start[Out] :- fprof:start[Out].
+
+  stop[Out] :- fprof:stop[Out].
+
+  stop[Arg0, Out] :- fprof:stop[Arg0, Out].
+
+  trace[Arg0, Out] :- fprof:trace[Arg0, Out].
+
+  trace[Arg0, Arg1, Out] :- fprof:trace[Arg0, Arg1, Out].
+
+  trace_call_collapse[Arg0, Out] :- fprof:trace_call_collapse[Arg0, Out].
+
+  trace_off[Out] :- fprof:trace_off[Out].
+
+  trace_on[Arg0, Arg1, Arg2, Out] :- fprof:trace_on[Arg0, Arg1, Arg2, Out].
+
+}.

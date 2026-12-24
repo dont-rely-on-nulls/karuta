@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpc_misc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpc_misc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    assq[_, _, _].
+    bits_to_int[_, _, _].
+    check_file[_, _].
+    ensure_trailing_dir_delimiter[_, _].
+    foreach[_, _, _, _].
+    read_mib[_, _].
+    read_noexit[_, _, _].
+    strip_extension_from_filename[_, _, _].
+    to_upper[_, _].
+  }.
+
+  assq[Arg0, Arg1, Out] :- snmpc_misc:assq[Arg0, Arg1, Out].
+
+  bits_to_int[Arg0, Arg1, Out] :- snmpc_misc:bits_to_int[Arg0, Arg1, Out].
+
+  check_file[Arg0, Out] :- snmpc_misc:check_file[Arg0, Out].
+
+  ensure_trailing_dir_delimiter[Arg0, Out] :- snmpc_misc:ensure_trailing_dir_delimiter[Arg0, Out].
+
+  foreach[Arg0, Arg1, Arg2, Out] :- snmpc_misc:foreach[Arg0, Arg1, Arg2, Out].
+
+  read_mib[Arg0, Out] :- snmpc_misc:read_mib[Arg0, Out].
+
+  read_noexit[Arg0, Arg1, Out] :- snmpc_misc:read_noexit[Arg0, Arg1, Out].
+
+  strip_extension_from_filename[Arg0, Arg1, Out] :- snmpc_misc:strip_extension_from_filename[Arg0, Arg1, Out].
+
+  to_upper[Arg0, Out] :- snmpc_misc:to_upper[Arg0, Out].
+
+}.

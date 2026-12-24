@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_uri] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_uri, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    parse[_, _].
+    resolve[_, _, _].
+  }.
+
+  parse[Arg0, Out] :- xmerl_uri:parse[Arg0, Out].
+
+  resolve[Arg0, Arg1, Out] :- xmerl_uri:resolve[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_target_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_target_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    add_addr[_, _, _, _, _, _, _, _, _, _, _].
+    add_addr[_, _, _, _, _, _, _, _, _, _, _, _].
+    add_params[_, _, _, _, _, _].
+    check_target_addr[_, _].
+    check_target_params[_, _].
+    configure[_, _].
+    default_domain[_].
+    delete_addr[_, _].
+    delete_params[_, _].
+    get[_, _, _, _].
+    get_target_addrs[_].
+    get_target_engine_id[_, _].
+    is_valid_tag[_, _, _, _].
+    reconfigure[_, _].
+    set_target_engine_id[_, _, _].
+    snmpTargetAddrTable[_, _].
+    snmpTargetAddrTable[_, _, _, _].
+    snmpTargetParamsTable[_, _].
+    snmpTargetParamsTable[_, _, _, _].
+    snmpTargetSpinLock[_, _].
+    snmpTargetSpinLock[_, _, _].
+    table_next[_, _, _].
+  }.
+
+  add_addr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- snmp_target_mib:add_addr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  add_addr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- snmp_target_mib:add_addr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  add_params[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_target_mib:add_params[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  check_target_addr[Arg0, Out] :- snmp_target_mib:check_target_addr[Arg0, Out].
+
+  check_target_params[Arg0, Out] :- snmp_target_mib:check_target_params[Arg0, Out].
+
+  configure[Arg0, Out] :- snmp_target_mib:configure[Arg0, Out].
+
+  default_domain[Out] :- snmp_target_mib:default_domain[Out].
+
+  delete_addr[Arg0, Out] :- snmp_target_mib:delete_addr[Arg0, Out].
+
+  delete_params[Arg0, Out] :- snmp_target_mib:delete_params[Arg0, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- snmp_target_mib:get[Arg0, Arg1, Arg2, Out].
+
+  get_target_addrs[Out] :- snmp_target_mib:get_target_addrs[Out].
+
+  get_target_engine_id[Arg0, Out] :- snmp_target_mib:get_target_engine_id[Arg0, Out].
+
+  is_valid_tag[Arg0, Arg1, Arg2, Out] :- snmp_target_mib:is_valid_tag[Arg0, Arg1, Arg2, Out].
+
+  reconfigure[Arg0, Out] :- snmp_target_mib:reconfigure[Arg0, Out].
+
+  set_target_engine_id[Arg0, Arg1, Out] :- snmp_target_mib:set_target_engine_id[Arg0, Arg1, Out].
+
+  snmpTargetAddrTable[Arg0, Out] :- snmp_target_mib:snmpTargetAddrTable[Arg0, Out].
+
+  snmpTargetAddrTable[Arg0, Arg1, Arg2, Out] :- snmp_target_mib:snmpTargetAddrTable[Arg0, Arg1, Arg2, Out].
+
+  snmpTargetParamsTable[Arg0, Out] :- snmp_target_mib:snmpTargetParamsTable[Arg0, Out].
+
+  snmpTargetParamsTable[Arg0, Arg1, Arg2, Out] :- snmp_target_mib:snmpTargetParamsTable[Arg0, Arg1, Arg2, Out].
+
+  snmpTargetSpinLock[Arg0, Out] :- snmp_target_mib:snmpTargetSpinLock[Arg0, Out].
+
+  snmpTargetSpinLock[Arg0, Arg1, Out] :- snmp_target_mib:snmpTargetSpinLock[Arg0, Arg1, Out].
+
+  table_next[Arg0, Arg1, Out] :- snmp_target_mib:table_next[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_erl_dist_encoder_mc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_erl_dist_encoder_mc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    decode[_, _].
+    decode[_, _, _].
+    encode[_, _].
+    encode[_, _, _].
+  }.
+
+  decode[Arg0, Out] :- megaco_erl_dist_encoder_mc:decode[Arg0, Out].
+
+  decode[Arg0, Arg1, Out] :- megaco_erl_dist_encoder_mc:decode[Arg0, Arg1, Out].
+
+  encode[Arg0, Out] :- megaco_erl_dist_encoder_mc:encode[Arg0, Out].
+
+  encode[Arg0, Arg1, Out] :- megaco_erl_dist_encoder_mc:encode[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[raw_file_io_inflate] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[raw_file_io_inflate, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    callback_mode[_].
+    init[_, _].
+    opened_gzip[_, _, _, _].
+    opened_passthrough[_, _, _, _].
+    opening[_, _, _, _].
+    terminate[_, _, _, _].
+  }.
+
+  callback_mode[Out] :- raw_file_io_inflate:callback_mode[Out].
+
+  init[Arg0, Out] :- raw_file_io_inflate:init[Arg0, Out].
+
+  opened_gzip[Arg0, Arg1, Arg2, Out] :- raw_file_io_inflate:opened_gzip[Arg0, Arg1, Arg2, Out].
+
+  opened_passthrough[Arg0, Arg1, Arg2, Out] :- raw_file_io_inflate:opened_passthrough[Arg0, Arg1, Arg2, Out].
+
+  opening[Arg0, Arg1, Arg2, Out] :- raw_file_io_inflate:opening[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- raw_file_io_inflate:terminate[Arg0, Arg1, Arg2, Out].
+
+}.

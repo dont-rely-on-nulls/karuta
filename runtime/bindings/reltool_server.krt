@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[reltool_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[reltool_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/reltool-1.0.1/ebin"]] {
+    gen_rel_files[_, _, _].
+    gen_spec[_, _].
+    gen_target[_, _, _].
+    get_app[_, _, _].
+    get_apps[_, _, _].
+    get_config[_, _, _, _].
+    get_mod[_, _, _].
+    get_rel[_, _, _].
+    get_script[_, _, _].
+    get_status[_, _].
+    get_sys[_, _].
+    init[_, _].
+    load_config[_, _, _].
+    loop[_, _].
+    reset_config[_, _].
+    save_config[_, _, _, _, _].
+    set_app[_, _, _].
+    set_apps[_, _, _].
+    set_sys[_, _, _].
+    start_link[_].
+    start_link[_, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    undo_config[_, _].
+  }.
+
+  gen_rel_files[Arg0, Arg1, Out] :- reltool_server:gen_rel_files[Arg0, Arg1, Out].
+
+  gen_spec[Arg0, Out] :- reltool_server:gen_spec[Arg0, Out].
+
+  gen_target[Arg0, Arg1, Out] :- reltool_server:gen_target[Arg0, Arg1, Out].
+
+  get_app[Arg0, Arg1, Out] :- reltool_server:get_app[Arg0, Arg1, Out].
+
+  get_apps[Arg0, Arg1, Out] :- reltool_server:get_apps[Arg0, Arg1, Out].
+
+  get_config[Arg0, Arg1, Arg2, Out] :- reltool_server:get_config[Arg0, Arg1, Arg2, Out].
+
+  get_mod[Arg0, Arg1, Out] :- reltool_server:get_mod[Arg0, Arg1, Out].
+
+  get_rel[Arg0, Arg1, Out] :- reltool_server:get_rel[Arg0, Arg1, Out].
+
+  get_script[Arg0, Arg1, Out] :- reltool_server:get_script[Arg0, Arg1, Out].
+
+  get_status[Arg0, Out] :- reltool_server:get_status[Arg0, Out].
+
+  get_sys[Arg0, Out] :- reltool_server:get_sys[Arg0, Out].
+
+  init[Arg0, Out] :- reltool_server:init[Arg0, Out].
+
+  load_config[Arg0, Arg1, Out] :- reltool_server:load_config[Arg0, Arg1, Out].
+
+  loop[Arg0, Out] :- reltool_server:loop[Arg0, Out].
+
+  reset_config[Arg0, Out] :- reltool_server:reset_config[Arg0, Out].
+
+  save_config[Arg0, Arg1, Arg2, Arg3, Out] :- reltool_server:save_config[Arg0, Arg1, Arg2, Arg3, Out].
+
+  set_app[Arg0, Arg1, Out] :- reltool_server:set_app[Arg0, Arg1, Out].
+
+  set_apps[Arg0, Arg1, Out] :- reltool_server:set_apps[Arg0, Arg1, Out].
+
+  set_sys[Arg0, Arg1, Out] :- reltool_server:set_sys[Arg0, Arg1, Out].
+
+  start_link[Out] :- reltool_server:start_link[Out].
+
+  start_link[Arg0, Out] :- reltool_server:start_link[Arg0, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- reltool_server:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- reltool_server:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- reltool_server:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  undo_config[Arg0, Out] :- reltool_server:undo_config[Arg0, Out].
+
+}.

@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxNotificationMessage] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxNotificationMessage, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    addAction[_, _, _].
+    addAction[_, _, _, _].
+    close[_, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    destroy[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    mSWUseToasts[_].
+    mSWUseToasts[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    parent_class[_, _].
+    setFlags[_, _, _].
+    setIcon[_, _, _].
+    setMessage[_, _, _].
+    setParent[_, _, _].
+    setTitle[_, _, _].
+    show[_, _].
+    show[_, _, _].
+    useTaskBarIcon[_, _].
+  }.
+
+  addAction[Arg0, Arg1, Out] :- wxNotificationMessage:addAction[Arg0, Arg1, Out].
+
+  addAction[Arg0, Arg1, Arg2, Out] :- wxNotificationMessage:addAction[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxNotificationMessage:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Out] :- wxNotificationMessage:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxNotificationMessage:connect[Arg0, Arg1, Arg2, Out].
+
+  destroy[Arg0, Out] :- wxNotificationMessage:destroy[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxNotificationMessage:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxNotificationMessage:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxNotificationMessage:disconnect[Arg0, Arg1, Arg2, Out].
+
+  mSWUseToasts[Out] :- wxNotificationMessage:mSWUseToasts[Out].
+
+  mSWUseToasts[Arg0, Out] :- wxNotificationMessage:mSWUseToasts[Arg0, Out].
+
+  new[Out] :- wxNotificationMessage:new[Out].
+
+  new[Arg0, Out] :- wxNotificationMessage:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxNotificationMessage:new[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxNotificationMessage:parent_class[Arg0, Out].
+
+  setFlags[Arg0, Arg1, Out] :- wxNotificationMessage:setFlags[Arg0, Arg1, Out].
+
+  setIcon[Arg0, Arg1, Out] :- wxNotificationMessage:setIcon[Arg0, Arg1, Out].
+
+  setMessage[Arg0, Arg1, Out] :- wxNotificationMessage:setMessage[Arg0, Arg1, Out].
+
+  setParent[Arg0, Arg1, Out] :- wxNotificationMessage:setParent[Arg0, Arg1, Out].
+
+  setTitle[Arg0, Arg1, Out] :- wxNotificationMessage:setTitle[Arg0, Arg1, Out].
+
+  show[Arg0, Out] :- wxNotificationMessage:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxNotificationMessage:show[Arg0, Arg1, Out].
+
+  useTaskBarIcon[Arg0, Out] :- wxNotificationMessage:useTaskBarIcon[Arg0, Out].
+
+}.

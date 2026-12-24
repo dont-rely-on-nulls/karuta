@@ -1,0 +1,267 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGridBagSizer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGridBagSizer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    add[_, _, _].
+    add[_, _, _, _].
+    add[_, _, _, _, _].
+    add[_, _, _, _, _, _].
+    addGrowableCol[_, _, _].
+    addGrowableCol[_, _, _, _].
+    addGrowableRow[_, _, _].
+    addGrowableRow[_, _, _, _].
+    addSpacer[_, _, _].
+    addStretchSpacer[_, _].
+    addStretchSpacer[_, _, _].
+    calcMin[_, _].
+    checkForIntersection[_, _, _].
+    checkForIntersection[_, _, _, _].
+    checkForIntersection[_, _, _, _, _].
+    clear[_, _].
+    clear[_, _, _].
+    destroy[_, _].
+    detach[_, _, _].
+    findItem[_, _, _].
+    findItemAtPoint[_, _, _].
+    findItemAtPosition[_, _, _].
+    findItemWithData[_, _, _].
+    fit[_, _, _].
+    fitInside[_, _, _].
+    getCellSize[_, _, _, _].
+    getChildren[_, _].
+    getCols[_, _].
+    getEmptyCellSize[_, _].
+    getFlexibleDirection[_, _].
+    getHGap[_, _].
+    getItem[_, _, _].
+    getItem[_, _, _, _].
+    getItemPosition[_, _, _].
+    getItemSpan[_, _, _].
+    getMinSize[_, _].
+    getNonFlexibleGrowMode[_, _].
+    getPosition[_, _].
+    getRows[_, _].
+    getSize[_, _].
+    getVGap[_, _].
+    hide[_, _, _].
+    hide[_, _, _, _].
+    insert[_, _, _, _].
+    insert[_, _, _, _, _].
+    insert[_, _, _, _, _, _].
+    insertSpacer[_, _, _, _].
+    insertStretchSpacer[_, _, _].
+    insertStretchSpacer[_, _, _, _].
+    isShown[_, _, _].
+    layout[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    prepend[_, _, _].
+    prepend[_, _, _, _].
+    prepend[_, _, _, _, _].
+    prependSpacer[_, _, _].
+    prependStretchSpacer[_, _].
+    prependStretchSpacer[_, _, _].
+    recalcSizes[_, _].
+    remove[_, _, _].
+    removeGrowableCol[_, _, _].
+    removeGrowableRow[_, _, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    setCols[_, _, _].
+    setDimension[_, _, _, _].
+    setDimension[_, _, _, _, _, _].
+    setEmptyCellSize[_, _, _].
+    setFlexibleDirection[_, _, _].
+    setHGap[_, _, _].
+    setItemMinSize[_, _, _, _].
+    setItemMinSize[_, _, _, _, _].
+    setItemPosition[_, _, _, _].
+    setItemSpan[_, _, _, _].
+    setMinSize[_, _, _].
+    setMinSize[_, _, _, _].
+    setNonFlexibleGrowMode[_, _, _].
+    setRows[_, _, _].
+    setSizeHints[_, _, _].
+    setVGap[_, _, _].
+    setVirtualSizeHints[_, _, _].
+    show[_, _, _].
+    show[_, _, _, _].
+    showItems[_, _, _].
+  }.
+
+  add[Arg0, Arg1, Out] :- wxGridBagSizer:add[Arg0, Arg1, Out].
+
+  add[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:add[Arg0, Arg1, Arg2, Out].
+
+  add[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridBagSizer:add[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGridBagSizer:add[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  addGrowableCol[Arg0, Arg1, Out] :- wxGridBagSizer:addGrowableCol[Arg0, Arg1, Out].
+
+  addGrowableCol[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:addGrowableCol[Arg0, Arg1, Arg2, Out].
+
+  addGrowableRow[Arg0, Arg1, Out] :- wxGridBagSizer:addGrowableRow[Arg0, Arg1, Out].
+
+  addGrowableRow[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:addGrowableRow[Arg0, Arg1, Arg2, Out].
+
+  addSpacer[Arg0, Arg1, Out] :- wxGridBagSizer:addSpacer[Arg0, Arg1, Out].
+
+  addStretchSpacer[Arg0, Out] :- wxGridBagSizer:addStretchSpacer[Arg0, Out].
+
+  addStretchSpacer[Arg0, Arg1, Out] :- wxGridBagSizer:addStretchSpacer[Arg0, Arg1, Out].
+
+  calcMin[Arg0, Out] :- wxGridBagSizer:calcMin[Arg0, Out].
+
+  checkForIntersection[Arg0, Arg1, Out] :- wxGridBagSizer:checkForIntersection[Arg0, Arg1, Out].
+
+  checkForIntersection[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:checkForIntersection[Arg0, Arg1, Arg2, Out].
+
+  checkForIntersection[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridBagSizer:checkForIntersection[Arg0, Arg1, Arg2, Arg3, Out].
+
+  clear[Arg0, Out] :- wxGridBagSizer:clear[Arg0, Out].
+
+  clear[Arg0, Arg1, Out] :- wxGridBagSizer:clear[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxGridBagSizer:destroy[Arg0, Out].
+
+  detach[Arg0, Arg1, Out] :- wxGridBagSizer:detach[Arg0, Arg1, Out].
+
+  findItem[Arg0, Arg1, Out] :- wxGridBagSizer:findItem[Arg0, Arg1, Out].
+
+  findItemAtPoint[Arg0, Arg1, Out] :- wxGridBagSizer:findItemAtPoint[Arg0, Arg1, Out].
+
+  findItemAtPosition[Arg0, Arg1, Out] :- wxGridBagSizer:findItemAtPosition[Arg0, Arg1, Out].
+
+  findItemWithData[Arg0, Arg1, Out] :- wxGridBagSizer:findItemWithData[Arg0, Arg1, Out].
+
+  fit[Arg0, Arg1, Out] :- wxGridBagSizer:fit[Arg0, Arg1, Out].
+
+  fitInside[Arg0, Arg1, Out] :- wxGridBagSizer:fitInside[Arg0, Arg1, Out].
+
+  getCellSize[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:getCellSize[Arg0, Arg1, Arg2, Out].
+
+  getChildren[Arg0, Out] :- wxGridBagSizer:getChildren[Arg0, Out].
+
+  getCols[Arg0, Out] :- wxGridBagSizer:getCols[Arg0, Out].
+
+  getEmptyCellSize[Arg0, Out] :- wxGridBagSizer:getEmptyCellSize[Arg0, Out].
+
+  getFlexibleDirection[Arg0, Out] :- wxGridBagSizer:getFlexibleDirection[Arg0, Out].
+
+  getHGap[Arg0, Out] :- wxGridBagSizer:getHGap[Arg0, Out].
+
+  getItem[Arg0, Arg1, Out] :- wxGridBagSizer:getItem[Arg0, Arg1, Out].
+
+  getItem[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:getItem[Arg0, Arg1, Arg2, Out].
+
+  getItemPosition[Arg0, Arg1, Out] :- wxGridBagSizer:getItemPosition[Arg0, Arg1, Out].
+
+  getItemSpan[Arg0, Arg1, Out] :- wxGridBagSizer:getItemSpan[Arg0, Arg1, Out].
+
+  getMinSize[Arg0, Out] :- wxGridBagSizer:getMinSize[Arg0, Out].
+
+  getNonFlexibleGrowMode[Arg0, Out] :- wxGridBagSizer:getNonFlexibleGrowMode[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxGridBagSizer:getPosition[Arg0, Out].
+
+  getRows[Arg0, Out] :- wxGridBagSizer:getRows[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxGridBagSizer:getSize[Arg0, Out].
+
+  getVGap[Arg0, Out] :- wxGridBagSizer:getVGap[Arg0, Out].
+
+  hide[Arg0, Arg1, Out] :- wxGridBagSizer:hide[Arg0, Arg1, Out].
+
+  hide[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:hide[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:insert[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridBagSizer:insert[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGridBagSizer:insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  insertSpacer[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:insertSpacer[Arg0, Arg1, Arg2, Out].
+
+  insertStretchSpacer[Arg0, Arg1, Out] :- wxGridBagSizer:insertStretchSpacer[Arg0, Arg1, Out].
+
+  insertStretchSpacer[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:insertStretchSpacer[Arg0, Arg1, Arg2, Out].
+
+  isShown[Arg0, Arg1, Out] :- wxGridBagSizer:isShown[Arg0, Arg1, Out].
+
+  layout[Arg0, Out] :- wxGridBagSizer:layout[Arg0, Out].
+
+  new[Out] :- wxGridBagSizer:new[Out].
+
+  new[Arg0, Out] :- wxGridBagSizer:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGridBagSizer:parent_class[Arg0, Out].
+
+  prepend[Arg0, Arg1, Out] :- wxGridBagSizer:prepend[Arg0, Arg1, Out].
+
+  prepend[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:prepend[Arg0, Arg1, Arg2, Out].
+
+  prepend[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridBagSizer:prepend[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prependSpacer[Arg0, Arg1, Out] :- wxGridBagSizer:prependSpacer[Arg0, Arg1, Out].
+
+  prependStretchSpacer[Arg0, Out] :- wxGridBagSizer:prependStretchSpacer[Arg0, Out].
+
+  prependStretchSpacer[Arg0, Arg1, Out] :- wxGridBagSizer:prependStretchSpacer[Arg0, Arg1, Out].
+
+  recalcSizes[Arg0, Out] :- wxGridBagSizer:recalcSizes[Arg0, Out].
+
+  remove[Arg0, Arg1, Out] :- wxGridBagSizer:remove[Arg0, Arg1, Out].
+
+  removeGrowableCol[Arg0, Arg1, Out] :- wxGridBagSizer:removeGrowableCol[Arg0, Arg1, Out].
+
+  removeGrowableRow[Arg0, Arg1, Out] :- wxGridBagSizer:removeGrowableRow[Arg0, Arg1, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridBagSizer:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setCols[Arg0, Arg1, Out] :- wxGridBagSizer:setCols[Arg0, Arg1, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:setDimension[Arg0, Arg1, Arg2, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxGridBagSizer:setDimension[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setEmptyCellSize[Arg0, Arg1, Out] :- wxGridBagSizer:setEmptyCellSize[Arg0, Arg1, Out].
+
+  setFlexibleDirection[Arg0, Arg1, Out] :- wxGridBagSizer:setFlexibleDirection[Arg0, Arg1, Out].
+
+  setHGap[Arg0, Arg1, Out] :- wxGridBagSizer:setHGap[Arg0, Arg1, Out].
+
+  setItemMinSize[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:setItemMinSize[Arg0, Arg1, Arg2, Out].
+
+  setItemMinSize[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridBagSizer:setItemMinSize[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setItemPosition[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:setItemPosition[Arg0, Arg1, Arg2, Out].
+
+  setItemSpan[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:setItemSpan[Arg0, Arg1, Arg2, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxGridBagSizer:setMinSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:setMinSize[Arg0, Arg1, Arg2, Out].
+
+  setNonFlexibleGrowMode[Arg0, Arg1, Out] :- wxGridBagSizer:setNonFlexibleGrowMode[Arg0, Arg1, Out].
+
+  setRows[Arg0, Arg1, Out] :- wxGridBagSizer:setRows[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxGridBagSizer:setSizeHints[Arg0, Arg1, Out].
+
+  setVGap[Arg0, Arg1, Out] :- wxGridBagSizer:setVGap[Arg0, Arg1, Out].
+
+  setVirtualSizeHints[Arg0, Arg1, Out] :- wxGridBagSizer:setVirtualSizeHints[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Out] :- wxGridBagSizer:show[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Arg2, Out] :- wxGridBagSizer:show[Arg0, Arg1, Arg2, Out].
+
+  showItems[Arg0, Arg1, Out] :- wxGridBagSizer:showItems[Arg0, Arg1, Out].
+
+}.

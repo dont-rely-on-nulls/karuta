@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_usm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_usm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    current_statsNotInTimeWindows_vb[_].
+    generate_discovery_msg[_, _, _, _, _].
+    generate_discovery_msg[_, _, _, _, _, _].
+    generate_outgoing_msg[_, _, _, _, _, _].
+    generate_outgoing_msg[_, _, _, _, _, _, _].
+    process_incoming_msg[_, _, _, _, _].
+    process_incoming_msg[_, _, _, _, _, _].
+  }.
+
+  current_statsNotInTimeWindows_vb[Out] :- snmpa_usm:current_statsNotInTimeWindows_vb[Out].
+
+  generate_discovery_msg[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_usm:generate_discovery_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  generate_discovery_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_usm:generate_discovery_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  generate_outgoing_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_usm:generate_outgoing_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  generate_outgoing_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpa_usm:generate_outgoing_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  process_incoming_msg[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_usm:process_incoming_msg[Arg0, Arg1, Arg2, Arg3, Out].
+
+  process_incoming_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpa_usm:process_incoming_msg[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

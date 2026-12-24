@@ -1,0 +1,159 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxSizer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxSizer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    add[_, _, _].
+    add[_, _, _, _].
+    add[_, _, _, _, _].
+    addSpacer[_, _, _].
+    addStretchSpacer[_, _].
+    addStretchSpacer[_, _, _].
+    calcMin[_, _].
+    clear[_, _].
+    clear[_, _, _].
+    detach[_, _, _].
+    fit[_, _, _].
+    fitInside[_, _, _].
+    getChildren[_, _].
+    getItem[_, _, _].
+    getItem[_, _, _, _].
+    getMinSize[_, _].
+    getPosition[_, _].
+    getSize[_, _].
+    hide[_, _, _].
+    hide[_, _, _, _].
+    insert[_, _, _, _].
+    insert[_, _, _, _, _].
+    insert[_, _, _, _, _, _].
+    insertSpacer[_, _, _, _].
+    insertStretchSpacer[_, _, _].
+    insertStretchSpacer[_, _, _, _].
+    isShown[_, _, _].
+    layout[_, _].
+    parent_class[_, _].
+    prepend[_, _, _].
+    prepend[_, _, _, _].
+    prepend[_, _, _, _, _].
+    prependSpacer[_, _, _].
+    prependStretchSpacer[_, _].
+    prependStretchSpacer[_, _, _].
+    recalcSizes[_, _].
+    remove[_, _, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    setDimension[_, _, _, _].
+    setDimension[_, _, _, _, _, _].
+    setItemMinSize[_, _, _, _].
+    setItemMinSize[_, _, _, _, _].
+    setMinSize[_, _, _].
+    setMinSize[_, _, _, _].
+    setSizeHints[_, _, _].
+    setVirtualSizeHints[_, _, _].
+    show[_, _, _].
+    show[_, _, _, _].
+    showItems[_, _, _].
+  }.
+
+  add[Arg0, Arg1, Out] :- wxSizer:add[Arg0, Arg1, Out].
+
+  add[Arg0, Arg1, Arg2, Out] :- wxSizer:add[Arg0, Arg1, Arg2, Out].
+
+  add[Arg0, Arg1, Arg2, Arg3, Out] :- wxSizer:add[Arg0, Arg1, Arg2, Arg3, Out].
+
+  addSpacer[Arg0, Arg1, Out] :- wxSizer:addSpacer[Arg0, Arg1, Out].
+
+  addStretchSpacer[Arg0, Out] :- wxSizer:addStretchSpacer[Arg0, Out].
+
+  addStretchSpacer[Arg0, Arg1, Out] :- wxSizer:addStretchSpacer[Arg0, Arg1, Out].
+
+  calcMin[Arg0, Out] :- wxSizer:calcMin[Arg0, Out].
+
+  clear[Arg0, Out] :- wxSizer:clear[Arg0, Out].
+
+  clear[Arg0, Arg1, Out] :- wxSizer:clear[Arg0, Arg1, Out].
+
+  detach[Arg0, Arg1, Out] :- wxSizer:detach[Arg0, Arg1, Out].
+
+  fit[Arg0, Arg1, Out] :- wxSizer:fit[Arg0, Arg1, Out].
+
+  fitInside[Arg0, Arg1, Out] :- wxSizer:fitInside[Arg0, Arg1, Out].
+
+  getChildren[Arg0, Out] :- wxSizer:getChildren[Arg0, Out].
+
+  getItem[Arg0, Arg1, Out] :- wxSizer:getItem[Arg0, Arg1, Out].
+
+  getItem[Arg0, Arg1, Arg2, Out] :- wxSizer:getItem[Arg0, Arg1, Arg2, Out].
+
+  getMinSize[Arg0, Out] :- wxSizer:getMinSize[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxSizer:getPosition[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxSizer:getSize[Arg0, Out].
+
+  hide[Arg0, Arg1, Out] :- wxSizer:hide[Arg0, Arg1, Out].
+
+  hide[Arg0, Arg1, Arg2, Out] :- wxSizer:hide[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Out] :- wxSizer:insert[Arg0, Arg1, Arg2, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Out] :- wxSizer:insert[Arg0, Arg1, Arg2, Arg3, Out].
+
+  insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxSizer:insert[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  insertSpacer[Arg0, Arg1, Arg2, Out] :- wxSizer:insertSpacer[Arg0, Arg1, Arg2, Out].
+
+  insertStretchSpacer[Arg0, Arg1, Out] :- wxSizer:insertStretchSpacer[Arg0, Arg1, Out].
+
+  insertStretchSpacer[Arg0, Arg1, Arg2, Out] :- wxSizer:insertStretchSpacer[Arg0, Arg1, Arg2, Out].
+
+  isShown[Arg0, Arg1, Out] :- wxSizer:isShown[Arg0, Arg1, Out].
+
+  layout[Arg0, Out] :- wxSizer:layout[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxSizer:parent_class[Arg0, Out].
+
+  prepend[Arg0, Arg1, Out] :- wxSizer:prepend[Arg0, Arg1, Out].
+
+  prepend[Arg0, Arg1, Arg2, Out] :- wxSizer:prepend[Arg0, Arg1, Arg2, Out].
+
+  prepend[Arg0, Arg1, Arg2, Arg3, Out] :- wxSizer:prepend[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prependSpacer[Arg0, Arg1, Out] :- wxSizer:prependSpacer[Arg0, Arg1, Out].
+
+  prependStretchSpacer[Arg0, Out] :- wxSizer:prependStretchSpacer[Arg0, Out].
+
+  prependStretchSpacer[Arg0, Arg1, Out] :- wxSizer:prependStretchSpacer[Arg0, Arg1, Out].
+
+  recalcSizes[Arg0, Out] :- wxSizer:recalcSizes[Arg0, Out].
+
+  remove[Arg0, Arg1, Out] :- wxSizer:remove[Arg0, Arg1, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- wxSizer:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- wxSizer:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Out] :- wxSizer:setDimension[Arg0, Arg1, Arg2, Out].
+
+  setDimension[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxSizer:setDimension[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setItemMinSize[Arg0, Arg1, Arg2, Out] :- wxSizer:setItemMinSize[Arg0, Arg1, Arg2, Out].
+
+  setItemMinSize[Arg0, Arg1, Arg2, Arg3, Out] :- wxSizer:setItemMinSize[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxSizer:setMinSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Arg2, Out] :- wxSizer:setMinSize[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxSizer:setSizeHints[Arg0, Arg1, Out].
+
+  setVirtualSizeHints[Arg0, Arg1, Out] :- wxSizer:setVirtualSizeHints[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Out] :- wxSizer:show[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Arg2, Out] :- wxSizer:show[Arg0, Arg1, Arg2, Out].
+
+  showItems[Arg0, Arg1, Out] :- wxSizer:showItems[Arg0, Arg1, Out].
+
+}.

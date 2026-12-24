@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_sync] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_sync, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    call[_, _, _, _, _].
+    call[_, _, _, _, _, _].
+    carp[_, _].
+    carp[_, _, _].
+    cast[_, _, _, _, _].
+    cast[_, _, _, _, _, _].
+    code_change[_, _, _, _].
+    flush[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    pending[_].
+    pending[_, _].
+    pids[_, _].
+    queues[_].
+    start_link[_].
+    state[_].
+    terminate[_, _, _].
+    uptime[_].
+  }.
+
+  call[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_sync:call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- diameter_sync:call[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  carp[Arg0, Out] :- diameter_sync:carp[Arg0, Out].
+
+  carp[Arg0, Arg1, Out] :- diameter_sync:carp[Arg0, Arg1, Out].
+
+  cast[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_sync:cast[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cast[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- diameter_sync:cast[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- diameter_sync:code_change[Arg0, Arg1, Arg2, Out].
+
+  flush[Arg0, Out] :- diameter_sync:flush[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- diameter_sync:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- diameter_sync:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- diameter_sync:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- diameter_sync:init[Arg0, Out].
+
+  pending[Out] :- diameter_sync:pending[Out].
+
+  pending[Arg0, Out] :- diameter_sync:pending[Arg0, Out].
+
+  pids[Arg0, Out] :- diameter_sync:pids[Arg0, Out].
+
+  queues[Out] :- diameter_sync:queues[Out].
+
+  start_link[Out] :- diameter_sync:start_link[Out].
+
+  state[Out] :- diameter_sync:state[Out].
+
+  terminate[Arg0, Arg1, Out] :- diameter_sync:terminate[Arg0, Arg1, Out].
+
+  uptime[Out] :- diameter_sync:uptime[Out].
+
+}.

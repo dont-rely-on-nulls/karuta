@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_sender] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_sender, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    callback_mode[_].
+    code_change[_, _, _, _, _].
+    connection[_, _, _, _].
+    death_row[_, _, _, _].
+    dist_handshake_complete[_, _, _, _].
+    dist_tls_socket[_, _].
+    downgrade[_, _, _].
+    handle_trace[_, _, _, _].
+    handshake[_, _, _, _].
+    init[_, _].
+    init[_, _, _, _].
+    initialize[_, _, _].
+    peer_renegotiate[_, _].
+    renegotiate[_, _].
+    send_alert[_, _, _].
+    send_and_ack_alert[_, _, _].
+    send_data[_, _, _].
+    send_post_handshake[_, _, _].
+    setopts[_, _, _].
+    start_link[_].
+    start_link[_, _].
+    terminate[_, _, _, _].
+    update_connection_state[_, _, _, _, _].
+  }.
+
+  callback_mode[Out] :- tls_sender:callback_mode[Out].
+
+  code_change[Arg0, Arg1, Arg2, Arg3, Out] :- tls_sender:code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connection[Arg0, Arg1, Arg2, Out] :- tls_sender:connection[Arg0, Arg1, Arg2, Out].
+
+  death_row[Arg0, Arg1, Arg2, Out] :- tls_sender:death_row[Arg0, Arg1, Arg2, Out].
+
+  dist_handshake_complete[Arg0, Arg1, Arg2, Out] :- tls_sender:dist_handshake_complete[Arg0, Arg1, Arg2, Out].
+
+  dist_tls_socket[Arg0, Out] :- tls_sender:dist_tls_socket[Arg0, Out].
+
+  downgrade[Arg0, Arg1, Out] :- tls_sender:downgrade[Arg0, Arg1, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- tls_sender:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  handshake[Arg0, Arg1, Arg2, Out] :- tls_sender:handshake[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- tls_sender:init[Arg0, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- tls_sender:init[Arg0, Arg1, Arg2, Out].
+
+  initialize[Arg0, Arg1, Out] :- tls_sender:initialize[Arg0, Arg1, Out].
+
+  peer_renegotiate[Arg0, Out] :- tls_sender:peer_renegotiate[Arg0, Out].
+
+  renegotiate[Arg0, Out] :- tls_sender:renegotiate[Arg0, Out].
+
+  send_alert[Arg0, Arg1, Out] :- tls_sender:send_alert[Arg0, Arg1, Out].
+
+  send_and_ack_alert[Arg0, Arg1, Out] :- tls_sender:send_and_ack_alert[Arg0, Arg1, Out].
+
+  send_data[Arg0, Arg1, Out] :- tls_sender:send_data[Arg0, Arg1, Out].
+
+  send_post_handshake[Arg0, Arg1, Out] :- tls_sender:send_post_handshake[Arg0, Arg1, Out].
+
+  setopts[Arg0, Arg1, Out] :- tls_sender:setopts[Arg0, Arg1, Out].
+
+  start_link[Out] :- tls_sender:start_link[Out].
+
+  start_link[Arg0, Out] :- tls_sender:start_link[Arg0, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- tls_sender:terminate[Arg0, Arg1, Arg2, Out].
+
+  update_connection_state[Arg0, Arg1, Arg2, Arg3, Out] :- tls_sender:update_connection_state[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

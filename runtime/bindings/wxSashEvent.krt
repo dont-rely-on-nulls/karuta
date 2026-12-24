@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxSashEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxSashEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getClientData[_, _].
+    getDragRect[_, _].
+    getDragStatus[_, _].
+    getEdge[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getClientData[Arg0, Out] :- wxSashEvent:getClientData[Arg0, Out].
+
+  getDragRect[Arg0, Out] :- wxSashEvent:getDragRect[Arg0, Out].
+
+  getDragStatus[Arg0, Out] :- wxSashEvent:getDragStatus[Arg0, Out].
+
+  getEdge[Arg0, Out] :- wxSashEvent:getEdge[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxSashEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxSashEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxSashEvent:getInt[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxSashEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxSashEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxSashEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxSashEvent:getTimestamp[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxSashEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxSashEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxSashEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxSashEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxSashEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxSashEvent:setInt[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxSashEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxSashEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxSashEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxSashEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxSashEvent:stopPropagation[Arg0, Out].
+
+}.

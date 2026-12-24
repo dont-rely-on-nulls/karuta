@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit_data] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit_data, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    data_test_[_].
+    enter_context[_, _, _, _].
+    generator_exported_[_].
+    get_module_tests[_, _, _].
+    iter_id[_, _].
+    iter_init[_, _, _, _].
+    iter_next[_, _].
+    iter_prev[_, _].
+    lazy_test_[_].
+    test[_].
+    trivial_generator_test_[_].
+    trivial_test[_].
+  }.
+
+  data_test_[Out] :- eunit_data:data_test_[Out].
+
+  enter_context[Arg0, Arg1, Arg2, Out] :- eunit_data:enter_context[Arg0, Arg1, Arg2, Out].
+
+  generator_exported_[Out] :- eunit_data:generator_exported_[Out].
+
+  get_module_tests[Arg0, Arg1, Out] :- eunit_data:get_module_tests[Arg0, Arg1, Out].
+
+  iter_id[Arg0, Out] :- eunit_data:iter_id[Arg0, Out].
+
+  iter_init[Arg0, Arg1, Arg2, Out] :- eunit_data:iter_init[Arg0, Arg1, Arg2, Out].
+
+  iter_next[Arg0, Out] :- eunit_data:iter_next[Arg0, Out].
+
+  iter_prev[Arg0, Out] :- eunit_data:iter_prev[Arg0, Out].
+
+  lazy_test_[Out] :- eunit_data:lazy_test_[Out].
+
+  test[Out] :- eunit_data:test[Out].
+
+  trivial_generator_test_[Out] :- eunit_data:trivial_generator_test_[Out].
+
+  trivial_test[Out] :- eunit_data:trivial_test[Out].
+
+}.

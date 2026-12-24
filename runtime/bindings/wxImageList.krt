@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxImageList] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxImageList, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    add[_, _, _].
+    add[_, _, _, _].
+    create[_, _, _, _].
+    create[_, _, _, _, _].
+    destroy[_, _].
+    draw[_, _, _, _, _, _].
+    draw[_, _, _, _, _, _, _].
+    getBitmap[_, _, _].
+    getIcon[_, _, _].
+    getImageCount[_, _].
+    getSize[_, _, _].
+    new[_].
+    new[_, _, _].
+    new[_, _, _, _].
+    parent_class[_, _].
+    remove[_, _, _].
+    removeAll[_, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+  }.
+
+  add[Arg0, Arg1, Out] :- wxImageList:add[Arg0, Arg1, Out].
+
+  add[Arg0, Arg1, Arg2, Out] :- wxImageList:add[Arg0, Arg1, Arg2, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- wxImageList:create[Arg0, Arg1, Arg2, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxImageList:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  destroy[Arg0, Out] :- wxImageList:destroy[Arg0, Out].
+
+  draw[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxImageList:draw[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  draw[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxImageList:draw[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  getBitmap[Arg0, Arg1, Out] :- wxImageList:getBitmap[Arg0, Arg1, Out].
+
+  getIcon[Arg0, Arg1, Out] :- wxImageList:getIcon[Arg0, Arg1, Out].
+
+  getImageCount[Arg0, Out] :- wxImageList:getImageCount[Arg0, Out].
+
+  getSize[Arg0, Arg1, Out] :- wxImageList:getSize[Arg0, Arg1, Out].
+
+  new[Out] :- wxImageList:new[Out].
+
+  new[Arg0, Arg1, Out] :- wxImageList:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxImageList:new[Arg0, Arg1, Arg2, Out].
+
+  parent_class[Arg0, Out] :- wxImageList:parent_class[Arg0, Out].
+
+  remove[Arg0, Arg1, Out] :- wxImageList:remove[Arg0, Arg1, Out].
+
+  removeAll[Arg0, Out] :- wxImageList:removeAll[Arg0, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- wxImageList:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- wxImageList:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

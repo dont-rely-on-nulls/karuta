@@ -1,0 +1,72 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_user_default] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_user_default, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    handle_connect[_, _, _].
+    handle_connect[_, _, _, _].
+    handle_disconnect[_, _, _, _].
+    handle_message_error[_, _, _, _].
+    handle_message_error[_, _, _, _, _].
+    handle_segment_reply[_, _, _, _, _, _].
+    handle_segment_reply[_, _, _, _, _, _, _].
+    handle_syntax_error[_, _, _, _].
+    handle_syntax_error[_, _, _, _, _].
+    handle_trans_ack[_, _, _, _, _].
+    handle_trans_ack[_, _, _, _, _, _].
+    handle_trans_long_request[_, _, _, _].
+    handle_trans_long_request[_, _, _, _, _].
+    handle_trans_reply[_, _, _, _, _].
+    handle_trans_reply[_, _, _, _, _, _].
+    handle_trans_request[_, _, _, _].
+    handle_trans_request[_, _, _, _, _].
+    handle_trans_request_abort[_, _, _, _, _].
+    handle_trans_request_abort[_, _, _, _, _, _].
+    handle_unexpected_trans[_, _, _, _].
+    handle_unexpected_trans[_, _, _, _, _].
+  }.
+
+  handle_connect[Arg0, Arg1, Out] :- megaco_user_default:handle_connect[Arg0, Arg1, Out].
+
+  handle_connect[Arg0, Arg1, Arg2, Out] :- megaco_user_default:handle_connect[Arg0, Arg1, Arg2, Out].
+
+  handle_disconnect[Arg0, Arg1, Arg2, Out] :- megaco_user_default:handle_disconnect[Arg0, Arg1, Arg2, Out].
+
+  handle_message_error[Arg0, Arg1, Arg2, Out] :- megaco_user_default:handle_message_error[Arg0, Arg1, Arg2, Out].
+
+  handle_message_error[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_user_default:handle_message_error[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_segment_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_user_default:handle_segment_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  handle_segment_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- megaco_user_default:handle_segment_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  handle_syntax_error[Arg0, Arg1, Arg2, Out] :- megaco_user_default:handle_syntax_error[Arg0, Arg1, Arg2, Out].
+
+  handle_syntax_error[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_user_default:handle_syntax_error[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trans_ack[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_user_default:handle_trans_ack[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trans_ack[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_user_default:handle_trans_ack[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  handle_trans_long_request[Arg0, Arg1, Arg2, Out] :- megaco_user_default:handle_trans_long_request[Arg0, Arg1, Arg2, Out].
+
+  handle_trans_long_request[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_user_default:handle_trans_long_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trans_reply[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_user_default:handle_trans_reply[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trans_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_user_default:handle_trans_reply[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  handle_trans_request[Arg0, Arg1, Arg2, Out] :- megaco_user_default:handle_trans_request[Arg0, Arg1, Arg2, Out].
+
+  handle_trans_request[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_user_default:handle_trans_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trans_request_abort[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_user_default:handle_trans_request_abort[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trans_request_abort[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_user_default:handle_trans_request_abort[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  handle_unexpected_trans[Arg0, Arg1, Arg2, Out] :- megaco_user_default:handle_unexpected_trans[Arg0, Arg1, Arg2, Out].
+
+  handle_unexpected_trans[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_user_default:handle_unexpected_trans[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

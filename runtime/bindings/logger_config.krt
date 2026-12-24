@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_config] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_config, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    allow[_, _].
+    allow[_, _, _].
+    create[_, _, _, _].
+    delete[_, _, _].
+    exist[_, _, _].
+    get[_, _, _].
+    get[_, _, _, _].
+    get_module_level[_].
+    level_to_int[_, _].
+    new[_, _].
+    set[_, _, _, _].
+    set_module_level[_, _, _].
+    unset_module_level[_, _].
+  }.
+
+  allow[Arg0, Out] :- logger_config:allow[Arg0, Out].
+
+  allow[Arg0, Arg1, Out] :- logger_config:allow[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- logger_config:create[Arg0, Arg1, Arg2, Out].
+
+  delete[Arg0, Arg1, Out] :- logger_config:delete[Arg0, Arg1, Out].
+
+  exist[Arg0, Arg1, Out] :- logger_config:exist[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Out] :- logger_config:get[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- logger_config:get[Arg0, Arg1, Arg2, Out].
+
+  get_module_level[Out] :- logger_config:get_module_level[Out].
+
+  level_to_int[Arg0, Out] :- logger_config:level_to_int[Arg0, Out].
+
+  new[Arg0, Out] :- logger_config:new[Arg0, Out].
+
+  set[Arg0, Arg1, Arg2, Out] :- logger_config:set[Arg0, Arg1, Arg2, Out].
+
+  set_module_level[Arg0, Arg1, Out] :- logger_config:set_module_level[Arg0, Arg1, Out].
+
+  unset_module_level[Arg0, Out] :- logger_config:unset_module_level[Arg0, Out].
+
+}.

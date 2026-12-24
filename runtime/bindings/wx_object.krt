@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wx_object] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wx_object, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    behaviour_info[_, _].
+    call[_, _, _].
+    call[_, _, _, _].
+    cast[_, _, _].
+    check_response[_, _, _].
+    format_status[_, _, _].
+    get_pid[_, _].
+    init_it[_, _, _, _, _, _, _].
+    reply[_, _, _].
+    send_request[_, _, _].
+    set_pid[_, _, _].
+    start[_, _, _, _].
+    start[_, _, _, _, _].
+    start_link[_, _, _, _].
+    start_link[_, _, _, _, _].
+    stop[_, _].
+    stop[_, _, _, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    wait_response[_, _].
+    wait_response[_, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- wx_object:behaviour_info[Arg0, Out].
+
+  call[Arg0, Arg1, Out] :- wx_object:call[Arg0, Arg1, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- wx_object:call[Arg0, Arg1, Arg2, Out].
+
+  cast[Arg0, Arg1, Out] :- wx_object:cast[Arg0, Arg1, Out].
+
+  check_response[Arg0, Arg1, Out] :- wx_object:check_response[Arg0, Arg1, Out].
+
+  format_status[Arg0, Arg1, Out] :- wx_object:format_status[Arg0, Arg1, Out].
+
+  get_pid[Arg0, Out] :- wx_object:get_pid[Arg0, Out].
+
+  init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wx_object:init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  reply[Arg0, Arg1, Out] :- wx_object:reply[Arg0, Arg1, Out].
+
+  send_request[Arg0, Arg1, Out] :- wx_object:send_request[Arg0, Arg1, Out].
+
+  set_pid[Arg0, Arg1, Out] :- wx_object:set_pid[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- wx_object:start[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- wx_object:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- wx_object:start_link[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Out] :- wx_object:start_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Arg0, Out] :- wx_object:stop[Arg0, Out].
+
+  stop[Arg0, Arg1, Arg2, Out] :- wx_object:stop[Arg0, Arg1, Arg2, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- wx_object:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- wx_object:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- wx_object:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  wait_response[Arg0, Out] :- wx_object:wait_response[Arg0, Out].
+
+  wait_response[Arg0, Arg1, Out] :- wx_object:wait_response[Arg0, Arg1, Out].
+
+}.

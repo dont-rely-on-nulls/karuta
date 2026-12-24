@@ -1,0 +1,165 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cover] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cover, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    analyse[_].
+    analyse[_, _].
+    analyse[_, _, _].
+    analyse[_, _, _, _].
+    analyse_to_file[_].
+    analyse_to_file[_, _].
+    analyse_to_file[_, _, _].
+    analyse_to_file[_, _, _, _].
+    analyze[_].
+    analyze[_, _].
+    analyze[_, _, _].
+    analyze[_, _, _, _].
+    analyze_to_file[_].
+    analyze_to_file[_, _].
+    analyze_to_file[_, _, _].
+    analyze_to_file[_, _, _, _].
+    async_analyse_to_file[_, _].
+    async_analyse_to_file[_, _, _].
+    async_analyse_to_file[_, _, _, _].
+    async_analyze_to_file[_, _].
+    async_analyze_to_file[_, _, _].
+    async_analyze_to_file[_, _, _, _].
+    compile[_, _].
+    compile[_, _, _].
+    compile_beam[_, _].
+    compile_beam_directory[_].
+    compile_beam_directory[_, _].
+    compile_directory[_].
+    compile_directory[_, _].
+    compile_directory[_, _, _].
+    compile_module[_, _].
+    compile_module[_, _, _].
+    export[_, _].
+    export[_, _, _].
+    flush[_, _].
+    get_main_node[_].
+    import[_, _].
+    imported[_].
+    imported_modules[_].
+    is_compiled[_, _].
+    local_only[_].
+    main_process_loop[_, _].
+    modules[_].
+    remote_process_loop[_, _].
+    remote_start[_, _].
+    reset[_].
+    reset[_, _].
+    start[_].
+    start[_, _].
+    stop[_].
+    stop[_, _].
+    which_nodes[_].
+  }.
+
+  analyse[Out] :- cover:analyse[Out].
+
+  analyse[Arg0, Out] :- cover:analyse[Arg0, Out].
+
+  analyse[Arg0, Arg1, Out] :- cover:analyse[Arg0, Arg1, Out].
+
+  analyse[Arg0, Arg1, Arg2, Out] :- cover:analyse[Arg0, Arg1, Arg2, Out].
+
+  analyse_to_file[Out] :- cover:analyse_to_file[Out].
+
+  analyse_to_file[Arg0, Out] :- cover:analyse_to_file[Arg0, Out].
+
+  analyse_to_file[Arg0, Arg1, Out] :- cover:analyse_to_file[Arg0, Arg1, Out].
+
+  analyse_to_file[Arg0, Arg1, Arg2, Out] :- cover:analyse_to_file[Arg0, Arg1, Arg2, Out].
+
+  analyze[Out] :- cover:analyze[Out].
+
+  analyze[Arg0, Out] :- cover:analyze[Arg0, Out].
+
+  analyze[Arg0, Arg1, Out] :- cover:analyze[Arg0, Arg1, Out].
+
+  analyze[Arg0, Arg1, Arg2, Out] :- cover:analyze[Arg0, Arg1, Arg2, Out].
+
+  analyze_to_file[Out] :- cover:analyze_to_file[Out].
+
+  analyze_to_file[Arg0, Out] :- cover:analyze_to_file[Arg0, Out].
+
+  analyze_to_file[Arg0, Arg1, Out] :- cover:analyze_to_file[Arg0, Arg1, Out].
+
+  analyze_to_file[Arg0, Arg1, Arg2, Out] :- cover:analyze_to_file[Arg0, Arg1, Arg2, Out].
+
+  async_analyse_to_file[Arg0, Out] :- cover:async_analyse_to_file[Arg0, Out].
+
+  async_analyse_to_file[Arg0, Arg1, Out] :- cover:async_analyse_to_file[Arg0, Arg1, Out].
+
+  async_analyse_to_file[Arg0, Arg1, Arg2, Out] :- cover:async_analyse_to_file[Arg0, Arg1, Arg2, Out].
+
+  async_analyze_to_file[Arg0, Out] :- cover:async_analyze_to_file[Arg0, Out].
+
+  async_analyze_to_file[Arg0, Arg1, Out] :- cover:async_analyze_to_file[Arg0, Arg1, Out].
+
+  async_analyze_to_file[Arg0, Arg1, Arg2, Out] :- cover:async_analyze_to_file[Arg0, Arg1, Arg2, Out].
+
+  compile[Arg0, Out] :- cover:compile[Arg0, Out].
+
+  compile[Arg0, Arg1, Out] :- cover:compile[Arg0, Arg1, Out].
+
+  compile_beam[Arg0, Out] :- cover:compile_beam[Arg0, Out].
+
+  compile_beam_directory[Out] :- cover:compile_beam_directory[Out].
+
+  compile_beam_directory[Arg0, Out] :- cover:compile_beam_directory[Arg0, Out].
+
+  compile_directory[Out] :- cover:compile_directory[Out].
+
+  compile_directory[Arg0, Out] :- cover:compile_directory[Arg0, Out].
+
+  compile_directory[Arg0, Arg1, Out] :- cover:compile_directory[Arg0, Arg1, Out].
+
+  compile_module[Arg0, Out] :- cover:compile_module[Arg0, Out].
+
+  compile_module[Arg0, Arg1, Out] :- cover:compile_module[Arg0, Arg1, Out].
+
+  export[Arg0, Out] :- cover:export[Arg0, Out].
+
+  export[Arg0, Arg1, Out] :- cover:export[Arg0, Arg1, Out].
+
+  flush[Arg0, Out] :- cover:flush[Arg0, Out].
+
+  get_main_node[Out] :- cover:get_main_node[Out].
+
+  import[Arg0, Out] :- cover:import[Arg0, Out].
+
+  imported[Out] :- cover:imported[Out].
+
+  imported_modules[Out] :- cover:imported_modules[Out].
+
+  is_compiled[Arg0, Out] :- cover:is_compiled[Arg0, Out].
+
+  local_only[Out] :- cover:local_only[Out].
+
+  main_process_loop[Arg0, Out] :- cover:main_process_loop[Arg0, Out].
+
+  modules[Out] :- cover:modules[Out].
+
+  remote_process_loop[Arg0, Out] :- cover:remote_process_loop[Arg0, Out].
+
+  remote_start[Arg0, Out] :- cover:remote_start[Arg0, Out].
+
+  reset[Out] :- cover:reset[Out].
+
+  reset[Arg0, Out] :- cover:reset[Arg0, Out].
+
+  start[Out] :- cover:start[Out].
+
+  start[Arg0, Out] :- cover:start[Arg0, Out].
+
+  stop[Out] :- cover:stop[Out].
+
+  stop[Arg0, Out] :- cover:stop[Arg0, Out].
+
+  which_nodes[Out] :- cover:which_nodes[Out].
+
+}.

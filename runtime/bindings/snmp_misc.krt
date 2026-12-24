@@ -1,0 +1,147 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_misc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_misc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    assq[_, _, _].
+    bits_to_int[_, _, _].
+    diff[_, _, _].
+    ensure_trailing_dir_delimiter[_, _].
+    foreach[_, _, _, _].
+    format[_, _, _, _].
+    format_long_timestamp[_, _].
+    format_long_timestamp[_, _, _].
+    format_pdu[_, _, _].
+    format_short_timestamp[_, _].
+    format_short_timestamp[_, _, _].
+    format_timestamp[_, _].
+    format_timestamp[_, _, _].
+    format_val[_, _, _, _, _].
+    format_vb[_, _, _].
+    format_vbs[_, _, _].
+    formated_long_timestamp[_].
+    formated_short_timestamp[_].
+    formated_timestamp[_].
+    get_option[_, _, _].
+    get_option[_, _, _, _].
+    get_sec_level[_, _].
+    ip[_, _].
+    ip[_, _, _].
+    is_BitString[_, _].
+    is_auth[_, _].
+    is_crypto_supported[_, _].
+    is_oid[_, _].
+    is_priv[_, _].
+    is_reportable[_, _].
+    is_reportable_pdu[_, _].
+    is_string[_, _].
+    is_tag_member[_, _, _].
+    is_tmask_match[_, _, _, _].
+    keyreplaceadd[_, _, _, _, _].
+    mem_size[_, _].
+    mk_msg_flags[_, _, _].
+    multi_map[_, _, _].
+    now[_, _].
+    read_mib[_, _].
+    set_option[_, _, _, _].
+    sleep[_, _].
+    str_xor[_, _, _].
+    strip_extension_from_filename[_, _, _].
+    time[_, _, _, _].
+    verify_behaviour[_, _, _].
+  }.
+
+  assq[Arg0, Arg1, Out] :- snmp_misc:assq[Arg0, Arg1, Out].
+
+  bits_to_int[Arg0, Arg1, Out] :- snmp_misc:bits_to_int[Arg0, Arg1, Out].
+
+  diff[Arg0, Arg1, Out] :- snmp_misc:diff[Arg0, Arg1, Out].
+
+  ensure_trailing_dir_delimiter[Arg0, Out] :- snmp_misc:ensure_trailing_dir_delimiter[Arg0, Out].
+
+  foreach[Arg0, Arg1, Arg2, Out] :- snmp_misc:foreach[Arg0, Arg1, Arg2, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- snmp_misc:format[Arg0, Arg1, Arg2, Out].
+
+  format_long_timestamp[Arg0, Out] :- snmp_misc:format_long_timestamp[Arg0, Out].
+
+  format_long_timestamp[Arg0, Arg1, Out] :- snmp_misc:format_long_timestamp[Arg0, Arg1, Out].
+
+  format_pdu[Arg0, Arg1, Out] :- snmp_misc:format_pdu[Arg0, Arg1, Out].
+
+  format_short_timestamp[Arg0, Out] :- snmp_misc:format_short_timestamp[Arg0, Out].
+
+  format_short_timestamp[Arg0, Arg1, Out] :- snmp_misc:format_short_timestamp[Arg0, Arg1, Out].
+
+  format_timestamp[Arg0, Out] :- snmp_misc:format_timestamp[Arg0, Out].
+
+  format_timestamp[Arg0, Arg1, Out] :- snmp_misc:format_timestamp[Arg0, Arg1, Out].
+
+  format_val[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_misc:format_val[Arg0, Arg1, Arg2, Arg3, Out].
+
+  format_vb[Arg0, Arg1, Out] :- snmp_misc:format_vb[Arg0, Arg1, Out].
+
+  format_vbs[Arg0, Arg1, Out] :- snmp_misc:format_vbs[Arg0, Arg1, Out].
+
+  formated_long_timestamp[Out] :- snmp_misc:formated_long_timestamp[Out].
+
+  formated_short_timestamp[Out] :- snmp_misc:formated_short_timestamp[Out].
+
+  formated_timestamp[Out] :- snmp_misc:formated_timestamp[Out].
+
+  get_option[Arg0, Arg1, Out] :- snmp_misc:get_option[Arg0, Arg1, Out].
+
+  get_option[Arg0, Arg1, Arg2, Out] :- snmp_misc:get_option[Arg0, Arg1, Arg2, Out].
+
+  get_sec_level[Arg0, Out] :- snmp_misc:get_sec_level[Arg0, Out].
+
+  ip[Arg0, Out] :- snmp_misc:ip[Arg0, Out].
+
+  ip[Arg0, Arg1, Out] :- snmp_misc:ip[Arg0, Arg1, Out].
+
+  is_BitString[Arg0, Out] :- snmp_misc:is_BitString[Arg0, Out].
+
+  is_auth[Arg0, Out] :- snmp_misc:is_auth[Arg0, Out].
+
+  is_crypto_supported[Arg0, Out] :- snmp_misc:is_crypto_supported[Arg0, Out].
+
+  is_oid[Arg0, Out] :- snmp_misc:is_oid[Arg0, Out].
+
+  is_priv[Arg0, Out] :- snmp_misc:is_priv[Arg0, Out].
+
+  is_reportable[Arg0, Out] :- snmp_misc:is_reportable[Arg0, Out].
+
+  is_reportable_pdu[Arg0, Out] :- snmp_misc:is_reportable_pdu[Arg0, Out].
+
+  is_string[Arg0, Out] :- snmp_misc:is_string[Arg0, Out].
+
+  is_tag_member[Arg0, Arg1, Out] :- snmp_misc:is_tag_member[Arg0, Arg1, Out].
+
+  is_tmask_match[Arg0, Arg1, Arg2, Out] :- snmp_misc:is_tmask_match[Arg0, Arg1, Arg2, Out].
+
+  keyreplaceadd[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_misc:keyreplaceadd[Arg0, Arg1, Arg2, Arg3, Out].
+
+  mem_size[Arg0, Out] :- snmp_misc:mem_size[Arg0, Out].
+
+  mk_msg_flags[Arg0, Arg1, Out] :- snmp_misc:mk_msg_flags[Arg0, Arg1, Out].
+
+  multi_map[Arg0, Arg1, Out] :- snmp_misc:multi_map[Arg0, Arg1, Out].
+
+  now[Arg0, Out] :- snmp_misc:now[Arg0, Out].
+
+  read_mib[Arg0, Out] :- snmp_misc:read_mib[Arg0, Out].
+
+  set_option[Arg0, Arg1, Arg2, Out] :- snmp_misc:set_option[Arg0, Arg1, Arg2, Out].
+
+  sleep[Arg0, Out] :- snmp_misc:sleep[Arg0, Out].
+
+  str_xor[Arg0, Arg1, Out] :- snmp_misc:str_xor[Arg0, Arg1, Out].
+
+  strip_extension_from_filename[Arg0, Arg1, Out] :- snmp_misc:strip_extension_from_filename[Arg0, Arg1, Out].
+
+  time[Arg0, Arg1, Arg2, Out] :- snmp_misc:time[Arg0, Arg1, Arg2, Out].
+
+  verify_behaviour[Arg0, Arg1, Out] :- snmp_misc:verify_behaviour[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_scan] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_scan, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    category[_, _].
+    column[_, _].
+    continuation_location[_, _].
+    end_location[_, _].
+    f_reserved_word[_, _].
+    format_error[_, _].
+    line[_, _].
+    location[_, _].
+    reserved_word[_, _].
+    string[_, _].
+    string[_, _, _].
+    string[_, _, _, _].
+    symbol[_, _].
+    text[_, _].
+    tokens[_, _, _, _].
+    tokens[_, _, _, _, _].
+  }.
+
+  category[Arg0, Out] :- erl_scan:category[Arg0, Out].
+
+  column[Arg0, Out] :- erl_scan:column[Arg0, Out].
+
+  continuation_location[Arg0, Out] :- erl_scan:continuation_location[Arg0, Out].
+
+  end_location[Arg0, Out] :- erl_scan:end_location[Arg0, Out].
+
+  f_reserved_word[Arg0, Out] :- erl_scan:f_reserved_word[Arg0, Out].
+
+  format_error[Arg0, Out] :- erl_scan:format_error[Arg0, Out].
+
+  line[Arg0, Out] :- erl_scan:line[Arg0, Out].
+
+  location[Arg0, Out] :- erl_scan:location[Arg0, Out].
+
+  reserved_word[Arg0, Out] :- erl_scan:reserved_word[Arg0, Out].
+
+  string[Arg0, Out] :- erl_scan:string[Arg0, Out].
+
+  string[Arg0, Arg1, Out] :- erl_scan:string[Arg0, Arg1, Out].
+
+  string[Arg0, Arg1, Arg2, Out] :- erl_scan:string[Arg0, Arg1, Arg2, Out].
+
+  symbol[Arg0, Out] :- erl_scan:symbol[Arg0, Out].
+
+  text[Arg0, Out] :- erl_scan:text[Arg0, Out].
+
+  tokens[Arg0, Arg1, Arg2, Out] :- erl_scan:tokens[Arg0, Arg1, Arg2, Out].
+
+  tokens[Arg0, Arg1, Arg2, Arg3, Out] :- erl_scan:tokens[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

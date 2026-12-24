@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_wx_win] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_wx_win, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    add_break[_, _, _, _].
+    confirm[_, _, _].
+    create_menus[_, _, _, _, _].
+    delete_break[_, _].
+    entry[_, _, _, _, _].
+    find_icon[_, _].
+    init[_].
+    motion[_, _, _].
+    notify[_, _, _].
+    open_help[_, _, _].
+    to_string[_, _].
+    to_string[_, _, _].
+    update_break[_, _, _].
+  }.
+
+  add_break[Arg0, Arg1, Arg2, Out] :- dbg_wx_win:add_break[Arg0, Arg1, Arg2, Out].
+
+  confirm[Arg0, Arg1, Out] :- dbg_wx_win:confirm[Arg0, Arg1, Out].
+
+  create_menus[Arg0, Arg1, Arg2, Arg3, Out] :- dbg_wx_win:create_menus[Arg0, Arg1, Arg2, Arg3, Out].
+
+  delete_break[Arg0, Out] :- dbg_wx_win:delete_break[Arg0, Out].
+
+  entry[Arg0, Arg1, Arg2, Arg3, Out] :- dbg_wx_win:entry[Arg0, Arg1, Arg2, Arg3, Out].
+
+  find_icon[Arg0, Out] :- dbg_wx_win:find_icon[Arg0, Out].
+
+  init[Out] :- dbg_wx_win:init[Out].
+
+  motion[Arg0, Arg1, Out] :- dbg_wx_win:motion[Arg0, Arg1, Out].
+
+  notify[Arg0, Arg1, Out] :- dbg_wx_win:notify[Arg0, Arg1, Out].
+
+  open_help[Arg0, Arg1, Out] :- dbg_wx_win:open_help[Arg0, Arg1, Out].
+
+  to_string[Arg0, Out] :- dbg_wx_win:to_string[Arg0, Out].
+
+  to_string[Arg0, Arg1, Out] :- dbg_wx_win:to_string[Arg0, Arg1, Out].
+
+  update_break[Arg0, Arg1, Out] :- dbg_wx_win:update_break[Arg0, Arg1, Out].
+
+}.

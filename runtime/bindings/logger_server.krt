@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    add_filter[_, _, _].
+    add_handler[_, _, _, _].
+    diff_maps[_, _, _].
+    do_internal_log[_, _, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    remove_filter[_, _, _].
+    remove_handler[_, _].
+    set_config[_, _, _].
+    set_config[_, _, _, _].
+    set_module_level[_, _, _].
+    start_link[_].
+    terminate[_, _, _].
+    unset_module_level[_].
+    unset_module_level[_, _].
+    update_config[_, _, _].
+    update_config[_, _, _, _].
+    update_formatter_config[_, _, _].
+  }.
+
+  add_filter[Arg0, Arg1, Out] :- logger_server:add_filter[Arg0, Arg1, Out].
+
+  add_handler[Arg0, Arg1, Arg2, Out] :- logger_server:add_handler[Arg0, Arg1, Arg2, Out].
+
+  diff_maps[Arg0, Arg1, Out] :- logger_server:diff_maps[Arg0, Arg1, Out].
+
+  do_internal_log[Arg0, Arg1, Arg2, Arg3, Out] :- logger_server:do_internal_log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- logger_server:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- logger_server:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- logger_server:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- logger_server:init[Arg0, Out].
+
+  remove_filter[Arg0, Arg1, Out] :- logger_server:remove_filter[Arg0, Arg1, Out].
+
+  remove_handler[Arg0, Out] :- logger_server:remove_handler[Arg0, Out].
+
+  set_config[Arg0, Arg1, Out] :- logger_server:set_config[Arg0, Arg1, Out].
+
+  set_config[Arg0, Arg1, Arg2, Out] :- logger_server:set_config[Arg0, Arg1, Arg2, Out].
+
+  set_module_level[Arg0, Arg1, Out] :- logger_server:set_module_level[Arg0, Arg1, Out].
+
+  start_link[Out] :- logger_server:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- logger_server:terminate[Arg0, Arg1, Out].
+
+  unset_module_level[Out] :- logger_server:unset_module_level[Out].
+
+  unset_module_level[Arg0, Out] :- logger_server:unset_module_level[Arg0, Out].
+
+  update_config[Arg0, Arg1, Out] :- logger_server:update_config[Arg0, Arg1, Out].
+
+  update_config[Arg0, Arg1, Arg2, Out] :- logger_server:update_config[Arg0, Arg1, Arg2, Out].
+
+  update_formatter_config[Arg0, Arg1, Out] :- logger_server:update_formatter_config[Arg0, Arg1, Out].
+
+}.

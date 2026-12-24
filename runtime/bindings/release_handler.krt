@@ -1,0 +1,150 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[release_handler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[release_handler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    check_install_release[_, _].
+    check_install_release[_, _, _].
+    code_change[_, _, _, _].
+    consult[_, _, _].
+    create_RELEASES[_, _].
+    create_RELEASES[_, _, _].
+    create_RELEASES[_, _, _, _].
+    create_RELEASES[_, _, _, _, _].
+    do_copy_file[_, _, _].
+    do_copy_files[_, _].
+    do_copy_files[_, _, _].
+    do_ensure_RELEASES[_, _].
+    do_remove_files[_, _].
+    do_rename_files[_, _].
+    do_write_file[_, _, _].
+    do_write_file[_, _, _, _].
+    do_write_release[_, _, _, _].
+    downgrade_app[_, _, _].
+    downgrade_app[_, _, _, _].
+    downgrade_script[_, _, _, _].
+    eval_appup_script[_, _, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    install_file[_, _, _].
+    install_release[_, _].
+    install_release[_, _, _].
+    make_permanent[_, _].
+    new_emulator_upgrade[_, _, _].
+    reboot_old_release[_, _].
+    remove_file[_, _].
+    remove_release[_, _].
+    root_dir_relative_ensure_dir[_, _].
+    root_dir_relative_make_dir[_, _].
+    root_dir_relative_read_file[_, _].
+    root_dir_relative_read_file_info[_, _].
+    root_dir_relative_rename_file[_, _, _].
+    set_removed[_, _].
+    set_unpacked[_, _, _].
+    start_link[_].
+    terminate[_, _, _].
+    unpack_release[_, _].
+    upgrade_app[_, _, _].
+    upgrade_script[_, _, _].
+    which_releases[_].
+    which_releases[_, _].
+  }.
+
+  check_install_release[Arg0, Out] :- release_handler:check_install_release[Arg0, Out].
+
+  check_install_release[Arg0, Arg1, Out] :- release_handler:check_install_release[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- release_handler:code_change[Arg0, Arg1, Arg2, Out].
+
+  consult[Arg0, Arg1, Out] :- release_handler:consult[Arg0, Arg1, Out].
+
+  create_RELEASES[Arg0, Out] :- release_handler:create_RELEASES[Arg0, Out].
+
+  create_RELEASES[Arg0, Arg1, Out] :- release_handler:create_RELEASES[Arg0, Arg1, Out].
+
+  create_RELEASES[Arg0, Arg1, Arg2, Out] :- release_handler:create_RELEASES[Arg0, Arg1, Arg2, Out].
+
+  create_RELEASES[Arg0, Arg1, Arg2, Arg3, Out] :- release_handler:create_RELEASES[Arg0, Arg1, Arg2, Arg3, Out].
+
+  do_copy_file[Arg0, Arg1, Out] :- release_handler:do_copy_file[Arg0, Arg1, Out].
+
+  do_copy_files[Arg0, Out] :- release_handler:do_copy_files[Arg0, Out].
+
+  do_copy_files[Arg0, Arg1, Out] :- release_handler:do_copy_files[Arg0, Arg1, Out].
+
+  do_ensure_RELEASES[Arg0, Out] :- release_handler:do_ensure_RELEASES[Arg0, Out].
+
+  do_remove_files[Arg0, Out] :- release_handler:do_remove_files[Arg0, Out].
+
+  do_rename_files[Arg0, Out] :- release_handler:do_rename_files[Arg0, Out].
+
+  do_write_file[Arg0, Arg1, Out] :- release_handler:do_write_file[Arg0, Arg1, Out].
+
+  do_write_file[Arg0, Arg1, Arg2, Out] :- release_handler:do_write_file[Arg0, Arg1, Arg2, Out].
+
+  do_write_release[Arg0, Arg1, Arg2, Out] :- release_handler:do_write_release[Arg0, Arg1, Arg2, Out].
+
+  downgrade_app[Arg0, Arg1, Out] :- release_handler:downgrade_app[Arg0, Arg1, Out].
+
+  downgrade_app[Arg0, Arg1, Arg2, Out] :- release_handler:downgrade_app[Arg0, Arg1, Arg2, Out].
+
+  downgrade_script[Arg0, Arg1, Arg2, Out] :- release_handler:downgrade_script[Arg0, Arg1, Arg2, Out].
+
+  eval_appup_script[Arg0, Arg1, Arg2, Arg3, Out] :- release_handler:eval_appup_script[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- release_handler:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- release_handler:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- release_handler:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- release_handler:init[Arg0, Out].
+
+  install_file[Arg0, Arg1, Out] :- release_handler:install_file[Arg0, Arg1, Out].
+
+  install_release[Arg0, Out] :- release_handler:install_release[Arg0, Out].
+
+  install_release[Arg0, Arg1, Out] :- release_handler:install_release[Arg0, Arg1, Out].
+
+  make_permanent[Arg0, Out] :- release_handler:make_permanent[Arg0, Out].
+
+  new_emulator_upgrade[Arg0, Arg1, Out] :- release_handler:new_emulator_upgrade[Arg0, Arg1, Out].
+
+  reboot_old_release[Arg0, Out] :- release_handler:reboot_old_release[Arg0, Out].
+
+  remove_file[Arg0, Out] :- release_handler:remove_file[Arg0, Out].
+
+  remove_release[Arg0, Out] :- release_handler:remove_release[Arg0, Out].
+
+  root_dir_relative_ensure_dir[Arg0, Out] :- release_handler:root_dir_relative_ensure_dir[Arg0, Out].
+
+  root_dir_relative_make_dir[Arg0, Out] :- release_handler:root_dir_relative_make_dir[Arg0, Out].
+
+  root_dir_relative_read_file[Arg0, Out] :- release_handler:root_dir_relative_read_file[Arg0, Out].
+
+  root_dir_relative_read_file_info[Arg0, Out] :- release_handler:root_dir_relative_read_file_info[Arg0, Out].
+
+  root_dir_relative_rename_file[Arg0, Arg1, Out] :- release_handler:root_dir_relative_rename_file[Arg0, Arg1, Out].
+
+  set_removed[Arg0, Out] :- release_handler:set_removed[Arg0, Out].
+
+  set_unpacked[Arg0, Arg1, Out] :- release_handler:set_unpacked[Arg0, Arg1, Out].
+
+  start_link[Out] :- release_handler:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- release_handler:terminate[Arg0, Arg1, Out].
+
+  unpack_release[Arg0, Out] :- release_handler:unpack_release[Arg0, Out].
+
+  upgrade_app[Arg0, Arg1, Out] :- release_handler:upgrade_app[Arg0, Arg1, Out].
+
+  upgrade_script[Arg0, Arg1, Out] :- release_handler:upgrade_script[Arg0, Arg1, Out].
+
+  which_releases[Out] :- release_handler:which_releases[Out].
+
+  which_releases[Arg0, Out] :- release_handler:which_releases[Arg0, Out].
+
+}.

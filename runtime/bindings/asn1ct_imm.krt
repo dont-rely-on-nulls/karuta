@@ -1,0 +1,144 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1ct_imm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1ct_imm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    dec_code_gen[_, _, _].
+    dec_slim_cg[_, _, _].
+    effective_constraint[_, _, _].
+    enc_absent[_, _, _, _].
+    enc_append[_, _].
+    enc_cg[_, _, _].
+    enc_comment[_, _].
+    enc_element[_, _, _].
+    enc_maps_get[_, _, _].
+    optimize_alignment[_, _].
+    optimize_alignment[_, _, _].
+    per_dec_boolean[_].
+    per_dec_constrained[_, _, _, _].
+    per_dec_enumerated[_, _, _].
+    per_dec_enumerated[_, _, _, _].
+    per_dec_extension_map[_, _].
+    per_dec_integer[_, _, _].
+    per_dec_k_m_string[_, _, _, _].
+    per_dec_length[_, _, _, _].
+    per_dec_named_integer[_, _, _, _].
+    per_dec_normally_small_number[_, _].
+    per_dec_octet_string[_, _, _].
+    per_dec_open_type[_, _].
+    per_dec_raw_bitstring[_, _, _].
+    per_dec_real[_, _].
+    per_dec_restricted_string[_, _].
+    per_enc_bit_string[_, _, _, _, _].
+    per_enc_boolean[_, _, _].
+    per_enc_choice[_, _, _, _].
+    per_enc_enumerated[_, _, _, _].
+    per_enc_extension_bit[_, _, _].
+    per_enc_extensions[_, _, _, _, _].
+    per_enc_extensions_map[_, _, _, _, _].
+    per_enc_integer[_, _, _, _].
+    per_enc_integer[_, _, _, _, _].
+    per_enc_k_m_string[_, _, _, _, _].
+    per_enc_legacy_bit_string[_, _, _, _, _].
+    per_enc_legacy_octet_string[_, _, _, _].
+    per_enc_null[_, _, _].
+    per_enc_octet_string[_, _, _, _].
+    per_enc_open_type[_, _, _].
+    per_enc_optional[_, _, _].
+    per_enc_restricted_string[_, _, _, _].
+    per_enc_small_number[_, _, _].
+    per_enc_sof[_, _, _, _, _, _].
+  }.
+
+  dec_code_gen[Arg0, Arg1, Out] :- asn1ct_imm:dec_code_gen[Arg0, Arg1, Out].
+
+  dec_slim_cg[Arg0, Arg1, Out] :- asn1ct_imm:dec_slim_cg[Arg0, Arg1, Out].
+
+  effective_constraint[Arg0, Arg1, Out] :- asn1ct_imm:effective_constraint[Arg0, Arg1, Out].
+
+  enc_absent[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:enc_absent[Arg0, Arg1, Arg2, Out].
+
+  enc_append[Arg0, Out] :- asn1ct_imm:enc_append[Arg0, Out].
+
+  enc_cg[Arg0, Arg1, Out] :- asn1ct_imm:enc_cg[Arg0, Arg1, Out].
+
+  enc_comment[Arg0, Out] :- asn1ct_imm:enc_comment[Arg0, Out].
+
+  enc_element[Arg0, Arg1, Out] :- asn1ct_imm:enc_element[Arg0, Arg1, Out].
+
+  enc_maps_get[Arg0, Arg1, Out] :- asn1ct_imm:enc_maps_get[Arg0, Arg1, Out].
+
+  optimize_alignment[Arg0, Out] :- asn1ct_imm:optimize_alignment[Arg0, Out].
+
+  optimize_alignment[Arg0, Arg1, Out] :- asn1ct_imm:optimize_alignment[Arg0, Arg1, Out].
+
+  per_dec_boolean[Out] :- asn1ct_imm:per_dec_boolean[Out].
+
+  per_dec_constrained[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_dec_constrained[Arg0, Arg1, Arg2, Out].
+
+  per_dec_enumerated[Arg0, Arg1, Out] :- asn1ct_imm:per_dec_enumerated[Arg0, Arg1, Out].
+
+  per_dec_enumerated[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_dec_enumerated[Arg0, Arg1, Arg2, Out].
+
+  per_dec_extension_map[Arg0, Out] :- asn1ct_imm:per_dec_extension_map[Arg0, Out].
+
+  per_dec_integer[Arg0, Arg1, Out] :- asn1ct_imm:per_dec_integer[Arg0, Arg1, Out].
+
+  per_dec_k_m_string[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_dec_k_m_string[Arg0, Arg1, Arg2, Out].
+
+  per_dec_length[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_dec_length[Arg0, Arg1, Arg2, Out].
+
+  per_dec_named_integer[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_dec_named_integer[Arg0, Arg1, Arg2, Out].
+
+  per_dec_normally_small_number[Arg0, Out] :- asn1ct_imm:per_dec_normally_small_number[Arg0, Out].
+
+  per_dec_octet_string[Arg0, Arg1, Out] :- asn1ct_imm:per_dec_octet_string[Arg0, Arg1, Out].
+
+  per_dec_open_type[Arg0, Out] :- asn1ct_imm:per_dec_open_type[Arg0, Out].
+
+  per_dec_raw_bitstring[Arg0, Arg1, Out] :- asn1ct_imm:per_dec_raw_bitstring[Arg0, Arg1, Out].
+
+  per_dec_real[Arg0, Out] :- asn1ct_imm:per_dec_real[Arg0, Out].
+
+  per_dec_restricted_string[Arg0, Out] :- asn1ct_imm:per_dec_restricted_string[Arg0, Out].
+
+  per_enc_bit_string[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_imm:per_enc_bit_string[Arg0, Arg1, Arg2, Arg3, Out].
+
+  per_enc_boolean[Arg0, Arg1, Out] :- asn1ct_imm:per_enc_boolean[Arg0, Arg1, Out].
+
+  per_enc_choice[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_enc_choice[Arg0, Arg1, Arg2, Out].
+
+  per_enc_enumerated[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_enc_enumerated[Arg0, Arg1, Arg2, Out].
+
+  per_enc_extension_bit[Arg0, Arg1, Out] :- asn1ct_imm:per_enc_extension_bit[Arg0, Arg1, Out].
+
+  per_enc_extensions[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_imm:per_enc_extensions[Arg0, Arg1, Arg2, Arg3, Out].
+
+  per_enc_extensions_map[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_imm:per_enc_extensions_map[Arg0, Arg1, Arg2, Arg3, Out].
+
+  per_enc_integer[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_enc_integer[Arg0, Arg1, Arg2, Out].
+
+  per_enc_integer[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_imm:per_enc_integer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  per_enc_k_m_string[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_imm:per_enc_k_m_string[Arg0, Arg1, Arg2, Arg3, Out].
+
+  per_enc_legacy_bit_string[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_imm:per_enc_legacy_bit_string[Arg0, Arg1, Arg2, Arg3, Out].
+
+  per_enc_legacy_octet_string[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_enc_legacy_octet_string[Arg0, Arg1, Arg2, Out].
+
+  per_enc_null[Arg0, Arg1, Out] :- asn1ct_imm:per_enc_null[Arg0, Arg1, Out].
+
+  per_enc_octet_string[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_enc_octet_string[Arg0, Arg1, Arg2, Out].
+
+  per_enc_open_type[Arg0, Arg1, Out] :- asn1ct_imm:per_enc_open_type[Arg0, Arg1, Out].
+
+  per_enc_optional[Arg0, Arg1, Out] :- asn1ct_imm:per_enc_optional[Arg0, Arg1, Out].
+
+  per_enc_restricted_string[Arg0, Arg1, Arg2, Out] :- asn1ct_imm:per_enc_restricted_string[Arg0, Arg1, Arg2, Out].
+
+  per_enc_small_number[Arg0, Arg1, Out] :- asn1ct_imm:per_enc_small_number[Arg0, Arg1, Out].
+
+  per_enc_sof[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- asn1ct_imm:per_enc_sof[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

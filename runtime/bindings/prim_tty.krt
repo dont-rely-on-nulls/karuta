@@ -1,0 +1,96 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[prim_tty] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[prim_tty, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    ansi_color[_, _, _].
+    ansi_regexp[_].
+    disable_reader[_, _].
+    enable_reader[_, _].
+    handle_request[_, _, _].
+    handle_signal[_, _, _].
+    handles[_, _].
+    init[_, _].
+    is_reader[_, _, _].
+    is_writer[_, _, _].
+    isatty[_, _].
+    npwcwidth[_, _].
+    npwcwidth[_, _, _].
+    reader[_, _].
+    reader_loop[_, _, _, _, _, _, _].
+    reader_stop[_, _].
+    reinit[_, _, _].
+    sizeof_wchar[_].
+    tgoto[_, _].
+    tgoto[_, _, _].
+    tgoto[_, _, _, _].
+    unicode[_, _].
+    unicode[_, _, _].
+    wcswidth[_, _].
+    window_size[_, _].
+    write[_, _, _].
+    write[_, _, _, _].
+    writer[_, _].
+    writer_loop[_, _, _].
+  }.
+
+  ansi_color[Arg0, Arg1, Out] :- prim_tty:ansi_color[Arg0, Arg1, Out].
+
+  ansi_regexp[Out] :- prim_tty:ansi_regexp[Out].
+
+  disable_reader[Arg0, Out] :- prim_tty:disable_reader[Arg0, Out].
+
+  enable_reader[Arg0, Out] :- prim_tty:enable_reader[Arg0, Out].
+
+  handle_request[Arg0, Arg1, Out] :- prim_tty:handle_request[Arg0, Arg1, Out].
+
+  handle_signal[Arg0, Arg1, Out] :- prim_tty:handle_signal[Arg0, Arg1, Out].
+
+  handles[Arg0, Out] :- prim_tty:handles[Arg0, Out].
+
+  init[Arg0, Out] :- prim_tty:init[Arg0, Out].
+
+  is_reader[Arg0, Arg1, Out] :- prim_tty:is_reader[Arg0, Arg1, Out].
+
+  is_writer[Arg0, Arg1, Out] :- prim_tty:is_writer[Arg0, Arg1, Out].
+
+  isatty[Arg0, Out] :- prim_tty:isatty[Arg0, Out].
+
+  npwcwidth[Arg0, Out] :- prim_tty:npwcwidth[Arg0, Out].
+
+  npwcwidth[Arg0, Arg1, Out] :- prim_tty:npwcwidth[Arg0, Arg1, Out].
+
+  reader[Arg0, Out] :- prim_tty:reader[Arg0, Out].
+
+  reader_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- prim_tty:reader_loop[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  reader_stop[Arg0, Out] :- prim_tty:reader_stop[Arg0, Out].
+
+  reinit[Arg0, Arg1, Out] :- prim_tty:reinit[Arg0, Arg1, Out].
+
+  sizeof_wchar[Out] :- prim_tty:sizeof_wchar[Out].
+
+  tgoto[Arg0, Out] :- prim_tty:tgoto[Arg0, Out].
+
+  tgoto[Arg0, Arg1, Out] :- prim_tty:tgoto[Arg0, Arg1, Out].
+
+  tgoto[Arg0, Arg1, Arg2, Out] :- prim_tty:tgoto[Arg0, Arg1, Arg2, Out].
+
+  unicode[Arg0, Out] :- prim_tty:unicode[Arg0, Out].
+
+  unicode[Arg0, Arg1, Out] :- prim_tty:unicode[Arg0, Arg1, Out].
+
+  wcswidth[Arg0, Out] :- prim_tty:wcswidth[Arg0, Out].
+
+  window_size[Arg0, Out] :- prim_tty:window_size[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- prim_tty:write[Arg0, Arg1, Out].
+
+  write[Arg0, Arg1, Arg2, Out] :- prim_tty:write[Arg0, Arg1, Arg2, Out].
+
+  writer[Arg0, Out] :- prim_tty:writer[Arg0, Out].
+
+  writer_loop[Arg0, Arg1, Out] :- prim_tty:writer_loop[Arg0, Arg1, Out].
+
+}.

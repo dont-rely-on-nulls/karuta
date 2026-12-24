@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_simple_h] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_simple_h, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    adding_handler[_, _].
+    log[_, _, _].
+    removing_handler[_, _].
+  }.
+
+  adding_handler[Arg0, Out] :- logger_simple_h:adding_handler[Arg0, Out].
+
+  log[Arg0, Arg1, Out] :- logger_simple_h:log[Arg0, Arg1, Out].
+
+  removing_handler[Arg0, Out] :- logger_simple_h:removing_handler[Arg0, Out].
+
+}.

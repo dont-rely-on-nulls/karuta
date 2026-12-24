@@ -1,0 +1,144 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[lcnt] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[lcnt, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    all_conflicts[_].
+    all_conflicts[_, _].
+    apply[_, _].
+    apply[_, _, _].
+    apply[_, _, _, _].
+    clear[_].
+    clear[_, _].
+    code_change[_, _, _, _].
+    collect[_].
+    collect[_, _].
+    conflicts[_].
+    conflicts[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    histogram[_, _].
+    histogram[_, _, _].
+    information[_].
+    init[_, _].
+    inspect[_, _].
+    inspect[_, _, _].
+    load[_, _].
+    locations[_].
+    locations[_, _].
+    pid[_, _, _].
+    pid[_, _, _, _].
+    port[_, _].
+    port[_, _, _].
+    raw[_].
+    rt_clear[_].
+    rt_clear[_, _].
+    rt_collect[_].
+    rt_collect[_, _].
+    rt_mask[_].
+    rt_mask[_, _].
+    rt_mask[_, _, _].
+    rt_opt[_, _].
+    rt_opt[_, _, _].
+    save[_, _].
+    set[_, _].
+    set[_, _, _].
+    start[_].
+    stop[_].
+    swap_pid_keys[_].
+    terminate[_, _, _].
+  }.
+
+  all_conflicts[Out] :- lcnt:all_conflicts[Out].
+
+  all_conflicts[Arg0, Out] :- lcnt:all_conflicts[Arg0, Out].
+
+  apply[Arg0, Out] :- lcnt:apply[Arg0, Out].
+
+  apply[Arg0, Arg1, Out] :- lcnt:apply[Arg0, Arg1, Out].
+
+  apply[Arg0, Arg1, Arg2, Out] :- lcnt:apply[Arg0, Arg1, Arg2, Out].
+
+  clear[Out] :- lcnt:clear[Out].
+
+  clear[Arg0, Out] :- lcnt:clear[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- lcnt:code_change[Arg0, Arg1, Arg2, Out].
+
+  collect[Out] :- lcnt:collect[Out].
+
+  collect[Arg0, Out] :- lcnt:collect[Arg0, Out].
+
+  conflicts[Out] :- lcnt:conflicts[Out].
+
+  conflicts[Arg0, Out] :- lcnt:conflicts[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- lcnt:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- lcnt:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- lcnt:handle_info[Arg0, Arg1, Out].
+
+  histogram[Arg0, Out] :- lcnt:histogram[Arg0, Out].
+
+  histogram[Arg0, Arg1, Out] :- lcnt:histogram[Arg0, Arg1, Out].
+
+  information[Out] :- lcnt:information[Out].
+
+  init[Arg0, Out] :- lcnt:init[Arg0, Out].
+
+  inspect[Arg0, Out] :- lcnt:inspect[Arg0, Out].
+
+  inspect[Arg0, Arg1, Out] :- lcnt:inspect[Arg0, Arg1, Out].
+
+  load[Arg0, Out] :- lcnt:load[Arg0, Out].
+
+  locations[Out] :- lcnt:locations[Out].
+
+  locations[Arg0, Out] :- lcnt:locations[Arg0, Out].
+
+  pid[Arg0, Arg1, Out] :- lcnt:pid[Arg0, Arg1, Out].
+
+  pid[Arg0, Arg1, Arg2, Out] :- lcnt:pid[Arg0, Arg1, Arg2, Out].
+
+  port[Arg0, Out] :- lcnt:port[Arg0, Out].
+
+  port[Arg0, Arg1, Out] :- lcnt:port[Arg0, Arg1, Out].
+
+  raw[Out] :- lcnt:raw[Out].
+
+  rt_clear[Out] :- lcnt:rt_clear[Out].
+
+  rt_clear[Arg0, Out] :- lcnt:rt_clear[Arg0, Out].
+
+  rt_collect[Out] :- lcnt:rt_collect[Out].
+
+  rt_collect[Arg0, Out] :- lcnt:rt_collect[Arg0, Out].
+
+  rt_mask[Out] :- lcnt:rt_mask[Out].
+
+  rt_mask[Arg0, Out] :- lcnt:rt_mask[Arg0, Out].
+
+  rt_mask[Arg0, Arg1, Out] :- lcnt:rt_mask[Arg0, Arg1, Out].
+
+  rt_opt[Arg0, Out] :- lcnt:rt_opt[Arg0, Out].
+
+  rt_opt[Arg0, Arg1, Out] :- lcnt:rt_opt[Arg0, Arg1, Out].
+
+  save[Arg0, Out] :- lcnt:save[Arg0, Out].
+
+  set[Arg0, Out] :- lcnt:set[Arg0, Out].
+
+  set[Arg0, Arg1, Out] :- lcnt:set[Arg0, Arg1, Out].
+
+  start[Out] :- lcnt:start[Out].
+
+  stop[Out] :- lcnt:stop[Out].
+
+  swap_pid_keys[Out] :- lcnt:swap_pid_keys[Out].
+
+  terminate[Arg0, Arg1, Out] :- lcnt:terminate[Arg0, Arg1, Out].
+
+}.

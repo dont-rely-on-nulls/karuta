@@ -1,0 +1,84 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_locker] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_locker, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    async_release_tid[_, _, _].
+    get_held_locks[_].
+    get_held_locks[_, _].
+    get_lock_queue[_].
+    global_lock[_, _, _, _, _, _].
+    init[_, _].
+    ixrlock[_, _, _, _, _, _].
+    load_lock_table[_, _, _, _].
+    mnesia_down[_, _, _].
+    receive_release_tid_acc[_, _, _].
+    release_tid[_, _].
+    rlock[_, _, _, _].
+    rlock_table[_, _, _, _].
+    rwlock[_, _, _, _].
+    send_release_tid[_, _, _].
+    start[_].
+    sticky_rwlock[_, _, _, _].
+    sticky_wlock[_, _, _, _].
+    sticky_wlock_table[_, _, _, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    wlock[_, _, _, _].
+    wlock_no_exist[_, _, _, _, _].
+    wlock_table[_, _, _, _].
+  }.
+
+  async_release_tid[Arg0, Arg1, Out] :- mnesia_locker:async_release_tid[Arg0, Arg1, Out].
+
+  get_held_locks[Out] :- mnesia_locker:get_held_locks[Out].
+
+  get_held_locks[Arg0, Out] :- mnesia_locker:get_held_locks[Arg0, Out].
+
+  get_lock_queue[Out] :- mnesia_locker:get_lock_queue[Out].
+
+  global_lock[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_locker:global_lock[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  init[Arg0, Out] :- mnesia_locker:init[Arg0, Out].
+
+  ixrlock[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_locker:ixrlock[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  load_lock_table[Arg0, Arg1, Arg2, Out] :- mnesia_locker:load_lock_table[Arg0, Arg1, Arg2, Out].
+
+  mnesia_down[Arg0, Arg1, Out] :- mnesia_locker:mnesia_down[Arg0, Arg1, Out].
+
+  receive_release_tid_acc[Arg0, Arg1, Out] :- mnesia_locker:receive_release_tid_acc[Arg0, Arg1, Out].
+
+  release_tid[Arg0, Out] :- mnesia_locker:release_tid[Arg0, Out].
+
+  rlock[Arg0, Arg1, Arg2, Out] :- mnesia_locker:rlock[Arg0, Arg1, Arg2, Out].
+
+  rlock_table[Arg0, Arg1, Arg2, Out] :- mnesia_locker:rlock_table[Arg0, Arg1, Arg2, Out].
+
+  rwlock[Arg0, Arg1, Arg2, Out] :- mnesia_locker:rwlock[Arg0, Arg1, Arg2, Out].
+
+  send_release_tid[Arg0, Arg1, Out] :- mnesia_locker:send_release_tid[Arg0, Arg1, Out].
+
+  start[Out] :- mnesia_locker:start[Out].
+
+  sticky_rwlock[Arg0, Arg1, Arg2, Out] :- mnesia_locker:sticky_rwlock[Arg0, Arg1, Arg2, Out].
+
+  sticky_wlock[Arg0, Arg1, Arg2, Out] :- mnesia_locker:sticky_wlock[Arg0, Arg1, Arg2, Out].
+
+  sticky_wlock_table[Arg0, Arg1, Arg2, Out] :- mnesia_locker:sticky_wlock_table[Arg0, Arg1, Arg2, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_locker:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- mnesia_locker:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_locker:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  wlock[Arg0, Arg1, Arg2, Out] :- mnesia_locker:wlock[Arg0, Arg1, Arg2, Out].
+
+  wlock_no_exist[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_locker:wlock_no_exist[Arg0, Arg1, Arg2, Arg3, Out].
+
+  wlock_table[Arg0, Arg1, Arg2, Out] :- mnesia_locker:wlock_table[Arg0, Arg1, Arg2, Out].
+
+}.

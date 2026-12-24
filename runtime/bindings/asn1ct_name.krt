@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1ct_name] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1ct_name, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    all[_, _].
+    clear[_].
+    curr[_, _].
+    new[_, _].
+    next[_, _].
+    prev[_, _].
+    start[_].
+  }.
+
+  all[Arg0, Out] :- asn1ct_name:all[Arg0, Out].
+
+  clear[Out] :- asn1ct_name:clear[Out].
+
+  curr[Arg0, Out] :- asn1ct_name:curr[Arg0, Out].
+
+  new[Arg0, Out] :- asn1ct_name:new[Arg0, Out].
+
+  next[Arg0, Out] :- asn1ct_name:next[Arg0, Out].
+
+  prev[Arg0, Out] :- asn1ct_name:prev[Arg0, Out].
+
+  start[Out] :- asn1ct_name:start[Out].
+
+}.

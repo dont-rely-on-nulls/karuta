@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[observer_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[observer_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    add_scroll_entries[_, _, _].
+    colors[_, _].
+    create_attrs[_, _].
+    create_menu_item[_, _, _, _].
+    create_menus[_, _, _, _].
+    create_status_bar[_, _].
+    destroy_progress_dialog[_].
+    display_info[_, _, _].
+    display_info[_, _, _, _].
+    display_info_dialog[_, _, _].
+    display_progress_dialog[_, _, _, _].
+    display_yes_no_dialog[_, _].
+    fill_info[_, _, _].
+    fill_info[_, _, _, _].
+    get_wx_parent[_, _].
+    html_window[_, _].
+    html_window[_, _, _].
+    interval_dialog[_, _, _, _, _].
+    is_darkmode[_, _].
+    make_obsbin[_, _, _].
+    mix[_, _, _, _].
+    report_progress[_, _].
+    set_listctrl_col_size[_, _, _].
+    start_timer[_, _].
+    start_timer[_, _, _].
+    stop_timer[_, _].
+    sync_destroy_progress_dialog[_].
+    timer_config[_, _].
+    to_str[_, _].
+    update_info[_, _, _].
+    user_term[_, _, _, _].
+    user_term_multiline[_, _, _, _].
+    wait_for_progress[_].
+  }.
+
+  add_scroll_entries[Arg0, Arg1, Out] :- observer_lib:add_scroll_entries[Arg0, Arg1, Out].
+
+  colors[Arg0, Out] :- observer_lib:colors[Arg0, Out].
+
+  create_attrs[Arg0, Out] :- observer_lib:create_attrs[Arg0, Out].
+
+  create_menu_item[Arg0, Arg1, Arg2, Out] :- observer_lib:create_menu_item[Arg0, Arg1, Arg2, Out].
+
+  create_menus[Arg0, Arg1, Arg2, Out] :- observer_lib:create_menus[Arg0, Arg1, Arg2, Out].
+
+  create_status_bar[Arg0, Out] :- observer_lib:create_status_bar[Arg0, Out].
+
+  destroy_progress_dialog[Out] :- observer_lib:destroy_progress_dialog[Out].
+
+  display_info[Arg0, Arg1, Out] :- observer_lib:display_info[Arg0, Arg1, Out].
+
+  display_info[Arg0, Arg1, Arg2, Out] :- observer_lib:display_info[Arg0, Arg1, Arg2, Out].
+
+  display_info_dialog[Arg0, Arg1, Out] :- observer_lib:display_info_dialog[Arg0, Arg1, Out].
+
+  display_progress_dialog[Arg0, Arg1, Arg2, Out] :- observer_lib:display_progress_dialog[Arg0, Arg1, Arg2, Out].
+
+  display_yes_no_dialog[Arg0, Out] :- observer_lib:display_yes_no_dialog[Arg0, Out].
+
+  fill_info[Arg0, Arg1, Out] :- observer_lib:fill_info[Arg0, Arg1, Out].
+
+  fill_info[Arg0, Arg1, Arg2, Out] :- observer_lib:fill_info[Arg0, Arg1, Arg2, Out].
+
+  get_wx_parent[Arg0, Out] :- observer_lib:get_wx_parent[Arg0, Out].
+
+  html_window[Arg0, Out] :- observer_lib:html_window[Arg0, Out].
+
+  html_window[Arg0, Arg1, Out] :- observer_lib:html_window[Arg0, Arg1, Out].
+
+  interval_dialog[Arg0, Arg1, Arg2, Arg3, Out] :- observer_lib:interval_dialog[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_darkmode[Arg0, Out] :- observer_lib:is_darkmode[Arg0, Out].
+
+  make_obsbin[Arg0, Arg1, Out] :- observer_lib:make_obsbin[Arg0, Arg1, Out].
+
+  mix[Arg0, Arg1, Arg2, Out] :- observer_lib:mix[Arg0, Arg1, Arg2, Out].
+
+  report_progress[Arg0, Out] :- observer_lib:report_progress[Arg0, Out].
+
+  set_listctrl_col_size[Arg0, Arg1, Out] :- observer_lib:set_listctrl_col_size[Arg0, Arg1, Out].
+
+  start_timer[Arg0, Out] :- observer_lib:start_timer[Arg0, Out].
+
+  start_timer[Arg0, Arg1, Out] :- observer_lib:start_timer[Arg0, Arg1, Out].
+
+  stop_timer[Arg0, Out] :- observer_lib:stop_timer[Arg0, Out].
+
+  sync_destroy_progress_dialog[Out] :- observer_lib:sync_destroy_progress_dialog[Out].
+
+  timer_config[Arg0, Out] :- observer_lib:timer_config[Arg0, Out].
+
+  to_str[Arg0, Out] :- observer_lib:to_str[Arg0, Out].
+
+  update_info[Arg0, Arg1, Out] :- observer_lib:update_info[Arg0, Arg1, Out].
+
+  user_term[Arg0, Arg1, Arg2, Out] :- observer_lib:user_term[Arg0, Arg1, Arg2, Out].
+
+  user_term_multiline[Arg0, Arg1, Arg2, Out] :- observer_lib:user_term_multiline[Arg0, Arg1, Arg2, Out].
+
+  wait_for_progress[Out] :- observer_lib:wait_for_progress[Out].
+
+}.

@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_trans_sender] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_trans_sender, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    ack_maxcount[_, _, _].
+    init[_, _, _, _, _, _, _].
+    req_maxcount[_, _, _].
+    req_maxsize[_, _, _].
+    send_ack[_, _, _].
+    send_ack_now[_, _, _].
+    send_pending[_, _, _].
+    send_reply[_, _, _].
+    send_req[_, _, _, _].
+    send_reqs[_, _, _, _].
+    start_link[_, _, _, _, _, _].
+    stop[_, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    timeout[_, _, _].
+    upgrade[_, _, _].
+  }.
+
+  ack_maxcount[Arg0, Arg1, Out] :- megaco_trans_sender:ack_maxcount[Arg0, Arg1, Out].
+
+  init[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- megaco_trans_sender:init[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  req_maxcount[Arg0, Arg1, Out] :- megaco_trans_sender:req_maxcount[Arg0, Arg1, Out].
+
+  req_maxsize[Arg0, Arg1, Out] :- megaco_trans_sender:req_maxsize[Arg0, Arg1, Out].
+
+  send_ack[Arg0, Arg1, Out] :- megaco_trans_sender:send_ack[Arg0, Arg1, Out].
+
+  send_ack_now[Arg0, Arg1, Out] :- megaco_trans_sender:send_ack_now[Arg0, Arg1, Out].
+
+  send_pending[Arg0, Arg1, Out] :- megaco_trans_sender:send_pending[Arg0, Arg1, Out].
+
+  send_reply[Arg0, Arg1, Out] :- megaco_trans_sender:send_reply[Arg0, Arg1, Out].
+
+  send_req[Arg0, Arg1, Arg2, Out] :- megaco_trans_sender:send_req[Arg0, Arg1, Arg2, Out].
+
+  send_reqs[Arg0, Arg1, Arg2, Out] :- megaco_trans_sender:send_reqs[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- megaco_trans_sender:start_link[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  stop[Arg0, Out] :- megaco_trans_sender:stop[Arg0, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_trans_sender:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- megaco_trans_sender:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_trans_sender:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  timeout[Arg0, Arg1, Out] :- megaco_trans_sender:timeout[Arg0, Arg1, Out].
+
+  upgrade[Arg0, Arg1, Out] :- megaco_trans_sender:upgrade[Arg0, Arg1, Out].
+
+}.

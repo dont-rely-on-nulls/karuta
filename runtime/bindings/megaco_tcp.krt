@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_tcp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_tcp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    block[_, _].
+    close[_, _].
+    code_change[_, _, _, _].
+    connect[_, _, _].
+    get_stats[_].
+    get_stats[_, _].
+    get_stats[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    listen[_, _, _].
+    reset_stats[_].
+    reset_stats[_, _].
+    send_message[_, _, _].
+    socket[_, _].
+    start_connection[_, _, _].
+    start_link[_, _].
+    start_transport[_].
+    stop_transport[_, _].
+    terminate[_, _, _].
+    unblock[_, _].
+    upgrade_receive_handle[_, _, _].
+  }.
+
+  block[Arg0, Out] :- megaco_tcp:block[Arg0, Out].
+
+  close[Arg0, Out] :- megaco_tcp:close[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- megaco_tcp:code_change[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Out] :- megaco_tcp:connect[Arg0, Arg1, Out].
+
+  get_stats[Out] :- megaco_tcp:get_stats[Out].
+
+  get_stats[Arg0, Out] :- megaco_tcp:get_stats[Arg0, Out].
+
+  get_stats[Arg0, Arg1, Out] :- megaco_tcp:get_stats[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- megaco_tcp:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- megaco_tcp:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- megaco_tcp:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- megaco_tcp:init[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- megaco_tcp:listen[Arg0, Arg1, Out].
+
+  reset_stats[Out] :- megaco_tcp:reset_stats[Out].
+
+  reset_stats[Arg0, Out] :- megaco_tcp:reset_stats[Arg0, Out].
+
+  send_message[Arg0, Arg1, Out] :- megaco_tcp:send_message[Arg0, Arg1, Out].
+
+  socket[Arg0, Out] :- megaco_tcp:socket[Arg0, Out].
+
+  start_connection[Arg0, Arg1, Out] :- megaco_tcp:start_connection[Arg0, Arg1, Out].
+
+  start_link[Arg0, Out] :- megaco_tcp:start_link[Arg0, Out].
+
+  start_transport[Out] :- megaco_tcp:start_transport[Out].
+
+  stop_transport[Arg0, Out] :- megaco_tcp:stop_transport[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- megaco_tcp:terminate[Arg0, Arg1, Out].
+
+  unblock[Arg0, Out] :- megaco_tcp:unblock[Arg0, Out].
+
+  upgrade_receive_handle[Arg0, Arg1, Out] :- megaco_tcp:upgrade_receive_handle[Arg0, Arg1, Out].
+
+}.

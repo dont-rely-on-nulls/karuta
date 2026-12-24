@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_master_logs] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_master_logs, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    log[_, _, _, _].
+    make_all_runs_index[_].
+    nodedir[_, _, _].
+    start[_, _, _].
+    stop[_].
+  }.
+
+  log[Arg0, Arg1, Arg2, Out] :- ct_master_logs:log[Arg0, Arg1, Arg2, Out].
+
+  make_all_runs_index[Out] :- ct_master_logs:make_all_runs_index[Out].
+
+  nodedir[Arg0, Arg1, Out] :- ct_master_logs:nodedir[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Out] :- ct_master_logs:start[Arg0, Arg1, Out].
+
+  stop[Out] :- ct_master_logs:stop[Out].
+
+}.

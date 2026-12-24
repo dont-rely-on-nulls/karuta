@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_epmd_dist] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_epmd_dist, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    accept[_, _].
+    accept_connection[_, _, _, _, _, _].
+    accept_controller[_, _, _, _].
+    accept_open[_, _, _].
+    accepted[_, _, _, _].
+    address[_, _].
+    check_ip[_, _, _].
+    close[_, _].
+    connect[_, _, _, _].
+    f_address[_, _, _].
+    getopts[_, _, _].
+    getstat[_, _].
+    hs_data[_, _, _].
+    listen[_, _, _].
+    listen_close[_, _].
+    listen_open[_, _, _].
+    listen_port[_, _, _, _].
+    merge_options[_, _, _, _].
+    net_address[_].
+    nodelay[_].
+    select[_, _].
+    setopts[_, _, _].
+    setup[_, _, _, _, _, _].
+    tick[_, _].
+  }.
+
+  accept[Arg0, Out] :- inet_epmd_dist:accept[Arg0, Out].
+
+  accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_epmd_dist:accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  accept_controller[Arg0, Arg1, Arg2, Out] :- inet_epmd_dist:accept_controller[Arg0, Arg1, Arg2, Out].
+
+  accept_open[Arg0, Arg1, Out] :- inet_epmd_dist:accept_open[Arg0, Arg1, Out].
+
+  accepted[Arg0, Arg1, Arg2, Out] :- inet_epmd_dist:accepted[Arg0, Arg1, Arg2, Out].
+
+  address[Arg0, Out] :- inet_epmd_dist:address[Arg0, Out].
+
+  check_ip[Arg0, Arg1, Out] :- inet_epmd_dist:check_ip[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- inet_epmd_dist:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- inet_epmd_dist:connect[Arg0, Arg1, Arg2, Out].
+
+  f_address[Arg0, Arg1, Out] :- inet_epmd_dist:f_address[Arg0, Arg1, Out].
+
+  getopts[Arg0, Arg1, Out] :- inet_epmd_dist:getopts[Arg0, Arg1, Out].
+
+  getstat[Arg0, Out] :- inet_epmd_dist:getstat[Arg0, Out].
+
+  hs_data[Arg0, Arg1, Out] :- inet_epmd_dist:hs_data[Arg0, Arg1, Out].
+
+  listen[Arg0, Arg1, Out] :- inet_epmd_dist:listen[Arg0, Arg1, Out].
+
+  listen_close[Arg0, Out] :- inet_epmd_dist:listen_close[Arg0, Out].
+
+  listen_open[Arg0, Arg1, Out] :- inet_epmd_dist:listen_open[Arg0, Arg1, Out].
+
+  listen_port[Arg0, Arg1, Arg2, Out] :- inet_epmd_dist:listen_port[Arg0, Arg1, Arg2, Out].
+
+  merge_options[Arg0, Arg1, Arg2, Out] :- inet_epmd_dist:merge_options[Arg0, Arg1, Arg2, Out].
+
+  net_address[Out] :- inet_epmd_dist:net_address[Out].
+
+  nodelay[Out] :- inet_epmd_dist:nodelay[Out].
+
+  select[Arg0, Out] :- inet_epmd_dist:select[Arg0, Out].
+
+  setopts[Arg0, Arg1, Out] :- inet_epmd_dist:setopts[Arg0, Arg1, Out].
+
+  setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet_epmd_dist:setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  tick[Arg0, Out] :- inet_epmd_dist:tick[Arg0, Out].
+
+}.

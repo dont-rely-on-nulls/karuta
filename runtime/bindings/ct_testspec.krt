@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_testspec] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_testspec, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    collect_tests_from_file[_, _, _].
+    collect_tests_from_file[_, _, _, _].
+    collect_tests_from_list[_, _, _].
+    collect_tests_from_list[_, _, _, _].
+    get_tests[_, _].
+    prepare_tests[_, _].
+    prepare_tests[_, _, _].
+    testspec_rec2list[_, _].
+    testspec_rec2list[_, _, _].
+  }.
+
+  collect_tests_from_file[Arg0, Arg1, Out] :- ct_testspec:collect_tests_from_file[Arg0, Arg1, Out].
+
+  collect_tests_from_file[Arg0, Arg1, Arg2, Out] :- ct_testspec:collect_tests_from_file[Arg0, Arg1, Arg2, Out].
+
+  collect_tests_from_list[Arg0, Arg1, Out] :- ct_testspec:collect_tests_from_list[Arg0, Arg1, Out].
+
+  collect_tests_from_list[Arg0, Arg1, Arg2, Out] :- ct_testspec:collect_tests_from_list[Arg0, Arg1, Arg2, Out].
+
+  get_tests[Arg0, Out] :- ct_testspec:get_tests[Arg0, Out].
+
+  prepare_tests[Arg0, Out] :- ct_testspec:prepare_tests[Arg0, Out].
+
+  prepare_tests[Arg0, Arg1, Out] :- ct_testspec:prepare_tests[Arg0, Arg1, Out].
+
+  testspec_rec2list[Arg0, Out] :- ct_testspec:testspec_rec2list[Arg0, Out].
+
+  testspec_rec2list[Arg0, Arg1, Out] :- ct_testspec:testspec_rec2list[Arg0, Arg1, Out].
+
+}.

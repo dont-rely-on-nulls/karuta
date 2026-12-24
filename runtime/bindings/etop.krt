@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[etop] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[etop, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    config[_, _, _].
+    dump[_, _].
+    getopt[_, _, _].
+    help[_].
+    loadinfo[_, _, _].
+    meminfo[_, _, _].
+    start[_].
+    start[_, _].
+    stop[_].
+    update[_, _].
+  }.
+
+  config[Arg0, Arg1, Out] :- etop:config[Arg0, Arg1, Out].
+
+  dump[Arg0, Out] :- etop:dump[Arg0, Out].
+
+  getopt[Arg0, Arg1, Out] :- etop:getopt[Arg0, Arg1, Out].
+
+  help[Out] :- etop:help[Out].
+
+  loadinfo[Arg0, Arg1, Out] :- etop:loadinfo[Arg0, Arg1, Out].
+
+  meminfo[Arg0, Arg1, Out] :- etop:meminfo[Arg0, Arg1, Out].
+
+  start[Out] :- etop:start[Out].
+
+  start[Arg0, Out] :- etop:start[Arg0, Out].
+
+  stop[Out] :- etop:stop[Out].
+
+  update[Arg0, Out] :- etop:update[Arg0, Out].
+
+}.

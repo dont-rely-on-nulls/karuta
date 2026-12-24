@@ -1,0 +1,102 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxMenuItem] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxMenuItem, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    check[_, _].
+    check[_, _, _].
+    destroy[_, _].
+    enable[_, _].
+    enable[_, _, _].
+    getBitmap[_, _].
+    getHelp[_, _].
+    getId[_, _].
+    getItemLabel[_, _].
+    getItemLabelText[_, _].
+    getKind[_, _].
+    getLabel[_, _].
+    getLabelFromText[_, _].
+    getLabelText[_, _].
+    getMenu[_, _].
+    getSubMenu[_, _].
+    getText[_, _].
+    isCheckable[_, _].
+    isChecked[_, _].
+    isEnabled[_, _].
+    isSeparator[_, _].
+    isSubMenu[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setBitmap[_, _, _].
+    setHelp[_, _, _].
+    setItemLabel[_, _, _].
+    setMenu[_, _, _].
+    setSubMenu[_, _, _].
+    setText[_, _, _].
+  }.
+
+  check[Arg0, Out] :- wxMenuItem:check[Arg0, Out].
+
+  check[Arg0, Arg1, Out] :- wxMenuItem:check[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxMenuItem:destroy[Arg0, Out].
+
+  enable[Arg0, Out] :- wxMenuItem:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxMenuItem:enable[Arg0, Arg1, Out].
+
+  getBitmap[Arg0, Out] :- wxMenuItem:getBitmap[Arg0, Out].
+
+  getHelp[Arg0, Out] :- wxMenuItem:getHelp[Arg0, Out].
+
+  getId[Arg0, Out] :- wxMenuItem:getId[Arg0, Out].
+
+  getItemLabel[Arg0, Out] :- wxMenuItem:getItemLabel[Arg0, Out].
+
+  getItemLabelText[Arg0, Out] :- wxMenuItem:getItemLabelText[Arg0, Out].
+
+  getKind[Arg0, Out] :- wxMenuItem:getKind[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxMenuItem:getLabel[Arg0, Out].
+
+  getLabelFromText[Arg0, Out] :- wxMenuItem:getLabelFromText[Arg0, Out].
+
+  getLabelText[Arg0, Out] :- wxMenuItem:getLabelText[Arg0, Out].
+
+  getMenu[Arg0, Out] :- wxMenuItem:getMenu[Arg0, Out].
+
+  getSubMenu[Arg0, Out] :- wxMenuItem:getSubMenu[Arg0, Out].
+
+  getText[Arg0, Out] :- wxMenuItem:getText[Arg0, Out].
+
+  isCheckable[Arg0, Out] :- wxMenuItem:isCheckable[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxMenuItem:isChecked[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxMenuItem:isEnabled[Arg0, Out].
+
+  isSeparator[Arg0, Out] :- wxMenuItem:isSeparator[Arg0, Out].
+
+  isSubMenu[Arg0, Out] :- wxMenuItem:isSubMenu[Arg0, Out].
+
+  new[Out] :- wxMenuItem:new[Out].
+
+  new[Arg0, Out] :- wxMenuItem:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxMenuItem:parent_class[Arg0, Out].
+
+  setBitmap[Arg0, Arg1, Out] :- wxMenuItem:setBitmap[Arg0, Arg1, Out].
+
+  setHelp[Arg0, Arg1, Out] :- wxMenuItem:setHelp[Arg0, Arg1, Out].
+
+  setItemLabel[Arg0, Arg1, Out] :- wxMenuItem:setItemLabel[Arg0, Arg1, Out].
+
+  setMenu[Arg0, Arg1, Out] :- wxMenuItem:setMenu[Arg0, Arg1, Out].
+
+  setSubMenu[Arg0, Arg1, Out] :- wxMenuItem:setSubMenu[Arg0, Arg1, Out].
+
+  setText[Arg0, Arg1, Out] :- wxMenuItem:setText[Arg0, Arg1, Out].
+
+}.

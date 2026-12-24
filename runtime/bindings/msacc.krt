@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[msacc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[msacc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    available[_].
+    from_file[_, _].
+    print[_].
+    print[_, _].
+    print[_, _, _].
+    print[_, _, _, _].
+    reset[_].
+    start[_].
+    start[_, _].
+    stats[_].
+    stats[_, _, _].
+    stop[_].
+    to_file[_, _].
+  }.
+
+  available[Out] :- msacc:available[Out].
+
+  from_file[Arg0, Out] :- msacc:from_file[Arg0, Out].
+
+  print[Out] :- msacc:print[Out].
+
+  print[Arg0, Out] :- msacc:print[Arg0, Out].
+
+  print[Arg0, Arg1, Out] :- msacc:print[Arg0, Arg1, Out].
+
+  print[Arg0, Arg1, Arg2, Out] :- msacc:print[Arg0, Arg1, Arg2, Out].
+
+  reset[Out] :- msacc:reset[Out].
+
+  start[Out] :- msacc:start[Out].
+
+  start[Arg0, Out] :- msacc:start[Arg0, Out].
+
+  stats[Out] :- msacc:stats[Out].
+
+  stats[Arg0, Arg1, Out] :- msacc:stats[Arg0, Arg1, Out].
+
+  stop[Out] :- msacc:stop[Out].
+
+  to_file[Arg0, Out] :- msacc:to_file[Arg0, Out].
+
+}.

@@ -1,0 +1,240 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    add_default_metadata[_, _].
+    add_handler[_, _, _, _].
+    add_handler_filter[_, _, _, _].
+    add_handlers[_, _].
+    add_primary_filter[_, _, _].
+    alert[_, _].
+    alert[_, _, _].
+    alert[_, _, _, _].
+    allow[_, _, _].
+    compare_levels[_, _, _].
+    critical[_, _].
+    critical[_, _, _].
+    critical[_, _, _, _].
+    debug[_, _].
+    debug[_, _, _].
+    debug[_, _, _, _].
+    emergency[_, _].
+    emergency[_, _, _].
+    emergency[_, _, _, _].
+    error[_, _].
+    error[_, _, _].
+    error[_, _, _, _].
+    filter_stacktrace[_, _, _].
+    format_otp_report[_, _].
+    format_report[_, _].
+    get_config[_].
+    get_handler_config[_].
+    get_handler_config[_, _].
+    get_handler_ids[_].
+    get_module_level[_].
+    get_module_level[_, _].
+    get_primary_config[_].
+    get_process_metadata[_].
+    get_proxy_config[_].
+    i[_].
+    i[_, _].
+    info[_, _].
+    info[_, _, _].
+    info[_, _, _, _].
+    internal_init_logger[_].
+    internal_log[_, _, _].
+    log[_, _, _].
+    log[_, _, _, _].
+    log[_, _, _, _, _].
+    macro_log[_, _, _, _].
+    macro_log[_, _, _, _, _].
+    macro_log[_, _, _, _, _, _].
+    notice[_, _].
+    notice[_, _, _].
+    notice[_, _, _, _].
+    reconfigure[_].
+    remove_handler[_, _].
+    remove_handler_filter[_, _, _].
+    remove_primary_filter[_, _].
+    set_application_level[_, _, _].
+    set_handler_config[_, _, _].
+    set_handler_config[_, _, _, _].
+    set_module_level[_, _, _].
+    set_primary_config[_, _].
+    set_primary_config[_, _, _].
+    set_process_metadata[_, _].
+    set_proxy_config[_, _].
+    timestamp[_].
+    unset_application_level[_, _].
+    unset_module_level[_].
+    unset_module_level[_, _].
+    unset_process_metadata[_].
+    update_formatter_config[_, _, _].
+    update_formatter_config[_, _, _, _].
+    update_handler_config[_, _, _].
+    update_handler_config[_, _, _, _].
+    update_primary_config[_, _].
+    update_process_metadata[_, _].
+    update_proxy_config[_, _].
+    warning[_, _].
+    warning[_, _, _].
+    warning[_, _, _, _].
+  }.
+
+  add_default_metadata[Arg0, Out] :- logger:add_default_metadata[Arg0, Out].
+
+  add_handler[Arg0, Arg1, Arg2, Out] :- logger:add_handler[Arg0, Arg1, Arg2, Out].
+
+  add_handler_filter[Arg0, Arg1, Arg2, Out] :- logger:add_handler_filter[Arg0, Arg1, Arg2, Out].
+
+  add_handlers[Arg0, Out] :- logger:add_handlers[Arg0, Out].
+
+  add_primary_filter[Arg0, Arg1, Out] :- logger:add_primary_filter[Arg0, Arg1, Out].
+
+  alert[Arg0, Out] :- logger:alert[Arg0, Out].
+
+  alert[Arg0, Arg1, Out] :- logger:alert[Arg0, Arg1, Out].
+
+  alert[Arg0, Arg1, Arg2, Out] :- logger:alert[Arg0, Arg1, Arg2, Out].
+
+  allow[Arg0, Arg1, Out] :- logger:allow[Arg0, Arg1, Out].
+
+  compare_levels[Arg0, Arg1, Out] :- logger:compare_levels[Arg0, Arg1, Out].
+
+  critical[Arg0, Out] :- logger:critical[Arg0, Out].
+
+  critical[Arg0, Arg1, Out] :- logger:critical[Arg0, Arg1, Out].
+
+  critical[Arg0, Arg1, Arg2, Out] :- logger:critical[Arg0, Arg1, Arg2, Out].
+
+  debug[Arg0, Out] :- logger:debug[Arg0, Out].
+
+  debug[Arg0, Arg1, Out] :- logger:debug[Arg0, Arg1, Out].
+
+  debug[Arg0, Arg1, Arg2, Out] :- logger:debug[Arg0, Arg1, Arg2, Out].
+
+  emergency[Arg0, Out] :- logger:emergency[Arg0, Out].
+
+  emergency[Arg0, Arg1, Out] :- logger:emergency[Arg0, Arg1, Out].
+
+  emergency[Arg0, Arg1, Arg2, Out] :- logger:emergency[Arg0, Arg1, Arg2, Out].
+
+  error[Arg0, Out] :- logger:error[Arg0, Out].
+
+  error[Arg0, Arg1, Out] :- logger:error[Arg0, Arg1, Out].
+
+  error[Arg0, Arg1, Arg2, Out] :- logger:error[Arg0, Arg1, Arg2, Out].
+
+  filter_stacktrace[Arg0, Arg1, Out] :- logger:filter_stacktrace[Arg0, Arg1, Out].
+
+  format_otp_report[Arg0, Out] :- logger:format_otp_report[Arg0, Out].
+
+  format_report[Arg0, Out] :- logger:format_report[Arg0, Out].
+
+  get_config[Out] :- logger:get_config[Out].
+
+  get_handler_config[Out] :- logger:get_handler_config[Out].
+
+  get_handler_config[Arg0, Out] :- logger:get_handler_config[Arg0, Out].
+
+  get_handler_ids[Out] :- logger:get_handler_ids[Out].
+
+  get_module_level[Out] :- logger:get_module_level[Out].
+
+  get_module_level[Arg0, Out] :- logger:get_module_level[Arg0, Out].
+
+  get_primary_config[Out] :- logger:get_primary_config[Out].
+
+  get_process_metadata[Out] :- logger:get_process_metadata[Out].
+
+  get_proxy_config[Out] :- logger:get_proxy_config[Out].
+
+  i[Out] :- logger:i[Out].
+
+  i[Arg0, Out] :- logger:i[Arg0, Out].
+
+  info[Arg0, Out] :- logger:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- logger:info[Arg0, Arg1, Out].
+
+  info[Arg0, Arg1, Arg2, Out] :- logger:info[Arg0, Arg1, Arg2, Out].
+
+  internal_init_logger[Out] :- logger:internal_init_logger[Out].
+
+  internal_log[Arg0, Arg1, Out] :- logger:internal_log[Arg0, Arg1, Out].
+
+  log[Arg0, Arg1, Out] :- logger:log[Arg0, Arg1, Out].
+
+  log[Arg0, Arg1, Arg2, Out] :- logger:log[Arg0, Arg1, Arg2, Out].
+
+  log[Arg0, Arg1, Arg2, Arg3, Out] :- logger:log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  macro_log[Arg0, Arg1, Arg2, Out] :- logger:macro_log[Arg0, Arg1, Arg2, Out].
+
+  macro_log[Arg0, Arg1, Arg2, Arg3, Out] :- logger:macro_log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  macro_log[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- logger:macro_log[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  notice[Arg0, Out] :- logger:notice[Arg0, Out].
+
+  notice[Arg0, Arg1, Out] :- logger:notice[Arg0, Arg1, Out].
+
+  notice[Arg0, Arg1, Arg2, Out] :- logger:notice[Arg0, Arg1, Arg2, Out].
+
+  reconfigure[Out] :- logger:reconfigure[Out].
+
+  remove_handler[Arg0, Out] :- logger:remove_handler[Arg0, Out].
+
+  remove_handler_filter[Arg0, Arg1, Out] :- logger:remove_handler_filter[Arg0, Arg1, Out].
+
+  remove_primary_filter[Arg0, Out] :- logger:remove_primary_filter[Arg0, Out].
+
+  set_application_level[Arg0, Arg1, Out] :- logger:set_application_level[Arg0, Arg1, Out].
+
+  set_handler_config[Arg0, Arg1, Out] :- logger:set_handler_config[Arg0, Arg1, Out].
+
+  set_handler_config[Arg0, Arg1, Arg2, Out] :- logger:set_handler_config[Arg0, Arg1, Arg2, Out].
+
+  set_module_level[Arg0, Arg1, Out] :- logger:set_module_level[Arg0, Arg1, Out].
+
+  set_primary_config[Arg0, Out] :- logger:set_primary_config[Arg0, Out].
+
+  set_primary_config[Arg0, Arg1, Out] :- logger:set_primary_config[Arg0, Arg1, Out].
+
+  set_process_metadata[Arg0, Out] :- logger:set_process_metadata[Arg0, Out].
+
+  set_proxy_config[Arg0, Out] :- logger:set_proxy_config[Arg0, Out].
+
+  timestamp[Out] :- logger:timestamp[Out].
+
+  unset_application_level[Arg0, Out] :- logger:unset_application_level[Arg0, Out].
+
+  unset_module_level[Out] :- logger:unset_module_level[Out].
+
+  unset_module_level[Arg0, Out] :- logger:unset_module_level[Arg0, Out].
+
+  unset_process_metadata[Out] :- logger:unset_process_metadata[Out].
+
+  update_formatter_config[Arg0, Arg1, Out] :- logger:update_formatter_config[Arg0, Arg1, Out].
+
+  update_formatter_config[Arg0, Arg1, Arg2, Out] :- logger:update_formatter_config[Arg0, Arg1, Arg2, Out].
+
+  update_handler_config[Arg0, Arg1, Out] :- logger:update_handler_config[Arg0, Arg1, Out].
+
+  update_handler_config[Arg0, Arg1, Arg2, Out] :- logger:update_handler_config[Arg0, Arg1, Arg2, Out].
+
+  update_primary_config[Arg0, Out] :- logger:update_primary_config[Arg0, Out].
+
+  update_process_metadata[Arg0, Out] :- logger:update_process_metadata[Arg0, Out].
+
+  update_proxy_config[Arg0, Out] :- logger:update_proxy_config[Arg0, Out].
+
+  warning[Arg0, Out] :- logger:warning[Arg0, Out].
+
+  warning[Arg0, Arg1, Out] :- logger:warning[Arg0, Arg1, Out].
+
+  warning[Arg0, Arg1, Arg2, Out] :- logger:warning[Arg0, Arg1, Arg2, Out].
+
+}.

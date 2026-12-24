@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tags] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tags, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    dir[_, _].
+    dir[_, _, _].
+    dirs[_, _].
+    dirs[_, _, _].
+    file[_, _].
+    file[_, _, _].
+    files[_, _].
+    files[_, _, _].
+    root[_].
+    root[_, _].
+    subdir[_, _].
+    subdir[_, _, _].
+    subdirs[_, _].
+    subdirs[_, _, _].
+  }.
+
+  dir[Arg0, Out] :- tags:dir[Arg0, Out].
+
+  dir[Arg0, Arg1, Out] :- tags:dir[Arg0, Arg1, Out].
+
+  dirs[Arg0, Out] :- tags:dirs[Arg0, Out].
+
+  dirs[Arg0, Arg1, Out] :- tags:dirs[Arg0, Arg1, Out].
+
+  file[Arg0, Out] :- tags:file[Arg0, Out].
+
+  file[Arg0, Arg1, Out] :- tags:file[Arg0, Arg1, Out].
+
+  files[Arg0, Out] :- tags:files[Arg0, Out].
+
+  files[Arg0, Arg1, Out] :- tags:files[Arg0, Arg1, Out].
+
+  root[Out] :- tags:root[Out].
+
+  root[Arg0, Out] :- tags:root[Arg0, Out].
+
+  subdir[Arg0, Out] :- tags:subdir[Arg0, Out].
+
+  subdir[Arg0, Arg1, Out] :- tags:subdir[Arg0, Arg1, Out].
+
+  subdirs[Arg0, Out] :- tags:subdirs[Arg0, Out].
+
+  subdirs[Arg0, Arg1, Out] :- tags:subdirs[Arg0, Arg1, Out].
+
+}.

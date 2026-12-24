@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_bits] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_bits, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    as_list[_, _].
+    set_bit_type[_, _, _].
+    system_bitdefault[_].
+    system_bittypes[_].
+  }.
+
+  as_list[Arg0, Out] :- erl_bits:as_list[Arg0, Out].
+
+  set_bit_type[Arg0, Arg1, Out] :- erl_bits:set_bit_type[Arg0, Arg1, Out].
+
+  system_bitdefault[Out] :- erl_bits:system_bitdefault[Out].
+
+  system_bittypes[Out] :- erl_bits:system_bittypes[Out].
+
+}.

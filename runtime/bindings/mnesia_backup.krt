@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_backup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_backup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    abort_write[_, _].
+    close_read[_, _].
+    commit_write[_, _].
+    open_read[_, _].
+    open_write[_, _].
+    read[_, _].
+    write[_, _, _].
+  }.
+
+  abort_write[Arg0, Out] :- mnesia_backup:abort_write[Arg0, Out].
+
+  close_read[Arg0, Out] :- mnesia_backup:close_read[Arg0, Out].
+
+  commit_write[Arg0, Out] :- mnesia_backup:commit_write[Arg0, Out].
+
+  open_read[Arg0, Out] :- mnesia_backup:open_read[Arg0, Out].
+
+  open_write[Arg0, Out] :- mnesia_backup:open_write[Arg0, Out].
+
+  read[Arg0, Out] :- mnesia_backup:read[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- mnesia_backup:write[Arg0, Arg1, Out].
+
+}.

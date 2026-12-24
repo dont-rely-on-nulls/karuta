@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet6_tcp_dist] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet6_tcp_dist, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    accept[_, _].
+    accept_connection[_, _, _, _, _, _].
+    address[_].
+    close[_, _].
+    getopts[_, _, _].
+    is_node_name[_, _].
+    listen[_, _, _].
+    select[_, _].
+    setopts[_, _, _].
+    setup[_, _, _, _, _, _].
+  }.
+
+  accept[Arg0, Out] :- inet6_tcp_dist:accept[Arg0, Out].
+
+  accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet6_tcp_dist:accept_connection[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  address[Out] :- inet6_tcp_dist:address[Out].
+
+  close[Arg0, Out] :- inet6_tcp_dist:close[Arg0, Out].
+
+  getopts[Arg0, Arg1, Out] :- inet6_tcp_dist:getopts[Arg0, Arg1, Out].
+
+  is_node_name[Arg0, Out] :- inet6_tcp_dist:is_node_name[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- inet6_tcp_dist:listen[Arg0, Arg1, Out].
+
+  select[Arg0, Out] :- inet6_tcp_dist:select[Arg0, Out].
+
+  setopts[Arg0, Arg1, Out] :- inet6_tcp_dist:setopts[Arg0, Arg1, Out].
+
+  setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- inet6_tcp_dist:setup[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

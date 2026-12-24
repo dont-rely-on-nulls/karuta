@@ -1,0 +1,336 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[''ELDAPv3''] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[''ELDAPv3'', ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eldap-1.2.14.1/ebin"]] {
+    bit_string_format[_].
+    dec_AbandonRequest[_, _, _].
+    dec_AddRequest[_, _, _].
+    dec_AddResponse[_, _, _].
+    dec_AssertionValue[_, _, _].
+    dec_Attribute[_, _, _].
+    dec_AttributeDescription[_, _, _].
+    dec_AttributeList[_, _, _].
+    dec_AttributeSelection[_, _, _].
+    dec_AttributeValue[_, _, _].
+    dec_AttributeValueAssertion[_, _, _].
+    dec_AuthenticationChoice[_, _, _].
+    dec_BindRequest[_, _, _].
+    dec_BindResponse[_, _, _].
+    dec_CompareRequest[_, _, _].
+    dec_CompareResponse[_, _, _].
+    dec_Control[_, _, _].
+    dec_Controls[_, _, _].
+    dec_DelRequest[_, _, _].
+    dec_DelResponse[_, _, _].
+    dec_ExtendedRequest[_, _, _].
+    dec_ExtendedResponse[_, _, _].
+    dec_Filter[_, _, _].
+    dec_IntermediateResponse[_, _, _].
+    dec_LDAPDN[_, _, _].
+    dec_LDAPMessage[_, _, _].
+    dec_LDAPOID[_, _, _].
+    dec_LDAPResult[_, _, _].
+    dec_LDAPString[_, _, _].
+    dec_MatchingRuleAssertion[_, _, _].
+    dec_MatchingRuleId[_, _, _].
+    dec_MessageID[_, _, _].
+    dec_ModifyDNRequest[_, _, _].
+    dec_ModifyDNResponse[_, _, _].
+    dec_ModifyRequest[_, _, _].
+    dec_ModifyResponse[_, _, _].
+    dec_PartialAttribute[_, _, _].
+    dec_PartialAttributeList[_, _, _].
+    dec_PasswdModifyRequestValue[_, _, _].
+    dec_PasswdModifyResponseValue[_, _, _].
+    dec_RealSearchControlValue[_, _, _].
+    dec_Referral[_, _, _].
+    dec_RelativeLDAPDN[_, _, _].
+    dec_SaslCredentials[_, _, _].
+    dec_SearchRequest[_, _, _].
+    dec_SearchResultDone[_, _, _].
+    dec_SearchResultEntry[_, _, _].
+    dec_SearchResultReference[_, _, _].
+    dec_SubstringFilter[_, _, _].
+    dec_URI[_, _, _].
+    dec_UnbindRequest[_, _, _].
+    decode[_, _, _].
+    'dialyzer-suppressions'[_, _].
+    enc_AbandonRequest[_, _, _].
+    enc_AddRequest[_, _, _].
+    enc_AddResponse[_, _, _].
+    enc_AssertionValue[_, _, _].
+    enc_Attribute[_, _, _].
+    enc_AttributeDescription[_, _, _].
+    enc_AttributeList[_, _, _].
+    enc_AttributeSelection[_, _, _].
+    enc_AttributeValue[_, _, _].
+    enc_AttributeValueAssertion[_, _, _].
+    enc_AuthenticationChoice[_, _, _].
+    enc_BindRequest[_, _, _].
+    enc_BindResponse[_, _, _].
+    enc_CompareRequest[_, _, _].
+    enc_CompareResponse[_, _, _].
+    enc_Control[_, _, _].
+    enc_Controls[_, _, _].
+    enc_DelRequest[_, _, _].
+    enc_DelResponse[_, _, _].
+    enc_ExtendedRequest[_, _, _].
+    enc_ExtendedResponse[_, _, _].
+    enc_Filter[_, _, _].
+    enc_IntermediateResponse[_, _, _].
+    enc_LDAPDN[_, _, _].
+    enc_LDAPMessage[_, _, _].
+    enc_LDAPOID[_, _, _].
+    enc_LDAPResult[_, _, _].
+    enc_LDAPString[_, _, _].
+    enc_MatchingRuleAssertion[_, _, _].
+    enc_MatchingRuleId[_, _, _].
+    enc_MessageID[_, _, _].
+    enc_ModifyDNRequest[_, _, _].
+    enc_ModifyDNResponse[_, _, _].
+    enc_ModifyRequest[_, _, _].
+    enc_ModifyResponse[_, _, _].
+    enc_PartialAttribute[_, _, _].
+    enc_PartialAttributeList[_, _, _].
+    enc_PasswdModifyRequestValue[_, _, _].
+    enc_PasswdModifyResponseValue[_, _, _].
+    enc_RealSearchControlValue[_, _, _].
+    enc_Referral[_, _, _].
+    enc_RelativeLDAPDN[_, _, _].
+    enc_SaslCredentials[_, _, _].
+    enc_SearchRequest[_, _, _].
+    enc_SearchResultDone[_, _, _].
+    enc_SearchResultEntry[_, _, _].
+    enc_SearchResultReference[_, _, _].
+    enc_SubstringFilter[_, _, _].
+    enc_URI[_, _, _].
+    enc_UnbindRequest[_, _, _].
+    encode[_, _, _].
+    encoding_rule[_].
+    info[_].
+    legacy_erlang_types[_].
+    maps[_].
+    maxInt[_].
+  }.
+
+  bit_string_format[Out] :- 'ELDAPv3':bit_string_format[Out].
+
+  dec_AbandonRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AbandonRequest[Arg0, Arg1, Out].
+
+  dec_AddRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AddRequest[Arg0, Arg1, Out].
+
+  dec_AddResponse[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AddResponse[Arg0, Arg1, Out].
+
+  dec_AssertionValue[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AssertionValue[Arg0, Arg1, Out].
+
+  dec_Attribute[Arg0, Arg1, Out] :- 'ELDAPv3':dec_Attribute[Arg0, Arg1, Out].
+
+  dec_AttributeDescription[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AttributeDescription[Arg0, Arg1, Out].
+
+  dec_AttributeList[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AttributeList[Arg0, Arg1, Out].
+
+  dec_AttributeSelection[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AttributeSelection[Arg0, Arg1, Out].
+
+  dec_AttributeValue[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AttributeValue[Arg0, Arg1, Out].
+
+  dec_AttributeValueAssertion[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AttributeValueAssertion[Arg0, Arg1, Out].
+
+  dec_AuthenticationChoice[Arg0, Arg1, Out] :- 'ELDAPv3':dec_AuthenticationChoice[Arg0, Arg1, Out].
+
+  dec_BindRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_BindRequest[Arg0, Arg1, Out].
+
+  dec_BindResponse[Arg0, Arg1, Out] :- 'ELDAPv3':dec_BindResponse[Arg0, Arg1, Out].
+
+  dec_CompareRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_CompareRequest[Arg0, Arg1, Out].
+
+  dec_CompareResponse[Arg0, Arg1, Out] :- 'ELDAPv3':dec_CompareResponse[Arg0, Arg1, Out].
+
+  dec_Control[Arg0, Arg1, Out] :- 'ELDAPv3':dec_Control[Arg0, Arg1, Out].
+
+  dec_Controls[Arg0, Arg1, Out] :- 'ELDAPv3':dec_Controls[Arg0, Arg1, Out].
+
+  dec_DelRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_DelRequest[Arg0, Arg1, Out].
+
+  dec_DelResponse[Arg0, Arg1, Out] :- 'ELDAPv3':dec_DelResponse[Arg0, Arg1, Out].
+
+  dec_ExtendedRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_ExtendedRequest[Arg0, Arg1, Out].
+
+  dec_ExtendedResponse[Arg0, Arg1, Out] :- 'ELDAPv3':dec_ExtendedResponse[Arg0, Arg1, Out].
+
+  dec_Filter[Arg0, Arg1, Out] :- 'ELDAPv3':dec_Filter[Arg0, Arg1, Out].
+
+  dec_IntermediateResponse[Arg0, Arg1, Out] :- 'ELDAPv3':dec_IntermediateResponse[Arg0, Arg1, Out].
+
+  dec_LDAPDN[Arg0, Arg1, Out] :- 'ELDAPv3':dec_LDAPDN[Arg0, Arg1, Out].
+
+  dec_LDAPMessage[Arg0, Arg1, Out] :- 'ELDAPv3':dec_LDAPMessage[Arg0, Arg1, Out].
+
+  dec_LDAPOID[Arg0, Arg1, Out] :- 'ELDAPv3':dec_LDAPOID[Arg0, Arg1, Out].
+
+  dec_LDAPResult[Arg0, Arg1, Out] :- 'ELDAPv3':dec_LDAPResult[Arg0, Arg1, Out].
+
+  dec_LDAPString[Arg0, Arg1, Out] :- 'ELDAPv3':dec_LDAPString[Arg0, Arg1, Out].
+
+  dec_MatchingRuleAssertion[Arg0, Arg1, Out] :- 'ELDAPv3':dec_MatchingRuleAssertion[Arg0, Arg1, Out].
+
+  dec_MatchingRuleId[Arg0, Arg1, Out] :- 'ELDAPv3':dec_MatchingRuleId[Arg0, Arg1, Out].
+
+  dec_MessageID[Arg0, Arg1, Out] :- 'ELDAPv3':dec_MessageID[Arg0, Arg1, Out].
+
+  dec_ModifyDNRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_ModifyDNRequest[Arg0, Arg1, Out].
+
+  dec_ModifyDNResponse[Arg0, Arg1, Out] :- 'ELDAPv3':dec_ModifyDNResponse[Arg0, Arg1, Out].
+
+  dec_ModifyRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_ModifyRequest[Arg0, Arg1, Out].
+
+  dec_ModifyResponse[Arg0, Arg1, Out] :- 'ELDAPv3':dec_ModifyResponse[Arg0, Arg1, Out].
+
+  dec_PartialAttribute[Arg0, Arg1, Out] :- 'ELDAPv3':dec_PartialAttribute[Arg0, Arg1, Out].
+
+  dec_PartialAttributeList[Arg0, Arg1, Out] :- 'ELDAPv3':dec_PartialAttributeList[Arg0, Arg1, Out].
+
+  dec_PasswdModifyRequestValue[Arg0, Arg1, Out] :- 'ELDAPv3':dec_PasswdModifyRequestValue[Arg0, Arg1, Out].
+
+  dec_PasswdModifyResponseValue[Arg0, Arg1, Out] :- 'ELDAPv3':dec_PasswdModifyResponseValue[Arg0, Arg1, Out].
+
+  dec_RealSearchControlValue[Arg0, Arg1, Out] :- 'ELDAPv3':dec_RealSearchControlValue[Arg0, Arg1, Out].
+
+  dec_Referral[Arg0, Arg1, Out] :- 'ELDAPv3':dec_Referral[Arg0, Arg1, Out].
+
+  dec_RelativeLDAPDN[Arg0, Arg1, Out] :- 'ELDAPv3':dec_RelativeLDAPDN[Arg0, Arg1, Out].
+
+  dec_SaslCredentials[Arg0, Arg1, Out] :- 'ELDAPv3':dec_SaslCredentials[Arg0, Arg1, Out].
+
+  dec_SearchRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_SearchRequest[Arg0, Arg1, Out].
+
+  dec_SearchResultDone[Arg0, Arg1, Out] :- 'ELDAPv3':dec_SearchResultDone[Arg0, Arg1, Out].
+
+  dec_SearchResultEntry[Arg0, Arg1, Out] :- 'ELDAPv3':dec_SearchResultEntry[Arg0, Arg1, Out].
+
+  dec_SearchResultReference[Arg0, Arg1, Out] :- 'ELDAPv3':dec_SearchResultReference[Arg0, Arg1, Out].
+
+  dec_SubstringFilter[Arg0, Arg1, Out] :- 'ELDAPv3':dec_SubstringFilter[Arg0, Arg1, Out].
+
+  dec_URI[Arg0, Arg1, Out] :- 'ELDAPv3':dec_URI[Arg0, Arg1, Out].
+
+  dec_UnbindRequest[Arg0, Arg1, Out] :- 'ELDAPv3':dec_UnbindRequest[Arg0, Arg1, Out].
+
+  decode[Arg0, Arg1, Out] :- 'ELDAPv3':decode[Arg0, Arg1, Out].
+
+  'dialyzer-suppressions'[Arg0, Out] :- 'ELDAPv3':'dialyzer-suppressions'[Arg0, Out].
+
+  enc_AbandonRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AbandonRequest[Arg0, Arg1, Out].
+
+  enc_AddRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AddRequest[Arg0, Arg1, Out].
+
+  enc_AddResponse[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AddResponse[Arg0, Arg1, Out].
+
+  enc_AssertionValue[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AssertionValue[Arg0, Arg1, Out].
+
+  enc_Attribute[Arg0, Arg1, Out] :- 'ELDAPv3':enc_Attribute[Arg0, Arg1, Out].
+
+  enc_AttributeDescription[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AttributeDescription[Arg0, Arg1, Out].
+
+  enc_AttributeList[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AttributeList[Arg0, Arg1, Out].
+
+  enc_AttributeSelection[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AttributeSelection[Arg0, Arg1, Out].
+
+  enc_AttributeValue[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AttributeValue[Arg0, Arg1, Out].
+
+  enc_AttributeValueAssertion[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AttributeValueAssertion[Arg0, Arg1, Out].
+
+  enc_AuthenticationChoice[Arg0, Arg1, Out] :- 'ELDAPv3':enc_AuthenticationChoice[Arg0, Arg1, Out].
+
+  enc_BindRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_BindRequest[Arg0, Arg1, Out].
+
+  enc_BindResponse[Arg0, Arg1, Out] :- 'ELDAPv3':enc_BindResponse[Arg0, Arg1, Out].
+
+  enc_CompareRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_CompareRequest[Arg0, Arg1, Out].
+
+  enc_CompareResponse[Arg0, Arg1, Out] :- 'ELDAPv3':enc_CompareResponse[Arg0, Arg1, Out].
+
+  enc_Control[Arg0, Arg1, Out] :- 'ELDAPv3':enc_Control[Arg0, Arg1, Out].
+
+  enc_Controls[Arg0, Arg1, Out] :- 'ELDAPv3':enc_Controls[Arg0, Arg1, Out].
+
+  enc_DelRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_DelRequest[Arg0, Arg1, Out].
+
+  enc_DelResponse[Arg0, Arg1, Out] :- 'ELDAPv3':enc_DelResponse[Arg0, Arg1, Out].
+
+  enc_ExtendedRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_ExtendedRequest[Arg0, Arg1, Out].
+
+  enc_ExtendedResponse[Arg0, Arg1, Out] :- 'ELDAPv3':enc_ExtendedResponse[Arg0, Arg1, Out].
+
+  enc_Filter[Arg0, Arg1, Out] :- 'ELDAPv3':enc_Filter[Arg0, Arg1, Out].
+
+  enc_IntermediateResponse[Arg0, Arg1, Out] :- 'ELDAPv3':enc_IntermediateResponse[Arg0, Arg1, Out].
+
+  enc_LDAPDN[Arg0, Arg1, Out] :- 'ELDAPv3':enc_LDAPDN[Arg0, Arg1, Out].
+
+  enc_LDAPMessage[Arg0, Arg1, Out] :- 'ELDAPv3':enc_LDAPMessage[Arg0, Arg1, Out].
+
+  enc_LDAPOID[Arg0, Arg1, Out] :- 'ELDAPv3':enc_LDAPOID[Arg0, Arg1, Out].
+
+  enc_LDAPResult[Arg0, Arg1, Out] :- 'ELDAPv3':enc_LDAPResult[Arg0, Arg1, Out].
+
+  enc_LDAPString[Arg0, Arg1, Out] :- 'ELDAPv3':enc_LDAPString[Arg0, Arg1, Out].
+
+  enc_MatchingRuleAssertion[Arg0, Arg1, Out] :- 'ELDAPv3':enc_MatchingRuleAssertion[Arg0, Arg1, Out].
+
+  enc_MatchingRuleId[Arg0, Arg1, Out] :- 'ELDAPv3':enc_MatchingRuleId[Arg0, Arg1, Out].
+
+  enc_MessageID[Arg0, Arg1, Out] :- 'ELDAPv3':enc_MessageID[Arg0, Arg1, Out].
+
+  enc_ModifyDNRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_ModifyDNRequest[Arg0, Arg1, Out].
+
+  enc_ModifyDNResponse[Arg0, Arg1, Out] :- 'ELDAPv3':enc_ModifyDNResponse[Arg0, Arg1, Out].
+
+  enc_ModifyRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_ModifyRequest[Arg0, Arg1, Out].
+
+  enc_ModifyResponse[Arg0, Arg1, Out] :- 'ELDAPv3':enc_ModifyResponse[Arg0, Arg1, Out].
+
+  enc_PartialAttribute[Arg0, Arg1, Out] :- 'ELDAPv3':enc_PartialAttribute[Arg0, Arg1, Out].
+
+  enc_PartialAttributeList[Arg0, Arg1, Out] :- 'ELDAPv3':enc_PartialAttributeList[Arg0, Arg1, Out].
+
+  enc_PasswdModifyRequestValue[Arg0, Arg1, Out] :- 'ELDAPv3':enc_PasswdModifyRequestValue[Arg0, Arg1, Out].
+
+  enc_PasswdModifyResponseValue[Arg0, Arg1, Out] :- 'ELDAPv3':enc_PasswdModifyResponseValue[Arg0, Arg1, Out].
+
+  enc_RealSearchControlValue[Arg0, Arg1, Out] :- 'ELDAPv3':enc_RealSearchControlValue[Arg0, Arg1, Out].
+
+  enc_Referral[Arg0, Arg1, Out] :- 'ELDAPv3':enc_Referral[Arg0, Arg1, Out].
+
+  enc_RelativeLDAPDN[Arg0, Arg1, Out] :- 'ELDAPv3':enc_RelativeLDAPDN[Arg0, Arg1, Out].
+
+  enc_SaslCredentials[Arg0, Arg1, Out] :- 'ELDAPv3':enc_SaslCredentials[Arg0, Arg1, Out].
+
+  enc_SearchRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_SearchRequest[Arg0, Arg1, Out].
+
+  enc_SearchResultDone[Arg0, Arg1, Out] :- 'ELDAPv3':enc_SearchResultDone[Arg0, Arg1, Out].
+
+  enc_SearchResultEntry[Arg0, Arg1, Out] :- 'ELDAPv3':enc_SearchResultEntry[Arg0, Arg1, Out].
+
+  enc_SearchResultReference[Arg0, Arg1, Out] :- 'ELDAPv3':enc_SearchResultReference[Arg0, Arg1, Out].
+
+  enc_SubstringFilter[Arg0, Arg1, Out] :- 'ELDAPv3':enc_SubstringFilter[Arg0, Arg1, Out].
+
+  enc_URI[Arg0, Arg1, Out] :- 'ELDAPv3':enc_URI[Arg0, Arg1, Out].
+
+  enc_UnbindRequest[Arg0, Arg1, Out] :- 'ELDAPv3':enc_UnbindRequest[Arg0, Arg1, Out].
+
+  encode[Arg0, Arg1, Out] :- 'ELDAPv3':encode[Arg0, Arg1, Out].
+
+  encoding_rule[Out] :- 'ELDAPv3':encoding_rule[Out].
+
+  info[Out] :- 'ELDAPv3':info[Out].
+
+  legacy_erlang_types[Out] :- 'ELDAPv3':legacy_erlang_types[Out].
+
+  maps[Out] :- 'ELDAPv3':maps[Out].
+
+  maxInt[Out] :- 'ELDAPv3':maxInt[Out].
+
+}.

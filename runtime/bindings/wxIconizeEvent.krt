@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxIconizeEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxIconizeEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getId[_, _].
+    getSkipped[_, _].
+    getTimestamp[_, _].
+    isCommandEvent[_, _].
+    isIconized[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getId[Arg0, Out] :- wxIconizeEvent:getId[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxIconizeEvent:getSkipped[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxIconizeEvent:getTimestamp[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxIconizeEvent:isCommandEvent[Arg0, Out].
+
+  isIconized[Arg0, Out] :- wxIconizeEvent:isIconized[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxIconizeEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxIconizeEvent:resumePropagation[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxIconizeEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxIconizeEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxIconizeEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxIconizeEvent:stopPropagation[Arg0, Out].
+
+}.

@@ -1,0 +1,126 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[rand] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[rand, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    bc64[_, _].
+    bytes[_, _].
+    bytes_s[_, _, _].
+    export_seed[_].
+    export_seed_s[_, _].
+    exro928_jump_2pow20[_, _].
+    exro928_jump_2pow512[_, _].
+    exro928_next[_, _].
+    exro928_next_state[_, _].
+    exro928_seed[_, _].
+    exsp_jump[_, _].
+    exsp_next[_, _].
+    float2str[_, _].
+    format_jumpconst58[_, _].
+    jump[_].
+    jump[_, _].
+    make_float[_, _, _, _].
+    mwc59[_, _].
+    mwc59_float[_, _].
+    mwc59_seed[_].
+    mwc59_seed[_, _].
+    mwc59_value[_, _].
+    mwc59_value32[_, _].
+    normal[_].
+    normal[_, _, _].
+    normal_s[_, _].
+    normal_s[_, _, _, _].
+    seed[_, _].
+    seed[_, _, _].
+    seed58[_, _, _].
+    seed_s[_, _].
+    seed_s[_, _, _].
+    splitmix64_next[_, _].
+    uniform[_].
+    uniform[_, _].
+    uniform_real[_].
+    uniform_real_s[_, _].
+    uniform_s[_, _].
+    uniform_s[_, _, _].
+  }.
+
+  bc64[Arg0, Out] :- rand:bc64[Arg0, Out].
+
+  bytes[Arg0, Out] :- rand:bytes[Arg0, Out].
+
+  bytes_s[Arg0, Arg1, Out] :- rand:bytes_s[Arg0, Arg1, Out].
+
+  export_seed[Out] :- rand:export_seed[Out].
+
+  export_seed_s[Arg0, Out] :- rand:export_seed_s[Arg0, Out].
+
+  exro928_jump_2pow20[Arg0, Out] :- rand:exro928_jump_2pow20[Arg0, Out].
+
+  exro928_jump_2pow512[Arg0, Out] :- rand:exro928_jump_2pow512[Arg0, Out].
+
+  exro928_next[Arg0, Out] :- rand:exro928_next[Arg0, Out].
+
+  exro928_next_state[Arg0, Out] :- rand:exro928_next_state[Arg0, Out].
+
+  exro928_seed[Arg0, Out] :- rand:exro928_seed[Arg0, Out].
+
+  exsp_jump[Arg0, Out] :- rand:exsp_jump[Arg0, Out].
+
+  exsp_next[Arg0, Out] :- rand:exsp_next[Arg0, Out].
+
+  float2str[Arg0, Out] :- rand:float2str[Arg0, Out].
+
+  format_jumpconst58[Arg0, Out] :- rand:format_jumpconst58[Arg0, Out].
+
+  jump[Out] :- rand:jump[Out].
+
+  jump[Arg0, Out] :- rand:jump[Arg0, Out].
+
+  make_float[Arg0, Arg1, Arg2, Out] :- rand:make_float[Arg0, Arg1, Arg2, Out].
+
+  mwc59[Arg0, Out] :- rand:mwc59[Arg0, Out].
+
+  mwc59_float[Arg0, Out] :- rand:mwc59_float[Arg0, Out].
+
+  mwc59_seed[Out] :- rand:mwc59_seed[Out].
+
+  mwc59_seed[Arg0, Out] :- rand:mwc59_seed[Arg0, Out].
+
+  mwc59_value[Arg0, Out] :- rand:mwc59_value[Arg0, Out].
+
+  mwc59_value32[Arg0, Out] :- rand:mwc59_value32[Arg0, Out].
+
+  normal[Out] :- rand:normal[Out].
+
+  normal[Arg0, Arg1, Out] :- rand:normal[Arg0, Arg1, Out].
+
+  normal_s[Arg0, Out] :- rand:normal_s[Arg0, Out].
+
+  normal_s[Arg0, Arg1, Arg2, Out] :- rand:normal_s[Arg0, Arg1, Arg2, Out].
+
+  seed[Arg0, Out] :- rand:seed[Arg0, Out].
+
+  seed[Arg0, Arg1, Out] :- rand:seed[Arg0, Arg1, Out].
+
+  seed58[Arg0, Arg1, Out] :- rand:seed58[Arg0, Arg1, Out].
+
+  seed_s[Arg0, Out] :- rand:seed_s[Arg0, Out].
+
+  seed_s[Arg0, Arg1, Out] :- rand:seed_s[Arg0, Arg1, Out].
+
+  splitmix64_next[Arg0, Out] :- rand:splitmix64_next[Arg0, Out].
+
+  uniform[Out] :- rand:uniform[Out].
+
+  uniform[Arg0, Out] :- rand:uniform[Arg0, Out].
+
+  uniform_real[Out] :- rand:uniform_real[Out].
+
+  uniform_real_s[Arg0, Out] :- rand:uniform_real_s[Arg0, Out].
+
+  uniform_s[Arg0, Out] :- rand:uniform_s[Arg0, Out].
+
+  uniform_s[Arg0, Arg1, Out] :- rand:uniform_s[Arg0, Arg1, Out].
+
+}.

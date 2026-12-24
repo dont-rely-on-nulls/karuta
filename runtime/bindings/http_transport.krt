@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[http_transport] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[http_transport, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    accept[_, _, _].
+    accept[_, _, _, _].
+    close[_, _, _].
+    close_tag[_, _].
+    connect[_, _, _, _].
+    connect[_, _, _, _, _].
+    controlling_process[_, _, _, _].
+    getopts[_, _, _].
+    getopts[_, _, _, _].
+    getstat[_, _, _].
+    listen[_, _, _, _, _].
+    listen[_, _, _, _, _, _].
+    negotiate[_, _, _, _].
+    peername[_, _, _].
+    resolve[_].
+    send[_, _, _, _].
+    setopts[_, _, _, _].
+    sockname[_, _, _].
+    start[_, _].
+  }.
+
+  accept[Arg0, Arg1, Out] :- http_transport:accept[Arg0, Arg1, Out].
+
+  accept[Arg0, Arg1, Arg2, Out] :- http_transport:accept[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Arg1, Out] :- http_transport:close[Arg0, Arg1, Out].
+
+  close_tag[Arg0, Out] :- http_transport:close_tag[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- http_transport:connect[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- http_transport:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  controlling_process[Arg0, Arg1, Arg2, Out] :- http_transport:controlling_process[Arg0, Arg1, Arg2, Out].
+
+  getopts[Arg0, Arg1, Out] :- http_transport:getopts[Arg0, Arg1, Out].
+
+  getopts[Arg0, Arg1, Arg2, Out] :- http_transport:getopts[Arg0, Arg1, Arg2, Out].
+
+  getstat[Arg0, Arg1, Out] :- http_transport:getstat[Arg0, Arg1, Out].
+
+  listen[Arg0, Arg1, Arg2, Arg3, Out] :- http_transport:listen[Arg0, Arg1, Arg2, Arg3, Out].
+
+  listen[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- http_transport:listen[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  negotiate[Arg0, Arg1, Arg2, Out] :- http_transport:negotiate[Arg0, Arg1, Arg2, Out].
+
+  peername[Arg0, Arg1, Out] :- http_transport:peername[Arg0, Arg1, Out].
+
+  resolve[Out] :- http_transport:resolve[Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- http_transport:send[Arg0, Arg1, Arg2, Out].
+
+  setopts[Arg0, Arg1, Arg2, Out] :- http_transport:setopts[Arg0, Arg1, Arg2, Out].
+
+  sockname[Arg0, Arg1, Out] :- http_transport:sockname[Arg0, Arg1, Out].
+
+  start[Arg0, Out] :- http_transport:start[Arg0, Out].
+
+}.

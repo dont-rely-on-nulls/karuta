@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_digraph] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_digraph, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    add_edge[_, _, _, _].
+    add_edge[_, _, _, _, _].
+    add_vertex[_, _, _].
+    add_vertex[_, _, _, _].
+    del_edge[_, _, _].
+    del_edges[_, _, _].
+    foldv[_, _, _, _].
+    has_vertex[_, _, _].
+    in_degree[_, _, _].
+    in_edges[_, _, _].
+    in_neighbours[_, _, _].
+    is_path[_, _, _, _].
+    new[_].
+    no_vertices[_, _].
+    out_degree[_, _, _].
+    out_edges[_, _, _].
+    out_neighbours[_, _, _].
+    reverse_postorder[_, _, _].
+    roots[_, _].
+    strong_components[_, _, _].
+    topsort[_, _].
+    vertex[_, _, _].
+    vertices[_, _].
+  }.
+
+  add_edge[Arg0, Arg1, Arg2, Out] :- beam_digraph:add_edge[Arg0, Arg1, Arg2, Out].
+
+  add_edge[Arg0, Arg1, Arg2, Arg3, Out] :- beam_digraph:add_edge[Arg0, Arg1, Arg2, Arg3, Out].
+
+  add_vertex[Arg0, Arg1, Out] :- beam_digraph:add_vertex[Arg0, Arg1, Out].
+
+  add_vertex[Arg0, Arg1, Arg2, Out] :- beam_digraph:add_vertex[Arg0, Arg1, Arg2, Out].
+
+  del_edge[Arg0, Arg1, Out] :- beam_digraph:del_edge[Arg0, Arg1, Out].
+
+  del_edges[Arg0, Arg1, Out] :- beam_digraph:del_edges[Arg0, Arg1, Out].
+
+  foldv[Arg0, Arg1, Arg2, Out] :- beam_digraph:foldv[Arg0, Arg1, Arg2, Out].
+
+  has_vertex[Arg0, Arg1, Out] :- beam_digraph:has_vertex[Arg0, Arg1, Out].
+
+  in_degree[Arg0, Arg1, Out] :- beam_digraph:in_degree[Arg0, Arg1, Out].
+
+  in_edges[Arg0, Arg1, Out] :- beam_digraph:in_edges[Arg0, Arg1, Out].
+
+  in_neighbours[Arg0, Arg1, Out] :- beam_digraph:in_neighbours[Arg0, Arg1, Out].
+
+  is_path[Arg0, Arg1, Arg2, Out] :- beam_digraph:is_path[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- beam_digraph:new[Out].
+
+  no_vertices[Arg0, Out] :- beam_digraph:no_vertices[Arg0, Out].
+
+  out_degree[Arg0, Arg1, Out] :- beam_digraph:out_degree[Arg0, Arg1, Out].
+
+  out_edges[Arg0, Arg1, Out] :- beam_digraph:out_edges[Arg0, Arg1, Out].
+
+  out_neighbours[Arg0, Arg1, Out] :- beam_digraph:out_neighbours[Arg0, Arg1, Out].
+
+  reverse_postorder[Arg0, Arg1, Out] :- beam_digraph:reverse_postorder[Arg0, Arg1, Out].
+
+  roots[Arg0, Out] :- beam_digraph:roots[Arg0, Out].
+
+  strong_components[Arg0, Arg1, Out] :- beam_digraph:strong_components[Arg0, Arg1, Out].
+
+  topsort[Arg0, Out] :- beam_digraph:topsort[Arg0, Out].
+
+  vertex[Arg0, Arg1, Out] :- beam_digraph:vertex[Arg0, Arg1, Out].
+
+  vertices[Arg0, Out] :- beam_digraph:vertices[Arg0, Out].
+
+}.

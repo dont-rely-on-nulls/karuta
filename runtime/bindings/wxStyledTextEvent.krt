@@ -1,0 +1,135 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxStyledTextEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxStyledTextEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getAlt[_, _].
+    getClientData[_, _].
+    getControl[_, _].
+    getDragAllowMove[_, _].
+    getDragResult[_, _].
+    getDragText[_, _].
+    getExtraLong[_, _].
+    getFoldLevelNow[_, _].
+    getFoldLevelPrev[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getKey[_, _].
+    getLParam[_, _].
+    getLength[_, _].
+    getLine[_, _].
+    getLinesAdded[_, _].
+    getListType[_, _].
+    getMargin[_, _].
+    getMessage[_, _].
+    getModificationType[_, _].
+    getModifiers[_, _].
+    getPosition[_, _].
+    getSelection[_, _].
+    getShift[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getText[_, _].
+    getTimestamp[_, _].
+    getWParam[_, _].
+    getX[_, _].
+    getY[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getAlt[Arg0, Out] :- wxStyledTextEvent:getAlt[Arg0, Out].
+
+  getClientData[Arg0, Out] :- wxStyledTextEvent:getClientData[Arg0, Out].
+
+  getControl[Arg0, Out] :- wxStyledTextEvent:getControl[Arg0, Out].
+
+  getDragAllowMove[Arg0, Out] :- wxStyledTextEvent:getDragAllowMove[Arg0, Out].
+
+  getDragResult[Arg0, Out] :- wxStyledTextEvent:getDragResult[Arg0, Out].
+
+  getDragText[Arg0, Out] :- wxStyledTextEvent:getDragText[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxStyledTextEvent:getExtraLong[Arg0, Out].
+
+  getFoldLevelNow[Arg0, Out] :- wxStyledTextEvent:getFoldLevelNow[Arg0, Out].
+
+  getFoldLevelPrev[Arg0, Out] :- wxStyledTextEvent:getFoldLevelPrev[Arg0, Out].
+
+  getId[Arg0, Out] :- wxStyledTextEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxStyledTextEvent:getInt[Arg0, Out].
+
+  getKey[Arg0, Out] :- wxStyledTextEvent:getKey[Arg0, Out].
+
+  getLParam[Arg0, Out] :- wxStyledTextEvent:getLParam[Arg0, Out].
+
+  getLength[Arg0, Out] :- wxStyledTextEvent:getLength[Arg0, Out].
+
+  getLine[Arg0, Out] :- wxStyledTextEvent:getLine[Arg0, Out].
+
+  getLinesAdded[Arg0, Out] :- wxStyledTextEvent:getLinesAdded[Arg0, Out].
+
+  getListType[Arg0, Out] :- wxStyledTextEvent:getListType[Arg0, Out].
+
+  getMargin[Arg0, Out] :- wxStyledTextEvent:getMargin[Arg0, Out].
+
+  getMessage[Arg0, Out] :- wxStyledTextEvent:getMessage[Arg0, Out].
+
+  getModificationType[Arg0, Out] :- wxStyledTextEvent:getModificationType[Arg0, Out].
+
+  getModifiers[Arg0, Out] :- wxStyledTextEvent:getModifiers[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxStyledTextEvent:getPosition[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxStyledTextEvent:getSelection[Arg0, Out].
+
+  getShift[Arg0, Out] :- wxStyledTextEvent:getShift[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxStyledTextEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxStyledTextEvent:getString[Arg0, Out].
+
+  getText[Arg0, Out] :- wxStyledTextEvent:getText[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxStyledTextEvent:getTimestamp[Arg0, Out].
+
+  getWParam[Arg0, Out] :- wxStyledTextEvent:getWParam[Arg0, Out].
+
+  getX[Arg0, Out] :- wxStyledTextEvent:getX[Arg0, Out].
+
+  getY[Arg0, Out] :- wxStyledTextEvent:getY[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxStyledTextEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxStyledTextEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxStyledTextEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxStyledTextEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxStyledTextEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxStyledTextEvent:setInt[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxStyledTextEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxStyledTextEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxStyledTextEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxStyledTextEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxStyledTextEvent:stopPropagation[Arg0, Out].
+
+}.

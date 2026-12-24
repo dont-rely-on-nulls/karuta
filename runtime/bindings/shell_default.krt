@@ -1,0 +1,231 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[shell_default] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[shell_default, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    '$handle_undefined_function'[_, _, _].
+    bi[_, _].
+    bt[_, _].
+    c[_, _].
+    c[_, _, _].
+    c[_, _, _, _].
+    cd[_, _].
+    erlangrc[_, _].
+    flush[_].
+    h[_, _].
+    h[_, _, _].
+    h[_, _, _, _].
+    hcb[_, _].
+    hcb[_, _, _].
+    hcb[_, _, _, _].
+    help[_].
+    ht[_, _].
+    ht[_, _, _].
+    ht[_, _, _, _].
+    i[_].
+    i[_, _, _, _].
+    ia[_, _].
+    ia[_, _, _].
+    ia[_, _, _, _].
+    ia[_, _, _, _, _].
+    iaa[_, _].
+    iaa[_, _, _].
+    ib[_, _, _].
+    ib[_, _, _, _].
+    iba[_, _, _, _].
+    ibc[_, _, _, _].
+    ibd[_, _, _].
+    ibe[_, _, _].
+    ic[_].
+    ih[_].
+    ii[_, _].
+    ii[_, _, _].
+    il[_].
+    im[_].
+    ini[_, _].
+    ini[_, _, _].
+    inq[_, _].
+    ip[_].
+    ipb[_].
+    ipb[_, _].
+    iq[_, _].
+    ir[_].
+    ir[_, _].
+    ir[_, _, _].
+    ir[_, _, _, _].
+    ist[_, _].
+    iv[_].
+    l[_, _].
+    lc[_, _].
+    lm[_].
+    ls[_].
+    ls[_, _].
+    m[_].
+    m[_, _].
+    memory[_].
+    memory[_, _].
+    mm[_].
+    nc[_, _].
+    ni[_].
+    nl[_, _].
+    nregs[_].
+    pid[_, _, _, _].
+    pwd[_].
+    q[_].
+    regs[_].
+    uptime[_].
+    xm[_, _].
+    y[_, _].
+    y[_, _, _].
+  }.
+
+  '$handle_undefined_function'[Arg0, Arg1, Out] :- shell_default:'$handle_undefined_function'[Arg0, Arg1, Out].
+
+  bi[Arg0, Out] :- shell_default:bi[Arg0, Out].
+
+  bt[Arg0, Out] :- shell_default:bt[Arg0, Out].
+
+  c[Arg0, Out] :- shell_default:c[Arg0, Out].
+
+  c[Arg0, Arg1, Out] :- shell_default:c[Arg0, Arg1, Out].
+
+  c[Arg0, Arg1, Arg2, Out] :- shell_default:c[Arg0, Arg1, Arg2, Out].
+
+  cd[Arg0, Out] :- shell_default:cd[Arg0, Out].
+
+  erlangrc[Arg0, Out] :- shell_default:erlangrc[Arg0, Out].
+
+  flush[Out] :- shell_default:flush[Out].
+
+  h[Arg0, Out] :- shell_default:h[Arg0, Out].
+
+  h[Arg0, Arg1, Out] :- shell_default:h[Arg0, Arg1, Out].
+
+  h[Arg0, Arg1, Arg2, Out] :- shell_default:h[Arg0, Arg1, Arg2, Out].
+
+  hcb[Arg0, Out] :- shell_default:hcb[Arg0, Out].
+
+  hcb[Arg0, Arg1, Out] :- shell_default:hcb[Arg0, Arg1, Out].
+
+  hcb[Arg0, Arg1, Arg2, Out] :- shell_default:hcb[Arg0, Arg1, Arg2, Out].
+
+  help[Out] :- shell_default:help[Out].
+
+  ht[Arg0, Out] :- shell_default:ht[Arg0, Out].
+
+  ht[Arg0, Arg1, Out] :- shell_default:ht[Arg0, Arg1, Out].
+
+  ht[Arg0, Arg1, Arg2, Out] :- shell_default:ht[Arg0, Arg1, Arg2, Out].
+
+  i[Out] :- shell_default:i[Out].
+
+  i[Arg0, Arg1, Arg2, Out] :- shell_default:i[Arg0, Arg1, Arg2, Out].
+
+  ia[Arg0, Out] :- shell_default:ia[Arg0, Out].
+
+  ia[Arg0, Arg1, Out] :- shell_default:ia[Arg0, Arg1, Out].
+
+  ia[Arg0, Arg1, Arg2, Out] :- shell_default:ia[Arg0, Arg1, Arg2, Out].
+
+  ia[Arg0, Arg1, Arg2, Arg3, Out] :- shell_default:ia[Arg0, Arg1, Arg2, Arg3, Out].
+
+  iaa[Arg0, Out] :- shell_default:iaa[Arg0, Out].
+
+  iaa[Arg0, Arg1, Out] :- shell_default:iaa[Arg0, Arg1, Out].
+
+  ib[Arg0, Arg1, Out] :- shell_default:ib[Arg0, Arg1, Out].
+
+  ib[Arg0, Arg1, Arg2, Out] :- shell_default:ib[Arg0, Arg1, Arg2, Out].
+
+  iba[Arg0, Arg1, Arg2, Out] :- shell_default:iba[Arg0, Arg1, Arg2, Out].
+
+  ibc[Arg0, Arg1, Arg2, Out] :- shell_default:ibc[Arg0, Arg1, Arg2, Out].
+
+  ibd[Arg0, Arg1, Out] :- shell_default:ibd[Arg0, Arg1, Out].
+
+  ibe[Arg0, Arg1, Out] :- shell_default:ibe[Arg0, Arg1, Out].
+
+  ic[Out] :- shell_default:ic[Out].
+
+  ih[Out] :- shell_default:ih[Out].
+
+  ii[Arg0, Out] :- shell_default:ii[Arg0, Out].
+
+  ii[Arg0, Arg1, Out] :- shell_default:ii[Arg0, Arg1, Out].
+
+  il[Out] :- shell_default:il[Out].
+
+  im[Out] :- shell_default:im[Out].
+
+  ini[Arg0, Out] :- shell_default:ini[Arg0, Out].
+
+  ini[Arg0, Arg1, Out] :- shell_default:ini[Arg0, Arg1, Out].
+
+  inq[Arg0, Out] :- shell_default:inq[Arg0, Out].
+
+  ip[Out] :- shell_default:ip[Out].
+
+  ipb[Out] :- shell_default:ipb[Out].
+
+  ipb[Arg0, Out] :- shell_default:ipb[Arg0, Out].
+
+  iq[Arg0, Out] :- shell_default:iq[Arg0, Out].
+
+  ir[Out] :- shell_default:ir[Out].
+
+  ir[Arg0, Out] :- shell_default:ir[Arg0, Out].
+
+  ir[Arg0, Arg1, Out] :- shell_default:ir[Arg0, Arg1, Out].
+
+  ir[Arg0, Arg1, Arg2, Out] :- shell_default:ir[Arg0, Arg1, Arg2, Out].
+
+  ist[Arg0, Out] :- shell_default:ist[Arg0, Out].
+
+  iv[Out] :- shell_default:iv[Out].
+
+  l[Arg0, Out] :- shell_default:l[Arg0, Out].
+
+  lc[Arg0, Out] :- shell_default:lc[Arg0, Out].
+
+  lm[Out] :- shell_default:lm[Out].
+
+  ls[Out] :- shell_default:ls[Out].
+
+  ls[Arg0, Out] :- shell_default:ls[Arg0, Out].
+
+  m[Out] :- shell_default:m[Out].
+
+  m[Arg0, Out] :- shell_default:m[Arg0, Out].
+
+  memory[Out] :- shell_default:memory[Out].
+
+  memory[Arg0, Out] :- shell_default:memory[Arg0, Out].
+
+  mm[Out] :- shell_default:mm[Out].
+
+  nc[Arg0, Out] :- shell_default:nc[Arg0, Out].
+
+  ni[Out] :- shell_default:ni[Out].
+
+  nl[Arg0, Out] :- shell_default:nl[Arg0, Out].
+
+  nregs[Out] :- shell_default:nregs[Out].
+
+  pid[Arg0, Arg1, Arg2, Out] :- shell_default:pid[Arg0, Arg1, Arg2, Out].
+
+  pwd[Out] :- shell_default:pwd[Out].
+
+  q[Out] :- shell_default:q[Out].
+
+  regs[Out] :- shell_default:regs[Out].
+
+  uptime[Out] :- shell_default:uptime[Out].
+
+  xm[Arg0, Out] :- shell_default:xm[Arg0, Out].
+
+  y[Arg0, Out] :- shell_default:y[Arg0, Out].
+
+  y[Arg0, Arg1, Out] :- shell_default:y[Arg0, Arg1, Out].
+
+}.

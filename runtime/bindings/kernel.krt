@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[kernel] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[kernel, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    config_change[_, _, _, _].
+    init[_, _].
+    start[_, _, _].
+    stop[_, _].
+  }.
+
+  config_change[Arg0, Arg1, Arg2, Out] :- kernel:config_change[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Out] :- kernel:init[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- kernel:start[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- kernel:stop[Arg0, Out].
+
+}.

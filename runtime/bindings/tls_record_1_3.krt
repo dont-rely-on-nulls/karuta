@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_record_1_3] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_record_1_3, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    decode_cipher_text[_, _, _].
+    encode_alert_record[_, _, _].
+    encode_data[_, _, _].
+    encode_handshake[_, _, _].
+    encode_plain_text[_, _, _, _].
+  }.
+
+  decode_cipher_text[Arg0, Arg1, Out] :- tls_record_1_3:decode_cipher_text[Arg0, Arg1, Out].
+
+  encode_alert_record[Arg0, Arg1, Out] :- tls_record_1_3:encode_alert_record[Arg0, Arg1, Out].
+
+  encode_data[Arg0, Arg1, Out] :- tls_record_1_3:encode_data[Arg0, Arg1, Out].
+
+  encode_handshake[Arg0, Arg1, Out] :- tls_record_1_3:encode_handshake[Arg0, Arg1, Out].
+
+  encode_plain_text[Arg0, Arg1, Arg2, Out] :- tls_record_1_3:encode_plain_text[Arg0, Arg1, Arg2, Out].
+
+}.

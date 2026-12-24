@@ -1,0 +1,222 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[string] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[string, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    casefold[_, _].
+    centre[_, _, _].
+    centre[_, _, _, _].
+    chars[_, _, _].
+    chars[_, _, _, _].
+    chomp[_, _].
+    chr[_, _, _].
+    concat[_, _, _].
+    copies[_, _, _].
+    cspan[_, _, _].
+    equal[_, _, _].
+    equal[_, _, _, _].
+    equal[_, _, _, _, _].
+    find[_, _, _].
+    find[_, _, _, _].
+    is_empty[_, _].
+    jaro_similarity[_, _, _].
+    join[_, _, _].
+    left[_, _, _].
+    left[_, _, _, _].
+    len[_, _].
+    length[_, _].
+    lexemes[_, _, _].
+    list_to_float[_, _].
+    list_to_integer[_, _].
+    lowercase[_, _].
+    next_codepoint[_, _].
+    next_grapheme[_, _].
+    nth_lexeme[_, _, _, _].
+    pad[_, _, _].
+    pad[_, _, _, _].
+    pad[_, _, _, _, _].
+    prefix[_, _, _].
+    rchr[_, _, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    reverse[_, _].
+    right[_, _, _].
+    right[_, _, _, _].
+    rstr[_, _, _].
+    slice[_, _, _].
+    slice[_, _, _, _].
+    span[_, _, _].
+    split[_, _, _].
+    split[_, _, _, _].
+    str[_, _, _].
+    strip[_, _].
+    strip[_, _, _].
+    strip[_, _, _, _].
+    sub_string[_, _, _].
+    sub_string[_, _, _, _].
+    sub_word[_, _, _].
+    sub_word[_, _, _, _].
+    substr[_, _, _].
+    substr[_, _, _, _].
+    take[_, _, _].
+    take[_, _, _, _].
+    take[_, _, _, _, _].
+    titlecase[_, _].
+    to_float[_, _].
+    to_graphemes[_, _].
+    to_integer[_, _].
+    to_lower[_, _].
+    to_upper[_, _].
+    tokens[_, _, _].
+    trim[_, _].
+    trim[_, _, _].
+    trim[_, _, _, _].
+    uppercase[_, _].
+    words[_, _].
+    words[_, _, _].
+  }.
+
+  casefold[Arg0, Out] :- string:casefold[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- string:centre[Arg0, Arg1, Out].
+
+  centre[Arg0, Arg1, Arg2, Out] :- string:centre[Arg0, Arg1, Arg2, Out].
+
+  chars[Arg0, Arg1, Out] :- string:chars[Arg0, Arg1, Out].
+
+  chars[Arg0, Arg1, Arg2, Out] :- string:chars[Arg0, Arg1, Arg2, Out].
+
+  chomp[Arg0, Out] :- string:chomp[Arg0, Out].
+
+  chr[Arg0, Arg1, Out] :- string:chr[Arg0, Arg1, Out].
+
+  concat[Arg0, Arg1, Out] :- string:concat[Arg0, Arg1, Out].
+
+  copies[Arg0, Arg1, Out] :- string:copies[Arg0, Arg1, Out].
+
+  cspan[Arg0, Arg1, Out] :- string:cspan[Arg0, Arg1, Out].
+
+  equal[Arg0, Arg1, Out] :- string:equal[Arg0, Arg1, Out].
+
+  equal[Arg0, Arg1, Arg2, Out] :- string:equal[Arg0, Arg1, Arg2, Out].
+
+  equal[Arg0, Arg1, Arg2, Arg3, Out] :- string:equal[Arg0, Arg1, Arg2, Arg3, Out].
+
+  find[Arg0, Arg1, Out] :- string:find[Arg0, Arg1, Out].
+
+  find[Arg0, Arg1, Arg2, Out] :- string:find[Arg0, Arg1, Arg2, Out].
+
+  is_empty[Arg0, Out] :- string:is_empty[Arg0, Out].
+
+  jaro_similarity[Arg0, Arg1, Out] :- string:jaro_similarity[Arg0, Arg1, Out].
+
+  join[Arg0, Arg1, Out] :- string:join[Arg0, Arg1, Out].
+
+  left[Arg0, Arg1, Out] :- string:left[Arg0, Arg1, Out].
+
+  left[Arg0, Arg1, Arg2, Out] :- string:left[Arg0, Arg1, Arg2, Out].
+
+  len[Arg0, Out] :- string:len[Arg0, Out].
+
+  length[Arg0, Out] :- string:length[Arg0, Out].
+
+  lexemes[Arg0, Arg1, Out] :- string:lexemes[Arg0, Arg1, Out].
+
+  list_to_float[Arg0, Out] :- string:list_to_float[Arg0, Out].
+
+  list_to_integer[Arg0, Out] :- string:list_to_integer[Arg0, Out].
+
+  lowercase[Arg0, Out] :- string:lowercase[Arg0, Out].
+
+  next_codepoint[Arg0, Out] :- string:next_codepoint[Arg0, Out].
+
+  next_grapheme[Arg0, Out] :- string:next_grapheme[Arg0, Out].
+
+  nth_lexeme[Arg0, Arg1, Arg2, Out] :- string:nth_lexeme[Arg0, Arg1, Arg2, Out].
+
+  pad[Arg0, Arg1, Out] :- string:pad[Arg0, Arg1, Out].
+
+  pad[Arg0, Arg1, Arg2, Out] :- string:pad[Arg0, Arg1, Arg2, Out].
+
+  pad[Arg0, Arg1, Arg2, Arg3, Out] :- string:pad[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prefix[Arg0, Arg1, Out] :- string:prefix[Arg0, Arg1, Out].
+
+  rchr[Arg0, Arg1, Out] :- string:rchr[Arg0, Arg1, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- string:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- string:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  reverse[Arg0, Out] :- string:reverse[Arg0, Out].
+
+  right[Arg0, Arg1, Out] :- string:right[Arg0, Arg1, Out].
+
+  right[Arg0, Arg1, Arg2, Out] :- string:right[Arg0, Arg1, Arg2, Out].
+
+  rstr[Arg0, Arg1, Out] :- string:rstr[Arg0, Arg1, Out].
+
+  slice[Arg0, Arg1, Out] :- string:slice[Arg0, Arg1, Out].
+
+  slice[Arg0, Arg1, Arg2, Out] :- string:slice[Arg0, Arg1, Arg2, Out].
+
+  span[Arg0, Arg1, Out] :- string:span[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Out] :- string:split[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Arg2, Out] :- string:split[Arg0, Arg1, Arg2, Out].
+
+  str[Arg0, Arg1, Out] :- string:str[Arg0, Arg1, Out].
+
+  strip[Arg0, Out] :- string:strip[Arg0, Out].
+
+  strip[Arg0, Arg1, Out] :- string:strip[Arg0, Arg1, Out].
+
+  strip[Arg0, Arg1, Arg2, Out] :- string:strip[Arg0, Arg1, Arg2, Out].
+
+  sub_string[Arg0, Arg1, Out] :- string:sub_string[Arg0, Arg1, Out].
+
+  sub_string[Arg0, Arg1, Arg2, Out] :- string:sub_string[Arg0, Arg1, Arg2, Out].
+
+  sub_word[Arg0, Arg1, Out] :- string:sub_word[Arg0, Arg1, Out].
+
+  sub_word[Arg0, Arg1, Arg2, Out] :- string:sub_word[Arg0, Arg1, Arg2, Out].
+
+  substr[Arg0, Arg1, Out] :- string:substr[Arg0, Arg1, Out].
+
+  substr[Arg0, Arg1, Arg2, Out] :- string:substr[Arg0, Arg1, Arg2, Out].
+
+  take[Arg0, Arg1, Out] :- string:take[Arg0, Arg1, Out].
+
+  take[Arg0, Arg1, Arg2, Out] :- string:take[Arg0, Arg1, Arg2, Out].
+
+  take[Arg0, Arg1, Arg2, Arg3, Out] :- string:take[Arg0, Arg1, Arg2, Arg3, Out].
+
+  titlecase[Arg0, Out] :- string:titlecase[Arg0, Out].
+
+  to_float[Arg0, Out] :- string:to_float[Arg0, Out].
+
+  to_graphemes[Arg0, Out] :- string:to_graphemes[Arg0, Out].
+
+  to_integer[Arg0, Out] :- string:to_integer[Arg0, Out].
+
+  to_lower[Arg0, Out] :- string:to_lower[Arg0, Out].
+
+  to_upper[Arg0, Out] :- string:to_upper[Arg0, Out].
+
+  tokens[Arg0, Arg1, Out] :- string:tokens[Arg0, Arg1, Out].
+
+  trim[Arg0, Out] :- string:trim[Arg0, Out].
+
+  trim[Arg0, Arg1, Out] :- string:trim[Arg0, Arg1, Out].
+
+  trim[Arg0, Arg1, Arg2, Out] :- string:trim[Arg0, Arg1, Arg2, Out].
+
+  uppercase[Arg0, Out] :- string:uppercase[Arg0, Out].
+
+  words[Arg0, Out] :- string:words[Arg0, Out].
+
+  words[Arg0, Arg1, Out] :- string:words[Arg0, Arg1, Out].
+
+}.

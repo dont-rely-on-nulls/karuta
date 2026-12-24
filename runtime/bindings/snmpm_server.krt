@@ -1,0 +1,132 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    async_get[_, _, _, _, _].
+    async_get_bulk[_, _, _, _, _, _, _].
+    async_get_next[_, _, _, _, _].
+    async_set[_, _, _, _, _].
+    cancel_async_request[_, _, _].
+    cbproxy_loop[_, _].
+    code_change[_, _, _, _].
+    do_handle_agent[_, _, _, _, _, _, _, _, _, _].
+    do_handle_error[_, _, _, _, _].
+    do_handle_inform[_, _, _, _, _, _, _, _, _, _, _].
+    do_handle_pdu[_, _, _, _, _, _].
+    do_handle_report[_, _, _, _, _, _, _, _, _, _].
+    do_handle_trap[_, _, _, _, _, _, _, _, _, _].
+    gct[_, _, _].
+    gct_init[_, _].
+    get_log_type[_].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_].
+    init[_, _].
+    is_started[_].
+    load_mib[_, _].
+    nis_init[_, _, _].
+    nis_loop[_, _].
+    reconfigure[_].
+    register_user[_, _, _, _, _].
+    register_user_monitor[_, _, _, _, _].
+    restart[_, _].
+    set_log_type[_, _].
+    start_link[_].
+    stop[_].
+    sync_get[_, _, _, _, _].
+    sync_get_bulk[_, _, _, _, _, _, _].
+    sync_get_next[_, _, _, _, _].
+    sync_set[_, _, _, _, _].
+    terminate[_, _, _].
+    unload_mib[_, _].
+    unregister_user[_, _].
+    verbosity[_, _].
+    verbosity[_, _, _].
+  }.
+
+  async_get[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:async_get[Arg0, Arg1, Arg2, Arg3, Out].
+
+  async_get_bulk[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm_server:async_get_bulk[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  async_get_next[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:async_get_next[Arg0, Arg1, Arg2, Arg3, Out].
+
+  async_set[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:async_set[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cancel_async_request[Arg0, Arg1, Out] :- snmpm_server:cancel_async_request[Arg0, Arg1, Out].
+
+  cbproxy_loop[Arg0, Out] :- snmpm_server:cbproxy_loop[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- snmpm_server:code_change[Arg0, Arg1, Arg2, Out].
+
+  do_handle_agent[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- snmpm_server:do_handle_agent[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  do_handle_error[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:do_handle_error[Arg0, Arg1, Arg2, Arg3, Out].
+
+  do_handle_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- snmpm_server:do_handle_inform[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  do_handle_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmpm_server:do_handle_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  do_handle_report[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- snmpm_server:do_handle_report[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  do_handle_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- snmpm_server:do_handle_trap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  gct[Arg0, Arg1, Out] :- snmpm_server:gct[Arg0, Arg1, Out].
+
+  gct_init[Arg0, Out] :- snmpm_server:gct_init[Arg0, Out].
+
+  get_log_type[Out] :- snmpm_server:get_log_type[Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmpm_server:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- snmpm_server:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- snmpm_server:handle_info[Arg0, Arg1, Out].
+
+  info[Out] :- snmpm_server:info[Out].
+
+  init[Arg0, Out] :- snmpm_server:init[Arg0, Out].
+
+  is_started[Out] :- snmpm_server:is_started[Out].
+
+  load_mib[Arg0, Out] :- snmpm_server:load_mib[Arg0, Out].
+
+  nis_init[Arg0, Arg1, Out] :- snmpm_server:nis_init[Arg0, Arg1, Out].
+
+  nis_loop[Arg0, Out] :- snmpm_server:nis_loop[Arg0, Out].
+
+  reconfigure[Out] :- snmpm_server:reconfigure[Out].
+
+  register_user[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:register_user[Arg0, Arg1, Arg2, Arg3, Out].
+
+  register_user_monitor[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:register_user_monitor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  restart[Arg0, Out] :- snmpm_server:restart[Arg0, Out].
+
+  set_log_type[Arg0, Out] :- snmpm_server:set_log_type[Arg0, Out].
+
+  start_link[Out] :- snmpm_server:start_link[Out].
+
+  stop[Out] :- snmpm_server:stop[Out].
+
+  sync_get[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:sync_get[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sync_get_bulk[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm_server:sync_get_bulk[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  sync_get_next[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:sync_get_next[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sync_set[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_server:sync_set[Arg0, Arg1, Arg2, Arg3, Out].
+
+  terminate[Arg0, Arg1, Out] :- snmpm_server:terminate[Arg0, Arg1, Out].
+
+  unload_mib[Arg0, Out] :- snmpm_server:unload_mib[Arg0, Out].
+
+  unregister_user[Arg0, Out] :- snmpm_server:unregister_user[Arg0, Out].
+
+  verbosity[Arg0, Out] :- snmpm_server:verbosity[Arg0, Out].
+
+  verbosity[Arg0, Arg1, Out] :- snmpm_server:verbosity[Arg0, Arg1, Out].
+
+}.

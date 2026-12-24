@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_session] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_session, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    client_select_session[_, _, _, _, _, _].
+    is_new[_, _, _].
+    legacy_session_id[_, _].
+    server_select_session[_, _, _, _, _, _].
+    valid_session[_, _, _].
+  }.
+
+  client_select_session[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_session:client_select_session[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  is_new[Arg0, Arg1, Out] :- ssl_session:is_new[Arg0, Arg1, Out].
+
+  legacy_session_id[Arg0, Out] :- ssl_session:legacy_session_id[Arg0, Out].
+
+  server_select_session[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_session:server_select_session[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  valid_session[Arg0, Arg1, Out] :- ssl_session:valid_session[Arg0, Arg1, Out].
+
+}.

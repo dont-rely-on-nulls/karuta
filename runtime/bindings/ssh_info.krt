@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_info] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_info, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    print[_].
+    print[_, _].
+    string[_].
+  }.
+
+  print[Out] :- ssh_info:print[Out].
+
+  print[Arg0, Out] :- ssh_info:print[Arg0, Out].
+
+  string[Out] :- ssh_info:string[Out].
+
+}.

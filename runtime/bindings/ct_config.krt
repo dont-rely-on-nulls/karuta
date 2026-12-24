@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_config] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_config, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    add_config[_, _, _].
+    add_default_callback[_, _].
+    check_config_files[_, _].
+    decrypt_config_file[_, _, _].
+    decrypt_config_file[_, _, _, _].
+    delete_default_config[_, _].
+    encrypt_config_file[_, _, _].
+    encrypt_config_file[_, _, _, _].
+    get_all_config[_].
+    get_config[_, _].
+    get_config[_, _, _].
+    get_config[_, _, _, _].
+    get_config_file_list[_, _].
+    get_crypt_key_from_file[_].
+    get_crypt_key_from_file[_, _].
+    get_key_from_name[_, _].
+    prepare_config_list[_, _].
+    read_config_files[_, _].
+    release_allocated[_].
+    reload_config[_, _].
+    remove_config[_, _, _].
+    require[_, _].
+    require[_, _, _].
+    set_default_config[_, _, _].
+    set_default_config[_, _, _, _].
+    start[_, _].
+    stop[_].
+    update_config[_, _, _].
+  }.
+
+  add_config[Arg0, Arg1, Out] :- ct_config:add_config[Arg0, Arg1, Out].
+
+  add_default_callback[Arg0, Out] :- ct_config:add_default_callback[Arg0, Out].
+
+  check_config_files[Arg0, Out] :- ct_config:check_config_files[Arg0, Out].
+
+  decrypt_config_file[Arg0, Arg1, Out] :- ct_config:decrypt_config_file[Arg0, Arg1, Out].
+
+  decrypt_config_file[Arg0, Arg1, Arg2, Out] :- ct_config:decrypt_config_file[Arg0, Arg1, Arg2, Out].
+
+  delete_default_config[Arg0, Out] :- ct_config:delete_default_config[Arg0, Out].
+
+  encrypt_config_file[Arg0, Arg1, Out] :- ct_config:encrypt_config_file[Arg0, Arg1, Out].
+
+  encrypt_config_file[Arg0, Arg1, Arg2, Out] :- ct_config:encrypt_config_file[Arg0, Arg1, Arg2, Out].
+
+  get_all_config[Out] :- ct_config:get_all_config[Out].
+
+  get_config[Arg0, Out] :- ct_config:get_config[Arg0, Out].
+
+  get_config[Arg0, Arg1, Out] :- ct_config:get_config[Arg0, Arg1, Out].
+
+  get_config[Arg0, Arg1, Arg2, Out] :- ct_config:get_config[Arg0, Arg1, Arg2, Out].
+
+  get_config_file_list[Arg0, Out] :- ct_config:get_config_file_list[Arg0, Out].
+
+  get_crypt_key_from_file[Out] :- ct_config:get_crypt_key_from_file[Out].
+
+  get_crypt_key_from_file[Arg0, Out] :- ct_config:get_crypt_key_from_file[Arg0, Out].
+
+  get_key_from_name[Arg0, Out] :- ct_config:get_key_from_name[Arg0, Out].
+
+  prepare_config_list[Arg0, Out] :- ct_config:prepare_config_list[Arg0, Out].
+
+  read_config_files[Arg0, Out] :- ct_config:read_config_files[Arg0, Out].
+
+  release_allocated[Out] :- ct_config:release_allocated[Out].
+
+  reload_config[Arg0, Out] :- ct_config:reload_config[Arg0, Out].
+
+  remove_config[Arg0, Arg1, Out] :- ct_config:remove_config[Arg0, Arg1, Out].
+
+  require[Arg0, Out] :- ct_config:require[Arg0, Out].
+
+  require[Arg0, Arg1, Out] :- ct_config:require[Arg0, Arg1, Out].
+
+  set_default_config[Arg0, Arg1, Out] :- ct_config:set_default_config[Arg0, Arg1, Out].
+
+  set_default_config[Arg0, Arg1, Arg2, Out] :- ct_config:set_default_config[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Out] :- ct_config:start[Arg0, Out].
+
+  stop[Out] :- ct_config:stop[Out].
+
+  update_config[Arg0, Arg1, Out] :- ct_config:update_config[Arg0, Arg1, Out].
+
+}.

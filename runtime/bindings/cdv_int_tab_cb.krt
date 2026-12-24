@@ -1,0 +1,12 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cdv_int_tab_cb] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cdv_int_tab_cb, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    get_info[_].
+  }.
+
+  get_info[Out] :- cdv_int_tab_cb:get_info[Out].
+
+}.

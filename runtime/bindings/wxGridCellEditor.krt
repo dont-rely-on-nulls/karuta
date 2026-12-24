@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGridCellEditor] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGridCellEditor, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    create[_, _, _, _, _].
+    handleReturn[_, _, _].
+    isCreated[_, _].
+    parent_class[_, _].
+    reset[_, _].
+    setSize[_, _, _].
+    show[_, _, _].
+    show[_, _, _, _].
+    startingClick[_, _].
+    startingKey[_, _, _].
+  }.
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxGridCellEditor:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handleReturn[Arg0, Arg1, Out] :- wxGridCellEditor:handleReturn[Arg0, Arg1, Out].
+
+  isCreated[Arg0, Out] :- wxGridCellEditor:isCreated[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGridCellEditor:parent_class[Arg0, Out].
+
+  reset[Arg0, Out] :- wxGridCellEditor:reset[Arg0, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxGridCellEditor:setSize[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Out] :- wxGridCellEditor:show[Arg0, Arg1, Out].
+
+  show[Arg0, Arg1, Arg2, Out] :- wxGridCellEditor:show[Arg0, Arg1, Arg2, Out].
+
+  startingClick[Arg0, Out] :- wxGridCellEditor:startingClick[Arg0, Out].
+
+  startingKey[Arg0, Arg1, Out] :- wxGridCellEditor:startingKey[Arg0, Arg1, Out].
+
+}.

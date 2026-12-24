@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_tracer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_tracer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    behaviour_info[_, _].
+    enabled[_, _, _, _].
+    on_load[_].
+    trace[_, _, _, _, _, _].
+  }.
+
+  behaviour_info[Arg0, Out] :- erl_tracer:behaviour_info[Arg0, Out].
+
+  enabled[Arg0, Arg1, Arg2, Out] :- erl_tracer:enabled[Arg0, Arg1, Arg2, Out].
+
+  on_load[Out] :- erl_tracer:on_load[Out].
+
+  trace[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- erl_tracer:trace[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

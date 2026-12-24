@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_messenger_misc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_messenger_misc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    compose_message[_, _, _, _].
+    encode_actions[_, _, _, _].
+    encode_body[_, _, _, _].
+    encode_message[_, _, _].
+    encode_trans_reply[_, _, _].
+    encode_trans_request[_, _, _].
+    send_body[_, _, _, _].
+    send_message[_, _, _, _].
+    transform_transaction_reply[_, _, _].
+  }.
+
+  compose_message[Arg0, Arg1, Arg2, Out] :- megaco_messenger_misc:compose_message[Arg0, Arg1, Arg2, Out].
+
+  encode_actions[Arg0, Arg1, Arg2, Out] :- megaco_messenger_misc:encode_actions[Arg0, Arg1, Arg2, Out].
+
+  encode_body[Arg0, Arg1, Arg2, Out] :- megaco_messenger_misc:encode_body[Arg0, Arg1, Arg2, Out].
+
+  encode_message[Arg0, Arg1, Out] :- megaco_messenger_misc:encode_message[Arg0, Arg1, Out].
+
+  encode_trans_reply[Arg0, Arg1, Out] :- megaco_messenger_misc:encode_trans_reply[Arg0, Arg1, Out].
+
+  encode_trans_request[Arg0, Arg1, Out] :- megaco_messenger_misc:encode_trans_request[Arg0, Arg1, Out].
+
+  send_body[Arg0, Arg1, Arg2, Out] :- megaco_messenger_misc:send_body[Arg0, Arg1, Arg2, Out].
+
+  send_message[Arg0, Arg1, Arg2, Out] :- megaco_messenger_misc:send_message[Arg0, Arg1, Arg2, Out].
+
+  transform_transaction_reply[Arg0, Arg1, Out] :- megaco_messenger_misc:transform_transaction_reply[Arg0, Arg1, Out].
+
+}.

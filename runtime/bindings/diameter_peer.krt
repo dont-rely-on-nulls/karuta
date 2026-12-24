@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_peer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_peer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    abort[_, _].
+    close[_, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    match[_, _, _].
+    notify[_, _, _, _].
+    recv[_, _, _].
+    send[_, _, _].
+    start[_, _].
+    start_link[_].
+    state[_].
+    terminate[_, _, _].
+    up[_, _].
+    up[_, _, _].
+    up[_, _, _, _].
+    uptime[_].
+  }.
+
+  abort[Arg0, Out] :- diameter_peer:abort[Arg0, Out].
+
+  close[Arg0, Out] :- diameter_peer:close[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- diameter_peer:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- diameter_peer:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- diameter_peer:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- diameter_peer:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- diameter_peer:init[Arg0, Out].
+
+  match[Arg0, Arg1, Out] :- diameter_peer:match[Arg0, Arg1, Out].
+
+  notify[Arg0, Arg1, Arg2, Out] :- diameter_peer:notify[Arg0, Arg1, Arg2, Out].
+
+  recv[Arg0, Arg1, Out] :- diameter_peer:recv[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Out] :- diameter_peer:send[Arg0, Arg1, Out].
+
+  start[Arg0, Out] :- diameter_peer:start[Arg0, Out].
+
+  start_link[Out] :- diameter_peer:start_link[Out].
+
+  state[Out] :- diameter_peer:state[Out].
+
+  terminate[Arg0, Arg1, Out] :- diameter_peer:terminate[Arg0, Arg1, Out].
+
+  up[Arg0, Out] :- diameter_peer:up[Arg0, Out].
+
+  up[Arg0, Arg1, Out] :- diameter_peer:up[Arg0, Arg1, Out].
+
+  up[Arg0, Arg1, Arg2, Out] :- diameter_peer:up[Arg0, Arg1, Arg2, Out].
+
+  uptime[Out] :- diameter_peer:uptime[Out].
+
+}.

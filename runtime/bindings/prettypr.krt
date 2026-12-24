@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[prettypr] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[prettypr, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/syntax_tools-3.2.2.2/ebin"]] {
+    above[_, _, _].
+    beside[_, _, _].
+    best[_, _, _, _].
+    break[_, _].
+    empty[_].
+    floating[_, _].
+    floating[_, _, _, _].
+    follow[_, _, _].
+    follow[_, _, _, _].
+    format[_, _].
+    format[_, _, _].
+    format[_, _, _, _].
+    nest[_, _, _].
+    null_text[_, _].
+    par[_, _].
+    par[_, _, _].
+    sep[_, _].
+    text[_, _].
+    text_par[_, _].
+    text_par[_, _, _].
+  }.
+
+  above[Arg0, Arg1, Out] :- prettypr:above[Arg0, Arg1, Out].
+
+  beside[Arg0, Arg1, Out] :- prettypr:beside[Arg0, Arg1, Out].
+
+  best[Arg0, Arg1, Arg2, Out] :- prettypr:best[Arg0, Arg1, Arg2, Out].
+
+  break[Arg0, Out] :- prettypr:break[Arg0, Out].
+
+  empty[Out] :- prettypr:empty[Out].
+
+  floating[Arg0, Out] :- prettypr:floating[Arg0, Out].
+
+  floating[Arg0, Arg1, Arg2, Out] :- prettypr:floating[Arg0, Arg1, Arg2, Out].
+
+  follow[Arg0, Arg1, Out] :- prettypr:follow[Arg0, Arg1, Out].
+
+  follow[Arg0, Arg1, Arg2, Out] :- prettypr:follow[Arg0, Arg1, Arg2, Out].
+
+  format[Arg0, Out] :- prettypr:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- prettypr:format[Arg0, Arg1, Out].
+
+  format[Arg0, Arg1, Arg2, Out] :- prettypr:format[Arg0, Arg1, Arg2, Out].
+
+  nest[Arg0, Arg1, Out] :- prettypr:nest[Arg0, Arg1, Out].
+
+  null_text[Arg0, Out] :- prettypr:null_text[Arg0, Out].
+
+  par[Arg0, Out] :- prettypr:par[Arg0, Out].
+
+  par[Arg0, Arg1, Out] :- prettypr:par[Arg0, Arg1, Out].
+
+  sep[Arg0, Out] :- prettypr:sep[Arg0, Out].
+
+  text[Arg0, Out] :- prettypr:text[Arg0, Out].
+
+  text_par[Arg0, Out] :- prettypr:text_par[Arg0, Out].
+
+  text_par[Arg0, Arg1, Out] :- prettypr:text_par[Arg0, Arg1, Out].
+
+}.

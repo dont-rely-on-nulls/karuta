@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_target_cache] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_target_cache, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    invalidate[_].
+    start_link[_, _, _].
+    stop[_].
+    targets[_, _].
+    targets[_, _, _].
+    terminate[_, _, _].
+    verbosity[_, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- snmpa_target_cache:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmpa_target_cache:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- snmpa_target_cache:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- snmpa_target_cache:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- snmpa_target_cache:init[Arg0, Out].
+
+  invalidate[Out] :- snmpa_target_cache:invalidate[Out].
+
+  start_link[Arg0, Arg1, Out] :- snmpa_target_cache:start_link[Arg0, Arg1, Out].
+
+  stop[Out] :- snmpa_target_cache:stop[Out].
+
+  targets[Arg0, Out] :- snmpa_target_cache:targets[Arg0, Out].
+
+  targets[Arg0, Arg1, Out] :- snmpa_target_cache:targets[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- snmpa_target_cache:terminate[Arg0, Arg1, Out].
+
+  verbosity[Arg0, Out] :- snmpa_target_cache:verbosity[Arg0, Out].
+
+}.

@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cpu_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cpu_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/os_mon-2.10.1/ebin"]] {
+    avg1[_].
+    avg15[_].
+    avg5[_].
+    dummy_reply[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    nprocs[_].
+    ping[_].
+    start[_].
+    start_link[_].
+    stop[_].
+    terminate[_, _, _].
+    util[_].
+    util[_, _].
+  }.
+
+  avg1[Out] :- cpu_sup:avg1[Out].
+
+  avg15[Out] :- cpu_sup:avg15[Out].
+
+  avg5[Out] :- cpu_sup:avg5[Out].
+
+  dummy_reply[Arg0, Out] :- cpu_sup:dummy_reply[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- cpu_sup:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- cpu_sup:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- cpu_sup:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- cpu_sup:init[Arg0, Out].
+
+  nprocs[Out] :- cpu_sup:nprocs[Out].
+
+  ping[Out] :- cpu_sup:ping[Out].
+
+  start[Out] :- cpu_sup:start[Out].
+
+  start_link[Out] :- cpu_sup:start_link[Out].
+
+  stop[Out] :- cpu_sup:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- cpu_sup:terminate[Arg0, Arg1, Out].
+
+  util[Out] :- cpu_sup:util[Out].
+
+  util[Arg0, Out] :- cpu_sup:util[Arg0, Out].
+
+}.

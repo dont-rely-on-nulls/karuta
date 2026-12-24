@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet_config] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet_config, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    do_load_resolv[_, _, _].
+    init[_].
+  }.
+
+  do_load_resolv[Arg0, Arg1, Out] :- inet_config:do_load_resolv[Arg0, Arg1, Out].
+
+  init[Out] :- inet_config:init[Out].
+
+}.

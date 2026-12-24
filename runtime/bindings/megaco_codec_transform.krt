@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_codec_transform] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_codec_transform, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/examples/meas"]] {
+    codecs[_].
+    default_message_package[_].
+    export_messages[_].
+    export_messages[_, _].
+    messages[_].
+    messages[_, _].
+  }.
+
+  codecs[Out] :- megaco_codec_transform:codecs[Out].
+
+  default_message_package[Out] :- megaco_codec_transform:default_message_package[Out].
+
+  export_messages[Out] :- megaco_codec_transform:export_messages[Out].
+
+  export_messages[Arg0, Out] :- megaco_codec_transform:export_messages[Arg0, Out].
+
+  messages[Out] :- megaco_codec_transform:messages[Out].
+
+  messages[Arg0, Out] :- megaco_codec_transform:messages[Arg0, Out].
+
+}.

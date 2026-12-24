@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[io_lib_fread] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[io_lib_fread, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    fread[_, _, _].
+    fread[_, _, _, _].
+  }.
+
+  fread[Arg0, Arg1, Out] :- io_lib_fread:fread[Arg0, Arg1, Out].
+
+  fread[Arg0, Arg1, Arg2, Out] :- io_lib_fread:fread[Arg0, Arg1, Arg2, Out].
+
+}.

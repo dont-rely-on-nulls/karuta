@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_parser] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_parser, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    format_error[_, _].
+    parse[_, _].
+    parse_and_scan[_, _].
+    parse_param[_, _, _].
+    parse_ref[_, _, _].
+    parse_see[_, _, _].
+    parse_spec[_, _, _].
+    parse_throws[_, _, _].
+    parse_typedef[_, _, _].
+  }.
+
+  format_error[Arg0, Out] :- edoc_parser:format_error[Arg0, Out].
+
+  parse[Arg0, Out] :- edoc_parser:parse[Arg0, Out].
+
+  parse_and_scan[Arg0, Out] :- edoc_parser:parse_and_scan[Arg0, Out].
+
+  parse_param[Arg0, Arg1, Out] :- edoc_parser:parse_param[Arg0, Arg1, Out].
+
+  parse_ref[Arg0, Arg1, Out] :- edoc_parser:parse_ref[Arg0, Arg1, Out].
+
+  parse_see[Arg0, Arg1, Out] :- edoc_parser:parse_see[Arg0, Arg1, Out].
+
+  parse_spec[Arg0, Arg1, Out] :- edoc_parser:parse_spec[Arg0, Arg1, Out].
+
+  parse_throws[Arg0, Arg1, Out] :- edoc_parser:parse_throws[Arg0, Arg1, Out].
+
+  parse_typedef[Arg0, Arg1, Out] :- edoc_parser:parse_typedef[Arg0, Arg1, Out].
+
+}.

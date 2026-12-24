@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cerl_clauses] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cerl_clauses, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    any_catchall[_, _].
+    eval_guard[_, _].
+    is_catchall[_, _].
+    match[_, _, _].
+    match_list[_, _, _].
+    reduce[_, _].
+    reduce[_, _, _].
+  }.
+
+  any_catchall[Arg0, Out] :- cerl_clauses:any_catchall[Arg0, Out].
+
+  eval_guard[Arg0, Out] :- cerl_clauses:eval_guard[Arg0, Out].
+
+  is_catchall[Arg0, Out] :- cerl_clauses:is_catchall[Arg0, Out].
+
+  match[Arg0, Arg1, Out] :- cerl_clauses:match[Arg0, Arg1, Out].
+
+  match_list[Arg0, Arg1, Out] :- cerl_clauses:match_list[Arg0, Arg1, Out].
+
+  reduce[Arg0, Out] :- cerl_clauses:reduce[Arg0, Out].
+
+  reduce[Arg0, Arg1, Out] :- cerl_clauses:reduce[Arg0, Arg1, Out].
+
+}.

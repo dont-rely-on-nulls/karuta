@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_callback] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_callback, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    handle_answer[_, _, _, _, _].
+    handle_answer[_, _, _, _, _, _].
+    handle_error[_, _, _, _, _].
+    handle_error[_, _, _, _, _, _].
+    handle_request[_, _, _, _].
+    handle_request[_, _, _, _, _].
+    peer_down[_, _, _, _].
+    peer_down[_, _, _, _, _].
+    peer_up[_, _, _, _].
+    peer_up[_, _, _, _, _].
+    pick_peer[_, _, _, _, _].
+    pick_peer[_, _, _, _, _, _].
+    prepare_request[_, _, _, _].
+    prepare_request[_, _, _, _, _].
+    prepare_retransmit[_, _, _, _].
+    prepare_retransmit[_, _, _, _, _].
+  }.
+
+  handle_answer[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_callback:handle_answer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_answer[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- diameter_callback:handle_answer[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  handle_error[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_callback:handle_error[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_error[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- diameter_callback:handle_error[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  handle_request[Arg0, Arg1, Arg2, Out] :- diameter_callback:handle_request[Arg0, Arg1, Arg2, Out].
+
+  handle_request[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_callback:handle_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  peer_down[Arg0, Arg1, Arg2, Out] :- diameter_callback:peer_down[Arg0, Arg1, Arg2, Out].
+
+  peer_down[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_callback:peer_down[Arg0, Arg1, Arg2, Arg3, Out].
+
+  peer_up[Arg0, Arg1, Arg2, Out] :- diameter_callback:peer_up[Arg0, Arg1, Arg2, Out].
+
+  peer_up[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_callback:peer_up[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pick_peer[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_callback:pick_peer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pick_peer[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- diameter_callback:pick_peer[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  prepare_request[Arg0, Arg1, Arg2, Out] :- diameter_callback:prepare_request[Arg0, Arg1, Arg2, Out].
+
+  prepare_request[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_callback:prepare_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prepare_retransmit[Arg0, Arg1, Arg2, Out] :- diameter_callback:prepare_retransmit[Arg0, Arg1, Arg2, Out].
+
+  prepare_retransmit[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_callback:prepare_retransmit[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

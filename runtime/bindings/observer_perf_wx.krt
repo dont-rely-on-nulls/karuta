@@ -1,0 +1,87 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[observer_perf_wx] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[observer_perf_wx, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    add_data[_, _, _, _, _, _].
+    code_change[_, _, _, _].
+    destroy_gc[_, _].
+    drawRoundedRectangle[_, _, _, _, _, _, _].
+    drawText[_, _, _, _, _].
+    getTextExtent[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    handle_sync_event[_, _, _, _].
+    haveGC[_].
+    init[_, _].
+    interval_dialog[_, _, _].
+    make_gc[_, _, _].
+    make_win[_, _, _, _, _].
+    precalc[_, _, _, _, _].
+    refresh_panel[_, _, _, _, _].
+    setBrush[_, _, _].
+    setFont[_, _, _, _].
+    setPen[_, _, _].
+    setup_graph_drawing[_, _].
+    start_link[_, _, _, _].
+    strokeLine[_, _, _, _, _, _].
+    strokeLines[_, _, _].
+    terminate[_, _, _].
+  }.
+
+  add_data[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- observer_perf_wx:add_data[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- observer_perf_wx:code_change[Arg0, Arg1, Arg2, Out].
+
+  destroy_gc[Arg0, Out] :- observer_perf_wx:destroy_gc[Arg0, Out].
+
+  drawRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- observer_perf_wx:drawRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  drawText[Arg0, Arg1, Arg2, Arg3, Out] :- observer_perf_wx:drawText[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- observer_perf_wx:getTextExtent[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- observer_perf_wx:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- observer_perf_wx:handle_cast[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- observer_perf_wx:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- observer_perf_wx:handle_info[Arg0, Arg1, Out].
+
+  handle_sync_event[Arg0, Arg1, Arg2, Out] :- observer_perf_wx:handle_sync_event[Arg0, Arg1, Arg2, Out].
+
+  haveGC[Out] :- observer_perf_wx:haveGC[Out].
+
+  init[Arg0, Out] :- observer_perf_wx:init[Arg0, Out].
+
+  interval_dialog[Arg0, Arg1, Out] :- observer_perf_wx:interval_dialog[Arg0, Arg1, Out].
+
+  make_gc[Arg0, Arg1, Out] :- observer_perf_wx:make_gc[Arg0, Arg1, Out].
+
+  make_win[Arg0, Arg1, Arg2, Arg3, Out] :- observer_perf_wx:make_win[Arg0, Arg1, Arg2, Arg3, Out].
+
+  precalc[Arg0, Arg1, Arg2, Arg3, Out] :- observer_perf_wx:precalc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  refresh_panel[Arg0, Arg1, Arg2, Arg3, Out] :- observer_perf_wx:refresh_panel[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setBrush[Arg0, Arg1, Out] :- observer_perf_wx:setBrush[Arg0, Arg1, Out].
+
+  setFont[Arg0, Arg1, Arg2, Out] :- observer_perf_wx:setFont[Arg0, Arg1, Arg2, Out].
+
+  setPen[Arg0, Arg1, Out] :- observer_perf_wx:setPen[Arg0, Arg1, Out].
+
+  setup_graph_drawing[Arg0, Out] :- observer_perf_wx:setup_graph_drawing[Arg0, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- observer_perf_wx:start_link[Arg0, Arg1, Arg2, Out].
+
+  strokeLine[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- observer_perf_wx:strokeLine[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  strokeLines[Arg0, Arg1, Out] :- observer_perf_wx:strokeLines[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- observer_perf_wx:terminate[Arg0, Arg1, Out].
+
+}.

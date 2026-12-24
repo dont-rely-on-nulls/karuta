@@ -1,0 +1,198 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_v1] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_v1, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    calculate_traffic_keys[_, _, _, _].
+    cbc_suites[_, _].
+    certificate_verify[_, _, _].
+    client_application_traffic_secret_0[_, _, _, _].
+    client_early_traffic_secret[_, _, _, _].
+    client_handshake_traffic_secret[_, _, _, _].
+    create_info[_, _, _, _, _].
+    default_groups[_].
+    default_signature_algs[_, _].
+    default_suites[_, _].
+    derive_secret[_, _, _, _, _].
+    des_exclusive[_, _].
+    des_suites[_, _].
+    early_exporter_master_secret[_, _, _, _].
+    ec_curves[_, _, _].
+    ecc_curves[_, _].
+    enum_to_group[_, _].
+    enum_to_oid[_, _].
+    exclusive_anonymous_suites[_, _].
+    exclusive_suites[_, _].
+    exporter_master_secret[_, _, _, _].
+    external_binder_key[_, _, _].
+    finished[_, _, _, _, _, _].
+    finished_key[_, _, _].
+    finished_verify_data[_, _, _, _].
+    group_to_enum[_, _].
+    groups[_].
+    groups[_, _].
+    handle_trace[_, _, _, _].
+    hkdf_expand[_, _, _, _, _].
+    hkdf_expand_label[_, _, _, _, _, _].
+    hkdf_extract[_, _, _, _].
+    hmac_hash[_, _, _, _].
+    key_length[_, _].
+    key_schedule[_, _, _, _].
+    key_schedule[_, _, _, _, _].
+    legacy_signature_algs_pre_13[_].
+    mac_hash[_, _, _, _, _, _, _, _].
+    master_secret[_, _, _, _, _].
+    oid_to_enum[_, _].
+    pre_shared_key[_, _, _, _].
+    prf[_, _, _, _, _, _].
+    psk_exclusive[_, _].
+    psk_suites[_, _].
+    psk_suites_anon[_, _].
+    rc4_exclusive[_, _].
+    rc4_suites[_, _].
+    resumption_binder_key[_, _, _].
+    resumption_master_secret[_, _, _, _].
+    rsa_exclusive[_, _].
+    rsa_schemes[_].
+    rsa_suites[_, _].
+    server_application_traffic_secret_0[_, _, _, _].
+    server_handshake_traffic_secret[_, _, _, _].
+    setup_keys[_, _, _, _, _, _, _, _, _].
+    signature_algs[_, _, _].
+    signature_schemes[_, _, _].
+    srp_exclusive[_, _].
+    srp_suites[_, _].
+    srp_suites_anon[_, _].
+    suites[_, _].
+    transcript_hash[_, _, _].
+    update_traffic_secret[_, _, _].
+  }.
+
+  calculate_traffic_keys[Arg0, Arg1, Arg2, Out] :- tls_v1:calculate_traffic_keys[Arg0, Arg1, Arg2, Out].
+
+  cbc_suites[Arg0, Out] :- tls_v1:cbc_suites[Arg0, Out].
+
+  certificate_verify[Arg0, Arg1, Out] :- tls_v1:certificate_verify[Arg0, Arg1, Out].
+
+  client_application_traffic_secret_0[Arg0, Arg1, Arg2, Out] :- tls_v1:client_application_traffic_secret_0[Arg0, Arg1, Arg2, Out].
+
+  client_early_traffic_secret[Arg0, Arg1, Arg2, Out] :- tls_v1:client_early_traffic_secret[Arg0, Arg1, Arg2, Out].
+
+  client_handshake_traffic_secret[Arg0, Arg1, Arg2, Out] :- tls_v1:client_handshake_traffic_secret[Arg0, Arg1, Arg2, Out].
+
+  create_info[Arg0, Arg1, Arg2, Arg3, Out] :- tls_v1:create_info[Arg0, Arg1, Arg2, Arg3, Out].
+
+  default_groups[Out] :- tls_v1:default_groups[Out].
+
+  default_signature_algs[Arg0, Out] :- tls_v1:default_signature_algs[Arg0, Out].
+
+  default_suites[Arg0, Out] :- tls_v1:default_suites[Arg0, Out].
+
+  derive_secret[Arg0, Arg1, Arg2, Arg3, Out] :- tls_v1:derive_secret[Arg0, Arg1, Arg2, Arg3, Out].
+
+  des_exclusive[Arg0, Out] :- tls_v1:des_exclusive[Arg0, Out].
+
+  des_suites[Arg0, Out] :- tls_v1:des_suites[Arg0, Out].
+
+  early_exporter_master_secret[Arg0, Arg1, Arg2, Out] :- tls_v1:early_exporter_master_secret[Arg0, Arg1, Arg2, Out].
+
+  ec_curves[Arg0, Arg1, Out] :- tls_v1:ec_curves[Arg0, Arg1, Out].
+
+  ecc_curves[Arg0, Out] :- tls_v1:ecc_curves[Arg0, Out].
+
+  enum_to_group[Arg0, Out] :- tls_v1:enum_to_group[Arg0, Out].
+
+  enum_to_oid[Arg0, Out] :- tls_v1:enum_to_oid[Arg0, Out].
+
+  exclusive_anonymous_suites[Arg0, Out] :- tls_v1:exclusive_anonymous_suites[Arg0, Out].
+
+  exclusive_suites[Arg0, Out] :- tls_v1:exclusive_suites[Arg0, Out].
+
+  exporter_master_secret[Arg0, Arg1, Arg2, Out] :- tls_v1:exporter_master_secret[Arg0, Arg1, Arg2, Out].
+
+  external_binder_key[Arg0, Arg1, Out] :- tls_v1:external_binder_key[Arg0, Arg1, Out].
+
+  finished[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_v1:finished[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  finished_key[Arg0, Arg1, Out] :- tls_v1:finished_key[Arg0, Arg1, Out].
+
+  finished_verify_data[Arg0, Arg1, Arg2, Out] :- tls_v1:finished_verify_data[Arg0, Arg1, Arg2, Out].
+
+  group_to_enum[Arg0, Out] :- tls_v1:group_to_enum[Arg0, Out].
+
+  groups[Out] :- tls_v1:groups[Out].
+
+  groups[Arg0, Out] :- tls_v1:groups[Arg0, Out].
+
+  handle_trace[Arg0, Arg1, Arg2, Out] :- tls_v1:handle_trace[Arg0, Arg1, Arg2, Out].
+
+  hkdf_expand[Arg0, Arg1, Arg2, Arg3, Out] :- tls_v1:hkdf_expand[Arg0, Arg1, Arg2, Arg3, Out].
+
+  hkdf_expand_label[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_v1:hkdf_expand_label[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  hkdf_extract[Arg0, Arg1, Arg2, Out] :- tls_v1:hkdf_extract[Arg0, Arg1, Arg2, Out].
+
+  hmac_hash[Arg0, Arg1, Arg2, Out] :- tls_v1:hmac_hash[Arg0, Arg1, Arg2, Out].
+
+  key_length[Arg0, Out] :- tls_v1:key_length[Arg0, Out].
+
+  key_schedule[Arg0, Arg1, Arg2, Out] :- tls_v1:key_schedule[Arg0, Arg1, Arg2, Out].
+
+  key_schedule[Arg0, Arg1, Arg2, Arg3, Out] :- tls_v1:key_schedule[Arg0, Arg1, Arg2, Arg3, Out].
+
+  legacy_signature_algs_pre_13[Out] :- tls_v1:legacy_signature_algs_pre_13[Out].
+
+  mac_hash[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- tls_v1:mac_hash[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  master_secret[Arg0, Arg1, Arg2, Arg3, Out] :- tls_v1:master_secret[Arg0, Arg1, Arg2, Arg3, Out].
+
+  oid_to_enum[Arg0, Out] :- tls_v1:oid_to_enum[Arg0, Out].
+
+  pre_shared_key[Arg0, Arg1, Arg2, Out] :- tls_v1:pre_shared_key[Arg0, Arg1, Arg2, Out].
+
+  prf[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_v1:prf[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  psk_exclusive[Arg0, Out] :- tls_v1:psk_exclusive[Arg0, Out].
+
+  psk_suites[Arg0, Out] :- tls_v1:psk_suites[Arg0, Out].
+
+  psk_suites_anon[Arg0, Out] :- tls_v1:psk_suites_anon[Arg0, Out].
+
+  rc4_exclusive[Arg0, Out] :- tls_v1:rc4_exclusive[Arg0, Out].
+
+  rc4_suites[Arg0, Out] :- tls_v1:rc4_suites[Arg0, Out].
+
+  resumption_binder_key[Arg0, Arg1, Out] :- tls_v1:resumption_binder_key[Arg0, Arg1, Out].
+
+  resumption_master_secret[Arg0, Arg1, Arg2, Out] :- tls_v1:resumption_master_secret[Arg0, Arg1, Arg2, Out].
+
+  rsa_exclusive[Arg0, Out] :- tls_v1:rsa_exclusive[Arg0, Out].
+
+  rsa_schemes[Out] :- tls_v1:rsa_schemes[Out].
+
+  rsa_suites[Arg0, Out] :- tls_v1:rsa_suites[Arg0, Out].
+
+  server_application_traffic_secret_0[Arg0, Arg1, Arg2, Out] :- tls_v1:server_application_traffic_secret_0[Arg0, Arg1, Arg2, Out].
+
+  server_handshake_traffic_secret[Arg0, Arg1, Arg2, Out] :- tls_v1:server_handshake_traffic_secret[Arg0, Arg1, Arg2, Out].
+
+  setup_keys[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- tls_v1:setup_keys[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  signature_algs[Arg0, Arg1, Out] :- tls_v1:signature_algs[Arg0, Arg1, Out].
+
+  signature_schemes[Arg0, Arg1, Out] :- tls_v1:signature_schemes[Arg0, Arg1, Out].
+
+  srp_exclusive[Arg0, Out] :- tls_v1:srp_exclusive[Arg0, Out].
+
+  srp_suites[Arg0, Out] :- tls_v1:srp_suites[Arg0, Out].
+
+  srp_suites_anon[Arg0, Out] :- tls_v1:srp_suites_anon[Arg0, Out].
+
+  suites[Arg0, Out] :- tls_v1:suites[Arg0, Out].
+
+  transcript_hash[Arg0, Arg1, Out] :- tls_v1:transcript_hash[Arg0, Arg1, Out].
+
+  update_traffic_secret[Arg0, Arg1, Out] :- tls_v1:update_traffic_secret[Arg0, Arg1, Out].
+
+}.

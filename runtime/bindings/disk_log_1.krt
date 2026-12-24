@@ -1,0 +1,141 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[disk_log_1] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[disk_log_1, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    change_size_rotate[_, _, _].
+    change_size_wrap[_, _, _, _].
+    chunk[_, _, _, _, _, _].
+    chunk_read_only[_, _, _, _, _, _].
+    close[_, _, _, _].
+    do_rotate[_, _, _].
+    ext_open[_, _, _, _, _].
+    fclose[_, _, _].
+    fwrite[_, _, _, _, _].
+    get_rotate_size[_, _].
+    get_wrap_size[_, _].
+    int_open[_, _, _, _, _].
+    is_head[_, _].
+    is_quiet[_].
+    logl[_, _].
+    mf_ext_close[_, _, _].
+    mf_ext_inc[_, _, _].
+    mf_ext_log[_, _, _, _].
+    mf_ext_open[_, _, _, _, _, _, _, _].
+    mf_int_chunk[_, _, _, _, _].
+    mf_int_chunk_read_only[_, _, _, _, _].
+    mf_int_chunk_step[_, _, _, _].
+    mf_int_close[_, _, _].
+    mf_int_inc[_, _, _].
+    mf_int_log[_, _, _, _].
+    mf_int_open[_, _, _, _, _, _, _, _].
+    mf_sync[_, _].
+    mf_write_cache[_, _].
+    open_rotate_log_file[_, _, _, _].
+    position[_, _, _, _].
+    print_index_file[_, _].
+    read_index_file[_, _].
+    read_size_file[_, _].
+    read_size_file_version[_, _].
+    remove_files[_, _, _, _, _].
+    rotate_ext_close[_, _].
+    rotate_ext_log[_, _, _, _].
+    rotate_files[_, _, _].
+    rotate_write_cache[_, _].
+    set_quiet[_, _].
+    sync[_, _, _].
+    truncate[_, _, _, _].
+    truncate_at[_, _, _, _].
+    write_cache[_, _, _].
+  }.
+
+  change_size_rotate[Arg0, Arg1, Out] :- disk_log_1:change_size_rotate[Arg0, Arg1, Out].
+
+  change_size_wrap[Arg0, Arg1, Arg2, Out] :- disk_log_1:change_size_wrap[Arg0, Arg1, Arg2, Out].
+
+  chunk[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- disk_log_1:chunk[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  chunk_read_only[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- disk_log_1:chunk_read_only[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  close[Arg0, Arg1, Arg2, Out] :- disk_log_1:close[Arg0, Arg1, Arg2, Out].
+
+  do_rotate[Arg0, Arg1, Out] :- disk_log_1:do_rotate[Arg0, Arg1, Out].
+
+  ext_open[Arg0, Arg1, Arg2, Arg3, Out] :- disk_log_1:ext_open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  fclose[Arg0, Arg1, Out] :- disk_log_1:fclose[Arg0, Arg1, Out].
+
+  fwrite[Arg0, Arg1, Arg2, Arg3, Out] :- disk_log_1:fwrite[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_rotate_size[Arg0, Out] :- disk_log_1:get_rotate_size[Arg0, Out].
+
+  get_wrap_size[Arg0, Out] :- disk_log_1:get_wrap_size[Arg0, Out].
+
+  int_open[Arg0, Arg1, Arg2, Arg3, Out] :- disk_log_1:int_open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_head[Arg0, Out] :- disk_log_1:is_head[Arg0, Out].
+
+  is_quiet[Out] :- disk_log_1:is_quiet[Out].
+
+  logl[Arg0, Out] :- disk_log_1:logl[Arg0, Out].
+
+  mf_ext_close[Arg0, Arg1, Out] :- disk_log_1:mf_ext_close[Arg0, Arg1, Out].
+
+  mf_ext_inc[Arg0, Arg1, Out] :- disk_log_1:mf_ext_inc[Arg0, Arg1, Out].
+
+  mf_ext_log[Arg0, Arg1, Arg2, Out] :- disk_log_1:mf_ext_log[Arg0, Arg1, Arg2, Out].
+
+  mf_ext_open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- disk_log_1:mf_ext_open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  mf_int_chunk[Arg0, Arg1, Arg2, Arg3, Out] :- disk_log_1:mf_int_chunk[Arg0, Arg1, Arg2, Arg3, Out].
+
+  mf_int_chunk_read_only[Arg0, Arg1, Arg2, Arg3, Out] :- disk_log_1:mf_int_chunk_read_only[Arg0, Arg1, Arg2, Arg3, Out].
+
+  mf_int_chunk_step[Arg0, Arg1, Arg2, Out] :- disk_log_1:mf_int_chunk_step[Arg0, Arg1, Arg2, Out].
+
+  mf_int_close[Arg0, Arg1, Out] :- disk_log_1:mf_int_close[Arg0, Arg1, Out].
+
+  mf_int_inc[Arg0, Arg1, Out] :- disk_log_1:mf_int_inc[Arg0, Arg1, Out].
+
+  mf_int_log[Arg0, Arg1, Arg2, Out] :- disk_log_1:mf_int_log[Arg0, Arg1, Arg2, Out].
+
+  mf_int_open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- disk_log_1:mf_int_open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  mf_sync[Arg0, Out] :- disk_log_1:mf_sync[Arg0, Out].
+
+  mf_write_cache[Arg0, Out] :- disk_log_1:mf_write_cache[Arg0, Out].
+
+  open_rotate_log_file[Arg0, Arg1, Arg2, Out] :- disk_log_1:open_rotate_log_file[Arg0, Arg1, Arg2, Out].
+
+  position[Arg0, Arg1, Arg2, Out] :- disk_log_1:position[Arg0, Arg1, Arg2, Out].
+
+  print_index_file[Arg0, Out] :- disk_log_1:print_index_file[Arg0, Out].
+
+  read_index_file[Arg0, Out] :- disk_log_1:read_index_file[Arg0, Out].
+
+  read_size_file[Arg0, Out] :- disk_log_1:read_size_file[Arg0, Out].
+
+  read_size_file_version[Arg0, Out] :- disk_log_1:read_size_file_version[Arg0, Out].
+
+  remove_files[Arg0, Arg1, Arg2, Arg3, Out] :- disk_log_1:remove_files[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rotate_ext_close[Arg0, Out] :- disk_log_1:rotate_ext_close[Arg0, Out].
+
+  rotate_ext_log[Arg0, Arg1, Arg2, Out] :- disk_log_1:rotate_ext_log[Arg0, Arg1, Arg2, Out].
+
+  rotate_files[Arg0, Arg1, Out] :- disk_log_1:rotate_files[Arg0, Arg1, Out].
+
+  rotate_write_cache[Arg0, Out] :- disk_log_1:rotate_write_cache[Arg0, Out].
+
+  set_quiet[Arg0, Out] :- disk_log_1:set_quiet[Arg0, Out].
+
+  sync[Arg0, Arg1, Out] :- disk_log_1:sync[Arg0, Arg1, Out].
+
+  truncate[Arg0, Arg1, Arg2, Out] :- disk_log_1:truncate[Arg0, Arg1, Arg2, Out].
+
+  truncate_at[Arg0, Arg1, Arg2, Out] :- disk_log_1:truncate_at[Arg0, Arg1, Arg2, Out].
+
+  write_cache[Arg0, Arg1, Out] :- disk_log_1:write_cache[Arg0, Arg1, Out].
+
+}.

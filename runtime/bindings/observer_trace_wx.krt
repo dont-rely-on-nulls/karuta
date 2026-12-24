@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[observer_trace_wx] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[observer_trace_wx, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    add_ports[_, _].
+    add_processes[_, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    start_link[_, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  add_ports[Arg0, Out] :- observer_trace_wx:add_ports[Arg0, Out].
+
+  add_processes[Arg0, Out] :- observer_trace_wx:add_processes[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- observer_trace_wx:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- observer_trace_wx:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- observer_trace_wx:handle_cast[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- observer_trace_wx:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- observer_trace_wx:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- observer_trace_wx:init[Arg0, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- observer_trace_wx:start_link[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Out] :- observer_trace_wx:terminate[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_tcp_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_tcp_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    init[_, _].
+    start_accept_child[_, _, _].
+    start_link[_].
+    terminate[_, _, _].
+    which_accept_sup[_, _].
+    which_connection_sup[_, _].
+  }.
+
+  init[Arg0, Out] :- megaco_tcp_sup:init[Arg0, Out].
+
+  start_accept_child[Arg0, Arg1, Out] :- megaco_tcp_sup:start_accept_child[Arg0, Arg1, Out].
+
+  start_link[Out] :- megaco_tcp_sup:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- megaco_tcp_sup:terminate[Arg0, Arg1, Out].
+
+  which_accept_sup[Arg0, Out] :- megaco_tcp_sup:which_accept_sup[Arg0, Out].
+
+  which_connection_sup[Arg0, Out] :- megaco_tcp_sup:which_connection_sup[Arg0, Out].
+
+}.

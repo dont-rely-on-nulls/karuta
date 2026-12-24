@@ -1,0 +1,96 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[zlib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[zlib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    close[_, _].
+    compress[_, _].
+    deflate[_, _, _].
+    deflate[_, _, _, _].
+    deflateEnd[_, _].
+    deflateInit[_, _].
+    deflateInit[_, _, _].
+    deflateInit[_, _, _, _, _, _, _].
+    deflateParams[_, _, _, _].
+    deflateReset[_, _].
+    deflateSetDictionary[_, _, _].
+    gunzip[_, _].
+    gzip[_, _].
+    inflate[_, _, _].
+    inflate[_, _, _, _].
+    inflateEnd[_, _].
+    inflateGetDictionary[_, _].
+    inflateInit[_, _].
+    inflateInit[_, _, _].
+    inflateInit[_, _, _, _].
+    inflateReset[_, _].
+    inflateSetDictionary[_, _, _].
+    on_load[_].
+    open[_].
+    safeInflate[_, _, _].
+    set_controlling_process[_, _, _].
+    uncompress[_, _].
+    unzip[_, _].
+    zip[_, _].
+  }.
+
+  close[Arg0, Out] :- zlib:close[Arg0, Out].
+
+  compress[Arg0, Out] :- zlib:compress[Arg0, Out].
+
+  deflate[Arg0, Arg1, Out] :- zlib:deflate[Arg0, Arg1, Out].
+
+  deflate[Arg0, Arg1, Arg2, Out] :- zlib:deflate[Arg0, Arg1, Arg2, Out].
+
+  deflateEnd[Arg0, Out] :- zlib:deflateEnd[Arg0, Out].
+
+  deflateInit[Arg0, Out] :- zlib:deflateInit[Arg0, Out].
+
+  deflateInit[Arg0, Arg1, Out] :- zlib:deflateInit[Arg0, Arg1, Out].
+
+  deflateInit[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- zlib:deflateInit[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  deflateParams[Arg0, Arg1, Arg2, Out] :- zlib:deflateParams[Arg0, Arg1, Arg2, Out].
+
+  deflateReset[Arg0, Out] :- zlib:deflateReset[Arg0, Out].
+
+  deflateSetDictionary[Arg0, Arg1, Out] :- zlib:deflateSetDictionary[Arg0, Arg1, Out].
+
+  gunzip[Arg0, Out] :- zlib:gunzip[Arg0, Out].
+
+  gzip[Arg0, Out] :- zlib:gzip[Arg0, Out].
+
+  inflate[Arg0, Arg1, Out] :- zlib:inflate[Arg0, Arg1, Out].
+
+  inflate[Arg0, Arg1, Arg2, Out] :- zlib:inflate[Arg0, Arg1, Arg2, Out].
+
+  inflateEnd[Arg0, Out] :- zlib:inflateEnd[Arg0, Out].
+
+  inflateGetDictionary[Arg0, Out] :- zlib:inflateGetDictionary[Arg0, Out].
+
+  inflateInit[Arg0, Out] :- zlib:inflateInit[Arg0, Out].
+
+  inflateInit[Arg0, Arg1, Out] :- zlib:inflateInit[Arg0, Arg1, Out].
+
+  inflateInit[Arg0, Arg1, Arg2, Out] :- zlib:inflateInit[Arg0, Arg1, Arg2, Out].
+
+  inflateReset[Arg0, Out] :- zlib:inflateReset[Arg0, Out].
+
+  inflateSetDictionary[Arg0, Arg1, Out] :- zlib:inflateSetDictionary[Arg0, Arg1, Out].
+
+  on_load[Out] :- zlib:on_load[Out].
+
+  open[Out] :- zlib:open[Out].
+
+  safeInflate[Arg0, Arg1, Out] :- zlib:safeInflate[Arg0, Arg1, Out].
+
+  set_controlling_process[Arg0, Arg1, Out] :- zlib:set_controlling_process[Arg0, Arg1, Out].
+
+  uncompress[Arg0, Out] :- zlib:uncompress[Arg0, Out].
+
+  unzip[Arg0, Out] :- zlib:unzip[Arg0, Out].
+
+  zip[Arg0, Out] :- zlib:zip[Arg0, Out].
+
+}.

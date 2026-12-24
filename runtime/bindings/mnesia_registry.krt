@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_registry] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_registry, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    create_table[_, _].
+    create_table[_, _, _].
+    init[_, _, _, _, _].
+    start_dump[_, _, _].
+    start_restore[_, _, _].
+  }.
+
+  create_table[Arg0, Out] :- mnesia_registry:create_table[Arg0, Out].
+
+  create_table[Arg0, Arg1, Out] :- mnesia_registry:create_table[Arg0, Arg1, Out].
+
+  init[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_registry:init[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_dump[Arg0, Arg1, Out] :- mnesia_registry:start_dump[Arg0, Arg1, Out].
+
+  start_restore[Arg0, Arg1, Out] :- mnesia_registry:start_restore[Arg0, Arg1, Out].
+
+}.

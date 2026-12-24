@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[heart] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[heart, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    clear_callback[_].
+    clear_cmd[_].
+    cycle[_].
+    get_callback[_].
+    get_cmd[_].
+    get_options[_].
+    init[_, _, _].
+    set_callback[_, _, _].
+    set_cmd[_, _].
+    set_options[_, _].
+    start[_].
+  }.
+
+  clear_callback[Out] :- heart:clear_callback[Out].
+
+  clear_cmd[Out] :- heart:clear_cmd[Out].
+
+  cycle[Out] :- heart:cycle[Out].
+
+  get_callback[Out] :- heart:get_callback[Out].
+
+  get_cmd[Out] :- heart:get_cmd[Out].
+
+  get_options[Out] :- heart:get_options[Out].
+
+  init[Arg0, Arg1, Out] :- heart:init[Arg0, Arg1, Out].
+
+  set_callback[Arg0, Arg1, Out] :- heart:set_callback[Arg0, Arg1, Out].
+
+  set_cmd[Arg0, Out] :- heart:set_cmd[Arg0, Out].
+
+  set_options[Arg0, Out] :- heart:set_options[Arg0, Out].
+
+  start[Out] :- heart:start[Out].
+
+}.

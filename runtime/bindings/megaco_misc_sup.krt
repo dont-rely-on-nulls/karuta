@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_misc_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_misc_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    init[_, _].
+    start[_].
+    start[_, _, _].
+    start_permanent_worker[_, _, _, _, _].
+    stop[_, _].
+  }.
+
+  init[Arg0, Out] :- megaco_misc_sup:init[Arg0, Out].
+
+  start[Out] :- megaco_misc_sup:start[Out].
+
+  start[Arg0, Arg1, Out] :- megaco_misc_sup:start[Arg0, Arg1, Out].
+
+  start_permanent_worker[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_misc_sup:start_permanent_worker[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Arg0, Out] :- megaco_misc_sup:stop[Arg0, Out].
+
+}.

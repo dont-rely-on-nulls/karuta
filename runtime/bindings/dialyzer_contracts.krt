@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_contracts] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_contracts, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    check_contract[_, _, _].
+    check_contracts[_, _, _, _, _].
+    constraint_form_to_remote_modules[_, _].
+    contract_to_string[_, _].
+    contracts_without_fun[_, _, _, _].
+    get_contract_args[_, _].
+    get_contract_return[_, _].
+    get_contract_return[_, _, _].
+    get_invalid_contract_warnings[_, _, _, _].
+    is_overloaded[_, _].
+    process_contract_remote_types[_, _].
+    process_contract_remote_types_module[_, _, _].
+    store_tmp_contract[_, _, _, _, _, _, _].
+  }.
+
+  check_contract[Arg0, Arg1, Out] :- dialyzer_contracts:check_contract[Arg0, Arg1, Out].
+
+  check_contracts[Arg0, Arg1, Arg2, Arg3, Out] :- dialyzer_contracts:check_contracts[Arg0, Arg1, Arg2, Arg3, Out].
+
+  constraint_form_to_remote_modules[Arg0, Out] :- dialyzer_contracts:constraint_form_to_remote_modules[Arg0, Out].
+
+  contract_to_string[Arg0, Out] :- dialyzer_contracts:contract_to_string[Arg0, Out].
+
+  contracts_without_fun[Arg0, Arg1, Arg2, Out] :- dialyzer_contracts:contracts_without_fun[Arg0, Arg1, Arg2, Out].
+
+  get_contract_args[Arg0, Out] :- dialyzer_contracts:get_contract_args[Arg0, Out].
+
+  get_contract_return[Arg0, Out] :- dialyzer_contracts:get_contract_return[Arg0, Out].
+
+  get_contract_return[Arg0, Arg1, Out] :- dialyzer_contracts:get_contract_return[Arg0, Arg1, Out].
+
+  get_invalid_contract_warnings[Arg0, Arg1, Arg2, Out] :- dialyzer_contracts:get_invalid_contract_warnings[Arg0, Arg1, Arg2, Out].
+
+  is_overloaded[Arg0, Out] :- dialyzer_contracts:is_overloaded[Arg0, Out].
+
+  process_contract_remote_types[Arg0, Out] :- dialyzer_contracts:process_contract_remote_types[Arg0, Out].
+
+  process_contract_remote_types_module[Arg0, Arg1, Out] :- dialyzer_contracts:process_contract_remote_types_module[Arg0, Arg1, Out].
+
+  store_tmp_contract[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- dialyzer_contracts:store_tmp_contract[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+}.

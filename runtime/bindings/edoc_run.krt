@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_run] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_run, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    application[_, _].
+    file[_, _].
+    files[_, _].
+    toc[_, _].
+  }.
+
+  application[Arg0, Out] :- edoc_run:application[Arg0, Out].
+
+  file[Arg0, Out] :- edoc_run:file[Arg0, Out].
+
+  files[Arg0, Out] :- edoc_run:files[Arg0, Out].
+
+  toc[Arg0, Out] :- edoc_run:toc[Arg0, Out].
+
+}.

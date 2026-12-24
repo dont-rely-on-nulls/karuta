@@ -1,0 +1,141 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gen_event] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gen_event, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    add_handler[_, _, _, _].
+    add_sup_handler[_, _, _, _].
+    behaviour_info[_, _].
+    call[_, _, _, _].
+    call[_, _, _, _, _].
+    check_response[_, _, _].
+    check_response[_, _, _, _].
+    delete_handler[_, _, _, _].
+    format_log[_, _].
+    format_log[_, _, _].
+    format_status[_, _, _].
+    init_it[_, _, _, _, _, _, _].
+    notify[_, _, _].
+    receive_response[_, _, _].
+    receive_response[_, _, _, _].
+    reqids_add[_, _, _, _].
+    reqids_new[_].
+    reqids_size[_, _].
+    reqids_to_list[_, _].
+    send_request[_, _, _, _].
+    send_request[_, _, _, _, _, _].
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    start_link[_].
+    start_link[_, _].
+    start_link[_, _, _].
+    start_monitor[_].
+    start_monitor[_, _].
+    start_monitor[_, _, _].
+    stop[_, _].
+    stop[_, _, _, _].
+    swap_handler[_, _, _, _].
+    swap_sup_handler[_, _, _, _].
+    sync_notify[_, _, _].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_get_state[_, _].
+    system_replace_state[_, _, _].
+    system_terminate[_, _, _, _, _].
+    wait_response[_, _, _].
+    wait_response[_, _, _, _].
+    wake_hib[_, _, _, _, _, _].
+    which_handlers[_, _].
+  }.
+
+  add_handler[Arg0, Arg1, Arg2, Out] :- gen_event:add_handler[Arg0, Arg1, Arg2, Out].
+
+  add_sup_handler[Arg0, Arg1, Arg2, Out] :- gen_event:add_sup_handler[Arg0, Arg1, Arg2, Out].
+
+  behaviour_info[Arg0, Out] :- gen_event:behaviour_info[Arg0, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- gen_event:call[Arg0, Arg1, Arg2, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Out] :- gen_event:call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_response[Arg0, Arg1, Out] :- gen_event:check_response[Arg0, Arg1, Out].
+
+  check_response[Arg0, Arg1, Arg2, Out] :- gen_event:check_response[Arg0, Arg1, Arg2, Out].
+
+  delete_handler[Arg0, Arg1, Arg2, Out] :- gen_event:delete_handler[Arg0, Arg1, Arg2, Out].
+
+  format_log[Arg0, Out] :- gen_event:format_log[Arg0, Out].
+
+  format_log[Arg0, Arg1, Out] :- gen_event:format_log[Arg0, Arg1, Out].
+
+  format_status[Arg0, Arg1, Out] :- gen_event:format_status[Arg0, Arg1, Out].
+
+  init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gen_event:init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  notify[Arg0, Arg1, Out] :- gen_event:notify[Arg0, Arg1, Out].
+
+  receive_response[Arg0, Arg1, Out] :- gen_event:receive_response[Arg0, Arg1, Out].
+
+  receive_response[Arg0, Arg1, Arg2, Out] :- gen_event:receive_response[Arg0, Arg1, Arg2, Out].
+
+  reqids_add[Arg0, Arg1, Arg2, Out] :- gen_event:reqids_add[Arg0, Arg1, Arg2, Out].
+
+  reqids_new[Out] :- gen_event:reqids_new[Out].
+
+  reqids_size[Arg0, Out] :- gen_event:reqids_size[Arg0, Out].
+
+  reqids_to_list[Arg0, Out] :- gen_event:reqids_to_list[Arg0, Out].
+
+  send_request[Arg0, Arg1, Arg2, Out] :- gen_event:send_request[Arg0, Arg1, Arg2, Out].
+
+  send_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen_event:send_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start[Out] :- gen_event:start[Out].
+
+  start[Arg0, Out] :- gen_event:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- gen_event:start[Arg0, Arg1, Out].
+
+  start_link[Out] :- gen_event:start_link[Out].
+
+  start_link[Arg0, Out] :- gen_event:start_link[Arg0, Out].
+
+  start_link[Arg0, Arg1, Out] :- gen_event:start_link[Arg0, Arg1, Out].
+
+  start_monitor[Out] :- gen_event:start_monitor[Out].
+
+  start_monitor[Arg0, Out] :- gen_event:start_monitor[Arg0, Out].
+
+  start_monitor[Arg0, Arg1, Out] :- gen_event:start_monitor[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- gen_event:stop[Arg0, Out].
+
+  stop[Arg0, Arg1, Arg2, Out] :- gen_event:stop[Arg0, Arg1, Arg2, Out].
+
+  swap_handler[Arg0, Arg1, Arg2, Out] :- gen_event:swap_handler[Arg0, Arg1, Arg2, Out].
+
+  swap_sup_handler[Arg0, Arg1, Arg2, Out] :- gen_event:swap_sup_handler[Arg0, Arg1, Arg2, Out].
+
+  sync_notify[Arg0, Arg1, Out] :- gen_event:sync_notify[Arg0, Arg1, Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- gen_event:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- gen_event:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_get_state[Arg0, Out] :- gen_event:system_get_state[Arg0, Out].
+
+  system_replace_state[Arg0, Arg1, Out] :- gen_event:system_replace_state[Arg0, Arg1, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- gen_event:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  wait_response[Arg0, Arg1, Out] :- gen_event:wait_response[Arg0, Arg1, Out].
+
+  wait_response[Arg0, Arg1, Arg2, Out] :- gen_event:wait_response[Arg0, Arg1, Arg2, Out].
+
+  wake_hib[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen_event:wake_hib[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  which_handlers[Arg0, Out] :- gen_event:which_handlers[Arg0, Out].
+
+}.

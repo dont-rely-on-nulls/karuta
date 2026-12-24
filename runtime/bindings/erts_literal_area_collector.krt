@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erts_literal_area_collector] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erts_literal_area_collector, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    release_area_switch[_].
+    send_copy_request[_, _, _, _].
+    start[_].
+  }.
+
+  release_area_switch[Out] :- erts_literal_area_collector:release_area_switch[Out].
+
+  send_copy_request[Arg0, Arg1, Arg2, Out] :- erts_literal_area_collector:send_copy_request[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- erts_literal_area_collector:start[Out].
+
+}.

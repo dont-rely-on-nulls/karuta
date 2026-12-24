@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGridEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGridEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    allow[_, _].
+    altDown[_, _].
+    controlDown[_, _].
+    getClientData[_, _].
+    getCol[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getPosition[_, _].
+    getRow[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    isAllowed[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    metaDown[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    selecting[_, _].
+    setInt[_, _, _].
+    setString[_, _, _].
+    shiftDown[_, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+    veto[_, _].
+  }.
+
+  allow[Arg0, Out] :- wxGridEvent:allow[Arg0, Out].
+
+  altDown[Arg0, Out] :- wxGridEvent:altDown[Arg0, Out].
+
+  controlDown[Arg0, Out] :- wxGridEvent:controlDown[Arg0, Out].
+
+  getClientData[Arg0, Out] :- wxGridEvent:getClientData[Arg0, Out].
+
+  getCol[Arg0, Out] :- wxGridEvent:getCol[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxGridEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxGridEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxGridEvent:getInt[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxGridEvent:getPosition[Arg0, Out].
+
+  getRow[Arg0, Out] :- wxGridEvent:getRow[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxGridEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxGridEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxGridEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxGridEvent:getTimestamp[Arg0, Out].
+
+  isAllowed[Arg0, Out] :- wxGridEvent:isAllowed[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxGridEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxGridEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxGridEvent:isSelection[Arg0, Out].
+
+  metaDown[Arg0, Out] :- wxGridEvent:metaDown[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGridEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxGridEvent:resumePropagation[Arg0, Arg1, Out].
+
+  selecting[Arg0, Out] :- wxGridEvent:selecting[Arg0, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxGridEvent:setInt[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxGridEvent:setString[Arg0, Arg1, Out].
+
+  shiftDown[Arg0, Out] :- wxGridEvent:shiftDown[Arg0, Out].
+
+  shouldPropagate[Arg0, Out] :- wxGridEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxGridEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxGridEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxGridEvent:stopPropagation[Arg0, Out].
+
+  veto[Arg0, Out] :- wxGridEvent:veto[Arg0, Out].
+
+}.

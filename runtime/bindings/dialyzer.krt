@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    format_warning[_, _].
+    format_warning[_, _, _].
+    plain_cl[_].
+    plt_info[_, _].
+    run[_, _].
+    run_report_modules_analyzed[_, _].
+    run_report_modules_changed_and_analyzed[_, _].
+  }.
+
+  format_warning[Arg0, Out] :- dialyzer:format_warning[Arg0, Out].
+
+  format_warning[Arg0, Arg1, Out] :- dialyzer:format_warning[Arg0, Arg1, Out].
+
+  plain_cl[Out] :- dialyzer:plain_cl[Out].
+
+  plt_info[Arg0, Out] :- dialyzer:plt_info[Arg0, Out].
+
+  run[Arg0, Out] :- dialyzer:run[Arg0, Out].
+
+  run_report_modules_analyzed[Arg0, Out] :- dialyzer:run_report_modules_analyzed[Arg0, Out].
+
+  run_report_modules_changed_and_analyzed[Arg0, Out] :- dialyzer:run_report_modules_changed_and_analyzed[Arg0, Out].
+
+}.

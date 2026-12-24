@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxHtmlEasyPrinting] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxHtmlEasyPrinting, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    getPageSetupData[_, _].
+    getPrintData[_, _].
+    new[_].
+    new[_, _].
+    pageSetup[_, _].
+    parent_class[_, _].
+    previewFile[_, _, _].
+    previewText[_, _, _].
+    previewText[_, _, _, _].
+    printFile[_, _, _].
+    printText[_, _, _].
+    printText[_, _, _, _].
+    setFonts[_, _, _, _].
+    setFonts[_, _, _, _, _].
+    setFooter[_, _, _].
+    setFooter[_, _, _, _].
+    setHeader[_, _, _].
+    setHeader[_, _, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxHtmlEasyPrinting:destroy[Arg0, Out].
+
+  getPageSetupData[Arg0, Out] :- wxHtmlEasyPrinting:getPageSetupData[Arg0, Out].
+
+  getPrintData[Arg0, Out] :- wxHtmlEasyPrinting:getPrintData[Arg0, Out].
+
+  new[Out] :- wxHtmlEasyPrinting:new[Out].
+
+  new[Arg0, Out] :- wxHtmlEasyPrinting:new[Arg0, Out].
+
+  pageSetup[Arg0, Out] :- wxHtmlEasyPrinting:pageSetup[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxHtmlEasyPrinting:parent_class[Arg0, Out].
+
+  previewFile[Arg0, Arg1, Out] :- wxHtmlEasyPrinting:previewFile[Arg0, Arg1, Out].
+
+  previewText[Arg0, Arg1, Out] :- wxHtmlEasyPrinting:previewText[Arg0, Arg1, Out].
+
+  previewText[Arg0, Arg1, Arg2, Out] :- wxHtmlEasyPrinting:previewText[Arg0, Arg1, Arg2, Out].
+
+  printFile[Arg0, Arg1, Out] :- wxHtmlEasyPrinting:printFile[Arg0, Arg1, Out].
+
+  printText[Arg0, Arg1, Out] :- wxHtmlEasyPrinting:printText[Arg0, Arg1, Out].
+
+  printText[Arg0, Arg1, Arg2, Out] :- wxHtmlEasyPrinting:printText[Arg0, Arg1, Arg2, Out].
+
+  setFonts[Arg0, Arg1, Arg2, Out] :- wxHtmlEasyPrinting:setFonts[Arg0, Arg1, Arg2, Out].
+
+  setFonts[Arg0, Arg1, Arg2, Arg3, Out] :- wxHtmlEasyPrinting:setFonts[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setFooter[Arg0, Arg1, Out] :- wxHtmlEasyPrinting:setFooter[Arg0, Arg1, Out].
+
+  setFooter[Arg0, Arg1, Arg2, Out] :- wxHtmlEasyPrinting:setFooter[Arg0, Arg1, Arg2, Out].
+
+  setHeader[Arg0, Arg1, Out] :- wxHtmlEasyPrinting:setHeader[Arg0, Arg1, Out].
+
+  setHeader[Arg0, Arg1, Arg2, Out] :- wxHtmlEasyPrinting:setHeader[Arg0, Arg1, Arg2, Out].
+
+}.

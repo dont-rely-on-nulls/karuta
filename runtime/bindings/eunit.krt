@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    start[_].
+    start[_, _].
+    stop[_].
+    stop[_, _].
+    submit[_, _].
+    submit[_, _, _].
+    submit[_, _, _, _].
+    test[_].
+    test[_, _].
+    test[_, _, _].
+    test[_, _, _, _].
+    watch[_, _].
+    watch[_, _, _].
+    watch[_, _, _, _].
+    watch_app[_, _].
+    watch_app[_, _, _].
+    watch_app[_, _, _, _].
+    watch_path[_, _].
+    watch_path[_, _, _].
+    watch_path[_, _, _, _].
+    watch_regexp[_, _].
+    watch_regexp[_, _, _].
+    watch_regexp[_, _, _, _].
+  }.
+
+  start[Out] :- eunit:start[Out].
+
+  start[Arg0, Out] :- eunit:start[Arg0, Out].
+
+  stop[Out] :- eunit:stop[Out].
+
+  stop[Arg0, Out] :- eunit:stop[Arg0, Out].
+
+  submit[Arg0, Out] :- eunit:submit[Arg0, Out].
+
+  submit[Arg0, Arg1, Out] :- eunit:submit[Arg0, Arg1, Out].
+
+  submit[Arg0, Arg1, Arg2, Out] :- eunit:submit[Arg0, Arg1, Arg2, Out].
+
+  test[Out] :- eunit:test[Out].
+
+  test[Arg0, Out] :- eunit:test[Arg0, Out].
+
+  test[Arg0, Arg1, Out] :- eunit:test[Arg0, Arg1, Out].
+
+  test[Arg0, Arg1, Arg2, Out] :- eunit:test[Arg0, Arg1, Arg2, Out].
+
+  watch[Arg0, Out] :- eunit:watch[Arg0, Out].
+
+  watch[Arg0, Arg1, Out] :- eunit:watch[Arg0, Arg1, Out].
+
+  watch[Arg0, Arg1, Arg2, Out] :- eunit:watch[Arg0, Arg1, Arg2, Out].
+
+  watch_app[Arg0, Out] :- eunit:watch_app[Arg0, Out].
+
+  watch_app[Arg0, Arg1, Out] :- eunit:watch_app[Arg0, Arg1, Out].
+
+  watch_app[Arg0, Arg1, Arg2, Out] :- eunit:watch_app[Arg0, Arg1, Arg2, Out].
+
+  watch_path[Arg0, Out] :- eunit:watch_path[Arg0, Out].
+
+  watch_path[Arg0, Arg1, Out] :- eunit:watch_path[Arg0, Arg1, Out].
+
+  watch_path[Arg0, Arg1, Arg2, Out] :- eunit:watch_path[Arg0, Arg1, Arg2, Out].
+
+  watch_regexp[Arg0, Out] :- eunit:watch_regexp[Arg0, Out].
+
+  watch_regexp[Arg0, Arg1, Out] :- eunit:watch_regexp[Arg0, Arg1, Out].
+
+  watch_regexp[Arg0, Arg1, Arg2, Out] :- eunit:watch_regexp[Arg0, Arg1, Arg2, Out].
+
+}.

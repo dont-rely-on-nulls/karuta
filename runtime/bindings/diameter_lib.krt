@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    error_report[_, _, _].
+    eval[_, _].
+    eval_name[_, _].
+    fold_n[_, _, _, _].
+    for_n[_, _, _].
+    formated_timestamp[_].
+    info_report[_, _, _].
+    ipaddr[_, _].
+    log[_, _, _, _, _].
+    micro_diff[_, _].
+    micro_diff[_, _, _].
+    now[_].
+    now_diff[_, _].
+    spawn_opts[_, _, _].
+    stacktrace[_, _].
+    time[_, _].
+    timestamp[_].
+    timestamp[_, _].
+    wait[_, _].
+    warning_report[_, _, _].
+  }.
+
+  error_report[Arg0, Arg1, Out] :- diameter_lib:error_report[Arg0, Arg1, Out].
+
+  eval[Arg0, Out] :- diameter_lib:eval[Arg0, Out].
+
+  eval_name[Arg0, Out] :- diameter_lib:eval_name[Arg0, Out].
+
+  fold_n[Arg0, Arg1, Arg2, Out] :- diameter_lib:fold_n[Arg0, Arg1, Arg2, Out].
+
+  for_n[Arg0, Arg1, Out] :- diameter_lib:for_n[Arg0, Arg1, Out].
+
+  formated_timestamp[Out] :- diameter_lib:formated_timestamp[Out].
+
+  info_report[Arg0, Arg1, Out] :- diameter_lib:info_report[Arg0, Arg1, Out].
+
+  ipaddr[Arg0, Out] :- diameter_lib:ipaddr[Arg0, Out].
+
+  log[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_lib:log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  micro_diff[Arg0, Out] :- diameter_lib:micro_diff[Arg0, Out].
+
+  micro_diff[Arg0, Arg1, Out] :- diameter_lib:micro_diff[Arg0, Arg1, Out].
+
+  now[Out] :- diameter_lib:now[Out].
+
+  now_diff[Arg0, Out] :- diameter_lib:now_diff[Arg0, Out].
+
+  spawn_opts[Arg0, Arg1, Out] :- diameter_lib:spawn_opts[Arg0, Arg1, Out].
+
+  stacktrace[Arg0, Out] :- diameter_lib:stacktrace[Arg0, Out].
+
+  time[Arg0, Out] :- diameter_lib:time[Arg0, Out].
+
+  timestamp[Out] :- diameter_lib:timestamp[Out].
+
+  timestamp[Arg0, Out] :- diameter_lib:timestamp[Arg0, Out].
+
+  wait[Arg0, Out] :- diameter_lib:wait[Arg0, Out].
+
+  warning_report[Arg0, Arg1, Out] :- diameter_lib:warning_report[Arg0, Arg1, Out].
+
+}.

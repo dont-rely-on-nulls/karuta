@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxFontData] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxFontData, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    enableEffects[_, _, _].
+    getAllowSymbols[_, _].
+    getChosenFont[_, _].
+    getColour[_, _].
+    getEnableEffects[_, _].
+    getInitialFont[_, _].
+    getShowHelp[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setAllowSymbols[_, _, _].
+    setChosenFont[_, _, _].
+    setColour[_, _, _].
+    setInitialFont[_, _, _].
+    setRange[_, _, _, _].
+    setShowHelp[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxFontData:destroy[Arg0, Out].
+
+  enableEffects[Arg0, Arg1, Out] :- wxFontData:enableEffects[Arg0, Arg1, Out].
+
+  getAllowSymbols[Arg0, Out] :- wxFontData:getAllowSymbols[Arg0, Out].
+
+  getChosenFont[Arg0, Out] :- wxFontData:getChosenFont[Arg0, Out].
+
+  getColour[Arg0, Out] :- wxFontData:getColour[Arg0, Out].
+
+  getEnableEffects[Arg0, Out] :- wxFontData:getEnableEffects[Arg0, Out].
+
+  getInitialFont[Arg0, Out] :- wxFontData:getInitialFont[Arg0, Out].
+
+  getShowHelp[Arg0, Out] :- wxFontData:getShowHelp[Arg0, Out].
+
+  new[Out] :- wxFontData:new[Out].
+
+  new[Arg0, Out] :- wxFontData:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxFontData:parent_class[Arg0, Out].
+
+  setAllowSymbols[Arg0, Arg1, Out] :- wxFontData:setAllowSymbols[Arg0, Arg1, Out].
+
+  setChosenFont[Arg0, Arg1, Out] :- wxFontData:setChosenFont[Arg0, Arg1, Out].
+
+  setColour[Arg0, Arg1, Out] :- wxFontData:setColour[Arg0, Arg1, Out].
+
+  setInitialFont[Arg0, Arg1, Out] :- wxFontData:setInitialFont[Arg0, Arg1, Out].
+
+  setRange[Arg0, Arg1, Arg2, Out] :- wxFontData:setRange[Arg0, Arg1, Arg2, Out].
+
+  setShowHelp[Arg0, Arg1, Out] :- wxFontData:setShowHelp[Arg0, Arg1, Out].
+
+}.

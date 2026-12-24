@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl2html2] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl2html2, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    convert[_, _, _, _].
+    convert[_, _, _, _, _].
+  }.
+
+  convert[Arg0, Arg1, Arg2, Out] :- erl2html2:convert[Arg0, Arg1, Arg2, Out].
+
+  convert[Arg0, Arg1, Arg2, Arg3, Out] :- erl2html2:convert[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

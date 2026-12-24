@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1rt_nif] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1rt_nif, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    decode_ber_tlv[_, _].
+    encode_ber_tlv[_, _].
+    encode_per_complete[_, _].
+  }.
+
+  decode_ber_tlv[Arg0, Out] :- asn1rt_nif:decode_ber_tlv[Arg0, Out].
+
+  encode_ber_tlv[Arg0, Out] :- asn1rt_nif:encode_ber_tlv[Arg0, Out].
+
+  encode_per_complete[Arg0, Out] :- asn1rt_nif:encode_per_complete[Arg0, Out].
+
+}.

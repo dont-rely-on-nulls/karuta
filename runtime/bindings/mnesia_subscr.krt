@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_subscr] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_subscr, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    report_activity[_, _].
+    report_table_event[_, _, _, _, _].
+    report_table_event[_, _, _, _, _, _].
+    report_table_event[_, _, _, _, _, _, _].
+    set_debug_level[_, _].
+    start[_].
+    subscribe[_, _, _].
+    subscribers[_].
+    terminate[_, _, _].
+    unsubscribe[_, _, _].
+    unsubscribe_table[_, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- mnesia_subscr:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- mnesia_subscr:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- mnesia_subscr:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- mnesia_subscr:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- mnesia_subscr:init[Arg0, Out].
+
+  report_activity[Arg0, Out] :- mnesia_subscr:report_activity[Arg0, Out].
+
+  report_table_event[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_subscr:report_table_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  report_table_event[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_subscr:report_table_event[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  report_table_event[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_subscr:report_table_event[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  set_debug_level[Arg0, Out] :- mnesia_subscr:set_debug_level[Arg0, Out].
+
+  start[Out] :- mnesia_subscr:start[Out].
+
+  subscribe[Arg0, Arg1, Out] :- mnesia_subscr:subscribe[Arg0, Arg1, Out].
+
+  subscribers[Out] :- mnesia_subscr:subscribers[Out].
+
+  terminate[Arg0, Arg1, Out] :- mnesia_subscr:terminate[Arg0, Arg1, Out].
+
+  unsubscribe[Arg0, Arg1, Out] :- mnesia_subscr:unsubscribe[Arg0, Arg1, Out].
+
+  unsubscribe_table[Arg0, Out] :- mnesia_subscr:unsubscribe_table[Arg0, Out].
+
+}.

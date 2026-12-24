@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_prim_loader] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_prim_loader, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    get_cwd[_].
+    get_cwd[_, _].
+    get_file[_, _].
+    get_modules[_, _, _].
+    get_modules[_, _, _, _].
+    get_path[_].
+    is_basename[_, _].
+    list_dir[_, _].
+    prim_get_cwd[_, _, _].
+    prim_init[_].
+    prim_list_dir[_, _, _].
+    prim_read_file[_, _, _].
+    prim_read_file_info[_, _, _, _].
+    purge_archive_cache[_].
+    read_file[_, _].
+    read_file_info[_, _].
+    read_link_info[_, _].
+    set_path[_, _].
+    set_primary_archive[_, _, _, _, _].
+    start[_].
+  }.
+
+  get_cwd[Out] :- erl_prim_loader:get_cwd[Out].
+
+  get_cwd[Arg0, Out] :- erl_prim_loader:get_cwd[Arg0, Out].
+
+  get_file[Arg0, Out] :- erl_prim_loader:get_file[Arg0, Out].
+
+  get_modules[Arg0, Arg1, Out] :- erl_prim_loader:get_modules[Arg0, Arg1, Out].
+
+  get_modules[Arg0, Arg1, Arg2, Out] :- erl_prim_loader:get_modules[Arg0, Arg1, Arg2, Out].
+
+  get_path[Out] :- erl_prim_loader:get_path[Out].
+
+  is_basename[Arg0, Out] :- erl_prim_loader:is_basename[Arg0, Out].
+
+  list_dir[Arg0, Out] :- erl_prim_loader:list_dir[Arg0, Out].
+
+  prim_get_cwd[Arg0, Arg1, Out] :- erl_prim_loader:prim_get_cwd[Arg0, Arg1, Out].
+
+  prim_init[Out] :- erl_prim_loader:prim_init[Out].
+
+  prim_list_dir[Arg0, Arg1, Out] :- erl_prim_loader:prim_list_dir[Arg0, Arg1, Out].
+
+  prim_read_file[Arg0, Arg1, Out] :- erl_prim_loader:prim_read_file[Arg0, Arg1, Out].
+
+  prim_read_file_info[Arg0, Arg1, Arg2, Out] :- erl_prim_loader:prim_read_file_info[Arg0, Arg1, Arg2, Out].
+
+  purge_archive_cache[Out] :- erl_prim_loader:purge_archive_cache[Out].
+
+  read_file[Arg0, Out] :- erl_prim_loader:read_file[Arg0, Out].
+
+  read_file_info[Arg0, Out] :- erl_prim_loader:read_file_info[Arg0, Out].
+
+  read_link_info[Arg0, Out] :- erl_prim_loader:read_link_info[Arg0, Out].
+
+  set_path[Arg0, Out] :- erl_prim_loader:set_path[Arg0, Out].
+
+  set_primary_archive[Arg0, Arg1, Arg2, Arg3, Out] :- erl_prim_loader:set_primary_archive[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Out] :- erl_prim_loader:start[Out].
+
+}.

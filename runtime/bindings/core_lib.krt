@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[core_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[core_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    is_var_used[_, _, _].
+    make_values[_, _].
+  }.
+
+  is_var_used[Arg0, Arg1, Out] :- core_lib:is_var_used[Arg0, Arg1, Out].
+
+  make_values[Arg0, Out] :- core_lib:make_values[Arg0, Out].
+
+}.

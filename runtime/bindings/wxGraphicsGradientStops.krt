@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxGraphicsGradientStops] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxGraphicsGradientStops, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    add[_, _, _, _].
+    destroy[_, _].
+    getCount[_, _].
+    getEndColour[_, _].
+    getStartColour[_, _].
+    item[_, _, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setEndColour[_, _, _].
+    setStartColour[_, _, _].
+  }.
+
+  add[Arg0, Arg1, Arg2, Out] :- wxGraphicsGradientStops:add[Arg0, Arg1, Arg2, Out].
+
+  destroy[Arg0, Out] :- wxGraphicsGradientStops:destroy[Arg0, Out].
+
+  getCount[Arg0, Out] :- wxGraphicsGradientStops:getCount[Arg0, Out].
+
+  getEndColour[Arg0, Out] :- wxGraphicsGradientStops:getEndColour[Arg0, Out].
+
+  getStartColour[Arg0, Out] :- wxGraphicsGradientStops:getStartColour[Arg0, Out].
+
+  item[Arg0, Arg1, Out] :- wxGraphicsGradientStops:item[Arg0, Arg1, Out].
+
+  new[Out] :- wxGraphicsGradientStops:new[Out].
+
+  new[Arg0, Out] :- wxGraphicsGradientStops:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxGraphicsGradientStops:parent_class[Arg0, Out].
+
+  setEndColour[Arg0, Arg1, Out] :- wxGraphicsGradientStops:setEndColour[Arg0, Arg1, Out].
+
+  setStartColour[Arg0, Arg1, Out] :- wxGraphicsGradientStops:setStartColour[Arg0, Arg1, Out].
+
+}.

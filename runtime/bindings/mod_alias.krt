@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mod_alias] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mod_alias, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    default_index[_, _, _].
+    do[_, _].
+    path[_, _, _, _].
+    real_name[_, _, _, _].
+    real_script_name[_, _, _, _].
+    store[_, _, _].
+  }.
+
+  default_index[Arg0, Arg1, Out] :- mod_alias:default_index[Arg0, Arg1, Out].
+
+  do[Arg0, Out] :- mod_alias:do[Arg0, Out].
+
+  path[Arg0, Arg1, Arg2, Out] :- mod_alias:path[Arg0, Arg1, Arg2, Out].
+
+  real_name[Arg0, Arg1, Arg2, Out] :- mod_alias:real_name[Arg0, Arg1, Arg2, Out].
+
+  real_script_name[Arg0, Arg1, Arg2, Out] :- mod_alias:real_script_name[Arg0, Arg1, Arg2, Out].
+
+  store[Arg0, Arg1, Out] :- mod_alias:store[Arg0, Arg1, Out].
+
+}.

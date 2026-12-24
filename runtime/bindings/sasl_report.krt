@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[sasl_report] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[sasl_report, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    format_report[_, _, _, _].
+    write_report[_, _, _, _].
+  }.
+
+  format_report[Arg0, Arg1, Arg2, Out] :- sasl_report:format_report[Arg0, Arg1, Arg2, Out].
+
+  write_report[Arg0, Arg1, Arg2, Out] :- sasl_report:write_report[Arg0, Arg1, Arg2, Out].
+
+}.

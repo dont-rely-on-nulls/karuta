@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_misc_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_misc_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    init[_, _].
+    start_link[_].
+    start_net_if[_, _, _].
+    start_note_store[_, _, _].
+    stop_net_if[_].
+    stop_note_store[_].
+  }.
+
+  init[Arg0, Out] :- snmpm_misc_sup:init[Arg0, Out].
+
+  start_link[Out] :- snmpm_misc_sup:start_link[Out].
+
+  start_net_if[Arg0, Arg1, Out] :- snmpm_misc_sup:start_net_if[Arg0, Arg1, Out].
+
+  start_note_store[Arg0, Arg1, Out] :- snmpm_misc_sup:start_note_store[Arg0, Arg1, Out].
+
+  stop_net_if[Out] :- snmpm_misc_sup:stop_net_if[Out].
+
+  stop_note_store[Out] :- snmpm_misc_sup:stop_note_store[Out].
+
+}.

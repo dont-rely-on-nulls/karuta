@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_filter] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_filter, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    filter[_, _].
+    pretty_error[_, _].
+    raw_filter[_, _].
+    start[_].
+    start[_, _].
+    string_to_term[_, _].
+  }.
+
+  filter[Arg0, Out] :- megaco_filter:filter[Arg0, Out].
+
+  pretty_error[Arg0, Out] :- megaco_filter:pretty_error[Arg0, Out].
+
+  raw_filter[Arg0, Out] :- megaco_filter:raw_filter[Arg0, Out].
+
+  start[Out] :- megaco_filter:start[Out].
+
+  start[Arg0, Out] :- megaco_filter:start[Arg0, Out].
+
+  string_to_term[Arg0, Out] :- megaco_filter:string_to_term[Arg0, Out].
+
+}.

@@ -1,0 +1,129 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tprof] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tprof, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    clear_pattern[_, _, _, _].
+    clear_pattern[_, _, _, _, _].
+    collect[_].
+    collect[_, _].
+    continue[_].
+    continue[_, _].
+    disable_trace[_, _].
+    disable_trace[_, _, _].
+    disable_trace[_, _, _, _].
+    enable_trace[_, _].
+    enable_trace[_, _, _].
+    enable_trace[_, _, _, _].
+    format[_, _].
+    format[_, _, _].
+    get_session[_, _].
+    get_trace_map[_].
+    get_trace_map[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    inspect[_, _].
+    inspect[_, _, _, _].
+    pause[_].
+    pause[_, _].
+    profile[_, _].
+    profile[_, _, _].
+    profile[_, _, _, _].
+    profile[_, _, _, _, _].
+    restart[_].
+    restart[_, _].
+    set_pattern[_, _, _, _].
+    set_pattern[_, _, _, _, _].
+    start[_].
+    start[_, _].
+    start_link[_].
+    start_link[_, _].
+    stop[_].
+    stop[_, _].
+    terminate[_, _, _].
+  }.
+
+  clear_pattern[Arg0, Arg1, Arg2, Out] :- tprof:clear_pattern[Arg0, Arg1, Arg2, Out].
+
+  clear_pattern[Arg0, Arg1, Arg2, Arg3, Out] :- tprof:clear_pattern[Arg0, Arg1, Arg2, Arg3, Out].
+
+  collect[Out] :- tprof:collect[Out].
+
+  collect[Arg0, Out] :- tprof:collect[Arg0, Out].
+
+  continue[Out] :- tprof:continue[Out].
+
+  continue[Arg0, Out] :- tprof:continue[Arg0, Out].
+
+  disable_trace[Arg0, Out] :- tprof:disable_trace[Arg0, Out].
+
+  disable_trace[Arg0, Arg1, Out] :- tprof:disable_trace[Arg0, Arg1, Out].
+
+  disable_trace[Arg0, Arg1, Arg2, Out] :- tprof:disable_trace[Arg0, Arg1, Arg2, Out].
+
+  enable_trace[Arg0, Out] :- tprof:enable_trace[Arg0, Out].
+
+  enable_trace[Arg0, Arg1, Out] :- tprof:enable_trace[Arg0, Arg1, Out].
+
+  enable_trace[Arg0, Arg1, Arg2, Out] :- tprof:enable_trace[Arg0, Arg1, Arg2, Out].
+
+  format[Arg0, Out] :- tprof:format[Arg0, Out].
+
+  format[Arg0, Arg1, Out] :- tprof:format[Arg0, Arg1, Out].
+
+  get_session[Arg0, Out] :- tprof:get_session[Arg0, Out].
+
+  get_trace_map[Out] :- tprof:get_trace_map[Out].
+
+  get_trace_map[Arg0, Out] :- tprof:get_trace_map[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- tprof:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- tprof:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- tprof:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- tprof:init[Arg0, Out].
+
+  inspect[Arg0, Out] :- tprof:inspect[Arg0, Out].
+
+  inspect[Arg0, Arg1, Arg2, Out] :- tprof:inspect[Arg0, Arg1, Arg2, Out].
+
+  pause[Out] :- tprof:pause[Out].
+
+  pause[Arg0, Out] :- tprof:pause[Arg0, Out].
+
+  profile[Arg0, Out] :- tprof:profile[Arg0, Out].
+
+  profile[Arg0, Arg1, Out] :- tprof:profile[Arg0, Arg1, Out].
+
+  profile[Arg0, Arg1, Arg2, Out] :- tprof:profile[Arg0, Arg1, Arg2, Out].
+
+  profile[Arg0, Arg1, Arg2, Arg3, Out] :- tprof:profile[Arg0, Arg1, Arg2, Arg3, Out].
+
+  restart[Out] :- tprof:restart[Out].
+
+  restart[Arg0, Out] :- tprof:restart[Arg0, Out].
+
+  set_pattern[Arg0, Arg1, Arg2, Out] :- tprof:set_pattern[Arg0, Arg1, Arg2, Out].
+
+  set_pattern[Arg0, Arg1, Arg2, Arg3, Out] :- tprof:set_pattern[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Out] :- tprof:start[Out].
+
+  start[Arg0, Out] :- tprof:start[Arg0, Out].
+
+  start_link[Out] :- tprof:start_link[Out].
+
+  start_link[Arg0, Out] :- tprof:start_link[Arg0, Out].
+
+  stop[Out] :- tprof:stop[Out].
+
+  stop[Arg0, Out] :- tprof:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- tprof:terminate[Arg0, Arg1, Out].
+
+}.

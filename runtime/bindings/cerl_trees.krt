@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cerl_trees] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cerl_trees, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    depth[_, _].
+    fold[_, _, _, _].
+    free_variables[_, _].
+    get_label[_, _].
+    label[_, _].
+    label[_, _, _].
+    map[_, _, _].
+    mapfold[_, _, _, _].
+    mapfold[_, _, _, _, _].
+    next_free_variable_name[_, _].
+    size[_, _].
+    variables[_, _].
+  }.
+
+  depth[Arg0, Out] :- cerl_trees:depth[Arg0, Out].
+
+  fold[Arg0, Arg1, Arg2, Out] :- cerl_trees:fold[Arg0, Arg1, Arg2, Out].
+
+  free_variables[Arg0, Out] :- cerl_trees:free_variables[Arg0, Out].
+
+  get_label[Arg0, Out] :- cerl_trees:get_label[Arg0, Out].
+
+  label[Arg0, Out] :- cerl_trees:label[Arg0, Out].
+
+  label[Arg0, Arg1, Out] :- cerl_trees:label[Arg0, Arg1, Out].
+
+  map[Arg0, Arg1, Out] :- cerl_trees:map[Arg0, Arg1, Out].
+
+  mapfold[Arg0, Arg1, Arg2, Out] :- cerl_trees:mapfold[Arg0, Arg1, Arg2, Out].
+
+  mapfold[Arg0, Arg1, Arg2, Arg3, Out] :- cerl_trees:mapfold[Arg0, Arg1, Arg2, Arg3, Out].
+
+  next_free_variable_name[Arg0, Out] :- cerl_trees:next_free_variable_name[Arg0, Out].
+
+  size[Arg0, Out] :- cerl_trees:size[Arg0, Out].
+
+  variables[Arg0, Out] :- cerl_trees:variables[Arg0, Out].
+
+}.

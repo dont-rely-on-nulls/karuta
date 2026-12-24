@@ -1,0 +1,288 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[crypto] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[crypto, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/crypto-5.5.3.2/ebin"]] {
+    bytes_to_integer[_, _].
+    cipher_info[_, _].
+    compute_key[_, _, _, _, _].
+    crypto_final[_, _].
+    crypto_get_data[_, _].
+    crypto_init[_, _, _, _].
+    crypto_init[_, _, _, _, _].
+    crypto_one_time[_, _, _, _, _].
+    crypto_one_time[_, _, _, _, _, _].
+    crypto_one_time_aead[_, _, _, _, _, _, _].
+    crypto_one_time_aead[_, _, _, _, _, _, _, _].
+    crypto_update[_, _, _].
+    ec_curve[_, _].
+    ec_curves[_].
+    enable_fips_mode[_, _].
+    engine_add[_, _].
+    engine_by_id[_, _].
+    engine_ctrl_cmd_string[_, _, _, _].
+    engine_ctrl_cmd_string[_, _, _, _, _].
+    engine_get_all_methods[_].
+    engine_get_id[_, _].
+    engine_get_name[_, _].
+    engine_list[_].
+    engine_load[_, _, _, _].
+    engine_load[_, _, _, _, _].
+    engine_methods_convert_to_bitmask[_, _, _].
+    engine_register[_, _, _].
+    engine_remove[_, _].
+    engine_unload[_, _].
+    engine_unload[_, _, _].
+    engine_unregister[_, _, _].
+    ensure_engine_loaded[_, _, _].
+    ensure_engine_loaded[_, _, _, _].
+    ensure_engine_unloaded[_, _].
+    ensure_engine_unloaded[_, _, _].
+    exor[_, _, _].
+    format_error[_, _, _].
+    generate_key[_, _, _].
+    generate_key[_, _, _, _].
+    get_test_engine[_].
+    hash[_, _, _].
+    hash_equals[_, _, _].
+    hash_final[_, _].
+    hash_final_xof[_, _, _].
+    hash_info[_, _].
+    hash_init[_, _].
+    hash_update[_, _, _].
+    hash_xof[_, _, _, _].
+    info[_].
+    info_fips[_].
+    info_lib[_].
+    mac[_, _, _, _].
+    mac[_, _, _, _, _].
+    macN[_, _, _, _, _].
+    macN[_, _, _, _, _, _].
+    mac_final[_, _].
+    mac_finalN[_, _, _].
+    mac_init[_, _, _].
+    mac_init[_, _, _, _].
+    mac_update[_, _, _].
+    mod_pow[_, _, _, _].
+    packed_openssl_version[_, _, _, _, _].
+    pbkdf2_hmac[_, _, _, _, _, _].
+    private_decrypt[_, _, _, _, _].
+    private_encrypt[_, _, _, _, _].
+    privkey_to_pubkey[_, _, _].
+    public_decrypt[_, _, _, _, _].
+    public_encrypt[_, _, _, _, _].
+    rand_cache_plugin_next[_, _].
+    rand_plugin_aes_jump[_, _].
+    rand_plugin_aes_jump_2pow20[_, _].
+    rand_plugin_aes_next[_, _].
+    rand_plugin_next[_, _].
+    rand_plugin_uniform[_, _].
+    rand_plugin_uniform[_, _, _].
+    rand_seed[_].
+    rand_seed[_, _].
+    rand_seed_alg[_, _].
+    rand_seed_alg[_, _, _].
+    rand_seed_alg_s[_, _].
+    rand_seed_alg_s[_, _, _].
+    rand_seed_s[_].
+    rand_uniform[_, _, _].
+    sign[_, _, _, _, _].
+    sign[_, _, _, _, _, _].
+    start[_].
+    stop[_].
+    strong_rand_bytes[_, _].
+    supports[_].
+    supports[_, _].
+    verify[_, _, _, _, _, _].
+    verify[_, _, _, _, _, _, _].
+    version[_].
+  }.
+
+  bytes_to_integer[Arg0, Out] :- crypto:bytes_to_integer[Arg0, Out].
+
+  cipher_info[Arg0, Out] :- crypto:cipher_info[Arg0, Out].
+
+  compute_key[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:compute_key[Arg0, Arg1, Arg2, Arg3, Out].
+
+  crypto_final[Arg0, Out] :- crypto:crypto_final[Arg0, Out].
+
+  crypto_get_data[Arg0, Out] :- crypto:crypto_get_data[Arg0, Out].
+
+  crypto_init[Arg0, Arg1, Arg2, Out] :- crypto:crypto_init[Arg0, Arg1, Arg2, Out].
+
+  crypto_init[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:crypto_init[Arg0, Arg1, Arg2, Arg3, Out].
+
+  crypto_one_time[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:crypto_one_time[Arg0, Arg1, Arg2, Arg3, Out].
+
+  crypto_one_time[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- crypto:crypto_one_time[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  crypto_one_time_aead[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- crypto:crypto_one_time_aead[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  crypto_one_time_aead[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- crypto:crypto_one_time_aead[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  crypto_update[Arg0, Arg1, Out] :- crypto:crypto_update[Arg0, Arg1, Out].
+
+  ec_curve[Arg0, Out] :- crypto:ec_curve[Arg0, Out].
+
+  ec_curves[Out] :- crypto:ec_curves[Out].
+
+  enable_fips_mode[Arg0, Out] :- crypto:enable_fips_mode[Arg0, Out].
+
+  engine_add[Arg0, Out] :- crypto:engine_add[Arg0, Out].
+
+  engine_by_id[Arg0, Out] :- crypto:engine_by_id[Arg0, Out].
+
+  engine_ctrl_cmd_string[Arg0, Arg1, Arg2, Out] :- crypto:engine_ctrl_cmd_string[Arg0, Arg1, Arg2, Out].
+
+  engine_ctrl_cmd_string[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:engine_ctrl_cmd_string[Arg0, Arg1, Arg2, Arg3, Out].
+
+  engine_get_all_methods[Out] :- crypto:engine_get_all_methods[Out].
+
+  engine_get_id[Arg0, Out] :- crypto:engine_get_id[Arg0, Out].
+
+  engine_get_name[Arg0, Out] :- crypto:engine_get_name[Arg0, Out].
+
+  engine_list[Out] :- crypto:engine_list[Out].
+
+  engine_load[Arg0, Arg1, Arg2, Out] :- crypto:engine_load[Arg0, Arg1, Arg2, Out].
+
+  engine_load[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:engine_load[Arg0, Arg1, Arg2, Arg3, Out].
+
+  engine_methods_convert_to_bitmask[Arg0, Arg1, Out] :- crypto:engine_methods_convert_to_bitmask[Arg0, Arg1, Out].
+
+  engine_register[Arg0, Arg1, Out] :- crypto:engine_register[Arg0, Arg1, Out].
+
+  engine_remove[Arg0, Out] :- crypto:engine_remove[Arg0, Out].
+
+  engine_unload[Arg0, Out] :- crypto:engine_unload[Arg0, Out].
+
+  engine_unload[Arg0, Arg1, Out] :- crypto:engine_unload[Arg0, Arg1, Out].
+
+  engine_unregister[Arg0, Arg1, Out] :- crypto:engine_unregister[Arg0, Arg1, Out].
+
+  ensure_engine_loaded[Arg0, Arg1, Out] :- crypto:ensure_engine_loaded[Arg0, Arg1, Out].
+
+  ensure_engine_loaded[Arg0, Arg1, Arg2, Out] :- crypto:ensure_engine_loaded[Arg0, Arg1, Arg2, Out].
+
+  ensure_engine_unloaded[Arg0, Out] :- crypto:ensure_engine_unloaded[Arg0, Out].
+
+  ensure_engine_unloaded[Arg0, Arg1, Out] :- crypto:ensure_engine_unloaded[Arg0, Arg1, Out].
+
+  exor[Arg0, Arg1, Out] :- crypto:exor[Arg0, Arg1, Out].
+
+  format_error[Arg0, Arg1, Out] :- crypto:format_error[Arg0, Arg1, Out].
+
+  generate_key[Arg0, Arg1, Out] :- crypto:generate_key[Arg0, Arg1, Out].
+
+  generate_key[Arg0, Arg1, Arg2, Out] :- crypto:generate_key[Arg0, Arg1, Arg2, Out].
+
+  get_test_engine[Out] :- crypto:get_test_engine[Out].
+
+  hash[Arg0, Arg1, Out] :- crypto:hash[Arg0, Arg1, Out].
+
+  hash_equals[Arg0, Arg1, Out] :- crypto:hash_equals[Arg0, Arg1, Out].
+
+  hash_final[Arg0, Out] :- crypto:hash_final[Arg0, Out].
+
+  hash_final_xof[Arg0, Arg1, Out] :- crypto:hash_final_xof[Arg0, Arg1, Out].
+
+  hash_info[Arg0, Out] :- crypto:hash_info[Arg0, Out].
+
+  hash_init[Arg0, Out] :- crypto:hash_init[Arg0, Out].
+
+  hash_update[Arg0, Arg1, Out] :- crypto:hash_update[Arg0, Arg1, Out].
+
+  hash_xof[Arg0, Arg1, Arg2, Out] :- crypto:hash_xof[Arg0, Arg1, Arg2, Out].
+
+  info[Out] :- crypto:info[Out].
+
+  info_fips[Out] :- crypto:info_fips[Out].
+
+  info_lib[Out] :- crypto:info_lib[Out].
+
+  mac[Arg0, Arg1, Arg2, Out] :- crypto:mac[Arg0, Arg1, Arg2, Out].
+
+  mac[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:mac[Arg0, Arg1, Arg2, Arg3, Out].
+
+  macN[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:macN[Arg0, Arg1, Arg2, Arg3, Out].
+
+  macN[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- crypto:macN[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  mac_final[Arg0, Out] :- crypto:mac_final[Arg0, Out].
+
+  mac_finalN[Arg0, Arg1, Out] :- crypto:mac_finalN[Arg0, Arg1, Out].
+
+  mac_init[Arg0, Arg1, Out] :- crypto:mac_init[Arg0, Arg1, Out].
+
+  mac_init[Arg0, Arg1, Arg2, Out] :- crypto:mac_init[Arg0, Arg1, Arg2, Out].
+
+  mac_update[Arg0, Arg1, Out] :- crypto:mac_update[Arg0, Arg1, Out].
+
+  mod_pow[Arg0, Arg1, Arg2, Out] :- crypto:mod_pow[Arg0, Arg1, Arg2, Out].
+
+  packed_openssl_version[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:packed_openssl_version[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pbkdf2_hmac[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- crypto:pbkdf2_hmac[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  private_decrypt[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:private_decrypt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  private_encrypt[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:private_encrypt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  privkey_to_pubkey[Arg0, Arg1, Out] :- crypto:privkey_to_pubkey[Arg0, Arg1, Out].
+
+  public_decrypt[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:public_decrypt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  public_encrypt[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:public_encrypt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rand_cache_plugin_next[Arg0, Out] :- crypto:rand_cache_plugin_next[Arg0, Out].
+
+  rand_plugin_aes_jump[Arg0, Out] :- crypto:rand_plugin_aes_jump[Arg0, Out].
+
+  rand_plugin_aes_jump_2pow20[Arg0, Out] :- crypto:rand_plugin_aes_jump_2pow20[Arg0, Out].
+
+  rand_plugin_aes_next[Arg0, Out] :- crypto:rand_plugin_aes_next[Arg0, Out].
+
+  rand_plugin_next[Arg0, Out] :- crypto:rand_plugin_next[Arg0, Out].
+
+  rand_plugin_uniform[Arg0, Out] :- crypto:rand_plugin_uniform[Arg0, Out].
+
+  rand_plugin_uniform[Arg0, Arg1, Out] :- crypto:rand_plugin_uniform[Arg0, Arg1, Out].
+
+  rand_seed[Out] :- crypto:rand_seed[Out].
+
+  rand_seed[Arg0, Out] :- crypto:rand_seed[Arg0, Out].
+
+  rand_seed_alg[Arg0, Out] :- crypto:rand_seed_alg[Arg0, Out].
+
+  rand_seed_alg[Arg0, Arg1, Out] :- crypto:rand_seed_alg[Arg0, Arg1, Out].
+
+  rand_seed_alg_s[Arg0, Out] :- crypto:rand_seed_alg_s[Arg0, Out].
+
+  rand_seed_alg_s[Arg0, Arg1, Out] :- crypto:rand_seed_alg_s[Arg0, Arg1, Out].
+
+  rand_seed_s[Out] :- crypto:rand_seed_s[Out].
+
+  rand_uniform[Arg0, Arg1, Out] :- crypto:rand_uniform[Arg0, Arg1, Out].
+
+  sign[Arg0, Arg1, Arg2, Arg3, Out] :- crypto:sign[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sign[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- crypto:sign[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start[Out] :- crypto:start[Out].
+
+  stop[Out] :- crypto:stop[Out].
+
+  strong_rand_bytes[Arg0, Out] :- crypto:strong_rand_bytes[Arg0, Out].
+
+  supports[Out] :- crypto:supports[Out].
+
+  supports[Arg0, Out] :- crypto:supports[Arg0, Out].
+
+  verify[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- crypto:verify[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  verify[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- crypto:verify[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  version[Out] :- crypto:version[Out].
+
+}.

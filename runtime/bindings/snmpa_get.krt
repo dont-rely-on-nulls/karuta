@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_get] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_get, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    do_get[_, _, _, _].
+    do_get[_, _, _, _, _].
+    do_get_bulk[_, _, _, _, _, _, _, _].
+    do_get_next[_, _, _, _].
+    empty_pdu[_].
+    empty_pdu[_, _].
+    empty_pdu_size[_].
+    empty_scoped_pdu[_].
+    empty_scoped_pdu[_, _].
+    empty_scoped_pdu_size[_].
+  }.
+
+  do_get[Arg0, Arg1, Arg2, Out] :- snmpa_get:do_get[Arg0, Arg1, Arg2, Out].
+
+  do_get[Arg0, Arg1, Arg2, Arg3, Out] :- snmpa_get:do_get[Arg0, Arg1, Arg2, Arg3, Out].
+
+  do_get_bulk[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpa_get:do_get_bulk[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  do_get_next[Arg0, Arg1, Arg2, Out] :- snmpa_get:do_get_next[Arg0, Arg1, Arg2, Out].
+
+  empty_pdu[Out] :- snmpa_get:empty_pdu[Out].
+
+  empty_pdu[Arg0, Out] :- snmpa_get:empty_pdu[Arg0, Out].
+
+  empty_pdu_size[Out] :- snmpa_get:empty_pdu_size[Out].
+
+  empty_scoped_pdu[Out] :- snmpa_get:empty_scoped_pdu[Out].
+
+  empty_scoped_pdu[Arg0, Out] :- snmpa_get:empty_scoped_pdu[Arg0, Out].
+
+  empty_scoped_pdu_size[Out] :- snmpa_get:empty_scoped_pdu_size[Out].
+
+}.

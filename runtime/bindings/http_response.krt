@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[http_response] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[http_response, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    header_list[_, _].
+    headers[_, _, _].
+  }.
+
+  header_list[Arg0, Out] :- http_response:header_list[Arg0, Out].
+
+  headers[Arg0, Arg1, Out] :- http_response:headers[Arg0, Arg1, Out].
+
+}.

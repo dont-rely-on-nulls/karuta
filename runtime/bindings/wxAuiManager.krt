@@ -1,0 +1,114 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxAuiManager] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxAuiManager, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    addPane[_, _, _].
+    addPane[_, _, _, _].
+    addPane[_, _, _, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    destroy[_, _].
+    detachPane[_, _, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    getAllPanes[_, _].
+    getArtProvider[_, _].
+    getDockSizeConstraint[_, _].
+    getFlags[_, _].
+    getManagedWindow[_, _].
+    getManager[_, _].
+    getPane[_, _, _].
+    hideHint[_, _].
+    insertPane[_, _, _, _].
+    insertPane[_, _, _, _, _].
+    loadPaneInfo[_, _, _, _].
+    loadPerspective[_, _, _].
+    loadPerspective[_, _, _, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    savePaneInfo[_, _, _].
+    savePerspective[_, _].
+    setArtProvider[_, _, _].
+    setDockSizeConstraint[_, _, _, _].
+    setFlags[_, _, _].
+    setManagedWindow[_, _, _].
+    showHint[_, _, _].
+    unInit[_, _].
+    update[_, _].
+  }.
+
+  addPane[Arg0, Arg1, Out] :- wxAuiManager:addPane[Arg0, Arg1, Out].
+
+  addPane[Arg0, Arg1, Arg2, Out] :- wxAuiManager:addPane[Arg0, Arg1, Arg2, Out].
+
+  addPane[Arg0, Arg1, Arg2, Arg3, Out] :- wxAuiManager:addPane[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connect[Arg0, Arg1, Out] :- wxAuiManager:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxAuiManager:connect[Arg0, Arg1, Arg2, Out].
+
+  destroy[Arg0, Out] :- wxAuiManager:destroy[Arg0, Out].
+
+  detachPane[Arg0, Arg1, Out] :- wxAuiManager:detachPane[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Out] :- wxAuiManager:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxAuiManager:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxAuiManager:disconnect[Arg0, Arg1, Arg2, Out].
+
+  getAllPanes[Arg0, Out] :- wxAuiManager:getAllPanes[Arg0, Out].
+
+  getArtProvider[Arg0, Out] :- wxAuiManager:getArtProvider[Arg0, Out].
+
+  getDockSizeConstraint[Arg0, Out] :- wxAuiManager:getDockSizeConstraint[Arg0, Out].
+
+  getFlags[Arg0, Out] :- wxAuiManager:getFlags[Arg0, Out].
+
+  getManagedWindow[Arg0, Out] :- wxAuiManager:getManagedWindow[Arg0, Out].
+
+  getManager[Arg0, Out] :- wxAuiManager:getManager[Arg0, Out].
+
+  getPane[Arg0, Arg1, Out] :- wxAuiManager:getPane[Arg0, Arg1, Out].
+
+  hideHint[Arg0, Out] :- wxAuiManager:hideHint[Arg0, Out].
+
+  insertPane[Arg0, Arg1, Arg2, Out] :- wxAuiManager:insertPane[Arg0, Arg1, Arg2, Out].
+
+  insertPane[Arg0, Arg1, Arg2, Arg3, Out] :- wxAuiManager:insertPane[Arg0, Arg1, Arg2, Arg3, Out].
+
+  loadPaneInfo[Arg0, Arg1, Arg2, Out] :- wxAuiManager:loadPaneInfo[Arg0, Arg1, Arg2, Out].
+
+  loadPerspective[Arg0, Arg1, Out] :- wxAuiManager:loadPerspective[Arg0, Arg1, Out].
+
+  loadPerspective[Arg0, Arg1, Arg2, Out] :- wxAuiManager:loadPerspective[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- wxAuiManager:new[Out].
+
+  new[Arg0, Out] :- wxAuiManager:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxAuiManager:parent_class[Arg0, Out].
+
+  savePaneInfo[Arg0, Arg1, Out] :- wxAuiManager:savePaneInfo[Arg0, Arg1, Out].
+
+  savePerspective[Arg0, Out] :- wxAuiManager:savePerspective[Arg0, Out].
+
+  setArtProvider[Arg0, Arg1, Out] :- wxAuiManager:setArtProvider[Arg0, Arg1, Out].
+
+  setDockSizeConstraint[Arg0, Arg1, Arg2, Out] :- wxAuiManager:setDockSizeConstraint[Arg0, Arg1, Arg2, Out].
+
+  setFlags[Arg0, Arg1, Out] :- wxAuiManager:setFlags[Arg0, Arg1, Out].
+
+  setManagedWindow[Arg0, Arg1, Out] :- wxAuiManager:setManagedWindow[Arg0, Arg1, Out].
+
+  showHint[Arg0, Arg1, Out] :- wxAuiManager:showHint[Arg0, Arg1, Out].
+
+  unInit[Arg0, Out] :- wxAuiManager:unInit[Arg0, Out].
+
+  update[Arg0, Out] :- wxAuiManager:update[Arg0, Out].
+
+}.

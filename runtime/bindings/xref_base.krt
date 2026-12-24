@@ -1,0 +1,147 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xref_base] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xref_base, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/tools-4.1.1/ebin"]] {
+    add_application[_, _, _].
+    add_application[_, _, _, _].
+    add_directory[_, _, _].
+    add_directory[_, _, _, _].
+    add_module[_, _, _].
+    add_module[_, _, _, _].
+    add_release[_, _, _].
+    add_release[_, _, _, _].
+    analysis[_, _].
+    analyze[_, _, _].
+    analyze[_, _, _, _].
+    delete[_, _].
+    do_add_application[_, _, _].
+    do_add_module[_, _, _, _, _].
+    do_add_release[_, _, _].
+    do_remove_module[_, _, _].
+    forget[_, _].
+    forget[_, _, _].
+    format_error[_, _].
+    get_default[_, _].
+    get_default[_, _, _].
+    get_library_path[_, _].
+    info[_, _].
+    info[_, _, _].
+    info[_, _, _, _].
+    new[_].
+    new[_, _].
+    q[_, _, _].
+    q[_, _, _, _].
+    remove_application[_, _, _].
+    remove_module[_, _, _].
+    remove_release[_, _, _].
+    replace_application[_, _, _, _].
+    replace_application[_, _, _, _, _].
+    replace_module[_, _, _, _].
+    replace_module[_, _, _, _, _].
+    set_default[_, _, _].
+    set_default[_, _, _, _].
+    set_library_path[_, _, _].
+    set_library_path[_, _, _, _].
+    set_up[_, _].
+    set_up[_, _, _].
+    update[_, _].
+    update[_, _, _].
+    variables[_, _].
+    variables[_, _, _].
+  }.
+
+  add_application[Arg0, Arg1, Out] :- xref_base:add_application[Arg0, Arg1, Out].
+
+  add_application[Arg0, Arg1, Arg2, Out] :- xref_base:add_application[Arg0, Arg1, Arg2, Out].
+
+  add_directory[Arg0, Arg1, Out] :- xref_base:add_directory[Arg0, Arg1, Out].
+
+  add_directory[Arg0, Arg1, Arg2, Out] :- xref_base:add_directory[Arg0, Arg1, Arg2, Out].
+
+  add_module[Arg0, Arg1, Out] :- xref_base:add_module[Arg0, Arg1, Out].
+
+  add_module[Arg0, Arg1, Arg2, Out] :- xref_base:add_module[Arg0, Arg1, Arg2, Out].
+
+  add_release[Arg0, Arg1, Out] :- xref_base:add_release[Arg0, Arg1, Out].
+
+  add_release[Arg0, Arg1, Arg2, Out] :- xref_base:add_release[Arg0, Arg1, Arg2, Out].
+
+  analysis[Arg0, Out] :- xref_base:analysis[Arg0, Out].
+
+  analyze[Arg0, Arg1, Out] :- xref_base:analyze[Arg0, Arg1, Out].
+
+  analyze[Arg0, Arg1, Arg2, Out] :- xref_base:analyze[Arg0, Arg1, Arg2, Out].
+
+  delete[Arg0, Out] :- xref_base:delete[Arg0, Out].
+
+  do_add_application[Arg0, Arg1, Out] :- xref_base:do_add_application[Arg0, Arg1, Out].
+
+  do_add_module[Arg0, Arg1, Arg2, Arg3, Out] :- xref_base:do_add_module[Arg0, Arg1, Arg2, Arg3, Out].
+
+  do_add_release[Arg0, Arg1, Out] :- xref_base:do_add_release[Arg0, Arg1, Out].
+
+  do_remove_module[Arg0, Arg1, Out] :- xref_base:do_remove_module[Arg0, Arg1, Out].
+
+  forget[Arg0, Out] :- xref_base:forget[Arg0, Out].
+
+  forget[Arg0, Arg1, Out] :- xref_base:forget[Arg0, Arg1, Out].
+
+  format_error[Arg0, Out] :- xref_base:format_error[Arg0, Out].
+
+  get_default[Arg0, Out] :- xref_base:get_default[Arg0, Out].
+
+  get_default[Arg0, Arg1, Out] :- xref_base:get_default[Arg0, Arg1, Out].
+
+  get_library_path[Arg0, Out] :- xref_base:get_library_path[Arg0, Out].
+
+  info[Arg0, Out] :- xref_base:info[Arg0, Out].
+
+  info[Arg0, Arg1, Out] :- xref_base:info[Arg0, Arg1, Out].
+
+  info[Arg0, Arg1, Arg2, Out] :- xref_base:info[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- xref_base:new[Out].
+
+  new[Arg0, Out] :- xref_base:new[Arg0, Out].
+
+  q[Arg0, Arg1, Out] :- xref_base:q[Arg0, Arg1, Out].
+
+  q[Arg0, Arg1, Arg2, Out] :- xref_base:q[Arg0, Arg1, Arg2, Out].
+
+  remove_application[Arg0, Arg1, Out] :- xref_base:remove_application[Arg0, Arg1, Out].
+
+  remove_module[Arg0, Arg1, Out] :- xref_base:remove_module[Arg0, Arg1, Out].
+
+  remove_release[Arg0, Arg1, Out] :- xref_base:remove_release[Arg0, Arg1, Out].
+
+  replace_application[Arg0, Arg1, Arg2, Out] :- xref_base:replace_application[Arg0, Arg1, Arg2, Out].
+
+  replace_application[Arg0, Arg1, Arg2, Arg3, Out] :- xref_base:replace_application[Arg0, Arg1, Arg2, Arg3, Out].
+
+  replace_module[Arg0, Arg1, Arg2, Out] :- xref_base:replace_module[Arg0, Arg1, Arg2, Out].
+
+  replace_module[Arg0, Arg1, Arg2, Arg3, Out] :- xref_base:replace_module[Arg0, Arg1, Arg2, Arg3, Out].
+
+  set_default[Arg0, Arg1, Out] :- xref_base:set_default[Arg0, Arg1, Out].
+
+  set_default[Arg0, Arg1, Arg2, Out] :- xref_base:set_default[Arg0, Arg1, Arg2, Out].
+
+  set_library_path[Arg0, Arg1, Out] :- xref_base:set_library_path[Arg0, Arg1, Out].
+
+  set_library_path[Arg0, Arg1, Arg2, Out] :- xref_base:set_library_path[Arg0, Arg1, Arg2, Out].
+
+  set_up[Arg0, Out] :- xref_base:set_up[Arg0, Out].
+
+  set_up[Arg0, Arg1, Out] :- xref_base:set_up[Arg0, Arg1, Out].
+
+  update[Arg0, Out] :- xref_base:update[Arg0, Out].
+
+  update[Arg0, Arg1, Out] :- xref_base:update[Arg0, Arg1, Out].
+
+  variables[Arg0, Out] :- xref_base:variables[Arg0, Out].
+
+  variables[Arg0, Arg1, Out] :- xref_base:variables[Arg0, Arg1, Out].
+
+}.

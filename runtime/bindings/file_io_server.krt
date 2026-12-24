@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[file_io_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[file_io_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    count_and_find[_, _, _, _].
+    format_error[_, _].
+    start[_, _, _, _].
+    start_link[_, _, _, _].
+  }.
+
+  count_and_find[Arg0, Arg1, Arg2, Out] :- file_io_server:count_and_find[Arg0, Arg1, Arg2, Out].
+
+  format_error[Arg0, Out] :- file_io_server:format_error[Arg0, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- file_io_server:start[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Arg1, Arg2, Out] :- file_io_server:start_link[Arg0, Arg1, Arg2, Out].
+
+}.

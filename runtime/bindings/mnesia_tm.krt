@@ -1,0 +1,90 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_tm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_tm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    block_tab[_, _].
+    commit_participant[_, _, _, _, _, _, _].
+    dirty[_, _, _].
+    display_info[_, _, _].
+    do_snmp[_, _, _].
+    do_update_op[_, _, _, _].
+    fixtable[_, _, _, _].
+    get_info[_, _].
+    get_transactions[_].
+    get_transactions_count[_].
+    info[_, _].
+    init[_, _].
+    mnesia_down[_, _].
+    new_cr_format[_, _].
+    non_transaction[_, _, _, _, _, _].
+    prepare_checkpoint[_, _].
+    prepare_checkpoint[_, _, _].
+    prepare_snmp[_, _, _, _].
+    put_activity_id[_, _].
+    put_activity_id[_, _, _].
+    start[_].
+    sync[_].
+    system_code_change[_, _, _, _, _].
+    system_continue[_, _, _, _].
+    system_terminate[_, _, _, _, _].
+    transaction[_, _, _, _, _, _, _].
+    unblock_tab[_, _].
+  }.
+
+  block_tab[Arg0, Out] :- mnesia_tm:block_tab[Arg0, Out].
+
+  commit_participant[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_tm:commit_participant[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  dirty[Arg0, Arg1, Out] :- mnesia_tm:dirty[Arg0, Arg1, Out].
+
+  display_info[Arg0, Arg1, Out] :- mnesia_tm:display_info[Arg0, Arg1, Out].
+
+  do_snmp[Arg0, Arg1, Out] :- mnesia_tm:do_snmp[Arg0, Arg1, Out].
+
+  do_update_op[Arg0, Arg1, Arg2, Out] :- mnesia_tm:do_update_op[Arg0, Arg1, Arg2, Out].
+
+  fixtable[Arg0, Arg1, Arg2, Out] :- mnesia_tm:fixtable[Arg0, Arg1, Arg2, Out].
+
+  get_info[Arg0, Out] :- mnesia_tm:get_info[Arg0, Out].
+
+  get_transactions[Out] :- mnesia_tm:get_transactions[Out].
+
+  get_transactions_count[Out] :- mnesia_tm:get_transactions_count[Out].
+
+  info[Arg0, Out] :- mnesia_tm:info[Arg0, Out].
+
+  init[Arg0, Out] :- mnesia_tm:init[Arg0, Out].
+
+  mnesia_down[Arg0, Out] :- mnesia_tm:mnesia_down[Arg0, Out].
+
+  new_cr_format[Arg0, Out] :- mnesia_tm:new_cr_format[Arg0, Out].
+
+  non_transaction[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_tm:non_transaction[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  prepare_checkpoint[Arg0, Out] :- mnesia_tm:prepare_checkpoint[Arg0, Out].
+
+  prepare_checkpoint[Arg0, Arg1, Out] :- mnesia_tm:prepare_checkpoint[Arg0, Arg1, Out].
+
+  prepare_snmp[Arg0, Arg1, Arg2, Out] :- mnesia_tm:prepare_snmp[Arg0, Arg1, Arg2, Out].
+
+  put_activity_id[Arg0, Out] :- mnesia_tm:put_activity_id[Arg0, Out].
+
+  put_activity_id[Arg0, Arg1, Out] :- mnesia_tm:put_activity_id[Arg0, Arg1, Out].
+
+  start[Out] :- mnesia_tm:start[Out].
+
+  sync[Out] :- mnesia_tm:sync[Out].
+
+  system_code_change[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_tm:system_code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  system_continue[Arg0, Arg1, Arg2, Out] :- mnesia_tm:system_continue[Arg0, Arg1, Arg2, Out].
+
+  system_terminate[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_tm:system_terminate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  transaction[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- mnesia_tm:transaction[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  unblock_tab[Arg0, Out] :- mnesia_tm:unblock_tab[Arg0, Out].
+
+}.

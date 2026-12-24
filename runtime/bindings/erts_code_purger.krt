@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erts_code_purger] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erts_code_purger, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    finish_after_on_load[_, _, _].
+    pending_purge_lambda[_, _, _, _].
+    purge[_, _].
+    soft_purge[_, _].
+    start[_].
+    wait_for_request[_].
+  }.
+
+  finish_after_on_load[Arg0, Arg1, Out] :- erts_code_purger:finish_after_on_load[Arg0, Arg1, Out].
+
+  pending_purge_lambda[Arg0, Arg1, Arg2, Out] :- erts_code_purger:pending_purge_lambda[Arg0, Arg1, Arg2, Out].
+
+  purge[Arg0, Out] :- erts_code_purger:purge[Arg0, Out].
+
+  soft_purge[Arg0, Out] :- erts_code_purger:soft_purge[Arg0, Out].
+
+  start[Out] :- erts_code_purger:start[Out].
+
+  wait_for_request[Out] :- erts_code_purger:wait_for_request[Out].
+
+}.

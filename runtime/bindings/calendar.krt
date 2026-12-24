@@ -1,0 +1,105 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[calendar] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[calendar, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    date_to_gregorian_days[_, _].
+    date_to_gregorian_days[_, _, _, _].
+    datetime_to_gregorian_seconds[_, _].
+    day_of_the_week[_, _].
+    day_of_the_week[_, _, _, _].
+    gregorian_days_to_date[_, _].
+    gregorian_seconds_to_datetime[_, _].
+    is_leap_year[_, _].
+    iso_week_number[_].
+    iso_week_number[_, _].
+    last_day_of_the_month[_, _, _].
+    local_time[_].
+    local_time_to_universal_time[_, _].
+    local_time_to_universal_time[_, _, _].
+    local_time_to_universal_time_dst[_, _].
+    now_to_datetime[_, _].
+    now_to_local_time[_, _].
+    now_to_universal_time[_, _].
+    rfc3339_to_system_time[_, _].
+    rfc3339_to_system_time[_, _, _].
+    seconds_to_daystime[_, _].
+    seconds_to_time[_, _].
+    system_time_to_local_time[_, _, _].
+    system_time_to_rfc3339[_, _].
+    system_time_to_rfc3339[_, _, _].
+    system_time_to_universal_time[_, _, _].
+    time_difference[_, _, _].
+    time_to_seconds[_, _].
+    universal_time[_].
+    universal_time_to_local_time[_, _].
+    valid_date[_, _].
+    valid_date[_, _, _, _].
+  }.
+
+  date_to_gregorian_days[Arg0, Out] :- calendar:date_to_gregorian_days[Arg0, Out].
+
+  date_to_gregorian_days[Arg0, Arg1, Arg2, Out] :- calendar:date_to_gregorian_days[Arg0, Arg1, Arg2, Out].
+
+  datetime_to_gregorian_seconds[Arg0, Out] :- calendar:datetime_to_gregorian_seconds[Arg0, Out].
+
+  day_of_the_week[Arg0, Out] :- calendar:day_of_the_week[Arg0, Out].
+
+  day_of_the_week[Arg0, Arg1, Arg2, Out] :- calendar:day_of_the_week[Arg0, Arg1, Arg2, Out].
+
+  gregorian_days_to_date[Arg0, Out] :- calendar:gregorian_days_to_date[Arg0, Out].
+
+  gregorian_seconds_to_datetime[Arg0, Out] :- calendar:gregorian_seconds_to_datetime[Arg0, Out].
+
+  is_leap_year[Arg0, Out] :- calendar:is_leap_year[Arg0, Out].
+
+  iso_week_number[Out] :- calendar:iso_week_number[Out].
+
+  iso_week_number[Arg0, Out] :- calendar:iso_week_number[Arg0, Out].
+
+  last_day_of_the_month[Arg0, Arg1, Out] :- calendar:last_day_of_the_month[Arg0, Arg1, Out].
+
+  local_time[Out] :- calendar:local_time[Out].
+
+  local_time_to_universal_time[Arg0, Out] :- calendar:local_time_to_universal_time[Arg0, Out].
+
+  local_time_to_universal_time[Arg0, Arg1, Out] :- calendar:local_time_to_universal_time[Arg0, Arg1, Out].
+
+  local_time_to_universal_time_dst[Arg0, Out] :- calendar:local_time_to_universal_time_dst[Arg0, Out].
+
+  now_to_datetime[Arg0, Out] :- calendar:now_to_datetime[Arg0, Out].
+
+  now_to_local_time[Arg0, Out] :- calendar:now_to_local_time[Arg0, Out].
+
+  now_to_universal_time[Arg0, Out] :- calendar:now_to_universal_time[Arg0, Out].
+
+  rfc3339_to_system_time[Arg0, Out] :- calendar:rfc3339_to_system_time[Arg0, Out].
+
+  rfc3339_to_system_time[Arg0, Arg1, Out] :- calendar:rfc3339_to_system_time[Arg0, Arg1, Out].
+
+  seconds_to_daystime[Arg0, Out] :- calendar:seconds_to_daystime[Arg0, Out].
+
+  seconds_to_time[Arg0, Out] :- calendar:seconds_to_time[Arg0, Out].
+
+  system_time_to_local_time[Arg0, Arg1, Out] :- calendar:system_time_to_local_time[Arg0, Arg1, Out].
+
+  system_time_to_rfc3339[Arg0, Out] :- calendar:system_time_to_rfc3339[Arg0, Out].
+
+  system_time_to_rfc3339[Arg0, Arg1, Out] :- calendar:system_time_to_rfc3339[Arg0, Arg1, Out].
+
+  system_time_to_universal_time[Arg0, Arg1, Out] :- calendar:system_time_to_universal_time[Arg0, Arg1, Out].
+
+  time_difference[Arg0, Arg1, Out] :- calendar:time_difference[Arg0, Arg1, Out].
+
+  time_to_seconds[Arg0, Out] :- calendar:time_to_seconds[Arg0, Out].
+
+  universal_time[Out] :- calendar:universal_time[Out].
+
+  universal_time_to_local_time[Arg0, Out] :- calendar:universal_time_to_local_time[Arg0, Out].
+
+  valid_date[Arg0, Out] :- calendar:valid_date[Arg0, Out].
+
+  valid_date[Arg0, Arg1, Arg2, Out] :- calendar:valid_date[Arg0, Arg1, Arg2, Out].
+
+}.

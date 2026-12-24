@@ -1,0 +1,264 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_schema] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_schema, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    add_backend_type[_, _, _].
+    add_index_plugin[_, _, _, _].
+    add_snmp[_, _, _].
+    add_table_copy[_, _, _, _].
+    add_table_index[_, _, _].
+    arrange_restore[_, _, _, _].
+    attr_tab_to_pos[_, _, _].
+    attr_to_pos[_, _, _].
+    backend_types[_].
+    change_table_access_mode[_, _, _].
+    change_table_copy_type[_, _, _, _].
+    change_table_frag[_, _, _].
+    change_table_load_order[_, _, _].
+    change_table_majority[_, _, _].
+    check_duplicates[_, _, _].
+    check_keys[_, _, _, _].
+    create_table[_, _].
+    cs2list[_, _].
+    del_snmp[_, _].
+    del_table_copy[_, _, _].
+    del_table_index[_, _, _].
+    delete_backend_type[_, _].
+    delete_cstruct[_, _, _].
+    delete_index_plugin[_, _].
+    delete_schema[_, _].
+    delete_schema2[_].
+    delete_table[_, _].
+    delete_table_property[_, _, _].
+    do_add_backend_type[_, _, _].
+    do_add_index_plugin[_, _, _, _].
+    do_change_table_copy_type[_, _, _, _].
+    do_create_table[_, _].
+    do_delete_backend_type[_, _].
+    do_delete_index_plugin[_, _].
+    do_delete_table[_, _].
+    do_delete_table_property[_, _, _].
+    do_read_table_property[_, _, _].
+    do_write_table_property[_, _, _].
+    dump_tables[_, _].
+    ensure_active[_, _].
+    ensure_no_schema[_, _].
+    get_create_list[_, _].
+    get_initial_schema[_, _, _, _].
+    get_table_properties[_, _].
+    get_tid_ts_and_lock[_, _, _].
+    incr_version[_, _].
+    index_plugins[_].
+    info[_].
+    info[_, _].
+    init[_, _].
+    init_backends[_].
+    insert_cstruct[_, _, _, _].
+    insert_schema_ops[_, _, _].
+    is_remote_member[_, _].
+    list2cs[_, _].
+    list2cs[_, _, _].
+    lock_schema[_].
+    make_create_table[_, _].
+    make_delete_table[_, _, _].
+    merge_schema[_].
+    merge_schema[_, _].
+    move_table[_, _, _, _].
+    normalize_cs[_, _, _].
+    opt_create_dir[_, _, _].
+    pick[_, _, _, _, _].
+    prepare_commit[_, _, _, _].
+    purge_dir[_, _, _].
+    purge_tmp_files[_].
+    ram_delete_table[_, _, _].
+    read_cstructs_from_disc[_].
+    read_nodes[_].
+    remote_read_schema[_].
+    restore[_, _].
+    restore[_, _, _].
+    restore[_, _, _, _].
+    schema_coordinator[_, _, _, _].
+    schema_transaction[_, _].
+    set_where_to_read[_, _, _, _].
+    transform_table[_, _, _, _, _].
+    undo_prepare_commit[_, _, _].
+    unlock_schema[_].
+    verify[_, _, _, _].
+    version[_].
+    vsn_cs2list[_, _].
+    write_table_property[_, _, _].
+  }.
+
+  add_backend_type[Arg0, Arg1, Out] :- mnesia_schema:add_backend_type[Arg0, Arg1, Out].
+
+  add_index_plugin[Arg0, Arg1, Arg2, Out] :- mnesia_schema:add_index_plugin[Arg0, Arg1, Arg2, Out].
+
+  add_snmp[Arg0, Arg1, Out] :- mnesia_schema:add_snmp[Arg0, Arg1, Out].
+
+  add_table_copy[Arg0, Arg1, Arg2, Out] :- mnesia_schema:add_table_copy[Arg0, Arg1, Arg2, Out].
+
+  add_table_index[Arg0, Arg1, Out] :- mnesia_schema:add_table_index[Arg0, Arg1, Out].
+
+  arrange_restore[Arg0, Arg1, Arg2, Out] :- mnesia_schema:arrange_restore[Arg0, Arg1, Arg2, Out].
+
+  attr_tab_to_pos[Arg0, Arg1, Out] :- mnesia_schema:attr_tab_to_pos[Arg0, Arg1, Out].
+
+  attr_to_pos[Arg0, Arg1, Out] :- mnesia_schema:attr_to_pos[Arg0, Arg1, Out].
+
+  backend_types[Out] :- mnesia_schema:backend_types[Out].
+
+  change_table_access_mode[Arg0, Arg1, Out] :- mnesia_schema:change_table_access_mode[Arg0, Arg1, Out].
+
+  change_table_copy_type[Arg0, Arg1, Arg2, Out] :- mnesia_schema:change_table_copy_type[Arg0, Arg1, Arg2, Out].
+
+  change_table_frag[Arg0, Arg1, Out] :- mnesia_schema:change_table_frag[Arg0, Arg1, Out].
+
+  change_table_load_order[Arg0, Arg1, Out] :- mnesia_schema:change_table_load_order[Arg0, Arg1, Out].
+
+  change_table_majority[Arg0, Arg1, Out] :- mnesia_schema:change_table_majority[Arg0, Arg1, Out].
+
+  check_duplicates[Arg0, Arg1, Out] :- mnesia_schema:check_duplicates[Arg0, Arg1, Out].
+
+  check_keys[Arg0, Arg1, Arg2, Out] :- mnesia_schema:check_keys[Arg0, Arg1, Arg2, Out].
+
+  create_table[Arg0, Out] :- mnesia_schema:create_table[Arg0, Out].
+
+  cs2list[Arg0, Out] :- mnesia_schema:cs2list[Arg0, Out].
+
+  del_snmp[Arg0, Out] :- mnesia_schema:del_snmp[Arg0, Out].
+
+  del_table_copy[Arg0, Arg1, Out] :- mnesia_schema:del_table_copy[Arg0, Arg1, Out].
+
+  del_table_index[Arg0, Arg1, Out] :- mnesia_schema:del_table_index[Arg0, Arg1, Out].
+
+  delete_backend_type[Arg0, Out] :- mnesia_schema:delete_backend_type[Arg0, Out].
+
+  delete_cstruct[Arg0, Arg1, Out] :- mnesia_schema:delete_cstruct[Arg0, Arg1, Out].
+
+  delete_index_plugin[Arg0, Out] :- mnesia_schema:delete_index_plugin[Arg0, Out].
+
+  delete_schema[Arg0, Out] :- mnesia_schema:delete_schema[Arg0, Out].
+
+  delete_schema2[Out] :- mnesia_schema:delete_schema2[Out].
+
+  delete_table[Arg0, Out] :- mnesia_schema:delete_table[Arg0, Out].
+
+  delete_table_property[Arg0, Arg1, Out] :- mnesia_schema:delete_table_property[Arg0, Arg1, Out].
+
+  do_add_backend_type[Arg0, Arg1, Out] :- mnesia_schema:do_add_backend_type[Arg0, Arg1, Out].
+
+  do_add_index_plugin[Arg0, Arg1, Arg2, Out] :- mnesia_schema:do_add_index_plugin[Arg0, Arg1, Arg2, Out].
+
+  do_change_table_copy_type[Arg0, Arg1, Arg2, Out] :- mnesia_schema:do_change_table_copy_type[Arg0, Arg1, Arg2, Out].
+
+  do_create_table[Arg0, Out] :- mnesia_schema:do_create_table[Arg0, Out].
+
+  do_delete_backend_type[Arg0, Out] :- mnesia_schema:do_delete_backend_type[Arg0, Out].
+
+  do_delete_index_plugin[Arg0, Out] :- mnesia_schema:do_delete_index_plugin[Arg0, Out].
+
+  do_delete_table[Arg0, Out] :- mnesia_schema:do_delete_table[Arg0, Out].
+
+  do_delete_table_property[Arg0, Arg1, Out] :- mnesia_schema:do_delete_table_property[Arg0, Arg1, Out].
+
+  do_read_table_property[Arg0, Arg1, Out] :- mnesia_schema:do_read_table_property[Arg0, Arg1, Out].
+
+  do_write_table_property[Arg0, Arg1, Out] :- mnesia_schema:do_write_table_property[Arg0, Arg1, Out].
+
+  dump_tables[Arg0, Out] :- mnesia_schema:dump_tables[Arg0, Out].
+
+  ensure_active[Arg0, Out] :- mnesia_schema:ensure_active[Arg0, Out].
+
+  ensure_no_schema[Arg0, Out] :- mnesia_schema:ensure_no_schema[Arg0, Out].
+
+  get_create_list[Arg0, Out] :- mnesia_schema:get_create_list[Arg0, Out].
+
+  get_initial_schema[Arg0, Arg1, Arg2, Out] :- mnesia_schema:get_initial_schema[Arg0, Arg1, Arg2, Out].
+
+  get_table_properties[Arg0, Out] :- mnesia_schema:get_table_properties[Arg0, Out].
+
+  get_tid_ts_and_lock[Arg0, Arg1, Out] :- mnesia_schema:get_tid_ts_and_lock[Arg0, Arg1, Out].
+
+  incr_version[Arg0, Out] :- mnesia_schema:incr_version[Arg0, Out].
+
+  index_plugins[Out] :- mnesia_schema:index_plugins[Out].
+
+  info[Out] :- mnesia_schema:info[Out].
+
+  info[Arg0, Out] :- mnesia_schema:info[Arg0, Out].
+
+  init[Arg0, Out] :- mnesia_schema:init[Arg0, Out].
+
+  init_backends[Out] :- mnesia_schema:init_backends[Out].
+
+  insert_cstruct[Arg0, Arg1, Arg2, Out] :- mnesia_schema:insert_cstruct[Arg0, Arg1, Arg2, Out].
+
+  insert_schema_ops[Arg0, Arg1, Out] :- mnesia_schema:insert_schema_ops[Arg0, Arg1, Out].
+
+  is_remote_member[Arg0, Out] :- mnesia_schema:is_remote_member[Arg0, Out].
+
+  list2cs[Arg0, Out] :- mnesia_schema:list2cs[Arg0, Out].
+
+  list2cs[Arg0, Arg1, Out] :- mnesia_schema:list2cs[Arg0, Arg1, Out].
+
+  lock_schema[Out] :- mnesia_schema:lock_schema[Out].
+
+  make_create_table[Arg0, Out] :- mnesia_schema:make_create_table[Arg0, Out].
+
+  make_delete_table[Arg0, Arg1, Out] :- mnesia_schema:make_delete_table[Arg0, Arg1, Out].
+
+  merge_schema[Out] :- mnesia_schema:merge_schema[Out].
+
+  merge_schema[Arg0, Out] :- mnesia_schema:merge_schema[Arg0, Out].
+
+  move_table[Arg0, Arg1, Arg2, Out] :- mnesia_schema:move_table[Arg0, Arg1, Arg2, Out].
+
+  normalize_cs[Arg0, Arg1, Out] :- mnesia_schema:normalize_cs[Arg0, Arg1, Out].
+
+  opt_create_dir[Arg0, Arg1, Out] :- mnesia_schema:opt_create_dir[Arg0, Arg1, Out].
+
+  pick[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_schema:pick[Arg0, Arg1, Arg2, Arg3, Out].
+
+  prepare_commit[Arg0, Arg1, Arg2, Out] :- mnesia_schema:prepare_commit[Arg0, Arg1, Arg2, Out].
+
+  purge_dir[Arg0, Arg1, Out] :- mnesia_schema:purge_dir[Arg0, Arg1, Out].
+
+  purge_tmp_files[Out] :- mnesia_schema:purge_tmp_files[Out].
+
+  ram_delete_table[Arg0, Arg1, Out] :- mnesia_schema:ram_delete_table[Arg0, Arg1, Out].
+
+  read_cstructs_from_disc[Out] :- mnesia_schema:read_cstructs_from_disc[Out].
+
+  read_nodes[Out] :- mnesia_schema:read_nodes[Out].
+
+  remote_read_schema[Out] :- mnesia_schema:remote_read_schema[Out].
+
+  restore[Arg0, Out] :- mnesia_schema:restore[Arg0, Out].
+
+  restore[Arg0, Arg1, Out] :- mnesia_schema:restore[Arg0, Arg1, Out].
+
+  restore[Arg0, Arg1, Arg2, Out] :- mnesia_schema:restore[Arg0, Arg1, Arg2, Out].
+
+  schema_coordinator[Arg0, Arg1, Arg2, Out] :- mnesia_schema:schema_coordinator[Arg0, Arg1, Arg2, Out].
+
+  schema_transaction[Arg0, Out] :- mnesia_schema:schema_transaction[Arg0, Out].
+
+  set_where_to_read[Arg0, Arg1, Arg2, Out] :- mnesia_schema:set_where_to_read[Arg0, Arg1, Arg2, Out].
+
+  transform_table[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_schema:transform_table[Arg0, Arg1, Arg2, Arg3, Out].
+
+  undo_prepare_commit[Arg0, Arg1, Out] :- mnesia_schema:undo_prepare_commit[Arg0, Arg1, Out].
+
+  unlock_schema[Out] :- mnesia_schema:unlock_schema[Out].
+
+  verify[Arg0, Arg1, Arg2, Out] :- mnesia_schema:verify[Arg0, Arg1, Arg2, Out].
+
+  version[Out] :- mnesia_schema:version[Out].
+
+  vsn_cs2list[Arg0, Out] :- mnesia_schema:vsn_cs2list[Arg0, Out].
+
+  write_table_property[Arg0, Arg1, Out] :- mnesia_schema:write_table_property[Arg0, Arg1, Out].
+
+}.

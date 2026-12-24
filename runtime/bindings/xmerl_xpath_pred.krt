@@ -1,0 +1,108 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_xpath_pred] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_xpath_pred, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    boolean[_, _].
+    boolean[_, _, _].
+    ceiling[_, _, _].
+    concat[_, _, _].
+    contains[_, _, _].
+    core_function[_, _].
+    count[_, _, _].
+    eval[_, _, _].
+    floor[_, _, _].
+    fn_false[_, _, _].
+    fn_not[_, _, _].
+    fn_true[_, _, _].
+    id[_, _, _].
+    lang[_, _, _].
+    last[_, _, _].
+    'local-name'[_, _, _].
+    name[_, _, _].
+    'namespace-uri'[_, _, _].
+    nodeset[_, _].
+    'normalize-space'[_, _, _].
+    number[_, _].
+    number[_, _, _].
+    position[_, _, _].
+    round[_, _, _].
+    'starts-with'[_, _, _].
+    string[_, _].
+    string[_, _, _].
+    'string-length'[_, _, _].
+    substring[_, _, _].
+    'substring-after'[_, _, _].
+    'substring-before'[_, _, _].
+    sum[_, _, _].
+    translate[_, _, _].
+  }.
+
+  boolean[Arg0, Out] :- xmerl_xpath_pred:boolean[Arg0, Out].
+
+  boolean[Arg0, Arg1, Out] :- xmerl_xpath_pred:boolean[Arg0, Arg1, Out].
+
+  ceiling[Arg0, Arg1, Out] :- xmerl_xpath_pred:ceiling[Arg0, Arg1, Out].
+
+  concat[Arg0, Arg1, Out] :- xmerl_xpath_pred:concat[Arg0, Arg1, Out].
+
+  contains[Arg0, Arg1, Out] :- xmerl_xpath_pred:contains[Arg0, Arg1, Out].
+
+  core_function[Arg0, Out] :- xmerl_xpath_pred:core_function[Arg0, Out].
+
+  count[Arg0, Arg1, Out] :- xmerl_xpath_pred:count[Arg0, Arg1, Out].
+
+  eval[Arg0, Arg1, Out] :- xmerl_xpath_pred:eval[Arg0, Arg1, Out].
+
+  floor[Arg0, Arg1, Out] :- xmerl_xpath_pred:floor[Arg0, Arg1, Out].
+
+  fn_false[Arg0, Arg1, Out] :- xmerl_xpath_pred:fn_false[Arg0, Arg1, Out].
+
+  fn_not[Arg0, Arg1, Out] :- xmerl_xpath_pred:fn_not[Arg0, Arg1, Out].
+
+  fn_true[Arg0, Arg1, Out] :- xmerl_xpath_pred:fn_true[Arg0, Arg1, Out].
+
+  id[Arg0, Arg1, Out] :- xmerl_xpath_pred:id[Arg0, Arg1, Out].
+
+  lang[Arg0, Arg1, Out] :- xmerl_xpath_pred:lang[Arg0, Arg1, Out].
+
+  last[Arg0, Arg1, Out] :- xmerl_xpath_pred:last[Arg0, Arg1, Out].
+
+  'local-name'[Arg0, Arg1, Out] :- xmerl_xpath_pred:'local-name'[Arg0, Arg1, Out].
+
+  name[Arg0, Arg1, Out] :- xmerl_xpath_pred:name[Arg0, Arg1, Out].
+
+  'namespace-uri'[Arg0, Arg1, Out] :- xmerl_xpath_pred:'namespace-uri'[Arg0, Arg1, Out].
+
+  nodeset[Arg0, Out] :- xmerl_xpath_pred:nodeset[Arg0, Out].
+
+  'normalize-space'[Arg0, Arg1, Out] :- xmerl_xpath_pred:'normalize-space'[Arg0, Arg1, Out].
+
+  number[Arg0, Out] :- xmerl_xpath_pred:number[Arg0, Out].
+
+  number[Arg0, Arg1, Out] :- xmerl_xpath_pred:number[Arg0, Arg1, Out].
+
+  position[Arg0, Arg1, Out] :- xmerl_xpath_pred:position[Arg0, Arg1, Out].
+
+  round[Arg0, Arg1, Out] :- xmerl_xpath_pred:round[Arg0, Arg1, Out].
+
+  'starts-with'[Arg0, Arg1, Out] :- xmerl_xpath_pred:'starts-with'[Arg0, Arg1, Out].
+
+  string[Arg0, Out] :- xmerl_xpath_pred:string[Arg0, Out].
+
+  string[Arg0, Arg1, Out] :- xmerl_xpath_pred:string[Arg0, Arg1, Out].
+
+  'string-length'[Arg0, Arg1, Out] :- xmerl_xpath_pred:'string-length'[Arg0, Arg1, Out].
+
+  substring[Arg0, Arg1, Out] :- xmerl_xpath_pred:substring[Arg0, Arg1, Out].
+
+  'substring-after'[Arg0, Arg1, Out] :- xmerl_xpath_pred:'substring-after'[Arg0, Arg1, Out].
+
+  'substring-before'[Arg0, Arg1, Out] :- xmerl_xpath_pred:'substring-before'[Arg0, Arg1, Out].
+
+  sum[Arg0, Arg1, Out] :- xmerl_xpath_pred:sum[Arg0, Arg1, Out].
+
+  translate[Arg0, Arg1, Out] :- xmerl_xpath_pred:translate[Arg0, Arg1, Out].
+
+}.

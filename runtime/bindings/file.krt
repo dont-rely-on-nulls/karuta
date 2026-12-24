@@ -1,0 +1,216 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[file] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[file, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    advise[_, _, _, _, _].
+    allocate[_, _, _, _].
+    altname[_, _].
+    change_group[_, _, _].
+    change_mode[_, _, _].
+    change_owner[_, _, _].
+    change_owner[_, _, _, _].
+    change_time[_, _, _].
+    change_time[_, _, _, _].
+    close[_, _].
+    consult[_, _].
+    copy[_, _, _].
+    copy[_, _, _, _].
+    copy_opened[_, _, _, _].
+    datasync[_, _].
+    del_dir[_, _].
+    del_dir_r[_, _].
+    delete[_, _].
+    delete[_, _, _].
+    eval[_, _].
+    eval[_, _, _].
+    format_error[_, _].
+    get_cwd[_].
+    get_cwd[_, _].
+    ipread_s32bu_p32bu[_, _, _, _].
+    ipread_s32bu_p32bu_int[_, _, _, _].
+    list_dir[_, _].
+    list_dir_all[_, _].
+    make_dir[_, _].
+    make_link[_, _, _].
+    make_symlink[_, _, _].
+    native_name_encoding[_].
+    open[_, _, _].
+    path_consult[_, _, _].
+    path_eval[_, _, _].
+    path_eval[_, _, _, _].
+    path_open[_, _, _, _].
+    path_script[_, _, _].
+    path_script[_, _, _, _].
+    position[_, _, _].
+    pread[_, _, _].
+    pread[_, _, _, _].
+    pwrite[_, _, _].
+    pwrite[_, _, _, _].
+    raw_read_file_info[_, _].
+    raw_write_file_info[_, _, _].
+    read[_, _, _].
+    read_file[_, _].
+    read_file[_, _, _].
+    read_file_info[_, _].
+    read_file_info[_, _, _].
+    read_line[_, _].
+    read_link[_, _].
+    read_link_all[_, _].
+    read_link_info[_, _].
+    read_link_info[_, _, _].
+    rename[_, _, _].
+    script[_, _].
+    script[_, _, _].
+    sendfile[_, _, _].
+    sendfile[_, _, _, _, _, _].
+    set_cwd[_, _].
+    sync[_, _].
+    truncate[_, _].
+    write[_, _, _].
+    write_file[_, _, _].
+    write_file[_, _, _, _].
+    write_file_info[_, _, _].
+    write_file_info[_, _, _, _].
+  }.
+
+  advise[Arg0, Arg1, Arg2, Arg3, Out] :- file:advise[Arg0, Arg1, Arg2, Arg3, Out].
+
+  allocate[Arg0, Arg1, Arg2, Out] :- file:allocate[Arg0, Arg1, Arg2, Out].
+
+  altname[Arg0, Out] :- file:altname[Arg0, Out].
+
+  change_group[Arg0, Arg1, Out] :- file:change_group[Arg0, Arg1, Out].
+
+  change_mode[Arg0, Arg1, Out] :- file:change_mode[Arg0, Arg1, Out].
+
+  change_owner[Arg0, Arg1, Out] :- file:change_owner[Arg0, Arg1, Out].
+
+  change_owner[Arg0, Arg1, Arg2, Out] :- file:change_owner[Arg0, Arg1, Arg2, Out].
+
+  change_time[Arg0, Arg1, Out] :- file:change_time[Arg0, Arg1, Out].
+
+  change_time[Arg0, Arg1, Arg2, Out] :- file:change_time[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- file:close[Arg0, Out].
+
+  consult[Arg0, Out] :- file:consult[Arg0, Out].
+
+  copy[Arg0, Arg1, Out] :- file:copy[Arg0, Arg1, Out].
+
+  copy[Arg0, Arg1, Arg2, Out] :- file:copy[Arg0, Arg1, Arg2, Out].
+
+  copy_opened[Arg0, Arg1, Arg2, Out] :- file:copy_opened[Arg0, Arg1, Arg2, Out].
+
+  datasync[Arg0, Out] :- file:datasync[Arg0, Out].
+
+  del_dir[Arg0, Out] :- file:del_dir[Arg0, Out].
+
+  del_dir_r[Arg0, Out] :- file:del_dir_r[Arg0, Out].
+
+  delete[Arg0, Out] :- file:delete[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- file:delete[Arg0, Arg1, Out].
+
+  eval[Arg0, Out] :- file:eval[Arg0, Out].
+
+  eval[Arg0, Arg1, Out] :- file:eval[Arg0, Arg1, Out].
+
+  format_error[Arg0, Out] :- file:format_error[Arg0, Out].
+
+  get_cwd[Out] :- file:get_cwd[Out].
+
+  get_cwd[Arg0, Out] :- file:get_cwd[Arg0, Out].
+
+  ipread_s32bu_p32bu[Arg0, Arg1, Arg2, Out] :- file:ipread_s32bu_p32bu[Arg0, Arg1, Arg2, Out].
+
+  ipread_s32bu_p32bu_int[Arg0, Arg1, Arg2, Out] :- file:ipread_s32bu_p32bu_int[Arg0, Arg1, Arg2, Out].
+
+  list_dir[Arg0, Out] :- file:list_dir[Arg0, Out].
+
+  list_dir_all[Arg0, Out] :- file:list_dir_all[Arg0, Out].
+
+  make_dir[Arg0, Out] :- file:make_dir[Arg0, Out].
+
+  make_link[Arg0, Arg1, Out] :- file:make_link[Arg0, Arg1, Out].
+
+  make_symlink[Arg0, Arg1, Out] :- file:make_symlink[Arg0, Arg1, Out].
+
+  native_name_encoding[Out] :- file:native_name_encoding[Out].
+
+  open[Arg0, Arg1, Out] :- file:open[Arg0, Arg1, Out].
+
+  path_consult[Arg0, Arg1, Out] :- file:path_consult[Arg0, Arg1, Out].
+
+  path_eval[Arg0, Arg1, Out] :- file:path_eval[Arg0, Arg1, Out].
+
+  path_eval[Arg0, Arg1, Arg2, Out] :- file:path_eval[Arg0, Arg1, Arg2, Out].
+
+  path_open[Arg0, Arg1, Arg2, Out] :- file:path_open[Arg0, Arg1, Arg2, Out].
+
+  path_script[Arg0, Arg1, Out] :- file:path_script[Arg0, Arg1, Out].
+
+  path_script[Arg0, Arg1, Arg2, Out] :- file:path_script[Arg0, Arg1, Arg2, Out].
+
+  position[Arg0, Arg1, Out] :- file:position[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Out] :- file:pread[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Arg2, Out] :- file:pread[Arg0, Arg1, Arg2, Out].
+
+  pwrite[Arg0, Arg1, Out] :- file:pwrite[Arg0, Arg1, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Out] :- file:pwrite[Arg0, Arg1, Arg2, Out].
+
+  raw_read_file_info[Arg0, Out] :- file:raw_read_file_info[Arg0, Out].
+
+  raw_write_file_info[Arg0, Arg1, Out] :- file:raw_write_file_info[Arg0, Arg1, Out].
+
+  read[Arg0, Arg1, Out] :- file:read[Arg0, Arg1, Out].
+
+  read_file[Arg0, Out] :- file:read_file[Arg0, Out].
+
+  read_file[Arg0, Arg1, Out] :- file:read_file[Arg0, Arg1, Out].
+
+  read_file_info[Arg0, Out] :- file:read_file_info[Arg0, Out].
+
+  read_file_info[Arg0, Arg1, Out] :- file:read_file_info[Arg0, Arg1, Out].
+
+  read_line[Arg0, Out] :- file:read_line[Arg0, Out].
+
+  read_link[Arg0, Out] :- file:read_link[Arg0, Out].
+
+  read_link_all[Arg0, Out] :- file:read_link_all[Arg0, Out].
+
+  read_link_info[Arg0, Out] :- file:read_link_info[Arg0, Out].
+
+  read_link_info[Arg0, Arg1, Out] :- file:read_link_info[Arg0, Arg1, Out].
+
+  rename[Arg0, Arg1, Out] :- file:rename[Arg0, Arg1, Out].
+
+  script[Arg0, Out] :- file:script[Arg0, Out].
+
+  script[Arg0, Arg1, Out] :- file:script[Arg0, Arg1, Out].
+
+  sendfile[Arg0, Arg1, Out] :- file:sendfile[Arg0, Arg1, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- file:sendfile[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  set_cwd[Arg0, Out] :- file:set_cwd[Arg0, Out].
+
+  sync[Arg0, Out] :- file:sync[Arg0, Out].
+
+  truncate[Arg0, Out] :- file:truncate[Arg0, Out].
+
+  write[Arg0, Arg1, Out] :- file:write[Arg0, Arg1, Out].
+
+  write_file[Arg0, Arg1, Out] :- file:write_file[Arg0, Arg1, Out].
+
+  write_file[Arg0, Arg1, Arg2, Out] :- file:write_file[Arg0, Arg1, Arg2, Out].
+
+  write_file_info[Arg0, Arg1, Out] :- file:write_file_info[Arg0, Arg1, Out].
+
+  write_file_info[Arg0, Arg1, Arg2, Out] :- file:write_file_info[Arg0, Arg1, Arg2, Out].
+
+}.

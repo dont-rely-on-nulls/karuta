@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_frag_hash] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_frag_hash, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    add_frag[_, _].
+    del_frag[_, _].
+    init_state[_, _, _].
+    key_to_frag_number[_, _, _].
+    match_spec_to_frag_numbers[_, _, _].
+  }.
+
+  add_frag[Arg0, Out] :- mnesia_frag_hash:add_frag[Arg0, Out].
+
+  del_frag[Arg0, Out] :- mnesia_frag_hash:del_frag[Arg0, Out].
+
+  init_state[Arg0, Arg1, Out] :- mnesia_frag_hash:init_state[Arg0, Arg1, Out].
+
+  key_to_frag_number[Arg0, Arg1, Out] :- mnesia_frag_hash:key_to_frag_number[Arg0, Arg1, Out].
+
+  match_spec_to_frag_numbers[Arg0, Arg1, Out] :- mnesia_frag_hash:match_spec_to_frag_numbers[Arg0, Arg1, Out].
+
+}.

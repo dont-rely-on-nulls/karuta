@@ -1,0 +1,66 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxWindowCreateEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxWindowCreateEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getClientData[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+  }.
+
+  getClientData[Arg0, Out] :- wxWindowCreateEvent:getClientData[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxWindowCreateEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxWindowCreateEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxWindowCreateEvent:getInt[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxWindowCreateEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxWindowCreateEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxWindowCreateEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxWindowCreateEvent:getTimestamp[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxWindowCreateEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxWindowCreateEvent:isCommandEvent[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxWindowCreateEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxWindowCreateEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxWindowCreateEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxWindowCreateEvent:setInt[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxWindowCreateEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxWindowCreateEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxWindowCreateEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxWindowCreateEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxWindowCreateEvent:stopPropagation[Arg0, Out].
+
+}.

@@ -1,0 +1,63 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_net_if_mt] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_net_if_mt, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    code_change[_, _, _, _].
+    filter_reset[_, _].
+    get_log_type[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_, _].
+    inform_response[_, _, _, _, _].
+    init[_, _].
+    note_store[_, _, _].
+    send_pdu[_, _, _, _, _, _, _].
+    send_pdu[_, _, _, _, _, _, _, _].
+    send_pdu[_, _, _, _, _, _, _, _, _].
+    set_log_type[_, _, _].
+    start_link[_, _, _].
+    stop[_, _].
+    terminate[_, _, _].
+    verbosity[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- snmpm_net_if_mt:code_change[Arg0, Arg1, Arg2, Out].
+
+  filter_reset[Arg0, Out] :- snmpm_net_if_mt:filter_reset[Arg0, Out].
+
+  get_log_type[Arg0, Out] :- snmpm_net_if_mt:get_log_type[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- snmpm_net_if_mt:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- snmpm_net_if_mt:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- snmpm_net_if_mt:handle_info[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- snmpm_net_if_mt:info[Arg0, Out].
+
+  inform_response[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_net_if_mt:inform_response[Arg0, Arg1, Arg2, Arg3, Out].
+
+  init[Arg0, Out] :- snmpm_net_if_mt:init[Arg0, Out].
+
+  note_store[Arg0, Arg1, Out] :- snmpm_net_if_mt:note_store[Arg0, Arg1, Out].
+
+  send_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm_net_if_mt:send_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  send_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpm_net_if_mt:send_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  send_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmpm_net_if_mt:send_pdu[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  set_log_type[Arg0, Arg1, Out] :- snmpm_net_if_mt:set_log_type[Arg0, Arg1, Out].
+
+  start_link[Arg0, Arg1, Out] :- snmpm_net_if_mt:start_link[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- snmpm_net_if_mt:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- snmpm_net_if_mt:terminate[Arg0, Arg1, Out].
+
+  verbosity[Arg0, Arg1, Out] :- snmpm_net_if_mt:verbosity[Arg0, Arg1, Out].
+
+}.

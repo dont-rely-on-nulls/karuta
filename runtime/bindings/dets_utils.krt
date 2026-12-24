@@ -1,0 +1,183 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dets_utils] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dets_utils, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    all_allocated[_, _].
+    all_allocated_as_list[_, _].
+    all_free[_, _].
+    alloc[_, _, _].
+    alloc_many[_, _, _, _, _].
+    bad_object[_, _, _].
+    cache_lookup[_, _, _, _, _].
+    cache_size[_, _].
+    cmp[_, _, _].
+    code_to_type[_, _].
+    corrupt[_, _, _].
+    corrupt_file[_, _, _].
+    corrupt_reason[_, _, _].
+    debug_mode[_].
+    disk_map_segment[_, _, _].
+    disk_map_segment_p[_, _, _].
+    empty_free_lists[_].
+    family[_, _].
+    file_error[_, _, _].
+    find_allocated[_, _, _, _, _].
+    find_next_allocated[_, _, _, _].
+    free[_, _, _, _].
+    fwrite[_, _, _, _].
+    get_freelists[_, _].
+    init_alloc[_, _].
+    init_disk_map[_, _].
+    ipread[_, _, _, _].
+    is_empty_cache[_, _].
+    list_to_tree[_, _].
+    log2[_, _].
+    make_zeros[_, _].
+    mkeysearch[_, _, _, _].
+    mkeysort[_, _, _].
+    msort[_, _].
+    new_cache[_, _].
+    open[_, _, _].
+    position[_, _, _].
+    position[_, _, _, _].
+    position_close[_, _, _, _].
+    pread[_, _, _].
+    pread[_, _, _, _, _].
+    pread_close[_, _, _, _, _].
+    pread_n[_, _, _, _].
+    pwrite[_, _, _].
+    pwrite[_, _, _, _].
+    read_4[_, _, _].
+    read_n[_, _, _].
+    rename[_, _, _].
+    reset_cache[_, _].
+    stop_disk_map[_].
+    sync[_, _].
+    tree_to_bin[_, _, _, _, _, _].
+    truncate[_, _, _].
+    truncate[_, _, _, _].
+    type_to_code[_, _].
+    vformat[_, _, _].
+    write[_, _, _].
+    write_file[_, _, _].
+  }.
+
+  all_allocated[Arg0, Out] :- dets_utils:all_allocated[Arg0, Out].
+
+  all_allocated_as_list[Arg0, Out] :- dets_utils:all_allocated_as_list[Arg0, Out].
+
+  all_free[Arg0, Out] :- dets_utils:all_free[Arg0, Out].
+
+  alloc[Arg0, Arg1, Out] :- dets_utils:alloc[Arg0, Arg1, Out].
+
+  alloc_many[Arg0, Arg1, Arg2, Arg3, Out] :- dets_utils:alloc_many[Arg0, Arg1, Arg2, Arg3, Out].
+
+  bad_object[Arg0, Arg1, Out] :- dets_utils:bad_object[Arg0, Arg1, Out].
+
+  cache_lookup[Arg0, Arg1, Arg2, Arg3, Out] :- dets_utils:cache_lookup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cache_size[Arg0, Out] :- dets_utils:cache_size[Arg0, Out].
+
+  cmp[Arg0, Arg1, Out] :- dets_utils:cmp[Arg0, Arg1, Out].
+
+  code_to_type[Arg0, Out] :- dets_utils:code_to_type[Arg0, Out].
+
+  corrupt[Arg0, Arg1, Out] :- dets_utils:corrupt[Arg0, Arg1, Out].
+
+  corrupt_file[Arg0, Arg1, Out] :- dets_utils:corrupt_file[Arg0, Arg1, Out].
+
+  corrupt_reason[Arg0, Arg1, Out] :- dets_utils:corrupt_reason[Arg0, Arg1, Out].
+
+  debug_mode[Out] :- dets_utils:debug_mode[Out].
+
+  disk_map_segment[Arg0, Arg1, Out] :- dets_utils:disk_map_segment[Arg0, Arg1, Out].
+
+  disk_map_segment_p[Arg0, Arg1, Out] :- dets_utils:disk_map_segment_p[Arg0, Arg1, Out].
+
+  empty_free_lists[Out] :- dets_utils:empty_free_lists[Out].
+
+  family[Arg0, Out] :- dets_utils:family[Arg0, Out].
+
+  file_error[Arg0, Arg1, Out] :- dets_utils:file_error[Arg0, Arg1, Out].
+
+  find_allocated[Arg0, Arg1, Arg2, Arg3, Out] :- dets_utils:find_allocated[Arg0, Arg1, Arg2, Arg3, Out].
+
+  find_next_allocated[Arg0, Arg1, Arg2, Out] :- dets_utils:find_next_allocated[Arg0, Arg1, Arg2, Out].
+
+  free[Arg0, Arg1, Arg2, Out] :- dets_utils:free[Arg0, Arg1, Arg2, Out].
+
+  fwrite[Arg0, Arg1, Arg2, Out] :- dets_utils:fwrite[Arg0, Arg1, Arg2, Out].
+
+  get_freelists[Arg0, Out] :- dets_utils:get_freelists[Arg0, Out].
+
+  init_alloc[Arg0, Out] :- dets_utils:init_alloc[Arg0, Out].
+
+  init_disk_map[Arg0, Out] :- dets_utils:init_disk_map[Arg0, Out].
+
+  ipread[Arg0, Arg1, Arg2, Out] :- dets_utils:ipread[Arg0, Arg1, Arg2, Out].
+
+  is_empty_cache[Arg0, Out] :- dets_utils:is_empty_cache[Arg0, Out].
+
+  list_to_tree[Arg0, Out] :- dets_utils:list_to_tree[Arg0, Out].
+
+  log2[Arg0, Out] :- dets_utils:log2[Arg0, Out].
+
+  make_zeros[Arg0, Out] :- dets_utils:make_zeros[Arg0, Out].
+
+  mkeysearch[Arg0, Arg1, Arg2, Out] :- dets_utils:mkeysearch[Arg0, Arg1, Arg2, Out].
+
+  mkeysort[Arg0, Arg1, Out] :- dets_utils:mkeysort[Arg0, Arg1, Out].
+
+  msort[Arg0, Out] :- dets_utils:msort[Arg0, Out].
+
+  new_cache[Arg0, Out] :- dets_utils:new_cache[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- dets_utils:open[Arg0, Arg1, Out].
+
+  position[Arg0, Arg1, Out] :- dets_utils:position[Arg0, Arg1, Out].
+
+  position[Arg0, Arg1, Arg2, Out] :- dets_utils:position[Arg0, Arg1, Arg2, Out].
+
+  position_close[Arg0, Arg1, Arg2, Out] :- dets_utils:position_close[Arg0, Arg1, Arg2, Out].
+
+  pread[Arg0, Arg1, Out] :- dets_utils:pread[Arg0, Arg1, Out].
+
+  pread[Arg0, Arg1, Arg2, Arg3, Out] :- dets_utils:pread[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pread_close[Arg0, Arg1, Arg2, Arg3, Out] :- dets_utils:pread_close[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pread_n[Arg0, Arg1, Arg2, Out] :- dets_utils:pread_n[Arg0, Arg1, Arg2, Out].
+
+  pwrite[Arg0, Arg1, Out] :- dets_utils:pwrite[Arg0, Arg1, Out].
+
+  pwrite[Arg0, Arg1, Arg2, Out] :- dets_utils:pwrite[Arg0, Arg1, Arg2, Out].
+
+  read_4[Arg0, Arg1, Out] :- dets_utils:read_4[Arg0, Arg1, Out].
+
+  read_n[Arg0, Arg1, Out] :- dets_utils:read_n[Arg0, Arg1, Out].
+
+  rename[Arg0, Arg1, Out] :- dets_utils:rename[Arg0, Arg1, Out].
+
+  reset_cache[Arg0, Out] :- dets_utils:reset_cache[Arg0, Out].
+
+  stop_disk_map[Out] :- dets_utils:stop_disk_map[Out].
+
+  sync[Arg0, Out] :- dets_utils:sync[Arg0, Out].
+
+  tree_to_bin[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- dets_utils:tree_to_bin[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  truncate[Arg0, Arg1, Out] :- dets_utils:truncate[Arg0, Arg1, Out].
+
+  truncate[Arg0, Arg1, Arg2, Out] :- dets_utils:truncate[Arg0, Arg1, Arg2, Out].
+
+  type_to_code[Arg0, Out] :- dets_utils:type_to_code[Arg0, Out].
+
+  vformat[Arg0, Arg1, Out] :- dets_utils:vformat[Arg0, Arg1, Out].
+
+  write[Arg0, Arg1, Out] :- dets_utils:write[Arg0, Arg1, Out].
+
+  write_file[Arg0, Arg1, Out] :- dets_utils:write_file[Arg0, Arg1, Out].
+
+}.

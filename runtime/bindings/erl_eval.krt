@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_eval] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_eval, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    add_binding[_, _, _, _].
+    binding[_, _, _].
+    bindings[_, _].
+    check_command[_, _, _].
+    del_binding[_, _, _].
+    eval_str[_, _].
+    expr[_, _, _].
+    expr[_, _, _, _].
+    expr[_, _, _, _, _].
+    expr[_, _, _, _, _, _].
+    expr_list[_, _, _].
+    expr_list[_, _, _, _].
+    expr_list[_, _, _, _, _].
+    exprs[_, _, _].
+    exprs[_, _, _, _].
+    exprs[_, _, _, _, _].
+    extended_parse_exprs[_, _].
+    extended_parse_term[_, _].
+    fun_data[_, _].
+    is_constant_expr[_, _].
+    match_clause[_, _, _, _, _].
+    new_bindings[_].
+    partial_eval[_, _].
+  }.
+
+  add_binding[Arg0, Arg1, Arg2, Out] :- erl_eval:add_binding[Arg0, Arg1, Arg2, Out].
+
+  binding[Arg0, Arg1, Out] :- erl_eval:binding[Arg0, Arg1, Out].
+
+  bindings[Arg0, Out] :- erl_eval:bindings[Arg0, Out].
+
+  check_command[Arg0, Arg1, Out] :- erl_eval:check_command[Arg0, Arg1, Out].
+
+  del_binding[Arg0, Arg1, Out] :- erl_eval:del_binding[Arg0, Arg1, Out].
+
+  eval_str[Arg0, Out] :- erl_eval:eval_str[Arg0, Out].
+
+  expr[Arg0, Arg1, Out] :- erl_eval:expr[Arg0, Arg1, Out].
+
+  expr[Arg0, Arg1, Arg2, Out] :- erl_eval:expr[Arg0, Arg1, Arg2, Out].
+
+  expr[Arg0, Arg1, Arg2, Arg3, Out] :- erl_eval:expr[Arg0, Arg1, Arg2, Arg3, Out].
+
+  expr[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- erl_eval:expr[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  expr_list[Arg0, Arg1, Out] :- erl_eval:expr_list[Arg0, Arg1, Out].
+
+  expr_list[Arg0, Arg1, Arg2, Out] :- erl_eval:expr_list[Arg0, Arg1, Arg2, Out].
+
+  expr_list[Arg0, Arg1, Arg2, Arg3, Out] :- erl_eval:expr_list[Arg0, Arg1, Arg2, Arg3, Out].
+
+  exprs[Arg0, Arg1, Out] :- erl_eval:exprs[Arg0, Arg1, Out].
+
+  exprs[Arg0, Arg1, Arg2, Out] :- erl_eval:exprs[Arg0, Arg1, Arg2, Out].
+
+  exprs[Arg0, Arg1, Arg2, Arg3, Out] :- erl_eval:exprs[Arg0, Arg1, Arg2, Arg3, Out].
+
+  extended_parse_exprs[Arg0, Out] :- erl_eval:extended_parse_exprs[Arg0, Out].
+
+  extended_parse_term[Arg0, Out] :- erl_eval:extended_parse_term[Arg0, Out].
+
+  fun_data[Arg0, Out] :- erl_eval:fun_data[Arg0, Out].
+
+  is_constant_expr[Arg0, Out] :- erl_eval:is_constant_expr[Arg0, Out].
+
+  match_clause[Arg0, Arg1, Arg2, Arg3, Out] :- erl_eval:match_clause[Arg0, Arg1, Arg2, Arg3, Out].
+
+  new_bindings[Out] :- erl_eval:new_bindings[Out].
+
+  partial_eval[Arg0, Out] :- erl_eval:partial_eval[Arg0, Out].
+
+}.

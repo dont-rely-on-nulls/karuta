@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_codec_mstone_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_codec_mstone_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/examples/meas"]] {
+    detect_version[_, _, _, _].
+    display_alloc_info[_].
+    display_app_info[_].
+    display_os_info[_].
+    display_system_info[_].
+    expanded_messages[_, _, _].
+    expanded_messages[_, _, _, _].
+    flex_scanner_handler[_, _].
+    parse_runtime[_, _].
+    start_flex_scanner[_].
+    stop_flex_scanner[_, _].
+  }.
+
+  detect_version[Arg0, Arg1, Arg2, Out] :- megaco_codec_mstone_lib:detect_version[Arg0, Arg1, Arg2, Out].
+
+  display_alloc_info[Out] :- megaco_codec_mstone_lib:display_alloc_info[Out].
+
+  display_app_info[Out] :- megaco_codec_mstone_lib:display_app_info[Out].
+
+  display_os_info[Out] :- megaco_codec_mstone_lib:display_os_info[Out].
+
+  display_system_info[Out] :- megaco_codec_mstone_lib:display_system_info[Out].
+
+  expanded_messages[Arg0, Arg1, Out] :- megaco_codec_mstone_lib:expanded_messages[Arg0, Arg1, Out].
+
+  expanded_messages[Arg0, Arg1, Arg2, Out] :- megaco_codec_mstone_lib:expanded_messages[Arg0, Arg1, Arg2, Out].
+
+  flex_scanner_handler[Arg0, Out] :- megaco_codec_mstone_lib:flex_scanner_handler[Arg0, Out].
+
+  parse_runtime[Arg0, Out] :- megaco_codec_mstone_lib:parse_runtime[Arg0, Out].
+
+  start_flex_scanner[Out] :- megaco_codec_mstone_lib:start_flex_scanner[Out].
+
+  stop_flex_scanner[Arg0, Out] :- megaco_codec_mstone_lib:stop_flex_scanner[Arg0, Out].
+
+}.

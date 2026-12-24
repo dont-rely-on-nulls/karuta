@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssh_fsm_kexinit] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssh_fsm_kexinit, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssh-5.2.11.6/ebin"]] {
+    callback_mode[_].
+    code_change[_, _, _, _, _].
+    format_status[_, _, _].
+    handle_event[_, _, _, _, _].
+    ssh_dbg_flags[_, _].
+    ssh_dbg_format[_, _, _].
+    ssh_dbg_off[_, _].
+    ssh_dbg_on[_, _].
+    ssh_dbg_trace_points[_].
+    terminate[_, _, _, _].
+  }.
+
+  callback_mode[Out] :- ssh_fsm_kexinit:callback_mode[Out].
+
+  code_change[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_fsm_kexinit:code_change[Arg0, Arg1, Arg2, Arg3, Out].
+
+  format_status[Arg0, Arg1, Out] :- ssh_fsm_kexinit:format_status[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Arg2, Arg3, Out] :- ssh_fsm_kexinit:handle_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  ssh_dbg_flags[Arg0, Out] :- ssh_fsm_kexinit:ssh_dbg_flags[Arg0, Out].
+
+  ssh_dbg_format[Arg0, Arg1, Out] :- ssh_fsm_kexinit:ssh_dbg_format[Arg0, Arg1, Out].
+
+  ssh_dbg_off[Arg0, Out] :- ssh_fsm_kexinit:ssh_dbg_off[Arg0, Out].
+
+  ssh_dbg_on[Arg0, Out] :- ssh_fsm_kexinit:ssh_dbg_on[Arg0, Out].
+
+  ssh_dbg_trace_points[Out] :- ssh_fsm_kexinit:ssh_dbg_trace_points[Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- ssh_fsm_kexinit:terminate[Arg0, Arg1, Arg2, Out].
+
+}.

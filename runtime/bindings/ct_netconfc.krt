@@ -1,0 +1,180 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_netconfc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_netconfc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    action[_, _, _].
+    action[_, _, _, _].
+    close[_, _].
+    close_session[_, _].
+    close_session[_, _, _].
+    connect[_, _].
+    connect[_, _, _].
+    copy_config[_, _, _, _].
+    copy_config[_, _, _, _, _].
+    create_subscription[_, _].
+    create_subscription[_, _, _].
+    create_subscription[_, _, _, _].
+    create_subscription[_, _, _, _, _].
+    create_subscription[_, _, _, _, _, _].
+    create_subscription[_, _, _, _, _, _, _].
+    delete_config[_, _, _].
+    delete_config[_, _, _, _].
+    disconnect[_, _].
+    edit_config[_, _, _, _].
+    edit_config[_, _, _, _, _].
+    edit_config[_, _, _, _, _, _].
+    format_data[_, _, _].
+    get[_, _, _].
+    get[_, _, _, _].
+    get_capabilities[_, _].
+    get_capabilities[_, _, _].
+    get_config[_, _, _, _].
+    get_config[_, _, _, _, _].
+    get_event_streams[_, _].
+    get_event_streams[_, _, _].
+    get_event_streams[_, _, _, _].
+    get_session_id[_, _].
+    get_session_id[_, _, _].
+    handle_msg[_, _, _].
+    handle_msg[_, _, _, _].
+    hello[_, _].
+    hello[_, _, _].
+    hello[_, _, _, _].
+    init[_, _, _, _].
+    kill_session[_, _, _].
+    kill_session[_, _, _, _].
+    lock[_, _, _].
+    lock[_, _, _, _].
+    only_open[_, _].
+    only_open[_, _, _].
+    open[_, _].
+    open[_, _, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    send_rpc[_, _, _].
+    send_rpc[_, _, _, _].
+    session[_, _].
+    session[_, _, _].
+    session[_, _, _, _].
+    terminate[_, _, _].
+    unlock[_, _, _].
+    unlock[_, _, _, _].
+  }.
+
+  action[Arg0, Arg1, Out] :- ct_netconfc:action[Arg0, Arg1, Out].
+
+  action[Arg0, Arg1, Arg2, Out] :- ct_netconfc:action[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- ct_netconfc:close[Arg0, Out].
+
+  close_session[Arg0, Out] :- ct_netconfc:close_session[Arg0, Out].
+
+  close_session[Arg0, Arg1, Out] :- ct_netconfc:close_session[Arg0, Arg1, Out].
+
+  connect[Arg0, Out] :- ct_netconfc:connect[Arg0, Out].
+
+  connect[Arg0, Arg1, Out] :- ct_netconfc:connect[Arg0, Arg1, Out].
+
+  copy_config[Arg0, Arg1, Arg2, Out] :- ct_netconfc:copy_config[Arg0, Arg1, Arg2, Out].
+
+  copy_config[Arg0, Arg1, Arg2, Arg3, Out] :- ct_netconfc:copy_config[Arg0, Arg1, Arg2, Arg3, Out].
+
+  create_subscription[Arg0, Out] :- ct_netconfc:create_subscription[Arg0, Out].
+
+  create_subscription[Arg0, Arg1, Out] :- ct_netconfc:create_subscription[Arg0, Arg1, Out].
+
+  create_subscription[Arg0, Arg1, Arg2, Out] :- ct_netconfc:create_subscription[Arg0, Arg1, Arg2, Out].
+
+  create_subscription[Arg0, Arg1, Arg2, Arg3, Out] :- ct_netconfc:create_subscription[Arg0, Arg1, Arg2, Arg3, Out].
+
+  create_subscription[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_netconfc:create_subscription[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  create_subscription[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ct_netconfc:create_subscription[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  delete_config[Arg0, Arg1, Out] :- ct_netconfc:delete_config[Arg0, Arg1, Out].
+
+  delete_config[Arg0, Arg1, Arg2, Out] :- ct_netconfc:delete_config[Arg0, Arg1, Arg2, Out].
+
+  disconnect[Arg0, Out] :- ct_netconfc:disconnect[Arg0, Out].
+
+  edit_config[Arg0, Arg1, Arg2, Out] :- ct_netconfc:edit_config[Arg0, Arg1, Arg2, Out].
+
+  edit_config[Arg0, Arg1, Arg2, Arg3, Out] :- ct_netconfc:edit_config[Arg0, Arg1, Arg2, Arg3, Out].
+
+  edit_config[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_netconfc:edit_config[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  format_data[Arg0, Arg1, Out] :- ct_netconfc:format_data[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Out] :- ct_netconfc:get[Arg0, Arg1, Out].
+
+  get[Arg0, Arg1, Arg2, Out] :- ct_netconfc:get[Arg0, Arg1, Arg2, Out].
+
+  get_capabilities[Arg0, Out] :- ct_netconfc:get_capabilities[Arg0, Out].
+
+  get_capabilities[Arg0, Arg1, Out] :- ct_netconfc:get_capabilities[Arg0, Arg1, Out].
+
+  get_config[Arg0, Arg1, Arg2, Out] :- ct_netconfc:get_config[Arg0, Arg1, Arg2, Out].
+
+  get_config[Arg0, Arg1, Arg2, Arg3, Out] :- ct_netconfc:get_config[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_event_streams[Arg0, Out] :- ct_netconfc:get_event_streams[Arg0, Out].
+
+  get_event_streams[Arg0, Arg1, Out] :- ct_netconfc:get_event_streams[Arg0, Arg1, Out].
+
+  get_event_streams[Arg0, Arg1, Arg2, Out] :- ct_netconfc:get_event_streams[Arg0, Arg1, Arg2, Out].
+
+  get_session_id[Arg0, Out] :- ct_netconfc:get_session_id[Arg0, Out].
+
+  get_session_id[Arg0, Arg1, Out] :- ct_netconfc:get_session_id[Arg0, Arg1, Out].
+
+  handle_msg[Arg0, Arg1, Out] :- ct_netconfc:handle_msg[Arg0, Arg1, Out].
+
+  handle_msg[Arg0, Arg1, Arg2, Out] :- ct_netconfc:handle_msg[Arg0, Arg1, Arg2, Out].
+
+  hello[Arg0, Out] :- ct_netconfc:hello[Arg0, Out].
+
+  hello[Arg0, Arg1, Out] :- ct_netconfc:hello[Arg0, Arg1, Out].
+
+  hello[Arg0, Arg1, Arg2, Out] :- ct_netconfc:hello[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- ct_netconfc:init[Arg0, Arg1, Arg2, Out].
+
+  kill_session[Arg0, Arg1, Out] :- ct_netconfc:kill_session[Arg0, Arg1, Out].
+
+  kill_session[Arg0, Arg1, Arg2, Out] :- ct_netconfc:kill_session[Arg0, Arg1, Arg2, Out].
+
+  lock[Arg0, Arg1, Out] :- ct_netconfc:lock[Arg0, Arg1, Out].
+
+  lock[Arg0, Arg1, Arg2, Out] :- ct_netconfc:lock[Arg0, Arg1, Arg2, Out].
+
+  only_open[Arg0, Out] :- ct_netconfc:only_open[Arg0, Out].
+
+  only_open[Arg0, Arg1, Out] :- ct_netconfc:only_open[Arg0, Arg1, Out].
+
+  open[Arg0, Out] :- ct_netconfc:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- ct_netconfc:open[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Out] :- ct_netconfc:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- ct_netconfc:send[Arg0, Arg1, Arg2, Out].
+
+  send_rpc[Arg0, Arg1, Out] :- ct_netconfc:send_rpc[Arg0, Arg1, Out].
+
+  send_rpc[Arg0, Arg1, Arg2, Out] :- ct_netconfc:send_rpc[Arg0, Arg1, Arg2, Out].
+
+  session[Arg0, Out] :- ct_netconfc:session[Arg0, Out].
+
+  session[Arg0, Arg1, Out] :- ct_netconfc:session[Arg0, Arg1, Out].
+
+  session[Arg0, Arg1, Arg2, Out] :- ct_netconfc:session[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_netconfc:terminate[Arg0, Arg1, Out].
+
+  unlock[Arg0, Arg1, Out] :- ct_netconfc:unlock[Arg0, Arg1, Out].
+
+  unlock[Arg0, Arg1, Arg2, Out] :- ct_netconfc:unlock[Arg0, Arg1, Arg2, Out].
+
+}.

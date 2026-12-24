@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxAuiDockArt] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxAuiDockArt, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    getColour[_, _, _].
+    getFont[_, _, _].
+    getMetric[_, _, _].
+    parent_class[_, _].
+    setColour[_, _, _, _].
+    setFont[_, _, _, _].
+    setMetric[_, _, _, _].
+  }.
+
+  getColour[Arg0, Arg1, Out] :- wxAuiDockArt:getColour[Arg0, Arg1, Out].
+
+  getFont[Arg0, Arg1, Out] :- wxAuiDockArt:getFont[Arg0, Arg1, Out].
+
+  getMetric[Arg0, Arg1, Out] :- wxAuiDockArt:getMetric[Arg0, Arg1, Out].
+
+  parent_class[Arg0, Out] :- wxAuiDockArt:parent_class[Arg0, Out].
+
+  setColour[Arg0, Arg1, Arg2, Out] :- wxAuiDockArt:setColour[Arg0, Arg1, Arg2, Out].
+
+  setFont[Arg0, Arg1, Arg2, Out] :- wxAuiDockArt:setFont[Arg0, Arg1, Arg2, Out].
+
+  setMetric[Arg0, Arg1, Arg2, Out] :- wxAuiDockArt:setMetric[Arg0, Arg1, Arg2, Out].
+
+}.

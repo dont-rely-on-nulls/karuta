@@ -1,0 +1,27 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[counters] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[counters, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    add[_, _, _, _].
+    get[_, _, _].
+    info[_, _].
+    new[_, _, _].
+    put[_, _, _, _].
+    sub[_, _, _, _].
+  }.
+
+  add[Arg0, Arg1, Arg2, Out] :- counters:add[Arg0, Arg1, Arg2, Out].
+
+  get[Arg0, Arg1, Out] :- counters:get[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- counters:info[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- counters:new[Arg0, Arg1, Out].
+
+  put[Arg0, Arg1, Arg2, Out] :- counters:put[Arg0, Arg1, Arg2, Out].
+
+  sub[Arg0, Arg1, Arg2, Out] :- counters:sub[Arg0, Arg1, Arg2, Out].
+
+}.

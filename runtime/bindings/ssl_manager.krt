@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_manager] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_manager, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    cache_pem_file[_, _, _].
+    clean_cert_db[_, _, _].
+    code_change[_, _, _, _].
+    connection_init[_, _, _, _].
+    delete_crls[_, _].
+    delete_crls[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    init_session_validator[_, _].
+    insert_crls[_, _, _].
+    insert_crls[_, _, _, _].
+    invalidate_session[_, _, _].
+    invalidate_session[_, _, _, _].
+    lookup_trusted_cert[_, _, _, _, _].
+    name[_, _].
+    refresh_trusted_db[_, _].
+    refresh_trusted_db[_, _, _].
+    register_session[_, _, _, _, _].
+    start_link[_, _].
+    start_link_dist[_, _].
+    terminate[_, _, _].
+  }.
+
+  cache_pem_file[Arg0, Arg1, Out] :- ssl_manager:cache_pem_file[Arg0, Arg1, Out].
+
+  clean_cert_db[Arg0, Arg1, Out] :- ssl_manager:clean_cert_db[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- ssl_manager:code_change[Arg0, Arg1, Arg2, Out].
+
+  connection_init[Arg0, Arg1, Arg2, Out] :- ssl_manager:connection_init[Arg0, Arg1, Arg2, Out].
+
+  delete_crls[Arg0, Out] :- ssl_manager:delete_crls[Arg0, Out].
+
+  delete_crls[Arg0, Arg1, Out] :- ssl_manager:delete_crls[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ssl_manager:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ssl_manager:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ssl_manager:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ssl_manager:init[Arg0, Out].
+
+  init_session_validator[Arg0, Out] :- ssl_manager:init_session_validator[Arg0, Out].
+
+  insert_crls[Arg0, Arg1, Out] :- ssl_manager:insert_crls[Arg0, Arg1, Out].
+
+  insert_crls[Arg0, Arg1, Arg2, Out] :- ssl_manager:insert_crls[Arg0, Arg1, Arg2, Out].
+
+  invalidate_session[Arg0, Arg1, Out] :- ssl_manager:invalidate_session[Arg0, Arg1, Out].
+
+  invalidate_session[Arg0, Arg1, Arg2, Out] :- ssl_manager:invalidate_session[Arg0, Arg1, Arg2, Out].
+
+  lookup_trusted_cert[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_manager:lookup_trusted_cert[Arg0, Arg1, Arg2, Arg3, Out].
+
+  name[Arg0, Out] :- ssl_manager:name[Arg0, Out].
+
+  refresh_trusted_db[Arg0, Out] :- ssl_manager:refresh_trusted_db[Arg0, Out].
+
+  refresh_trusted_db[Arg0, Arg1, Out] :- ssl_manager:refresh_trusted_db[Arg0, Arg1, Out].
+
+  register_session[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_manager:register_session[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_link[Arg0, Out] :- ssl_manager:start_link[Arg0, Out].
+
+  start_link_dist[Arg0, Out] :- ssl_manager:start_link_dist[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- ssl_manager:terminate[Arg0, Arg1, Out].
+
+}.

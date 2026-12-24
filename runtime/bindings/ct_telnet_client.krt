@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_telnet_client] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_telnet_client, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    close[_, _].
+    get_data[_, _].
+    open[_, _, _].
+    open[_, _, _, _].
+    open[_, _, _, _, _].
+    open[_, _, _, _, _, _].
+    open[_, _, _, _, _, _, _].
+    send_data[_, _, _].
+    send_data[_, _, _, _].
+  }.
+
+  close[Arg0, Out] :- ct_telnet_client:close[Arg0, Out].
+
+  get_data[Arg0, Out] :- ct_telnet_client:get_data[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- ct_telnet_client:open[Arg0, Arg1, Out].
+
+  open[Arg0, Arg1, Arg2, Out] :- ct_telnet_client:open[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Out] :- ct_telnet_client:open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct_telnet_client:open[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ct_telnet_client:open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  send_data[Arg0, Arg1, Out] :- ct_telnet_client:send_data[Arg0, Arg1, Out].
+
+  send_data[Arg0, Arg1, Arg2, Out] :- ct_telnet_client:send_data[Arg0, Arg1, Arg2, Out].
+
+}.

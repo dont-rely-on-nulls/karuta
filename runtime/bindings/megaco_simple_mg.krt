@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_simple_mg] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_simple_mg, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/examples/simple"]] {
+    handle_connect[_, _, _].
+    handle_disconnect[_, _, _, _].
+    handle_message_error[_, _, _, _].
+    handle_syntax_error[_, _, _, _].
+    handle_trans_ack[_, _, _, _, _].
+    handle_trans_long_request[_, _, _, _].
+    handle_trans_reply[_, _, _, _, _].
+    handle_trans_request[_, _, _, _].
+    handle_trans_request_abort[_, _, _, _, _].
+    handle_unexpected_trans[_, _, _, _].
+    init_batch[_, _, _, _, _].
+    start[_].
+    start[_, _, _, _].
+    start[_, _, _, _, _].
+    start_batch[_].
+    start_batch[_, _].
+    start_tcp_binary[_, _, _].
+    start_tcp_text[_, _, _].
+    start_udp_binary[_, _, _].
+    start_udp_text[_, _, _].
+    stop[_].
+    stop[_, _].
+  }.
+
+  handle_connect[Arg0, Arg1, Out] :- megaco_simple_mg:handle_connect[Arg0, Arg1, Out].
+
+  handle_disconnect[Arg0, Arg1, Arg2, Out] :- megaco_simple_mg:handle_disconnect[Arg0, Arg1, Arg2, Out].
+
+  handle_message_error[Arg0, Arg1, Arg2, Out] :- megaco_simple_mg:handle_message_error[Arg0, Arg1, Arg2, Out].
+
+  handle_syntax_error[Arg0, Arg1, Arg2, Out] :- megaco_simple_mg:handle_syntax_error[Arg0, Arg1, Arg2, Out].
+
+  handle_trans_ack[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_simple_mg:handle_trans_ack[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trans_long_request[Arg0, Arg1, Arg2, Out] :- megaco_simple_mg:handle_trans_long_request[Arg0, Arg1, Arg2, Out].
+
+  handle_trans_reply[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_simple_mg:handle_trans_reply[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_trans_request[Arg0, Arg1, Arg2, Out] :- megaco_simple_mg:handle_trans_request[Arg0, Arg1, Arg2, Out].
+
+  handle_trans_request_abort[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_simple_mg:handle_trans_request_abort[Arg0, Arg1, Arg2, Arg3, Out].
+
+  handle_unexpected_trans[Arg0, Arg1, Arg2, Out] :- megaco_simple_mg:handle_unexpected_trans[Arg0, Arg1, Arg2, Out].
+
+  init_batch[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_simple_mg:init_batch[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start[Out] :- megaco_simple_mg:start[Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- megaco_simple_mg:start[Arg0, Arg1, Arg2, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_simple_mg:start[Arg0, Arg1, Arg2, Arg3, Out].
+
+  start_batch[Out] :- megaco_simple_mg:start_batch[Out].
+
+  start_batch[Arg0, Out] :- megaco_simple_mg:start_batch[Arg0, Out].
+
+  start_tcp_binary[Arg0, Arg1, Out] :- megaco_simple_mg:start_tcp_binary[Arg0, Arg1, Out].
+
+  start_tcp_text[Arg0, Arg1, Out] :- megaco_simple_mg:start_tcp_text[Arg0, Arg1, Out].
+
+  start_udp_binary[Arg0, Arg1, Out] :- megaco_simple_mg:start_udp_binary[Arg0, Arg1, Out].
+
+  start_udp_text[Arg0, Arg1, Out] :- megaco_simple_mg:start_udp_text[Arg0, Arg1, Out].
+
+  stop[Out] :- megaco_simple_mg:stop[Out].
+
+  stop[Arg0, Out] :- megaco_simple_mg:stop[Arg0, Out].
+
+}.

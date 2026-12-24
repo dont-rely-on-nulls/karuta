@@ -1,0 +1,3180 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    accum[_, _, _].
+    activeShaderProgram[_, _, _].
+    activeTexture[_, _].
+    alphaFunc[_, _, _].
+    areTexturesResident[_, _].
+    arrayElement[_, _].
+    attachObjectARB[_, _, _].
+    attachShader[_, _, _].
+    'begin'[_, _].
+    beginConditionalRender[_, _, _].
+    beginQuery[_, _, _].
+    beginQueryIndexed[_, _, _, _].
+    beginTransformFeedback[_, _].
+    bindAttribLocation[_, _, _, _].
+    bindAttribLocationARB[_, _, _, _].
+    bindBuffer[_, _, _].
+    bindBufferBase[_, _, _, _].
+    bindBufferRange[_, _, _, _, _, _].
+    bindBuffersBase[_, _, _, _].
+    bindBuffersRange[_, _, _, _, _, _].
+    bindFragDataLocation[_, _, _, _].
+    bindFragDataLocationIndexed[_, _, _, _, _].
+    bindFramebuffer[_, _, _].
+    bindImageTexture[_, _, _, _, _, _, _, _].
+    bindImageTextures[_, _, _].
+    bindProgramARB[_, _, _].
+    bindProgramPipeline[_, _].
+    bindRenderbuffer[_, _, _].
+    bindSampler[_, _, _].
+    bindSamplers[_, _, _].
+    bindTexture[_, _, _].
+    bindTextureUnit[_, _, _].
+    bindTextures[_, _, _].
+    bindTransformFeedback[_, _, _].
+    bindVertexArray[_, _].
+    bindVertexBuffer[_, _, _, _, _].
+    bindVertexBuffers[_, _, _, _, _].
+    bitmap[_, _, _, _, _, _, _, _].
+    blendBarrierKHR[_].
+    blendColor[_, _, _, _, _].
+    blendEquation[_, _].
+    blendEquationSeparate[_, _, _].
+    blendEquationSeparatei[_, _, _, _].
+    blendEquationi[_, _, _].
+    blendFunc[_, _, _].
+    blendFuncSeparate[_, _, _, _, _].
+    blendFuncSeparatei[_, _, _, _, _, _].
+    blendFunci[_, _, _, _].
+    blitFramebuffer[_, _, _, _, _, _, _, _, _, _, _].
+    bufferData[_, _, _, _, _].
+    bufferPageCommitmentARB[_, _, _, _, _].
+    bufferStorage[_, _, _, _, _].
+    bufferSubData[_, _, _, _, _].
+    callList[_, _].
+    callLists[_, _].
+    checkFramebufferStatus[_, _].
+    clampColor[_, _, _].
+    clear[_, _].
+    clearAccum[_, _, _, _, _].
+    clearBufferData[_, _, _, _, _, _].
+    clearBufferSubData[_, _, _, _, _, _, _, _].
+    clearBufferfi[_, _, _, _, _].
+    clearBufferfv[_, _, _, _].
+    clearBufferiv[_, _, _, _].
+    clearBufferuiv[_, _, _, _].
+    clearColor[_, _, _, _, _].
+    clearDepth[_, _].
+    clearDepthf[_, _].
+    clearIndex[_, _].
+    clearStencil[_, _].
+    clearTexImage[_, _, _, _, _, _].
+    clearTexSubImage[_, _, _, _, _, _, _, _, _, _, _, _].
+    clientActiveTexture[_, _].
+    clientWaitSync[_, _, _, _].
+    clipControl[_, _, _].
+    clipPlane[_, _, _].
+    color3b[_, _, _, _].
+    color3bv[_, _].
+    color3d[_, _, _, _].
+    color3dv[_, _].
+    color3f[_, _, _, _].
+    color3fv[_, _].
+    color3i[_, _, _, _].
+    color3iv[_, _].
+    color3s[_, _, _, _].
+    color3sv[_, _].
+    color3ub[_, _, _, _].
+    color3ubv[_, _].
+    color3ui[_, _, _, _].
+    color3uiv[_, _].
+    color3us[_, _, _, _].
+    color3usv[_, _].
+    color4b[_, _, _, _, _].
+    color4bv[_, _].
+    color4d[_, _, _, _, _].
+    color4dv[_, _].
+    color4f[_, _, _, _, _].
+    color4fv[_, _].
+    color4i[_, _, _, _, _].
+    color4iv[_, _].
+    color4s[_, _, _, _, _].
+    color4sv[_, _].
+    color4ub[_, _, _, _, _].
+    color4ubv[_, _].
+    color4ui[_, _, _, _, _].
+    color4uiv[_, _].
+    color4us[_, _, _, _, _].
+    color4usv[_, _].
+    colorMask[_, _, _, _, _].
+    colorMaski[_, _, _, _, _, _].
+    colorMaterial[_, _, _].
+    colorPointer[_, _, _, _, _].
+    colorSubTable[_, _, _, _, _, _, _].
+    colorTable[_, _, _, _, _, _, _].
+    colorTableParameterfv[_, _, _, _].
+    colorTableParameteriv[_, _, _, _].
+    compileShader[_, _].
+    compileShaderARB[_, _].
+    compileShaderIncludeARB[_, _, _].
+    compressedTexImage1D[_, _, _, _, _, _, _, _].
+    compressedTexImage2D[_, _, _, _, _, _, _, _, _].
+    compressedTexImage3D[_, _, _, _, _, _, _, _, _, _].
+    compressedTexSubImage1D[_, _, _, _, _, _, _, _].
+    compressedTexSubImage2D[_, _, _, _, _, _, _, _, _, _].
+    compressedTexSubImage3D[_, _, _, _, _, _, _, _, _, _, _, _].
+    compressedTextureSubImage1D[_, _, _, _, _, _, _, _].
+    compressedTextureSubImage2D[_, _, _, _, _, _, _, _, _, _].
+    compressedTextureSubImage3D[_, _, _, _, _, _, _, _, _, _, _, _].
+    convolutionFilter1D[_, _, _, _, _, _, _].
+    convolutionFilter2D[_, _, _, _, _, _, _, _].
+    convolutionParameterf[_, _, _, _].
+    convolutionParameterfv[_, _, _, _].
+    convolutionParameteri[_, _, _, _].
+    convolutionParameteriv[_, _, _, _].
+    copyBufferSubData[_, _, _, _, _, _].
+    copyColorSubTable[_, _, _, _, _, _].
+    copyColorTable[_, _, _, _, _, _].
+    copyConvolutionFilter1D[_, _, _, _, _, _].
+    copyConvolutionFilter2D[_, _, _, _, _, _, _].
+    copyImageSubData[_, _, _, _, _, _, _, _, _, _, _, _, _, _, _, _].
+    copyPixels[_, _, _, _, _, _].
+    copyTexImage1D[_, _, _, _, _, _, _, _].
+    copyTexImage2D[_, _, _, _, _, _, _, _, _].
+    copyTexSubImage1D[_, _, _, _, _, _, _].
+    copyTexSubImage2D[_, _, _, _, _, _, _, _, _].
+    copyTexSubImage3D[_, _, _, _, _, _, _, _, _, _].
+    createBuffers[_, _].
+    createFramebuffers[_, _].
+    createProgram[_].
+    createProgramObjectARB[_].
+    createProgramPipelines[_, _].
+    createQueries[_, _, _].
+    createRenderbuffers[_, _].
+    createSamplers[_, _].
+    createShader[_, _].
+    createShaderObjectARB[_, _].
+    createShaderProgramv[_, _, _].
+    createTextures[_, _, _].
+    createTransformFeedbacks[_, _].
+    createVertexArrays[_, _].
+    cullFace[_, _].
+    currentPaletteMatrixARB[_, _].
+    debugMessageControl[_, _, _, _, _, _].
+    debugMessageInsert[_, _, _, _, _, _].
+    deleteBuffers[_, _].
+    deleteFramebuffers[_, _].
+    deleteLists[_, _, _].
+    deleteNamedStringARB[_, _].
+    deleteObjectARB[_, _].
+    deleteProgram[_, _].
+    deleteProgramPipelines[_, _].
+    deleteProgramsARB[_, _].
+    deleteQueries[_, _].
+    deleteRenderbuffers[_, _].
+    deleteSamplers[_, _].
+    deleteShader[_, _].
+    deleteSync[_, _].
+    deleteTextures[_, _].
+    deleteTransformFeedbacks[_, _].
+    deleteVertexArrays[_, _].
+    depthBoundsEXT[_, _, _].
+    depthFunc[_, _].
+    depthMask[_, _].
+    depthRange[_, _, _].
+    depthRangeArrayv[_, _, _].
+    depthRangeIndexed[_, _, _, _].
+    depthRangef[_, _, _].
+    detachObjectARB[_, _, _].
+    detachShader[_, _, _].
+    disable[_, _].
+    disableClientState[_, _].
+    disableVertexArrayAttrib[_, _, _].
+    disableVertexAttribArray[_, _].
+    disablei[_, _, _].
+    dispatchCompute[_, _, _, _].
+    dispatchComputeGroupSizeARB[_, _, _, _, _, _, _].
+    dispatchComputeIndirect[_, _].
+    drawArrays[_, _, _, _].
+    drawArraysIndirect[_, _, _].
+    drawArraysInstanced[_, _, _, _, _].
+    drawArraysInstancedBaseInstance[_, _, _, _, _, _].
+    drawBuffer[_, _].
+    drawBuffers[_, _].
+    drawElements[_, _, _, _, _].
+    drawElementsBaseVertex[_, _, _, _, _, _].
+    drawElementsIndirect[_, _, _, _].
+    drawElementsInstanced[_, _, _, _, _, _].
+    drawElementsInstancedBaseInstance[_, _, _, _, _, _, _].
+    drawElementsInstancedBaseVertex[_, _, _, _, _, _, _].
+    drawElementsInstancedBaseVertexBaseInstance[_, _, _, _, _, _, _, _].
+    drawPixels[_, _, _, _, _, _].
+    drawRangeElements[_, _, _, _, _, _, _].
+    drawRangeElementsBaseVertex[_, _, _, _, _, _, _, _].
+    drawTransformFeedback[_, _, _].
+    drawTransformFeedbackInstanced[_, _, _, _].
+    drawTransformFeedbackStream[_, _, _, _].
+    drawTransformFeedbackStreamInstanced[_, _, _, _, _].
+    edgeFlag[_, _].
+    edgeFlagPointer[_, _, _].
+    edgeFlagv[_, _].
+    enable[_, _].
+    enableClientState[_, _].
+    enableVertexArrayAttrib[_, _, _].
+    enableVertexAttribArray[_, _].
+    enablei[_, _, _].
+    'end'[_].
+    endConditionalRender[_].
+    endList[_].
+    endQuery[_, _].
+    endQueryIndexed[_, _, _].
+    endTransformFeedback[_].
+    evalCoord1d[_, _].
+    evalCoord1dv[_, _].
+    evalCoord1f[_, _].
+    evalCoord1fv[_, _].
+    evalCoord2d[_, _, _].
+    evalCoord2dv[_, _].
+    evalCoord2f[_, _, _].
+    evalCoord2fv[_, _].
+    evalMesh1[_, _, _, _].
+    evalMesh2[_, _, _, _, _, _].
+    evalPoint1[_, _].
+    evalPoint2[_, _, _].
+    evaluateDepthValuesARB[_].
+    feedbackBuffer[_, _, _, _].
+    fenceSync[_, _, _].
+    finish[_].
+    flush[_].
+    flushMappedBufferRange[_, _, _, _].
+    flushMappedNamedBufferRange[_, _, _, _].
+    fogCoordPointer[_, _, _, _].
+    fogCoordd[_, _].
+    fogCoorddv[_, _].
+    fogCoordf[_, _].
+    fogCoordfv[_, _].
+    fogf[_, _, _].
+    fogfv[_, _, _].
+    fogi[_, _, _].
+    fogiv[_, _, _].
+    framebufferParameteri[_, _, _, _].
+    framebufferRenderbuffer[_, _, _, _, _].
+    framebufferTexture[_, _, _, _, _].
+    framebufferTexture1D[_, _, _, _, _, _].
+    framebufferTexture2D[_, _, _, _, _, _].
+    framebufferTexture3D[_, _, _, _, _, _, _].
+    framebufferTextureFaceARB[_, _, _, _, _, _].
+    framebufferTextureLayer[_, _, _, _, _, _].
+    frontFace[_, _].
+    frustum[_, _, _, _, _, _, _].
+    genBuffers[_, _].
+    genFramebuffers[_, _].
+    genLists[_, _].
+    genProgramPipelines[_, _].
+    genProgramsARB[_, _].
+    genQueries[_, _].
+    genRenderbuffers[_, _].
+    genSamplers[_, _].
+    genTextures[_, _].
+    genTransformFeedbacks[_, _].
+    genVertexArrays[_, _].
+    generateMipmap[_, _].
+    generateTextureMipmap[_, _].
+    getActiveAttrib[_, _, _, _].
+    getActiveAttribARB[_, _, _, _].
+    getActiveSubroutineName[_, _, _, _, _].
+    getActiveSubroutineUniformName[_, _, _, _, _].
+    getActiveUniform[_, _, _, _].
+    getActiveUniformARB[_, _, _, _].
+    getActiveUniformBlockName[_, _, _, _].
+    getActiveUniformBlockiv[_, _, _, _, _].
+    getActiveUniformName[_, _, _, _].
+    getActiveUniformsiv[_, _, _, _].
+    getAttachedObjectsARB[_, _, _].
+    getAttachedShaders[_, _, _].
+    getAttribLocation[_, _, _].
+    getAttribLocationARB[_, _, _].
+    getBooleani_v[_, _, _].
+    getBooleanv[_, _].
+    getBufferParameteri64v[_, _, _].
+    getBufferParameteriv[_, _, _].
+    getBufferParameterivARB[_, _, _].
+    getBufferSubData[_, _, _, _, _].
+    getClipPlane[_, _].
+    getColorTable[_, _, _, _, _].
+    getColorTableParameterfv[_, _, _].
+    getColorTableParameteriv[_, _, _].
+    getCompressedTexImage[_, _, _, _].
+    getCompressedTexImageARB[_, _, _, _].
+    getConvolutionFilter[_, _, _, _, _].
+    getConvolutionParameterfv[_, _, _].
+    getConvolutionParameteriv[_, _, _].
+    getDebugMessageLog[_, _, _].
+    getDoublei_v[_, _, _].
+    getDoublev[_, _].
+    getError[_].
+    getFloati_v[_, _, _].
+    getFloatv[_, _].
+    getFragDataIndex[_, _, _].
+    getFragDataLocation[_, _, _].
+    getFramebufferAttachmentParameteriv[_, _, _, _].
+    getFramebufferParameteriv[_, _, _].
+    getGraphicsResetStatus[_].
+    getHandleARB[_, _].
+    getHistogram[_, _, _, _, _, _].
+    getHistogramParameterfv[_, _, _].
+    getHistogramParameteriv[_, _, _].
+    getImageHandleARB[_, _, _, _, _, _].
+    getInfoLogARB[_, _, _].
+    getInteger64i_v[_, _, _].
+    getInteger64v[_, _].
+    getIntegeri_v[_, _, _].
+    getIntegerv[_, _].
+    getInternalformati64v[_, _, _, _, _].
+    getInternalformativ[_, _, _, _, _].
+    getLightfv[_, _, _].
+    getLightiv[_, _, _].
+    getMapdv[_, _, _, _].
+    getMapfv[_, _, _, _].
+    getMapiv[_, _, _, _].
+    getMaterialfv[_, _, _].
+    getMaterialiv[_, _, _].
+    getMinmax[_, _, _, _, _, _].
+    getMinmaxParameterfv[_, _, _].
+    getMinmaxParameteriv[_, _, _].
+    getMultisamplefv[_, _, _].
+    getObjectParameterfvARB[_, _, _].
+    getObjectParameterivARB[_, _, _].
+    getPixelMapfv[_, _, _].
+    getPixelMapuiv[_, _, _].
+    getPixelMapusv[_, _, _].
+    getPolygonStipple[_].
+    getProgramBinary[_, _, _].
+    getProgramEnvParameterdvARB[_, _, _].
+    getProgramEnvParameterfvARB[_, _, _].
+    getProgramInfoLog[_, _, _].
+    getProgramInterfaceiv[_, _, _, _].
+    getProgramLocalParameterdvARB[_, _, _].
+    getProgramLocalParameterfvARB[_, _, _].
+    getProgramPipelineInfoLog[_, _, _].
+    getProgramPipelineiv[_, _, _].
+    getProgramResourceIndex[_, _, _, _].
+    getProgramResourceLocation[_, _, _, _].
+    getProgramResourceLocationIndex[_, _, _, _].
+    getProgramResourceName[_, _, _, _, _].
+    getProgramStageiv[_, _, _, _].
+    getProgramStringARB[_, _, _, _].
+    getProgramiv[_, _, _].
+    getQueryBufferObjecti64v[_, _, _, _, _].
+    getQueryBufferObjectiv[_, _, _, _, _].
+    getQueryBufferObjectui64v[_, _, _, _, _].
+    getQueryBufferObjectuiv[_, _, _, _, _].
+    getQueryIndexediv[_, _, _, _].
+    getQueryObjecti64v[_, _, _].
+    getQueryObjectiv[_, _, _].
+    getQueryObjectui64v[_, _, _].
+    getQueryObjectuiv[_, _, _].
+    getQueryiv[_, _, _].
+    getRenderbufferParameteriv[_, _, _].
+    getSamplerParameterIiv[_, _, _].
+    getSamplerParameterIuiv[_, _, _].
+    getSamplerParameterfv[_, _, _].
+    getSamplerParameteriv[_, _, _].
+    getShaderInfoLog[_, _, _].
+    getShaderPrecisionFormat[_, _, _].
+    getShaderSource[_, _, _].
+    getShaderSourceARB[_, _, _].
+    getShaderiv[_, _, _].
+    getString[_, _].
+    getStringi[_, _, _].
+    getSubroutineIndex[_, _, _, _].
+    getSubroutineUniformLocation[_, _, _, _].
+    getSynciv[_, _, _, _].
+    getTexEnvfv[_, _, _].
+    getTexEnviv[_, _, _].
+    getTexGendv[_, _, _].
+    getTexGenfv[_, _, _].
+    getTexGeniv[_, _, _].
+    getTexImage[_, _, _, _, _, _].
+    getTexLevelParameterfv[_, _, _, _].
+    getTexLevelParameteriv[_, _, _, _].
+    getTexParameterIiv[_, _, _].
+    getTexParameterIuiv[_, _, _].
+    getTexParameterfv[_, _, _].
+    getTexParameteriv[_, _, _].
+    getTransformFeedbackVarying[_, _, _, _].
+    getUniformBlockIndex[_, _, _].
+    getUniformIndices[_, _, _].
+    getUniformLocation[_, _, _].
+    getUniformLocationARB[_, _, _].
+    getUniformSubroutineuiv[_, _, _].
+    getUniformdv[_, _, _].
+    getUniformfv[_, _, _].
+    getUniformfvARB[_, _, _].
+    getUniformi64vARB[_, _, _].
+    getUniformiv[_, _, _].
+    getUniformivARB[_, _, _].
+    getUniformui64vARB[_, _, _].
+    getUniformuiv[_, _, _].
+    getVertexAttribIiv[_, _, _].
+    getVertexAttribIuiv[_, _, _].
+    getVertexAttribLdv[_, _, _].
+    getVertexAttribdv[_, _, _].
+    getVertexAttribfv[_, _, _].
+    getVertexAttribiv[_, _, _].
+    get_interface[_].
+    hint[_, _, _].
+    histogram[_, _, _, _, _].
+    indexMask[_, _].
+    indexPointer[_, _, _, _].
+    indexd[_, _].
+    indexdv[_, _].
+    indexf[_, _].
+    indexfv[_, _].
+    indexi[_, _].
+    indexiv[_, _].
+    indexs[_, _].
+    indexsv[_, _].
+    indexub[_, _].
+    indexubv[_, _].
+    initNames[_].
+    interleavedArrays[_, _, _, _].
+    invalidateBufferData[_, _].
+    invalidateBufferSubData[_, _, _, _].
+    invalidateFramebuffer[_, _, _].
+    invalidateSubFramebuffer[_, _, _, _, _, _, _].
+    invalidateTexImage[_, _, _].
+    invalidateTexSubImage[_, _, _, _, _, _, _, _, _].
+    isBuffer[_, _].
+    isEnabled[_, _].
+    isEnabledi[_, _, _].
+    isFramebuffer[_, _].
+    isImageHandleResidentARB[_, _].
+    isList[_, _].
+    isNamedStringARB[_, _].
+    isProgram[_, _].
+    isProgramPipeline[_, _].
+    isQuery[_, _].
+    isRenderbuffer[_, _].
+    isSampler[_, _].
+    isShader[_, _].
+    isSync[_, _].
+    isTexture[_, _].
+    isTextureHandleResidentARB[_, _].
+    isTransformFeedback[_, _].
+    isVertexArray[_, _].
+    lightModelf[_, _, _].
+    lightModelfv[_, _, _].
+    lightModeli[_, _, _].
+    lightModeliv[_, _, _].
+    lightf[_, _, _, _].
+    lightfv[_, _, _, _].
+    lighti[_, _, _, _].
+    lightiv[_, _, _, _].
+    lineStipple[_, _, _].
+    lineWidth[_, _].
+    linkProgram[_, _].
+    linkProgramARB[_, _].
+    listBase[_, _].
+    loadIdentity[_].
+    loadMatrixd[_, _].
+    loadMatrixf[_, _].
+    loadName[_, _].
+    loadTransposeMatrixd[_, _].
+    loadTransposeMatrixdARB[_, _].
+    loadTransposeMatrixf[_, _].
+    loadTransposeMatrixfARB[_, _].
+    logicOp[_, _].
+    lookup_func[_, _].
+    makeImageHandleNonResidentARB[_, _].
+    makeImageHandleResidentARB[_, _, _].
+    makeTextureHandleNonResidentARB[_, _].
+    makeTextureHandleResidentARB[_, _].
+    map1d[_, _, _, _, _, _, _].
+    map1f[_, _, _, _, _, _, _].
+    map2d[_, _, _, _, _, _, _, _, _, _, _].
+    map2f[_, _, _, _, _, _, _, _, _, _, _].
+    mapGrid1d[_, _, _, _].
+    mapGrid1f[_, _, _, _].
+    mapGrid2d[_, _, _, _, _, _, _].
+    mapGrid2f[_, _, _, _, _, _, _].
+    materialf[_, _, _, _].
+    materialfv[_, _, _, _].
+    materiali[_, _, _, _].
+    materialiv[_, _, _, _].
+    matrixIndexubvARB[_, _].
+    matrixIndexuivARB[_, _].
+    matrixIndexusvARB[_, _].
+    matrixMode[_, _].
+    maxShaderCompilerThreadsARB[_, _].
+    maxShaderCompilerThreadsKHR[_, _].
+    memoryBarrier[_, _].
+    memoryBarrierByRegion[_, _].
+    minSampleShading[_, _].
+    minmax[_, _, _, _].
+    multMatrixd[_, _].
+    multMatrixf[_, _].
+    multTransposeMatrixd[_, _].
+    multTransposeMatrixdARB[_, _].
+    multTransposeMatrixf[_, _].
+    multTransposeMatrixfARB[_, _].
+    multiDrawArrays[_, _, _, _].
+    multiDrawArraysIndirect[_, _, _, _, _].
+    multiDrawArraysIndirectCount[_, _, _, _, _, _].
+    multiTexCoord1d[_, _, _].
+    multiTexCoord1dv[_, _, _].
+    multiTexCoord1f[_, _, _].
+    multiTexCoord1fv[_, _, _].
+    multiTexCoord1i[_, _, _].
+    multiTexCoord1iv[_, _, _].
+    multiTexCoord1s[_, _, _].
+    multiTexCoord1sv[_, _, _].
+    multiTexCoord2d[_, _, _, _].
+    multiTexCoord2dv[_, _, _].
+    multiTexCoord2f[_, _, _, _].
+    multiTexCoord2fv[_, _, _].
+    multiTexCoord2i[_, _, _, _].
+    multiTexCoord2iv[_, _, _].
+    multiTexCoord2s[_, _, _, _].
+    multiTexCoord2sv[_, _, _].
+    multiTexCoord3d[_, _, _, _, _].
+    multiTexCoord3dv[_, _, _].
+    multiTexCoord3f[_, _, _, _, _].
+    multiTexCoord3fv[_, _, _].
+    multiTexCoord3i[_, _, _, _, _].
+    multiTexCoord3iv[_, _, _].
+    multiTexCoord3s[_, _, _, _, _].
+    multiTexCoord3sv[_, _, _].
+    multiTexCoord4d[_, _, _, _, _, _].
+    multiTexCoord4dv[_, _, _].
+    multiTexCoord4f[_, _, _, _, _, _].
+    multiTexCoord4fv[_, _, _].
+    multiTexCoord4i[_, _, _, _, _, _].
+    multiTexCoord4iv[_, _, _].
+    multiTexCoord4s[_, _, _, _, _, _].
+    multiTexCoord4sv[_, _, _].
+    newList[_, _, _].
+    normal3b[_, _, _, _].
+    normal3bv[_, _].
+    normal3d[_, _, _, _].
+    normal3dv[_, _].
+    normal3f[_, _, _, _].
+    normal3fv[_, _].
+    normal3i[_, _, _, _].
+    normal3iv[_, _].
+    normal3s[_, _, _, _].
+    normal3sv[_, _].
+    normalPointer[_, _, _, _].
+    objectPtrLabel[_, _, _, _].
+    ortho[_, _, _, _, _, _, _].
+    passThrough[_, _].
+    patchParameterfv[_, _, _].
+    patchParameteri[_, _, _].
+    pauseTransformFeedback[_].
+    pixelMapfv[_, _, _, _].
+    pixelMapuiv[_, _, _, _].
+    pixelMapusv[_, _, _, _].
+    pixelStoref[_, _, _].
+    pixelStorei[_, _, _].
+    pixelTransferf[_, _, _].
+    pixelTransferi[_, _, _].
+    pixelZoom[_, _, _].
+    pointParameterf[_, _, _].
+    pointParameterfv[_, _, _].
+    pointParameteri[_, _, _].
+    pointParameteriv[_, _, _].
+    pointSize[_, _].
+    polygonMode[_, _, _].
+    polygonOffset[_, _, _].
+    polygonOffsetClamp[_, _, _, _].
+    polygonStipple[_, _].
+    popAttrib[_].
+    popClientAttrib[_].
+    popDebugGroup[_].
+    popMatrix[_].
+    popName[_].
+    primitiveBoundingBoxARB[_, _, _, _, _, _, _, _, _].
+    primitiveRestartIndex[_, _].
+    prioritizeTextures[_, _, _].
+    programBinary[_, _, _, _].
+    programEnvParameter4dARB[_, _, _, _, _, _, _].
+    programEnvParameter4dvARB[_, _, _, _].
+    programEnvParameter4fARB[_, _, _, _, _, _, _].
+    programEnvParameter4fvARB[_, _, _, _].
+    programLocalParameter4dARB[_, _, _, _, _, _, _].
+    programLocalParameter4dvARB[_, _, _, _].
+    programLocalParameter4fARB[_, _, _, _, _, _, _].
+    programLocalParameter4fvARB[_, _, _, _].
+    programParameteri[_, _, _, _].
+    programStringARB[_, _, _, _].
+    programUniform1d[_, _, _, _].
+    programUniform1dv[_, _, _, _].
+    programUniform1f[_, _, _, _].
+    programUniform1fv[_, _, _, _].
+    programUniform1i[_, _, _, _].
+    programUniform1i64ARB[_, _, _, _].
+    programUniform1i64vARB[_, _, _, _].
+    programUniform1iv[_, _, _, _].
+    programUniform1ui[_, _, _, _].
+    programUniform1ui64ARB[_, _, _, _].
+    programUniform1ui64vARB[_, _, _, _].
+    programUniform1uiv[_, _, _, _].
+    programUniform2d[_, _, _, _, _].
+    programUniform2dv[_, _, _, _].
+    programUniform2f[_, _, _, _, _].
+    programUniform2fv[_, _, _, _].
+    programUniform2i[_, _, _, _, _].
+    programUniform2i64ARB[_, _, _, _, _].
+    programUniform2i64vARB[_, _, _, _].
+    programUniform2iv[_, _, _, _].
+    programUniform2ui[_, _, _, _, _].
+    programUniform2ui64ARB[_, _, _, _, _].
+    programUniform2ui64vARB[_, _, _, _].
+    programUniform2uiv[_, _, _, _].
+    programUniform3d[_, _, _, _, _, _].
+    programUniform3dv[_, _, _, _].
+    programUniform3f[_, _, _, _, _, _].
+    programUniform3fv[_, _, _, _].
+    programUniform3i[_, _, _, _, _, _].
+    programUniform3i64ARB[_, _, _, _, _, _].
+    programUniform3i64vARB[_, _, _, _].
+    programUniform3iv[_, _, _, _].
+    programUniform3ui[_, _, _, _, _, _].
+    programUniform3ui64ARB[_, _, _, _, _, _].
+    programUniform3ui64vARB[_, _, _, _].
+    programUniform3uiv[_, _, _, _].
+    programUniform4d[_, _, _, _, _, _, _].
+    programUniform4dv[_, _, _, _].
+    programUniform4f[_, _, _, _, _, _, _].
+    programUniform4fv[_, _, _, _].
+    programUniform4i[_, _, _, _, _, _, _].
+    programUniform4i64ARB[_, _, _, _, _, _, _].
+    programUniform4i64vARB[_, _, _, _].
+    programUniform4iv[_, _, _, _].
+    programUniform4ui[_, _, _, _, _, _, _].
+    programUniform4ui64ARB[_, _, _, _, _, _, _].
+    programUniform4ui64vARB[_, _, _, _].
+    programUniform4uiv[_, _, _, _].
+    programUniformHandleui64ARB[_, _, _, _].
+    programUniformMatrix2dv[_, _, _, _, _].
+    programUniformMatrix2fv[_, _, _, _, _].
+    programUniformMatrix2x3dv[_, _, _, _, _].
+    programUniformMatrix2x3fv[_, _, _, _, _].
+    programUniformMatrix2x4dv[_, _, _, _, _].
+    programUniformMatrix2x4fv[_, _, _, _, _].
+    programUniformMatrix3dv[_, _, _, _, _].
+    programUniformMatrix3fv[_, _, _, _, _].
+    programUniformMatrix3x2dv[_, _, _, _, _].
+    programUniformMatrix3x2fv[_, _, _, _, _].
+    programUniformMatrix3x4dv[_, _, _, _, _].
+    programUniformMatrix3x4fv[_, _, _, _, _].
+    programUniformMatrix4dv[_, _, _, _, _].
+    programUniformMatrix4fv[_, _, _, _, _].
+    programUniformMatrix4x2dv[_, _, _, _, _].
+    programUniformMatrix4x2fv[_, _, _, _, _].
+    programUniformMatrix4x3dv[_, _, _, _, _].
+    programUniformMatrix4x3fv[_, _, _, _, _].
+    provokingVertex[_, _].
+    pushAttrib[_, _].
+    pushClientAttrib[_, _].
+    pushDebugGroup[_, _, _, _, _].
+    pushMatrix[_].
+    pushName[_, _].
+    queryCounter[_, _, _].
+    rasterPos2d[_, _, _].
+    rasterPos2dv[_, _].
+    rasterPos2f[_, _, _].
+    rasterPos2fv[_, _].
+    rasterPos2i[_, _, _].
+    rasterPos2iv[_, _].
+    rasterPos2s[_, _, _].
+    rasterPos2sv[_, _].
+    rasterPos3d[_, _, _, _].
+    rasterPos3dv[_, _].
+    rasterPos3f[_, _, _, _].
+    rasterPos3fv[_, _].
+    rasterPos3i[_, _, _, _].
+    rasterPos3iv[_, _].
+    rasterPos3s[_, _, _, _].
+    rasterPos3sv[_, _].
+    rasterPos4d[_, _, _, _, _].
+    rasterPos4dv[_, _].
+    rasterPos4f[_, _, _, _, _].
+    rasterPos4fv[_, _].
+    rasterPos4i[_, _, _, _, _].
+    rasterPos4iv[_, _].
+    rasterPos4s[_, _, _, _, _].
+    rasterPos4sv[_, _].
+    readBuffer[_, _].
+    readPixels[_, _, _, _, _, _, _, _].
+    rec[_, _].
+    rectd[_, _, _, _, _].
+    rectdv[_, _, _].
+    rectf[_, _, _, _, _].
+    rectfv[_, _, _].
+    recti[_, _, _, _, _].
+    rectiv[_, _, _].
+    rects[_, _, _, _, _].
+    rectsv[_, _, _].
+    releaseShaderCompiler[_].
+    renderMode[_, _].
+    renderbufferStorage[_, _, _, _, _].
+    renderbufferStorageMultisample[_, _, _, _, _, _].
+    resetHistogram[_, _].
+    resetMinmax[_, _].
+    resumeTransformFeedback[_].
+    rotated[_, _, _, _, _].
+    rotatef[_, _, _, _, _].
+    sampleCoverage[_, _, _].
+    sampleCoverageARB[_, _, _].
+    sampleMaski[_, _, _].
+    samplerParameterIiv[_, _, _, _].
+    samplerParameterIuiv[_, _, _, _].
+    samplerParameterf[_, _, _, _].
+    samplerParameterfv[_, _, _, _].
+    samplerParameteri[_, _, _, _].
+    samplerParameteriv[_, _, _, _].
+    scaled[_, _, _, _].
+    scalef[_, _, _, _].
+    scissor[_, _, _, _, _].
+    scissorArrayv[_, _, _].
+    scissorIndexed[_, _, _, _, _, _].
+    scissorIndexedv[_, _, _].
+    secondaryColor3b[_, _, _, _].
+    secondaryColor3bv[_, _].
+    secondaryColor3d[_, _, _, _].
+    secondaryColor3dv[_, _].
+    secondaryColor3f[_, _, _, _].
+    secondaryColor3fv[_, _].
+    secondaryColor3i[_, _, _, _].
+    secondaryColor3iv[_, _].
+    secondaryColor3s[_, _, _, _].
+    secondaryColor3sv[_, _].
+    secondaryColor3ub[_, _, _, _].
+    secondaryColor3ubv[_, _].
+    secondaryColor3ui[_, _, _, _].
+    secondaryColor3uiv[_, _].
+    secondaryColor3us[_, _, _, _].
+    secondaryColor3usv[_, _].
+    secondaryColorPointer[_, _, _, _, _].
+    selectBuffer[_, _, _].
+    separableFilter2D[_, _, _, _, _, _, _, _, _].
+    shadeModel[_, _].
+    shaderBinary[_, _, _, _].
+    shaderSource[_, _, _].
+    shaderSourceARB[_, _, _].
+    shaderStorageBlockBinding[_, _, _, _].
+    stencilFunc[_, _, _, _].
+    stencilFuncSeparate[_, _, _, _, _].
+    stencilMask[_, _].
+    stencilMaskSeparate[_, _, _].
+    stencilOp[_, _, _, _].
+    stencilOpSeparate[_, _, _, _, _].
+    texBuffer[_, _, _, _].
+    texBufferRange[_, _, _, _, _, _].
+    texCoord1d[_, _].
+    texCoord1dv[_, _].
+    texCoord1f[_, _].
+    texCoord1fv[_, _].
+    texCoord1i[_, _].
+    texCoord1iv[_, _].
+    texCoord1s[_, _].
+    texCoord1sv[_, _].
+    texCoord2d[_, _, _].
+    texCoord2dv[_, _].
+    texCoord2f[_, _, _].
+    texCoord2fv[_, _].
+    texCoord2i[_, _, _].
+    texCoord2iv[_, _].
+    texCoord2s[_, _, _].
+    texCoord2sv[_, _].
+    texCoord3d[_, _, _, _].
+    texCoord3dv[_, _].
+    texCoord3f[_, _, _, _].
+    texCoord3fv[_, _].
+    texCoord3i[_, _, _, _].
+    texCoord3iv[_, _].
+    texCoord3s[_, _, _, _].
+    texCoord3sv[_, _].
+    texCoord4d[_, _, _, _, _].
+    texCoord4dv[_, _].
+    texCoord4f[_, _, _, _, _].
+    texCoord4fv[_, _].
+    texCoord4i[_, _, _, _, _].
+    texCoord4iv[_, _].
+    texCoord4s[_, _, _, _, _].
+    texCoord4sv[_, _].
+    texCoordPointer[_, _, _, _, _].
+    texEnvf[_, _, _, _].
+    texEnvfv[_, _, _, _].
+    texEnvi[_, _, _, _].
+    texEnviv[_, _, _, _].
+    texGend[_, _, _, _].
+    texGendv[_, _, _, _].
+    texGenf[_, _, _, _].
+    texGenfv[_, _, _, _].
+    texGeni[_, _, _, _].
+    texGeniv[_, _, _, _].
+    texImage1D[_, _, _, _, _, _, _, _, _].
+    texImage2D[_, _, _, _, _, _, _, _, _, _].
+    texImage2DMultisample[_, _, _, _, _, _, _].
+    texImage3D[_, _, _, _, _, _, _, _, _, _, _].
+    texImage3DMultisample[_, _, _, _, _, _, _, _].
+    texPageCommitmentARB[_, _, _, _, _, _, _, _, _, _].
+    texParameterIiv[_, _, _, _].
+    texParameterIuiv[_, _, _, _].
+    texParameterf[_, _, _, _].
+    texParameterfv[_, _, _, _].
+    texParameteri[_, _, _, _].
+    texParameteriv[_, _, _, _].
+    texStorage1D[_, _, _, _, _].
+    texStorage2D[_, _, _, _, _, _].
+    texStorage2DMultisample[_, _, _, _, _, _, _].
+    texStorage3D[_, _, _, _, _, _, _].
+    texStorage3DMultisample[_, _, _, _, _, _, _, _].
+    texSubImage1D[_, _, _, _, _, _, _, _].
+    texSubImage2D[_, _, _, _, _, _, _, _, _, _].
+    texSubImage3D[_, _, _, _, _, _, _, _, _, _, _, _].
+    textureBarrier[_].
+    textureBuffer[_, _, _, _].
+    textureBufferRange[_, _, _, _, _, _].
+    textureView[_, _, _, _, _, _, _, _, _].
+    transformFeedbackBufferBase[_, _, _, _].
+    transformFeedbackBufferRange[_, _, _, _, _, _].
+    transformFeedbackVaryings[_, _, _, _].
+    translated[_, _, _, _].
+    translatef[_, _, _, _].
+    uniform1d[_, _, _].
+    uniform1dv[_, _, _].
+    uniform1f[_, _, _].
+    uniform1fv[_, _, _].
+    uniform1i[_, _, _].
+    uniform1i64ARB[_, _, _].
+    uniform1i64vARB[_, _, _].
+    uniform1iv[_, _, _].
+    uniform1ui[_, _, _].
+    uniform1ui64ARB[_, _, _].
+    uniform1ui64vARB[_, _, _].
+    uniform1uiv[_, _, _].
+    uniform2d[_, _, _, _].
+    uniform2dv[_, _, _].
+    uniform2f[_, _, _, _].
+    uniform2fv[_, _, _].
+    uniform2i[_, _, _, _].
+    uniform2i64ARB[_, _, _, _].
+    uniform2i64vARB[_, _, _].
+    uniform2iv[_, _, _].
+    uniform2ui[_, _, _, _].
+    uniform2ui64ARB[_, _, _, _].
+    uniform2ui64vARB[_, _, _].
+    uniform2uiv[_, _, _].
+    uniform3d[_, _, _, _, _].
+    uniform3dv[_, _, _].
+    uniform3f[_, _, _, _, _].
+    uniform3fv[_, _, _].
+    uniform3i[_, _, _, _, _].
+    uniform3i64ARB[_, _, _, _, _].
+    uniform3i64vARB[_, _, _].
+    uniform3iv[_, _, _].
+    uniform3ui[_, _, _, _, _].
+    uniform3ui64ARB[_, _, _, _, _].
+    uniform3ui64vARB[_, _, _].
+    uniform3uiv[_, _, _].
+    uniform4d[_, _, _, _, _, _].
+    uniform4dv[_, _, _].
+    uniform4f[_, _, _, _, _, _].
+    uniform4fv[_, _, _].
+    uniform4i[_, _, _, _, _, _].
+    uniform4i64ARB[_, _, _, _, _, _].
+    uniform4i64vARB[_, _, _].
+    uniform4iv[_, _, _].
+    uniform4ui[_, _, _, _, _, _].
+    uniform4ui64ARB[_, _, _, _, _, _].
+    uniform4ui64vARB[_, _, _].
+    uniform4uiv[_, _, _].
+    uniformBlockBinding[_, _, _, _].
+    uniformHandleui64ARB[_, _, _].
+    uniformMatrix2dv[_, _, _, _].
+    uniformMatrix2fv[_, _, _, _].
+    uniformMatrix2x3dv[_, _, _, _].
+    uniformMatrix2x3fv[_, _, _, _].
+    uniformMatrix2x4dv[_, _, _, _].
+    uniformMatrix2x4fv[_, _, _, _].
+    uniformMatrix3dv[_, _, _, _].
+    uniformMatrix3fv[_, _, _, _].
+    uniformMatrix3x2dv[_, _, _, _].
+    uniformMatrix3x2fv[_, _, _, _].
+    uniformMatrix3x4dv[_, _, _, _].
+    uniformMatrix3x4fv[_, _, _, _].
+    uniformMatrix4dv[_, _, _, _].
+    uniformMatrix4fv[_, _, _, _].
+    uniformMatrix4x2dv[_, _, _, _].
+    uniformMatrix4x2fv[_, _, _, _].
+    uniformMatrix4x3dv[_, _, _, _].
+    uniformMatrix4x3fv[_, _, _, _].
+    uniformSubroutinesuiv[_, _, _].
+    useProgram[_, _].
+    useProgramObjectARB[_, _].
+    useProgramStages[_, _, _, _].
+    validateProgram[_, _].
+    validateProgramARB[_, _].
+    validateProgramPipeline[_, _].
+    vertex2d[_, _, _].
+    vertex2dv[_, _].
+    vertex2f[_, _, _].
+    vertex2fv[_, _].
+    vertex2i[_, _, _].
+    vertex2iv[_, _].
+    vertex2s[_, _, _].
+    vertex2sv[_, _].
+    vertex3d[_, _, _, _].
+    vertex3dv[_, _].
+    vertex3f[_, _, _, _].
+    vertex3fv[_, _].
+    vertex3i[_, _, _, _].
+    vertex3iv[_, _].
+    vertex3s[_, _, _, _].
+    vertex3sv[_, _].
+    vertex4d[_, _, _, _, _].
+    vertex4dv[_, _].
+    vertex4f[_, _, _, _, _].
+    vertex4fv[_, _].
+    vertex4i[_, _, _, _, _].
+    vertex4iv[_, _].
+    vertex4s[_, _, _, _, _].
+    vertex4sv[_, _].
+    vertexArrayAttribBinding[_, _, _, _].
+    vertexArrayAttribFormat[_, _, _, _, _, _, _].
+    vertexArrayAttribIFormat[_, _, _, _, _, _].
+    vertexArrayAttribLFormat[_, _, _, _, _, _].
+    vertexArrayBindingDivisor[_, _, _, _].
+    vertexArrayElementBuffer[_, _, _].
+    vertexArrayVertexBuffer[_, _, _, _, _, _].
+    vertexArrayVertexBuffers[_, _, _, _, _, _].
+    vertexAttrib1d[_, _, _].
+    vertexAttrib1dv[_, _, _].
+    vertexAttrib1f[_, _, _].
+    vertexAttrib1fv[_, _, _].
+    vertexAttrib1s[_, _, _].
+    vertexAttrib1sv[_, _, _].
+    vertexAttrib2d[_, _, _, _].
+    vertexAttrib2dv[_, _, _].
+    vertexAttrib2f[_, _, _, _].
+    vertexAttrib2fv[_, _, _].
+    vertexAttrib2s[_, _, _, _].
+    vertexAttrib2sv[_, _, _].
+    vertexAttrib3d[_, _, _, _, _].
+    vertexAttrib3dv[_, _, _].
+    vertexAttrib3f[_, _, _, _, _].
+    vertexAttrib3fv[_, _, _].
+    vertexAttrib3s[_, _, _, _, _].
+    vertexAttrib3sv[_, _, _].
+    vertexAttrib4Nbv[_, _, _].
+    vertexAttrib4Niv[_, _, _].
+    vertexAttrib4Nsv[_, _, _].
+    vertexAttrib4Nub[_, _, _, _, _, _].
+    vertexAttrib4Nubv[_, _, _].
+    vertexAttrib4Nuiv[_, _, _].
+    vertexAttrib4Nusv[_, _, _].
+    vertexAttrib4bv[_, _, _].
+    vertexAttrib4d[_, _, _, _, _, _].
+    vertexAttrib4dv[_, _, _].
+    vertexAttrib4f[_, _, _, _, _, _].
+    vertexAttrib4fv[_, _, _].
+    vertexAttrib4iv[_, _, _].
+    vertexAttrib4s[_, _, _, _, _, _].
+    vertexAttrib4sv[_, _, _].
+    vertexAttrib4ubv[_, _, _].
+    vertexAttrib4uiv[_, _, _].
+    vertexAttrib4usv[_, _, _].
+    vertexAttribBinding[_, _, _].
+    vertexAttribDivisor[_, _, _].
+    vertexAttribFormat[_, _, _, _, _, _].
+    vertexAttribI1i[_, _, _].
+    vertexAttribI1iv[_, _, _].
+    vertexAttribI1ui[_, _, _].
+    vertexAttribI1uiv[_, _, _].
+    vertexAttribI2i[_, _, _, _].
+    vertexAttribI2iv[_, _, _].
+    vertexAttribI2ui[_, _, _, _].
+    vertexAttribI2uiv[_, _, _].
+    vertexAttribI3i[_, _, _, _, _].
+    vertexAttribI3iv[_, _, _].
+    vertexAttribI3ui[_, _, _, _, _].
+    vertexAttribI3uiv[_, _, _].
+    vertexAttribI4bv[_, _, _].
+    vertexAttribI4i[_, _, _, _, _, _].
+    vertexAttribI4iv[_, _, _].
+    vertexAttribI4sv[_, _, _].
+    vertexAttribI4ubv[_, _, _].
+    vertexAttribI4ui[_, _, _, _, _, _].
+    vertexAttribI4uiv[_, _, _].
+    vertexAttribI4usv[_, _, _].
+    vertexAttribIFormat[_, _, _, _, _].
+    vertexAttribIPointer[_, _, _, _, _, _].
+    vertexAttribL1d[_, _, _].
+    vertexAttribL1dv[_, _, _].
+    vertexAttribL2d[_, _, _, _].
+    vertexAttribL2dv[_, _, _].
+    vertexAttribL3d[_, _, _, _, _].
+    vertexAttribL3dv[_, _, _].
+    vertexAttribL4d[_, _, _, _, _, _].
+    vertexAttribL4dv[_, _, _].
+    vertexAttribLFormat[_, _, _, _, _].
+    vertexAttribLPointer[_, _, _, _, _, _].
+    vertexAttribPointer[_, _, _, _, _, _, _].
+    vertexBindingDivisor[_, _, _].
+    vertexBlendARB[_, _].
+    vertexPointer[_, _, _, _, _].
+    viewport[_, _, _, _, _].
+    viewportArrayv[_, _, _].
+    viewportIndexedf[_, _, _, _, _, _].
+    viewportIndexedfv[_, _, _].
+    waitSync[_, _, _, _].
+    weightbvARB[_, _].
+    weightdvARB[_, _].
+    weightfvARB[_, _].
+    weightivARB[_, _].
+    weightsvARB[_, _].
+    weightubvARB[_, _].
+    weightuivARB[_, _].
+    weightusvARB[_, _].
+    windowPos2d[_, _, _].
+    windowPos2dv[_, _].
+    windowPos2f[_, _, _].
+    windowPos2fv[_, _].
+    windowPos2i[_, _, _].
+    windowPos2iv[_, _].
+    windowPos2s[_, _, _].
+    windowPos2sv[_, _].
+    windowPos3d[_, _, _, _].
+    windowPos3dv[_, _].
+    windowPos3f[_, _, _, _].
+    windowPos3fv[_, _].
+    windowPos3i[_, _, _, _].
+    windowPos3iv[_, _].
+    windowPos3s[_, _, _, _].
+    windowPos3sv[_, _].
+  }.
+
+  accum[Arg0, Arg1, Out] :- gl:accum[Arg0, Arg1, Out].
+
+  activeShaderProgram[Arg0, Arg1, Out] :- gl:activeShaderProgram[Arg0, Arg1, Out].
+
+  activeTexture[Arg0, Out] :- gl:activeTexture[Arg0, Out].
+
+  alphaFunc[Arg0, Arg1, Out] :- gl:alphaFunc[Arg0, Arg1, Out].
+
+  areTexturesResident[Arg0, Out] :- gl:areTexturesResident[Arg0, Out].
+
+  arrayElement[Arg0, Out] :- gl:arrayElement[Arg0, Out].
+
+  attachObjectARB[Arg0, Arg1, Out] :- gl:attachObjectARB[Arg0, Arg1, Out].
+
+  attachShader[Arg0, Arg1, Out] :- gl:attachShader[Arg0, Arg1, Out].
+
+  'begin'[Arg0, Out] :- gl:'begin'[Arg0, Out].
+
+  beginConditionalRender[Arg0, Arg1, Out] :- gl:beginConditionalRender[Arg0, Arg1, Out].
+
+  beginQuery[Arg0, Arg1, Out] :- gl:beginQuery[Arg0, Arg1, Out].
+
+  beginQueryIndexed[Arg0, Arg1, Arg2, Out] :- gl:beginQueryIndexed[Arg0, Arg1, Arg2, Out].
+
+  beginTransformFeedback[Arg0, Out] :- gl:beginTransformFeedback[Arg0, Out].
+
+  bindAttribLocation[Arg0, Arg1, Arg2, Out] :- gl:bindAttribLocation[Arg0, Arg1, Arg2, Out].
+
+  bindAttribLocationARB[Arg0, Arg1, Arg2, Out] :- gl:bindAttribLocationARB[Arg0, Arg1, Arg2, Out].
+
+  bindBuffer[Arg0, Arg1, Out] :- gl:bindBuffer[Arg0, Arg1, Out].
+
+  bindBufferBase[Arg0, Arg1, Arg2, Out] :- gl:bindBufferBase[Arg0, Arg1, Arg2, Out].
+
+  bindBufferRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:bindBufferRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  bindBuffersBase[Arg0, Arg1, Arg2, Out] :- gl:bindBuffersBase[Arg0, Arg1, Arg2, Out].
+
+  bindBuffersRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:bindBuffersRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  bindFragDataLocation[Arg0, Arg1, Arg2, Out] :- gl:bindFragDataLocation[Arg0, Arg1, Arg2, Out].
+
+  bindFragDataLocationIndexed[Arg0, Arg1, Arg2, Arg3, Out] :- gl:bindFragDataLocationIndexed[Arg0, Arg1, Arg2, Arg3, Out].
+
+  bindFramebuffer[Arg0, Arg1, Out] :- gl:bindFramebuffer[Arg0, Arg1, Out].
+
+  bindImageTexture[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:bindImageTexture[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  bindImageTextures[Arg0, Arg1, Out] :- gl:bindImageTextures[Arg0, Arg1, Out].
+
+  bindProgramARB[Arg0, Arg1, Out] :- gl:bindProgramARB[Arg0, Arg1, Out].
+
+  bindProgramPipeline[Arg0, Out] :- gl:bindProgramPipeline[Arg0, Out].
+
+  bindRenderbuffer[Arg0, Arg1, Out] :- gl:bindRenderbuffer[Arg0, Arg1, Out].
+
+  bindSampler[Arg0, Arg1, Out] :- gl:bindSampler[Arg0, Arg1, Out].
+
+  bindSamplers[Arg0, Arg1, Out] :- gl:bindSamplers[Arg0, Arg1, Out].
+
+  bindTexture[Arg0, Arg1, Out] :- gl:bindTexture[Arg0, Arg1, Out].
+
+  bindTextureUnit[Arg0, Arg1, Out] :- gl:bindTextureUnit[Arg0, Arg1, Out].
+
+  bindTextures[Arg0, Arg1, Out] :- gl:bindTextures[Arg0, Arg1, Out].
+
+  bindTransformFeedback[Arg0, Arg1, Out] :- gl:bindTransformFeedback[Arg0, Arg1, Out].
+
+  bindVertexArray[Arg0, Out] :- gl:bindVertexArray[Arg0, Out].
+
+  bindVertexBuffer[Arg0, Arg1, Arg2, Arg3, Out] :- gl:bindVertexBuffer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  bindVertexBuffers[Arg0, Arg1, Arg2, Arg3, Out] :- gl:bindVertexBuffers[Arg0, Arg1, Arg2, Arg3, Out].
+
+  bitmap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:bitmap[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  blendBarrierKHR[Out] :- gl:blendBarrierKHR[Out].
+
+  blendColor[Arg0, Arg1, Arg2, Arg3, Out] :- gl:blendColor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  blendEquation[Arg0, Out] :- gl:blendEquation[Arg0, Out].
+
+  blendEquationSeparate[Arg0, Arg1, Out] :- gl:blendEquationSeparate[Arg0, Arg1, Out].
+
+  blendEquationSeparatei[Arg0, Arg1, Arg2, Out] :- gl:blendEquationSeparatei[Arg0, Arg1, Arg2, Out].
+
+  blendEquationi[Arg0, Arg1, Out] :- gl:blendEquationi[Arg0, Arg1, Out].
+
+  blendFunc[Arg0, Arg1, Out] :- gl:blendFunc[Arg0, Arg1, Out].
+
+  blendFuncSeparate[Arg0, Arg1, Arg2, Arg3, Out] :- gl:blendFuncSeparate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  blendFuncSeparatei[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:blendFuncSeparatei[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  blendFunci[Arg0, Arg1, Arg2, Out] :- gl:blendFunci[Arg0, Arg1, Arg2, Out].
+
+  blitFramebuffer[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- gl:blitFramebuffer[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  bufferData[Arg0, Arg1, Arg2, Arg3, Out] :- gl:bufferData[Arg0, Arg1, Arg2, Arg3, Out].
+
+  bufferPageCommitmentARB[Arg0, Arg1, Arg2, Arg3, Out] :- gl:bufferPageCommitmentARB[Arg0, Arg1, Arg2, Arg3, Out].
+
+  bufferStorage[Arg0, Arg1, Arg2, Arg3, Out] :- gl:bufferStorage[Arg0, Arg1, Arg2, Arg3, Out].
+
+  bufferSubData[Arg0, Arg1, Arg2, Arg3, Out] :- gl:bufferSubData[Arg0, Arg1, Arg2, Arg3, Out].
+
+  callList[Arg0, Out] :- gl:callList[Arg0, Out].
+
+  callLists[Arg0, Out] :- gl:callLists[Arg0, Out].
+
+  checkFramebufferStatus[Arg0, Out] :- gl:checkFramebufferStatus[Arg0, Out].
+
+  clampColor[Arg0, Arg1, Out] :- gl:clampColor[Arg0, Arg1, Out].
+
+  clear[Arg0, Out] :- gl:clear[Arg0, Out].
+
+  clearAccum[Arg0, Arg1, Arg2, Arg3, Out] :- gl:clearAccum[Arg0, Arg1, Arg2, Arg3, Out].
+
+  clearBufferData[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:clearBufferData[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  clearBufferSubData[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:clearBufferSubData[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  clearBufferfi[Arg0, Arg1, Arg2, Arg3, Out] :- gl:clearBufferfi[Arg0, Arg1, Arg2, Arg3, Out].
+
+  clearBufferfv[Arg0, Arg1, Arg2, Out] :- gl:clearBufferfv[Arg0, Arg1, Arg2, Out].
+
+  clearBufferiv[Arg0, Arg1, Arg2, Out] :- gl:clearBufferiv[Arg0, Arg1, Arg2, Out].
+
+  clearBufferuiv[Arg0, Arg1, Arg2, Out] :- gl:clearBufferuiv[Arg0, Arg1, Arg2, Out].
+
+  clearColor[Arg0, Arg1, Arg2, Arg3, Out] :- gl:clearColor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  clearDepth[Arg0, Out] :- gl:clearDepth[Arg0, Out].
+
+  clearDepthf[Arg0, Out] :- gl:clearDepthf[Arg0, Out].
+
+  clearIndex[Arg0, Out] :- gl:clearIndex[Arg0, Out].
+
+  clearStencil[Arg0, Out] :- gl:clearStencil[Arg0, Out].
+
+  clearTexImage[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:clearTexImage[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  clearTexSubImage[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- gl:clearTexSubImage[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  clientActiveTexture[Arg0, Out] :- gl:clientActiveTexture[Arg0, Out].
+
+  clientWaitSync[Arg0, Arg1, Arg2, Out] :- gl:clientWaitSync[Arg0, Arg1, Arg2, Out].
+
+  clipControl[Arg0, Arg1, Out] :- gl:clipControl[Arg0, Arg1, Out].
+
+  clipPlane[Arg0, Arg1, Out] :- gl:clipPlane[Arg0, Arg1, Out].
+
+  color3b[Arg0, Arg1, Arg2, Out] :- gl:color3b[Arg0, Arg1, Arg2, Out].
+
+  color3bv[Arg0, Out] :- gl:color3bv[Arg0, Out].
+
+  color3d[Arg0, Arg1, Arg2, Out] :- gl:color3d[Arg0, Arg1, Arg2, Out].
+
+  color3dv[Arg0, Out] :- gl:color3dv[Arg0, Out].
+
+  color3f[Arg0, Arg1, Arg2, Out] :- gl:color3f[Arg0, Arg1, Arg2, Out].
+
+  color3fv[Arg0, Out] :- gl:color3fv[Arg0, Out].
+
+  color3i[Arg0, Arg1, Arg2, Out] :- gl:color3i[Arg0, Arg1, Arg2, Out].
+
+  color3iv[Arg0, Out] :- gl:color3iv[Arg0, Out].
+
+  color3s[Arg0, Arg1, Arg2, Out] :- gl:color3s[Arg0, Arg1, Arg2, Out].
+
+  color3sv[Arg0, Out] :- gl:color3sv[Arg0, Out].
+
+  color3ub[Arg0, Arg1, Arg2, Out] :- gl:color3ub[Arg0, Arg1, Arg2, Out].
+
+  color3ubv[Arg0, Out] :- gl:color3ubv[Arg0, Out].
+
+  color3ui[Arg0, Arg1, Arg2, Out] :- gl:color3ui[Arg0, Arg1, Arg2, Out].
+
+  color3uiv[Arg0, Out] :- gl:color3uiv[Arg0, Out].
+
+  color3us[Arg0, Arg1, Arg2, Out] :- gl:color3us[Arg0, Arg1, Arg2, Out].
+
+  color3usv[Arg0, Out] :- gl:color3usv[Arg0, Out].
+
+  color4b[Arg0, Arg1, Arg2, Arg3, Out] :- gl:color4b[Arg0, Arg1, Arg2, Arg3, Out].
+
+  color4bv[Arg0, Out] :- gl:color4bv[Arg0, Out].
+
+  color4d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:color4d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  color4dv[Arg0, Out] :- gl:color4dv[Arg0, Out].
+
+  color4f[Arg0, Arg1, Arg2, Arg3, Out] :- gl:color4f[Arg0, Arg1, Arg2, Arg3, Out].
+
+  color4fv[Arg0, Out] :- gl:color4fv[Arg0, Out].
+
+  color4i[Arg0, Arg1, Arg2, Arg3, Out] :- gl:color4i[Arg0, Arg1, Arg2, Arg3, Out].
+
+  color4iv[Arg0, Out] :- gl:color4iv[Arg0, Out].
+
+  color4s[Arg0, Arg1, Arg2, Arg3, Out] :- gl:color4s[Arg0, Arg1, Arg2, Arg3, Out].
+
+  color4sv[Arg0, Out] :- gl:color4sv[Arg0, Out].
+
+  color4ub[Arg0, Arg1, Arg2, Arg3, Out] :- gl:color4ub[Arg0, Arg1, Arg2, Arg3, Out].
+
+  color4ubv[Arg0, Out] :- gl:color4ubv[Arg0, Out].
+
+  color4ui[Arg0, Arg1, Arg2, Arg3, Out] :- gl:color4ui[Arg0, Arg1, Arg2, Arg3, Out].
+
+  color4uiv[Arg0, Out] :- gl:color4uiv[Arg0, Out].
+
+  color4us[Arg0, Arg1, Arg2, Arg3, Out] :- gl:color4us[Arg0, Arg1, Arg2, Arg3, Out].
+
+  color4usv[Arg0, Out] :- gl:color4usv[Arg0, Out].
+
+  colorMask[Arg0, Arg1, Arg2, Arg3, Out] :- gl:colorMask[Arg0, Arg1, Arg2, Arg3, Out].
+
+  colorMaski[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:colorMaski[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  colorMaterial[Arg0, Arg1, Out] :- gl:colorMaterial[Arg0, Arg1, Out].
+
+  colorPointer[Arg0, Arg1, Arg2, Arg3, Out] :- gl:colorPointer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  colorSubTable[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:colorSubTable[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  colorTable[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:colorTable[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  colorTableParameterfv[Arg0, Arg1, Arg2, Out] :- gl:colorTableParameterfv[Arg0, Arg1, Arg2, Out].
+
+  colorTableParameteriv[Arg0, Arg1, Arg2, Out] :- gl:colorTableParameteriv[Arg0, Arg1, Arg2, Out].
+
+  compileShader[Arg0, Out] :- gl:compileShader[Arg0, Out].
+
+  compileShaderARB[Arg0, Out] :- gl:compileShaderARB[Arg0, Out].
+
+  compileShaderIncludeARB[Arg0, Arg1, Out] :- gl:compileShaderIncludeARB[Arg0, Arg1, Out].
+
+  compressedTexImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:compressedTexImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  compressedTexImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- gl:compressedTexImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  compressedTexImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- gl:compressedTexImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  compressedTexSubImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:compressedTexSubImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  compressedTexSubImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- gl:compressedTexSubImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  compressedTexSubImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- gl:compressedTexSubImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  compressedTextureSubImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:compressedTextureSubImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  compressedTextureSubImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- gl:compressedTextureSubImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  compressedTextureSubImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- gl:compressedTextureSubImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  convolutionFilter1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:convolutionFilter1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  convolutionFilter2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:convolutionFilter2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  convolutionParameterf[Arg0, Arg1, Arg2, Out] :- gl:convolutionParameterf[Arg0, Arg1, Arg2, Out].
+
+  convolutionParameterfv[Arg0, Arg1, Arg2, Out] :- gl:convolutionParameterfv[Arg0, Arg1, Arg2, Out].
+
+  convolutionParameteri[Arg0, Arg1, Arg2, Out] :- gl:convolutionParameteri[Arg0, Arg1, Arg2, Out].
+
+  convolutionParameteriv[Arg0, Arg1, Arg2, Out] :- gl:convolutionParameteriv[Arg0, Arg1, Arg2, Out].
+
+  copyBufferSubData[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:copyBufferSubData[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  copyColorSubTable[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:copyColorSubTable[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  copyColorTable[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:copyColorTable[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  copyConvolutionFilter1D[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:copyConvolutionFilter1D[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  copyConvolutionFilter2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:copyConvolutionFilter2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  copyImageSubData[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Arg13, Arg14, Out] :- gl:copyImageSubData[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Arg12, Arg13, Arg14, Out].
+
+  copyPixels[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:copyPixels[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  copyTexImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:copyTexImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  copyTexImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- gl:copyTexImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  copyTexSubImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:copyTexSubImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  copyTexSubImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- gl:copyTexSubImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  copyTexSubImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- gl:copyTexSubImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  createBuffers[Arg0, Out] :- gl:createBuffers[Arg0, Out].
+
+  createFramebuffers[Arg0, Out] :- gl:createFramebuffers[Arg0, Out].
+
+  createProgram[Out] :- gl:createProgram[Out].
+
+  createProgramObjectARB[Out] :- gl:createProgramObjectARB[Out].
+
+  createProgramPipelines[Arg0, Out] :- gl:createProgramPipelines[Arg0, Out].
+
+  createQueries[Arg0, Arg1, Out] :- gl:createQueries[Arg0, Arg1, Out].
+
+  createRenderbuffers[Arg0, Out] :- gl:createRenderbuffers[Arg0, Out].
+
+  createSamplers[Arg0, Out] :- gl:createSamplers[Arg0, Out].
+
+  createShader[Arg0, Out] :- gl:createShader[Arg0, Out].
+
+  createShaderObjectARB[Arg0, Out] :- gl:createShaderObjectARB[Arg0, Out].
+
+  createShaderProgramv[Arg0, Arg1, Out] :- gl:createShaderProgramv[Arg0, Arg1, Out].
+
+  createTextures[Arg0, Arg1, Out] :- gl:createTextures[Arg0, Arg1, Out].
+
+  createTransformFeedbacks[Arg0, Out] :- gl:createTransformFeedbacks[Arg0, Out].
+
+  createVertexArrays[Arg0, Out] :- gl:createVertexArrays[Arg0, Out].
+
+  cullFace[Arg0, Out] :- gl:cullFace[Arg0, Out].
+
+  currentPaletteMatrixARB[Arg0, Out] :- gl:currentPaletteMatrixARB[Arg0, Out].
+
+  debugMessageControl[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:debugMessageControl[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  debugMessageInsert[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:debugMessageInsert[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  deleteBuffers[Arg0, Out] :- gl:deleteBuffers[Arg0, Out].
+
+  deleteFramebuffers[Arg0, Out] :- gl:deleteFramebuffers[Arg0, Out].
+
+  deleteLists[Arg0, Arg1, Out] :- gl:deleteLists[Arg0, Arg1, Out].
+
+  deleteNamedStringARB[Arg0, Out] :- gl:deleteNamedStringARB[Arg0, Out].
+
+  deleteObjectARB[Arg0, Out] :- gl:deleteObjectARB[Arg0, Out].
+
+  deleteProgram[Arg0, Out] :- gl:deleteProgram[Arg0, Out].
+
+  deleteProgramPipelines[Arg0, Out] :- gl:deleteProgramPipelines[Arg0, Out].
+
+  deleteProgramsARB[Arg0, Out] :- gl:deleteProgramsARB[Arg0, Out].
+
+  deleteQueries[Arg0, Out] :- gl:deleteQueries[Arg0, Out].
+
+  deleteRenderbuffers[Arg0, Out] :- gl:deleteRenderbuffers[Arg0, Out].
+
+  deleteSamplers[Arg0, Out] :- gl:deleteSamplers[Arg0, Out].
+
+  deleteShader[Arg0, Out] :- gl:deleteShader[Arg0, Out].
+
+  deleteSync[Arg0, Out] :- gl:deleteSync[Arg0, Out].
+
+  deleteTextures[Arg0, Out] :- gl:deleteTextures[Arg0, Out].
+
+  deleteTransformFeedbacks[Arg0, Out] :- gl:deleteTransformFeedbacks[Arg0, Out].
+
+  deleteVertexArrays[Arg0, Out] :- gl:deleteVertexArrays[Arg0, Out].
+
+  depthBoundsEXT[Arg0, Arg1, Out] :- gl:depthBoundsEXT[Arg0, Arg1, Out].
+
+  depthFunc[Arg0, Out] :- gl:depthFunc[Arg0, Out].
+
+  depthMask[Arg0, Out] :- gl:depthMask[Arg0, Out].
+
+  depthRange[Arg0, Arg1, Out] :- gl:depthRange[Arg0, Arg1, Out].
+
+  depthRangeArrayv[Arg0, Arg1, Out] :- gl:depthRangeArrayv[Arg0, Arg1, Out].
+
+  depthRangeIndexed[Arg0, Arg1, Arg2, Out] :- gl:depthRangeIndexed[Arg0, Arg1, Arg2, Out].
+
+  depthRangef[Arg0, Arg1, Out] :- gl:depthRangef[Arg0, Arg1, Out].
+
+  detachObjectARB[Arg0, Arg1, Out] :- gl:detachObjectARB[Arg0, Arg1, Out].
+
+  detachShader[Arg0, Arg1, Out] :- gl:detachShader[Arg0, Arg1, Out].
+
+  disable[Arg0, Out] :- gl:disable[Arg0, Out].
+
+  disableClientState[Arg0, Out] :- gl:disableClientState[Arg0, Out].
+
+  disableVertexArrayAttrib[Arg0, Arg1, Out] :- gl:disableVertexArrayAttrib[Arg0, Arg1, Out].
+
+  disableVertexAttribArray[Arg0, Out] :- gl:disableVertexAttribArray[Arg0, Out].
+
+  disablei[Arg0, Arg1, Out] :- gl:disablei[Arg0, Arg1, Out].
+
+  dispatchCompute[Arg0, Arg1, Arg2, Out] :- gl:dispatchCompute[Arg0, Arg1, Arg2, Out].
+
+  dispatchComputeGroupSizeARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:dispatchComputeGroupSizeARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  dispatchComputeIndirect[Arg0, Out] :- gl:dispatchComputeIndirect[Arg0, Out].
+
+  drawArrays[Arg0, Arg1, Arg2, Out] :- gl:drawArrays[Arg0, Arg1, Arg2, Out].
+
+  drawArraysIndirect[Arg0, Arg1, Out] :- gl:drawArraysIndirect[Arg0, Arg1, Out].
+
+  drawArraysInstanced[Arg0, Arg1, Arg2, Arg3, Out] :- gl:drawArraysInstanced[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawArraysInstancedBaseInstance[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:drawArraysInstancedBaseInstance[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawBuffer[Arg0, Out] :- gl:drawBuffer[Arg0, Out].
+
+  drawBuffers[Arg0, Out] :- gl:drawBuffers[Arg0, Out].
+
+  drawElements[Arg0, Arg1, Arg2, Arg3, Out] :- gl:drawElements[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawElementsBaseVertex[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:drawElementsBaseVertex[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawElementsIndirect[Arg0, Arg1, Arg2, Out] :- gl:drawElementsIndirect[Arg0, Arg1, Arg2, Out].
+
+  drawElementsInstanced[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:drawElementsInstanced[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawElementsInstancedBaseInstance[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:drawElementsInstancedBaseInstance[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  drawElementsInstancedBaseVertex[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:drawElementsInstancedBaseVertex[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  drawElementsInstancedBaseVertexBaseInstance[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:drawElementsInstancedBaseVertexBaseInstance[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  drawPixels[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:drawPixels[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawRangeElements[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:drawRangeElements[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  drawRangeElementsBaseVertex[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:drawRangeElementsBaseVertex[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  drawTransformFeedback[Arg0, Arg1, Out] :- gl:drawTransformFeedback[Arg0, Arg1, Out].
+
+  drawTransformFeedbackInstanced[Arg0, Arg1, Arg2, Out] :- gl:drawTransformFeedbackInstanced[Arg0, Arg1, Arg2, Out].
+
+  drawTransformFeedbackStream[Arg0, Arg1, Arg2, Out] :- gl:drawTransformFeedbackStream[Arg0, Arg1, Arg2, Out].
+
+  drawTransformFeedbackStreamInstanced[Arg0, Arg1, Arg2, Arg3, Out] :- gl:drawTransformFeedbackStreamInstanced[Arg0, Arg1, Arg2, Arg3, Out].
+
+  edgeFlag[Arg0, Out] :- gl:edgeFlag[Arg0, Out].
+
+  edgeFlagPointer[Arg0, Arg1, Out] :- gl:edgeFlagPointer[Arg0, Arg1, Out].
+
+  edgeFlagv[Arg0, Out] :- gl:edgeFlagv[Arg0, Out].
+
+  enable[Arg0, Out] :- gl:enable[Arg0, Out].
+
+  enableClientState[Arg0, Out] :- gl:enableClientState[Arg0, Out].
+
+  enableVertexArrayAttrib[Arg0, Arg1, Out] :- gl:enableVertexArrayAttrib[Arg0, Arg1, Out].
+
+  enableVertexAttribArray[Arg0, Out] :- gl:enableVertexAttribArray[Arg0, Out].
+
+  enablei[Arg0, Arg1, Out] :- gl:enablei[Arg0, Arg1, Out].
+
+  'end'[Out] :- gl:'end'[Out].
+
+  endConditionalRender[Out] :- gl:endConditionalRender[Out].
+
+  endList[Out] :- gl:endList[Out].
+
+  endQuery[Arg0, Out] :- gl:endQuery[Arg0, Out].
+
+  endQueryIndexed[Arg0, Arg1, Out] :- gl:endQueryIndexed[Arg0, Arg1, Out].
+
+  endTransformFeedback[Out] :- gl:endTransformFeedback[Out].
+
+  evalCoord1d[Arg0, Out] :- gl:evalCoord1d[Arg0, Out].
+
+  evalCoord1dv[Arg0, Out] :- gl:evalCoord1dv[Arg0, Out].
+
+  evalCoord1f[Arg0, Out] :- gl:evalCoord1f[Arg0, Out].
+
+  evalCoord1fv[Arg0, Out] :- gl:evalCoord1fv[Arg0, Out].
+
+  evalCoord2d[Arg0, Arg1, Out] :- gl:evalCoord2d[Arg0, Arg1, Out].
+
+  evalCoord2dv[Arg0, Out] :- gl:evalCoord2dv[Arg0, Out].
+
+  evalCoord2f[Arg0, Arg1, Out] :- gl:evalCoord2f[Arg0, Arg1, Out].
+
+  evalCoord2fv[Arg0, Out] :- gl:evalCoord2fv[Arg0, Out].
+
+  evalMesh1[Arg0, Arg1, Arg2, Out] :- gl:evalMesh1[Arg0, Arg1, Arg2, Out].
+
+  evalMesh2[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:evalMesh2[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  evalPoint1[Arg0, Out] :- gl:evalPoint1[Arg0, Out].
+
+  evalPoint2[Arg0, Arg1, Out] :- gl:evalPoint2[Arg0, Arg1, Out].
+
+  evaluateDepthValuesARB[Out] :- gl:evaluateDepthValuesARB[Out].
+
+  feedbackBuffer[Arg0, Arg1, Arg2, Out] :- gl:feedbackBuffer[Arg0, Arg1, Arg2, Out].
+
+  fenceSync[Arg0, Arg1, Out] :- gl:fenceSync[Arg0, Arg1, Out].
+
+  finish[Out] :- gl:finish[Out].
+
+  flush[Out] :- gl:flush[Out].
+
+  flushMappedBufferRange[Arg0, Arg1, Arg2, Out] :- gl:flushMappedBufferRange[Arg0, Arg1, Arg2, Out].
+
+  flushMappedNamedBufferRange[Arg0, Arg1, Arg2, Out] :- gl:flushMappedNamedBufferRange[Arg0, Arg1, Arg2, Out].
+
+  fogCoordPointer[Arg0, Arg1, Arg2, Out] :- gl:fogCoordPointer[Arg0, Arg1, Arg2, Out].
+
+  fogCoordd[Arg0, Out] :- gl:fogCoordd[Arg0, Out].
+
+  fogCoorddv[Arg0, Out] :- gl:fogCoorddv[Arg0, Out].
+
+  fogCoordf[Arg0, Out] :- gl:fogCoordf[Arg0, Out].
+
+  fogCoordfv[Arg0, Out] :- gl:fogCoordfv[Arg0, Out].
+
+  fogf[Arg0, Arg1, Out] :- gl:fogf[Arg0, Arg1, Out].
+
+  fogfv[Arg0, Arg1, Out] :- gl:fogfv[Arg0, Arg1, Out].
+
+  fogi[Arg0, Arg1, Out] :- gl:fogi[Arg0, Arg1, Out].
+
+  fogiv[Arg0, Arg1, Out] :- gl:fogiv[Arg0, Arg1, Out].
+
+  framebufferParameteri[Arg0, Arg1, Arg2, Out] :- gl:framebufferParameteri[Arg0, Arg1, Arg2, Out].
+
+  framebufferRenderbuffer[Arg0, Arg1, Arg2, Arg3, Out] :- gl:framebufferRenderbuffer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  framebufferTexture[Arg0, Arg1, Arg2, Arg3, Out] :- gl:framebufferTexture[Arg0, Arg1, Arg2, Arg3, Out].
+
+  framebufferTexture1D[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:framebufferTexture1D[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  framebufferTexture2D[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:framebufferTexture2D[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  framebufferTexture3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:framebufferTexture3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  framebufferTextureFaceARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:framebufferTextureFaceARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  framebufferTextureLayer[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:framebufferTextureLayer[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  frontFace[Arg0, Out] :- gl:frontFace[Arg0, Out].
+
+  frustum[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:frustum[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  genBuffers[Arg0, Out] :- gl:genBuffers[Arg0, Out].
+
+  genFramebuffers[Arg0, Out] :- gl:genFramebuffers[Arg0, Out].
+
+  genLists[Arg0, Out] :- gl:genLists[Arg0, Out].
+
+  genProgramPipelines[Arg0, Out] :- gl:genProgramPipelines[Arg0, Out].
+
+  genProgramsARB[Arg0, Out] :- gl:genProgramsARB[Arg0, Out].
+
+  genQueries[Arg0, Out] :- gl:genQueries[Arg0, Out].
+
+  genRenderbuffers[Arg0, Out] :- gl:genRenderbuffers[Arg0, Out].
+
+  genSamplers[Arg0, Out] :- gl:genSamplers[Arg0, Out].
+
+  genTextures[Arg0, Out] :- gl:genTextures[Arg0, Out].
+
+  genTransformFeedbacks[Arg0, Out] :- gl:genTransformFeedbacks[Arg0, Out].
+
+  genVertexArrays[Arg0, Out] :- gl:genVertexArrays[Arg0, Out].
+
+  generateMipmap[Arg0, Out] :- gl:generateMipmap[Arg0, Out].
+
+  generateTextureMipmap[Arg0, Out] :- gl:generateTextureMipmap[Arg0, Out].
+
+  getActiveAttrib[Arg0, Arg1, Arg2, Out] :- gl:getActiveAttrib[Arg0, Arg1, Arg2, Out].
+
+  getActiveAttribARB[Arg0, Arg1, Arg2, Out] :- gl:getActiveAttribARB[Arg0, Arg1, Arg2, Out].
+
+  getActiveSubroutineName[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getActiveSubroutineName[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getActiveSubroutineUniformName[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getActiveSubroutineUniformName[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getActiveUniform[Arg0, Arg1, Arg2, Out] :- gl:getActiveUniform[Arg0, Arg1, Arg2, Out].
+
+  getActiveUniformARB[Arg0, Arg1, Arg2, Out] :- gl:getActiveUniformARB[Arg0, Arg1, Arg2, Out].
+
+  getActiveUniformBlockName[Arg0, Arg1, Arg2, Out] :- gl:getActiveUniformBlockName[Arg0, Arg1, Arg2, Out].
+
+  getActiveUniformBlockiv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getActiveUniformBlockiv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getActiveUniformName[Arg0, Arg1, Arg2, Out] :- gl:getActiveUniformName[Arg0, Arg1, Arg2, Out].
+
+  getActiveUniformsiv[Arg0, Arg1, Arg2, Out] :- gl:getActiveUniformsiv[Arg0, Arg1, Arg2, Out].
+
+  getAttachedObjectsARB[Arg0, Arg1, Out] :- gl:getAttachedObjectsARB[Arg0, Arg1, Out].
+
+  getAttachedShaders[Arg0, Arg1, Out] :- gl:getAttachedShaders[Arg0, Arg1, Out].
+
+  getAttribLocation[Arg0, Arg1, Out] :- gl:getAttribLocation[Arg0, Arg1, Out].
+
+  getAttribLocationARB[Arg0, Arg1, Out] :- gl:getAttribLocationARB[Arg0, Arg1, Out].
+
+  getBooleani_v[Arg0, Arg1, Out] :- gl:getBooleani_v[Arg0, Arg1, Out].
+
+  getBooleanv[Arg0, Out] :- gl:getBooleanv[Arg0, Out].
+
+  getBufferParameteri64v[Arg0, Arg1, Out] :- gl:getBufferParameteri64v[Arg0, Arg1, Out].
+
+  getBufferParameteriv[Arg0, Arg1, Out] :- gl:getBufferParameteriv[Arg0, Arg1, Out].
+
+  getBufferParameterivARB[Arg0, Arg1, Out] :- gl:getBufferParameterivARB[Arg0, Arg1, Out].
+
+  getBufferSubData[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getBufferSubData[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getClipPlane[Arg0, Out] :- gl:getClipPlane[Arg0, Out].
+
+  getColorTable[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getColorTable[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getColorTableParameterfv[Arg0, Arg1, Out] :- gl:getColorTableParameterfv[Arg0, Arg1, Out].
+
+  getColorTableParameteriv[Arg0, Arg1, Out] :- gl:getColorTableParameteriv[Arg0, Arg1, Out].
+
+  getCompressedTexImage[Arg0, Arg1, Arg2, Out] :- gl:getCompressedTexImage[Arg0, Arg1, Arg2, Out].
+
+  getCompressedTexImageARB[Arg0, Arg1, Arg2, Out] :- gl:getCompressedTexImageARB[Arg0, Arg1, Arg2, Out].
+
+  getConvolutionFilter[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getConvolutionFilter[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getConvolutionParameterfv[Arg0, Arg1, Out] :- gl:getConvolutionParameterfv[Arg0, Arg1, Out].
+
+  getConvolutionParameteriv[Arg0, Arg1, Out] :- gl:getConvolutionParameteriv[Arg0, Arg1, Out].
+
+  getDebugMessageLog[Arg0, Arg1, Out] :- gl:getDebugMessageLog[Arg0, Arg1, Out].
+
+  getDoublei_v[Arg0, Arg1, Out] :- gl:getDoublei_v[Arg0, Arg1, Out].
+
+  getDoublev[Arg0, Out] :- gl:getDoublev[Arg0, Out].
+
+  getError[Out] :- gl:getError[Out].
+
+  getFloati_v[Arg0, Arg1, Out] :- gl:getFloati_v[Arg0, Arg1, Out].
+
+  getFloatv[Arg0, Out] :- gl:getFloatv[Arg0, Out].
+
+  getFragDataIndex[Arg0, Arg1, Out] :- gl:getFragDataIndex[Arg0, Arg1, Out].
+
+  getFragDataLocation[Arg0, Arg1, Out] :- gl:getFragDataLocation[Arg0, Arg1, Out].
+
+  getFramebufferAttachmentParameteriv[Arg0, Arg1, Arg2, Out] :- gl:getFramebufferAttachmentParameteriv[Arg0, Arg1, Arg2, Out].
+
+  getFramebufferParameteriv[Arg0, Arg1, Out] :- gl:getFramebufferParameteriv[Arg0, Arg1, Out].
+
+  getGraphicsResetStatus[Out] :- gl:getGraphicsResetStatus[Out].
+
+  getHandleARB[Arg0, Out] :- gl:getHandleARB[Arg0, Out].
+
+  getHistogram[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:getHistogram[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  getHistogramParameterfv[Arg0, Arg1, Out] :- gl:getHistogramParameterfv[Arg0, Arg1, Out].
+
+  getHistogramParameteriv[Arg0, Arg1, Out] :- gl:getHistogramParameteriv[Arg0, Arg1, Out].
+
+  getImageHandleARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:getImageHandleARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  getInfoLogARB[Arg0, Arg1, Out] :- gl:getInfoLogARB[Arg0, Arg1, Out].
+
+  getInteger64i_v[Arg0, Arg1, Out] :- gl:getInteger64i_v[Arg0, Arg1, Out].
+
+  getInteger64v[Arg0, Out] :- gl:getInteger64v[Arg0, Out].
+
+  getIntegeri_v[Arg0, Arg1, Out] :- gl:getIntegeri_v[Arg0, Arg1, Out].
+
+  getIntegerv[Arg0, Out] :- gl:getIntegerv[Arg0, Out].
+
+  getInternalformati64v[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getInternalformati64v[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getInternalformativ[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getInternalformativ[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getLightfv[Arg0, Arg1, Out] :- gl:getLightfv[Arg0, Arg1, Out].
+
+  getLightiv[Arg0, Arg1, Out] :- gl:getLightiv[Arg0, Arg1, Out].
+
+  getMapdv[Arg0, Arg1, Arg2, Out] :- gl:getMapdv[Arg0, Arg1, Arg2, Out].
+
+  getMapfv[Arg0, Arg1, Arg2, Out] :- gl:getMapfv[Arg0, Arg1, Arg2, Out].
+
+  getMapiv[Arg0, Arg1, Arg2, Out] :- gl:getMapiv[Arg0, Arg1, Arg2, Out].
+
+  getMaterialfv[Arg0, Arg1, Out] :- gl:getMaterialfv[Arg0, Arg1, Out].
+
+  getMaterialiv[Arg0, Arg1, Out] :- gl:getMaterialiv[Arg0, Arg1, Out].
+
+  getMinmax[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:getMinmax[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  getMinmaxParameterfv[Arg0, Arg1, Out] :- gl:getMinmaxParameterfv[Arg0, Arg1, Out].
+
+  getMinmaxParameteriv[Arg0, Arg1, Out] :- gl:getMinmaxParameteriv[Arg0, Arg1, Out].
+
+  getMultisamplefv[Arg0, Arg1, Out] :- gl:getMultisamplefv[Arg0, Arg1, Out].
+
+  getObjectParameterfvARB[Arg0, Arg1, Out] :- gl:getObjectParameterfvARB[Arg0, Arg1, Out].
+
+  getObjectParameterivARB[Arg0, Arg1, Out] :- gl:getObjectParameterivARB[Arg0, Arg1, Out].
+
+  getPixelMapfv[Arg0, Arg1, Out] :- gl:getPixelMapfv[Arg0, Arg1, Out].
+
+  getPixelMapuiv[Arg0, Arg1, Out] :- gl:getPixelMapuiv[Arg0, Arg1, Out].
+
+  getPixelMapusv[Arg0, Arg1, Out] :- gl:getPixelMapusv[Arg0, Arg1, Out].
+
+  getPolygonStipple[Out] :- gl:getPolygonStipple[Out].
+
+  getProgramBinary[Arg0, Arg1, Out] :- gl:getProgramBinary[Arg0, Arg1, Out].
+
+  getProgramEnvParameterdvARB[Arg0, Arg1, Out] :- gl:getProgramEnvParameterdvARB[Arg0, Arg1, Out].
+
+  getProgramEnvParameterfvARB[Arg0, Arg1, Out] :- gl:getProgramEnvParameterfvARB[Arg0, Arg1, Out].
+
+  getProgramInfoLog[Arg0, Arg1, Out] :- gl:getProgramInfoLog[Arg0, Arg1, Out].
+
+  getProgramInterfaceiv[Arg0, Arg1, Arg2, Out] :- gl:getProgramInterfaceiv[Arg0, Arg1, Arg2, Out].
+
+  getProgramLocalParameterdvARB[Arg0, Arg1, Out] :- gl:getProgramLocalParameterdvARB[Arg0, Arg1, Out].
+
+  getProgramLocalParameterfvARB[Arg0, Arg1, Out] :- gl:getProgramLocalParameterfvARB[Arg0, Arg1, Out].
+
+  getProgramPipelineInfoLog[Arg0, Arg1, Out] :- gl:getProgramPipelineInfoLog[Arg0, Arg1, Out].
+
+  getProgramPipelineiv[Arg0, Arg1, Out] :- gl:getProgramPipelineiv[Arg0, Arg1, Out].
+
+  getProgramResourceIndex[Arg0, Arg1, Arg2, Out] :- gl:getProgramResourceIndex[Arg0, Arg1, Arg2, Out].
+
+  getProgramResourceLocation[Arg0, Arg1, Arg2, Out] :- gl:getProgramResourceLocation[Arg0, Arg1, Arg2, Out].
+
+  getProgramResourceLocationIndex[Arg0, Arg1, Arg2, Out] :- gl:getProgramResourceLocationIndex[Arg0, Arg1, Arg2, Out].
+
+  getProgramResourceName[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getProgramResourceName[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getProgramStageiv[Arg0, Arg1, Arg2, Out] :- gl:getProgramStageiv[Arg0, Arg1, Arg2, Out].
+
+  getProgramStringARB[Arg0, Arg1, Arg2, Out] :- gl:getProgramStringARB[Arg0, Arg1, Arg2, Out].
+
+  getProgramiv[Arg0, Arg1, Out] :- gl:getProgramiv[Arg0, Arg1, Out].
+
+  getQueryBufferObjecti64v[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getQueryBufferObjecti64v[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getQueryBufferObjectiv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getQueryBufferObjectiv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getQueryBufferObjectui64v[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getQueryBufferObjectui64v[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getQueryBufferObjectuiv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:getQueryBufferObjectuiv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getQueryIndexediv[Arg0, Arg1, Arg2, Out] :- gl:getQueryIndexediv[Arg0, Arg1, Arg2, Out].
+
+  getQueryObjecti64v[Arg0, Arg1, Out] :- gl:getQueryObjecti64v[Arg0, Arg1, Out].
+
+  getQueryObjectiv[Arg0, Arg1, Out] :- gl:getQueryObjectiv[Arg0, Arg1, Out].
+
+  getQueryObjectui64v[Arg0, Arg1, Out] :- gl:getQueryObjectui64v[Arg0, Arg1, Out].
+
+  getQueryObjectuiv[Arg0, Arg1, Out] :- gl:getQueryObjectuiv[Arg0, Arg1, Out].
+
+  getQueryiv[Arg0, Arg1, Out] :- gl:getQueryiv[Arg0, Arg1, Out].
+
+  getRenderbufferParameteriv[Arg0, Arg1, Out] :- gl:getRenderbufferParameteriv[Arg0, Arg1, Out].
+
+  getSamplerParameterIiv[Arg0, Arg1, Out] :- gl:getSamplerParameterIiv[Arg0, Arg1, Out].
+
+  getSamplerParameterIuiv[Arg0, Arg1, Out] :- gl:getSamplerParameterIuiv[Arg0, Arg1, Out].
+
+  getSamplerParameterfv[Arg0, Arg1, Out] :- gl:getSamplerParameterfv[Arg0, Arg1, Out].
+
+  getSamplerParameteriv[Arg0, Arg1, Out] :- gl:getSamplerParameteriv[Arg0, Arg1, Out].
+
+  getShaderInfoLog[Arg0, Arg1, Out] :- gl:getShaderInfoLog[Arg0, Arg1, Out].
+
+  getShaderPrecisionFormat[Arg0, Arg1, Out] :- gl:getShaderPrecisionFormat[Arg0, Arg1, Out].
+
+  getShaderSource[Arg0, Arg1, Out] :- gl:getShaderSource[Arg0, Arg1, Out].
+
+  getShaderSourceARB[Arg0, Arg1, Out] :- gl:getShaderSourceARB[Arg0, Arg1, Out].
+
+  getShaderiv[Arg0, Arg1, Out] :- gl:getShaderiv[Arg0, Arg1, Out].
+
+  getString[Arg0, Out] :- gl:getString[Arg0, Out].
+
+  getStringi[Arg0, Arg1, Out] :- gl:getStringi[Arg0, Arg1, Out].
+
+  getSubroutineIndex[Arg0, Arg1, Arg2, Out] :- gl:getSubroutineIndex[Arg0, Arg1, Arg2, Out].
+
+  getSubroutineUniformLocation[Arg0, Arg1, Arg2, Out] :- gl:getSubroutineUniformLocation[Arg0, Arg1, Arg2, Out].
+
+  getSynciv[Arg0, Arg1, Arg2, Out] :- gl:getSynciv[Arg0, Arg1, Arg2, Out].
+
+  getTexEnvfv[Arg0, Arg1, Out] :- gl:getTexEnvfv[Arg0, Arg1, Out].
+
+  getTexEnviv[Arg0, Arg1, Out] :- gl:getTexEnviv[Arg0, Arg1, Out].
+
+  getTexGendv[Arg0, Arg1, Out] :- gl:getTexGendv[Arg0, Arg1, Out].
+
+  getTexGenfv[Arg0, Arg1, Out] :- gl:getTexGenfv[Arg0, Arg1, Out].
+
+  getTexGeniv[Arg0, Arg1, Out] :- gl:getTexGeniv[Arg0, Arg1, Out].
+
+  getTexImage[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:getTexImage[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  getTexLevelParameterfv[Arg0, Arg1, Arg2, Out] :- gl:getTexLevelParameterfv[Arg0, Arg1, Arg2, Out].
+
+  getTexLevelParameteriv[Arg0, Arg1, Arg2, Out] :- gl:getTexLevelParameteriv[Arg0, Arg1, Arg2, Out].
+
+  getTexParameterIiv[Arg0, Arg1, Out] :- gl:getTexParameterIiv[Arg0, Arg1, Out].
+
+  getTexParameterIuiv[Arg0, Arg1, Out] :- gl:getTexParameterIuiv[Arg0, Arg1, Out].
+
+  getTexParameterfv[Arg0, Arg1, Out] :- gl:getTexParameterfv[Arg0, Arg1, Out].
+
+  getTexParameteriv[Arg0, Arg1, Out] :- gl:getTexParameteriv[Arg0, Arg1, Out].
+
+  getTransformFeedbackVarying[Arg0, Arg1, Arg2, Out] :- gl:getTransformFeedbackVarying[Arg0, Arg1, Arg2, Out].
+
+  getUniformBlockIndex[Arg0, Arg1, Out] :- gl:getUniformBlockIndex[Arg0, Arg1, Out].
+
+  getUniformIndices[Arg0, Arg1, Out] :- gl:getUniformIndices[Arg0, Arg1, Out].
+
+  getUniformLocation[Arg0, Arg1, Out] :- gl:getUniformLocation[Arg0, Arg1, Out].
+
+  getUniformLocationARB[Arg0, Arg1, Out] :- gl:getUniformLocationARB[Arg0, Arg1, Out].
+
+  getUniformSubroutineuiv[Arg0, Arg1, Out] :- gl:getUniformSubroutineuiv[Arg0, Arg1, Out].
+
+  getUniformdv[Arg0, Arg1, Out] :- gl:getUniformdv[Arg0, Arg1, Out].
+
+  getUniformfv[Arg0, Arg1, Out] :- gl:getUniformfv[Arg0, Arg1, Out].
+
+  getUniformfvARB[Arg0, Arg1, Out] :- gl:getUniformfvARB[Arg0, Arg1, Out].
+
+  getUniformi64vARB[Arg0, Arg1, Out] :- gl:getUniformi64vARB[Arg0, Arg1, Out].
+
+  getUniformiv[Arg0, Arg1, Out] :- gl:getUniformiv[Arg0, Arg1, Out].
+
+  getUniformivARB[Arg0, Arg1, Out] :- gl:getUniformivARB[Arg0, Arg1, Out].
+
+  getUniformui64vARB[Arg0, Arg1, Out] :- gl:getUniformui64vARB[Arg0, Arg1, Out].
+
+  getUniformuiv[Arg0, Arg1, Out] :- gl:getUniformuiv[Arg0, Arg1, Out].
+
+  getVertexAttribIiv[Arg0, Arg1, Out] :- gl:getVertexAttribIiv[Arg0, Arg1, Out].
+
+  getVertexAttribIuiv[Arg0, Arg1, Out] :- gl:getVertexAttribIuiv[Arg0, Arg1, Out].
+
+  getVertexAttribLdv[Arg0, Arg1, Out] :- gl:getVertexAttribLdv[Arg0, Arg1, Out].
+
+  getVertexAttribdv[Arg0, Arg1, Out] :- gl:getVertexAttribdv[Arg0, Arg1, Out].
+
+  getVertexAttribfv[Arg0, Arg1, Out] :- gl:getVertexAttribfv[Arg0, Arg1, Out].
+
+  getVertexAttribiv[Arg0, Arg1, Out] :- gl:getVertexAttribiv[Arg0, Arg1, Out].
+
+  get_interface[Out] :- gl:get_interface[Out].
+
+  hint[Arg0, Arg1, Out] :- gl:hint[Arg0, Arg1, Out].
+
+  histogram[Arg0, Arg1, Arg2, Arg3, Out] :- gl:histogram[Arg0, Arg1, Arg2, Arg3, Out].
+
+  indexMask[Arg0, Out] :- gl:indexMask[Arg0, Out].
+
+  indexPointer[Arg0, Arg1, Arg2, Out] :- gl:indexPointer[Arg0, Arg1, Arg2, Out].
+
+  indexd[Arg0, Out] :- gl:indexd[Arg0, Out].
+
+  indexdv[Arg0, Out] :- gl:indexdv[Arg0, Out].
+
+  indexf[Arg0, Out] :- gl:indexf[Arg0, Out].
+
+  indexfv[Arg0, Out] :- gl:indexfv[Arg0, Out].
+
+  indexi[Arg0, Out] :- gl:indexi[Arg0, Out].
+
+  indexiv[Arg0, Out] :- gl:indexiv[Arg0, Out].
+
+  indexs[Arg0, Out] :- gl:indexs[Arg0, Out].
+
+  indexsv[Arg0, Out] :- gl:indexsv[Arg0, Out].
+
+  indexub[Arg0, Out] :- gl:indexub[Arg0, Out].
+
+  indexubv[Arg0, Out] :- gl:indexubv[Arg0, Out].
+
+  initNames[Out] :- gl:initNames[Out].
+
+  interleavedArrays[Arg0, Arg1, Arg2, Out] :- gl:interleavedArrays[Arg0, Arg1, Arg2, Out].
+
+  invalidateBufferData[Arg0, Out] :- gl:invalidateBufferData[Arg0, Out].
+
+  invalidateBufferSubData[Arg0, Arg1, Arg2, Out] :- gl:invalidateBufferSubData[Arg0, Arg1, Arg2, Out].
+
+  invalidateFramebuffer[Arg0, Arg1, Out] :- gl:invalidateFramebuffer[Arg0, Arg1, Out].
+
+  invalidateSubFramebuffer[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:invalidateSubFramebuffer[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  invalidateTexImage[Arg0, Arg1, Out] :- gl:invalidateTexImage[Arg0, Arg1, Out].
+
+  invalidateTexSubImage[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- gl:invalidateTexSubImage[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  isBuffer[Arg0, Out] :- gl:isBuffer[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- gl:isEnabled[Arg0, Out].
+
+  isEnabledi[Arg0, Arg1, Out] :- gl:isEnabledi[Arg0, Arg1, Out].
+
+  isFramebuffer[Arg0, Out] :- gl:isFramebuffer[Arg0, Out].
+
+  isImageHandleResidentARB[Arg0, Out] :- gl:isImageHandleResidentARB[Arg0, Out].
+
+  isList[Arg0, Out] :- gl:isList[Arg0, Out].
+
+  isNamedStringARB[Arg0, Out] :- gl:isNamedStringARB[Arg0, Out].
+
+  isProgram[Arg0, Out] :- gl:isProgram[Arg0, Out].
+
+  isProgramPipeline[Arg0, Out] :- gl:isProgramPipeline[Arg0, Out].
+
+  isQuery[Arg0, Out] :- gl:isQuery[Arg0, Out].
+
+  isRenderbuffer[Arg0, Out] :- gl:isRenderbuffer[Arg0, Out].
+
+  isSampler[Arg0, Out] :- gl:isSampler[Arg0, Out].
+
+  isShader[Arg0, Out] :- gl:isShader[Arg0, Out].
+
+  isSync[Arg0, Out] :- gl:isSync[Arg0, Out].
+
+  isTexture[Arg0, Out] :- gl:isTexture[Arg0, Out].
+
+  isTextureHandleResidentARB[Arg0, Out] :- gl:isTextureHandleResidentARB[Arg0, Out].
+
+  isTransformFeedback[Arg0, Out] :- gl:isTransformFeedback[Arg0, Out].
+
+  isVertexArray[Arg0, Out] :- gl:isVertexArray[Arg0, Out].
+
+  lightModelf[Arg0, Arg1, Out] :- gl:lightModelf[Arg0, Arg1, Out].
+
+  lightModelfv[Arg0, Arg1, Out] :- gl:lightModelfv[Arg0, Arg1, Out].
+
+  lightModeli[Arg0, Arg1, Out] :- gl:lightModeli[Arg0, Arg1, Out].
+
+  lightModeliv[Arg0, Arg1, Out] :- gl:lightModeliv[Arg0, Arg1, Out].
+
+  lightf[Arg0, Arg1, Arg2, Out] :- gl:lightf[Arg0, Arg1, Arg2, Out].
+
+  lightfv[Arg0, Arg1, Arg2, Out] :- gl:lightfv[Arg0, Arg1, Arg2, Out].
+
+  lighti[Arg0, Arg1, Arg2, Out] :- gl:lighti[Arg0, Arg1, Arg2, Out].
+
+  lightiv[Arg0, Arg1, Arg2, Out] :- gl:lightiv[Arg0, Arg1, Arg2, Out].
+
+  lineStipple[Arg0, Arg1, Out] :- gl:lineStipple[Arg0, Arg1, Out].
+
+  lineWidth[Arg0, Out] :- gl:lineWidth[Arg0, Out].
+
+  linkProgram[Arg0, Out] :- gl:linkProgram[Arg0, Out].
+
+  linkProgramARB[Arg0, Out] :- gl:linkProgramARB[Arg0, Out].
+
+  listBase[Arg0, Out] :- gl:listBase[Arg0, Out].
+
+  loadIdentity[Out] :- gl:loadIdentity[Out].
+
+  loadMatrixd[Arg0, Out] :- gl:loadMatrixd[Arg0, Out].
+
+  loadMatrixf[Arg0, Out] :- gl:loadMatrixf[Arg0, Out].
+
+  loadName[Arg0, Out] :- gl:loadName[Arg0, Out].
+
+  loadTransposeMatrixd[Arg0, Out] :- gl:loadTransposeMatrixd[Arg0, Out].
+
+  loadTransposeMatrixdARB[Arg0, Out] :- gl:loadTransposeMatrixdARB[Arg0, Out].
+
+  loadTransposeMatrixf[Arg0, Out] :- gl:loadTransposeMatrixf[Arg0, Out].
+
+  loadTransposeMatrixfARB[Arg0, Out] :- gl:loadTransposeMatrixfARB[Arg0, Out].
+
+  logicOp[Arg0, Out] :- gl:logicOp[Arg0, Out].
+
+  lookup_func[Arg0, Out] :- gl:lookup_func[Arg0, Out].
+
+  makeImageHandleNonResidentARB[Arg0, Out] :- gl:makeImageHandleNonResidentARB[Arg0, Out].
+
+  makeImageHandleResidentARB[Arg0, Arg1, Out] :- gl:makeImageHandleResidentARB[Arg0, Arg1, Out].
+
+  makeTextureHandleNonResidentARB[Arg0, Out] :- gl:makeTextureHandleNonResidentARB[Arg0, Out].
+
+  makeTextureHandleResidentARB[Arg0, Out] :- gl:makeTextureHandleResidentARB[Arg0, Out].
+
+  map1d[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:map1d[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  map1f[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:map1f[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  map2d[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- gl:map2d[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  map2f[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- gl:map2f[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  mapGrid1d[Arg0, Arg1, Arg2, Out] :- gl:mapGrid1d[Arg0, Arg1, Arg2, Out].
+
+  mapGrid1f[Arg0, Arg1, Arg2, Out] :- gl:mapGrid1f[Arg0, Arg1, Arg2, Out].
+
+  mapGrid2d[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:mapGrid2d[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  mapGrid2f[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:mapGrid2f[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  materialf[Arg0, Arg1, Arg2, Out] :- gl:materialf[Arg0, Arg1, Arg2, Out].
+
+  materialfv[Arg0, Arg1, Arg2, Out] :- gl:materialfv[Arg0, Arg1, Arg2, Out].
+
+  materiali[Arg0, Arg1, Arg2, Out] :- gl:materiali[Arg0, Arg1, Arg2, Out].
+
+  materialiv[Arg0, Arg1, Arg2, Out] :- gl:materialiv[Arg0, Arg1, Arg2, Out].
+
+  matrixIndexubvARB[Arg0, Out] :- gl:matrixIndexubvARB[Arg0, Out].
+
+  matrixIndexuivARB[Arg0, Out] :- gl:matrixIndexuivARB[Arg0, Out].
+
+  matrixIndexusvARB[Arg0, Out] :- gl:matrixIndexusvARB[Arg0, Out].
+
+  matrixMode[Arg0, Out] :- gl:matrixMode[Arg0, Out].
+
+  maxShaderCompilerThreadsARB[Arg0, Out] :- gl:maxShaderCompilerThreadsARB[Arg0, Out].
+
+  maxShaderCompilerThreadsKHR[Arg0, Out] :- gl:maxShaderCompilerThreadsKHR[Arg0, Out].
+
+  memoryBarrier[Arg0, Out] :- gl:memoryBarrier[Arg0, Out].
+
+  memoryBarrierByRegion[Arg0, Out] :- gl:memoryBarrierByRegion[Arg0, Out].
+
+  minSampleShading[Arg0, Out] :- gl:minSampleShading[Arg0, Out].
+
+  minmax[Arg0, Arg1, Arg2, Out] :- gl:minmax[Arg0, Arg1, Arg2, Out].
+
+  multMatrixd[Arg0, Out] :- gl:multMatrixd[Arg0, Out].
+
+  multMatrixf[Arg0, Out] :- gl:multMatrixf[Arg0, Out].
+
+  multTransposeMatrixd[Arg0, Out] :- gl:multTransposeMatrixd[Arg0, Out].
+
+  multTransposeMatrixdARB[Arg0, Out] :- gl:multTransposeMatrixdARB[Arg0, Out].
+
+  multTransposeMatrixf[Arg0, Out] :- gl:multTransposeMatrixf[Arg0, Out].
+
+  multTransposeMatrixfARB[Arg0, Out] :- gl:multTransposeMatrixfARB[Arg0, Out].
+
+  multiDrawArrays[Arg0, Arg1, Arg2, Out] :- gl:multiDrawArrays[Arg0, Arg1, Arg2, Out].
+
+  multiDrawArraysIndirect[Arg0, Arg1, Arg2, Arg3, Out] :- gl:multiDrawArraysIndirect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multiDrawArraysIndirectCount[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:multiDrawArraysIndirectCount[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  multiTexCoord1d[Arg0, Arg1, Out] :- gl:multiTexCoord1d[Arg0, Arg1, Out].
+
+  multiTexCoord1dv[Arg0, Arg1, Out] :- gl:multiTexCoord1dv[Arg0, Arg1, Out].
+
+  multiTexCoord1f[Arg0, Arg1, Out] :- gl:multiTexCoord1f[Arg0, Arg1, Out].
+
+  multiTexCoord1fv[Arg0, Arg1, Out] :- gl:multiTexCoord1fv[Arg0, Arg1, Out].
+
+  multiTexCoord1i[Arg0, Arg1, Out] :- gl:multiTexCoord1i[Arg0, Arg1, Out].
+
+  multiTexCoord1iv[Arg0, Arg1, Out] :- gl:multiTexCoord1iv[Arg0, Arg1, Out].
+
+  multiTexCoord1s[Arg0, Arg1, Out] :- gl:multiTexCoord1s[Arg0, Arg1, Out].
+
+  multiTexCoord1sv[Arg0, Arg1, Out] :- gl:multiTexCoord1sv[Arg0, Arg1, Out].
+
+  multiTexCoord2d[Arg0, Arg1, Arg2, Out] :- gl:multiTexCoord2d[Arg0, Arg1, Arg2, Out].
+
+  multiTexCoord2dv[Arg0, Arg1, Out] :- gl:multiTexCoord2dv[Arg0, Arg1, Out].
+
+  multiTexCoord2f[Arg0, Arg1, Arg2, Out] :- gl:multiTexCoord2f[Arg0, Arg1, Arg2, Out].
+
+  multiTexCoord2fv[Arg0, Arg1, Out] :- gl:multiTexCoord2fv[Arg0, Arg1, Out].
+
+  multiTexCoord2i[Arg0, Arg1, Arg2, Out] :- gl:multiTexCoord2i[Arg0, Arg1, Arg2, Out].
+
+  multiTexCoord2iv[Arg0, Arg1, Out] :- gl:multiTexCoord2iv[Arg0, Arg1, Out].
+
+  multiTexCoord2s[Arg0, Arg1, Arg2, Out] :- gl:multiTexCoord2s[Arg0, Arg1, Arg2, Out].
+
+  multiTexCoord2sv[Arg0, Arg1, Out] :- gl:multiTexCoord2sv[Arg0, Arg1, Out].
+
+  multiTexCoord3d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:multiTexCoord3d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multiTexCoord3dv[Arg0, Arg1, Out] :- gl:multiTexCoord3dv[Arg0, Arg1, Out].
+
+  multiTexCoord3f[Arg0, Arg1, Arg2, Arg3, Out] :- gl:multiTexCoord3f[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multiTexCoord3fv[Arg0, Arg1, Out] :- gl:multiTexCoord3fv[Arg0, Arg1, Out].
+
+  multiTexCoord3i[Arg0, Arg1, Arg2, Arg3, Out] :- gl:multiTexCoord3i[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multiTexCoord3iv[Arg0, Arg1, Out] :- gl:multiTexCoord3iv[Arg0, Arg1, Out].
+
+  multiTexCoord3s[Arg0, Arg1, Arg2, Arg3, Out] :- gl:multiTexCoord3s[Arg0, Arg1, Arg2, Arg3, Out].
+
+  multiTexCoord3sv[Arg0, Arg1, Out] :- gl:multiTexCoord3sv[Arg0, Arg1, Out].
+
+  multiTexCoord4d[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:multiTexCoord4d[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  multiTexCoord4dv[Arg0, Arg1, Out] :- gl:multiTexCoord4dv[Arg0, Arg1, Out].
+
+  multiTexCoord4f[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:multiTexCoord4f[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  multiTexCoord4fv[Arg0, Arg1, Out] :- gl:multiTexCoord4fv[Arg0, Arg1, Out].
+
+  multiTexCoord4i[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:multiTexCoord4i[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  multiTexCoord4iv[Arg0, Arg1, Out] :- gl:multiTexCoord4iv[Arg0, Arg1, Out].
+
+  multiTexCoord4s[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:multiTexCoord4s[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  multiTexCoord4sv[Arg0, Arg1, Out] :- gl:multiTexCoord4sv[Arg0, Arg1, Out].
+
+  newList[Arg0, Arg1, Out] :- gl:newList[Arg0, Arg1, Out].
+
+  normal3b[Arg0, Arg1, Arg2, Out] :- gl:normal3b[Arg0, Arg1, Arg2, Out].
+
+  normal3bv[Arg0, Out] :- gl:normal3bv[Arg0, Out].
+
+  normal3d[Arg0, Arg1, Arg2, Out] :- gl:normal3d[Arg0, Arg1, Arg2, Out].
+
+  normal3dv[Arg0, Out] :- gl:normal3dv[Arg0, Out].
+
+  normal3f[Arg0, Arg1, Arg2, Out] :- gl:normal3f[Arg0, Arg1, Arg2, Out].
+
+  normal3fv[Arg0, Out] :- gl:normal3fv[Arg0, Out].
+
+  normal3i[Arg0, Arg1, Arg2, Out] :- gl:normal3i[Arg0, Arg1, Arg2, Out].
+
+  normal3iv[Arg0, Out] :- gl:normal3iv[Arg0, Out].
+
+  normal3s[Arg0, Arg1, Arg2, Out] :- gl:normal3s[Arg0, Arg1, Arg2, Out].
+
+  normal3sv[Arg0, Out] :- gl:normal3sv[Arg0, Out].
+
+  normalPointer[Arg0, Arg1, Arg2, Out] :- gl:normalPointer[Arg0, Arg1, Arg2, Out].
+
+  objectPtrLabel[Arg0, Arg1, Arg2, Out] :- gl:objectPtrLabel[Arg0, Arg1, Arg2, Out].
+
+  ortho[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:ortho[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  passThrough[Arg0, Out] :- gl:passThrough[Arg0, Out].
+
+  patchParameterfv[Arg0, Arg1, Out] :- gl:patchParameterfv[Arg0, Arg1, Out].
+
+  patchParameteri[Arg0, Arg1, Out] :- gl:patchParameteri[Arg0, Arg1, Out].
+
+  pauseTransformFeedback[Out] :- gl:pauseTransformFeedback[Out].
+
+  pixelMapfv[Arg0, Arg1, Arg2, Out] :- gl:pixelMapfv[Arg0, Arg1, Arg2, Out].
+
+  pixelMapuiv[Arg0, Arg1, Arg2, Out] :- gl:pixelMapuiv[Arg0, Arg1, Arg2, Out].
+
+  pixelMapusv[Arg0, Arg1, Arg2, Out] :- gl:pixelMapusv[Arg0, Arg1, Arg2, Out].
+
+  pixelStoref[Arg0, Arg1, Out] :- gl:pixelStoref[Arg0, Arg1, Out].
+
+  pixelStorei[Arg0, Arg1, Out] :- gl:pixelStorei[Arg0, Arg1, Out].
+
+  pixelTransferf[Arg0, Arg1, Out] :- gl:pixelTransferf[Arg0, Arg1, Out].
+
+  pixelTransferi[Arg0, Arg1, Out] :- gl:pixelTransferi[Arg0, Arg1, Out].
+
+  pixelZoom[Arg0, Arg1, Out] :- gl:pixelZoom[Arg0, Arg1, Out].
+
+  pointParameterf[Arg0, Arg1, Out] :- gl:pointParameterf[Arg0, Arg1, Out].
+
+  pointParameterfv[Arg0, Arg1, Out] :- gl:pointParameterfv[Arg0, Arg1, Out].
+
+  pointParameteri[Arg0, Arg1, Out] :- gl:pointParameteri[Arg0, Arg1, Out].
+
+  pointParameteriv[Arg0, Arg1, Out] :- gl:pointParameteriv[Arg0, Arg1, Out].
+
+  pointSize[Arg0, Out] :- gl:pointSize[Arg0, Out].
+
+  polygonMode[Arg0, Arg1, Out] :- gl:polygonMode[Arg0, Arg1, Out].
+
+  polygonOffset[Arg0, Arg1, Out] :- gl:polygonOffset[Arg0, Arg1, Out].
+
+  polygonOffsetClamp[Arg0, Arg1, Arg2, Out] :- gl:polygonOffsetClamp[Arg0, Arg1, Arg2, Out].
+
+  polygonStipple[Arg0, Out] :- gl:polygonStipple[Arg0, Out].
+
+  popAttrib[Out] :- gl:popAttrib[Out].
+
+  popClientAttrib[Out] :- gl:popClientAttrib[Out].
+
+  popDebugGroup[Out] :- gl:popDebugGroup[Out].
+
+  popMatrix[Out] :- gl:popMatrix[Out].
+
+  popName[Out] :- gl:popName[Out].
+
+  primitiveBoundingBoxARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- gl:primitiveBoundingBoxARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  primitiveRestartIndex[Arg0, Out] :- gl:primitiveRestartIndex[Arg0, Out].
+
+  prioritizeTextures[Arg0, Arg1, Out] :- gl:prioritizeTextures[Arg0, Arg1, Out].
+
+  programBinary[Arg0, Arg1, Arg2, Out] :- gl:programBinary[Arg0, Arg1, Arg2, Out].
+
+  programEnvParameter4dARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programEnvParameter4dARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programEnvParameter4dvARB[Arg0, Arg1, Arg2, Out] :- gl:programEnvParameter4dvARB[Arg0, Arg1, Arg2, Out].
+
+  programEnvParameter4fARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programEnvParameter4fARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programEnvParameter4fvARB[Arg0, Arg1, Arg2, Out] :- gl:programEnvParameter4fvARB[Arg0, Arg1, Arg2, Out].
+
+  programLocalParameter4dARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programLocalParameter4dARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programLocalParameter4dvARB[Arg0, Arg1, Arg2, Out] :- gl:programLocalParameter4dvARB[Arg0, Arg1, Arg2, Out].
+
+  programLocalParameter4fARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programLocalParameter4fARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programLocalParameter4fvARB[Arg0, Arg1, Arg2, Out] :- gl:programLocalParameter4fvARB[Arg0, Arg1, Arg2, Out].
+
+  programParameteri[Arg0, Arg1, Arg2, Out] :- gl:programParameteri[Arg0, Arg1, Arg2, Out].
+
+  programStringARB[Arg0, Arg1, Arg2, Out] :- gl:programStringARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform1d[Arg0, Arg1, Arg2, Out] :- gl:programUniform1d[Arg0, Arg1, Arg2, Out].
+
+  programUniform1dv[Arg0, Arg1, Arg2, Out] :- gl:programUniform1dv[Arg0, Arg1, Arg2, Out].
+
+  programUniform1f[Arg0, Arg1, Arg2, Out] :- gl:programUniform1f[Arg0, Arg1, Arg2, Out].
+
+  programUniform1fv[Arg0, Arg1, Arg2, Out] :- gl:programUniform1fv[Arg0, Arg1, Arg2, Out].
+
+  programUniform1i[Arg0, Arg1, Arg2, Out] :- gl:programUniform1i[Arg0, Arg1, Arg2, Out].
+
+  programUniform1i64ARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform1i64ARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform1i64vARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform1i64vARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform1iv[Arg0, Arg1, Arg2, Out] :- gl:programUniform1iv[Arg0, Arg1, Arg2, Out].
+
+  programUniform1ui[Arg0, Arg1, Arg2, Out] :- gl:programUniform1ui[Arg0, Arg1, Arg2, Out].
+
+  programUniform1ui64ARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform1ui64ARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform1ui64vARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform1ui64vARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform1uiv[Arg0, Arg1, Arg2, Out] :- gl:programUniform1uiv[Arg0, Arg1, Arg2, Out].
+
+  programUniform2d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniform2d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniform2dv[Arg0, Arg1, Arg2, Out] :- gl:programUniform2dv[Arg0, Arg1, Arg2, Out].
+
+  programUniform2f[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniform2f[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniform2fv[Arg0, Arg1, Arg2, Out] :- gl:programUniform2fv[Arg0, Arg1, Arg2, Out].
+
+  programUniform2i[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniform2i[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniform2i64ARB[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniform2i64ARB[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniform2i64vARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform2i64vARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform2iv[Arg0, Arg1, Arg2, Out] :- gl:programUniform2iv[Arg0, Arg1, Arg2, Out].
+
+  programUniform2ui[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniform2ui[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniform2ui64ARB[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniform2ui64ARB[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniform2ui64vARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform2ui64vARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform2uiv[Arg0, Arg1, Arg2, Out] :- gl:programUniform2uiv[Arg0, Arg1, Arg2, Out].
+
+  programUniform3d[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:programUniform3d[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  programUniform3dv[Arg0, Arg1, Arg2, Out] :- gl:programUniform3dv[Arg0, Arg1, Arg2, Out].
+
+  programUniform3f[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:programUniform3f[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  programUniform3fv[Arg0, Arg1, Arg2, Out] :- gl:programUniform3fv[Arg0, Arg1, Arg2, Out].
+
+  programUniform3i[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:programUniform3i[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  programUniform3i64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:programUniform3i64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  programUniform3i64vARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform3i64vARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform3iv[Arg0, Arg1, Arg2, Out] :- gl:programUniform3iv[Arg0, Arg1, Arg2, Out].
+
+  programUniform3ui[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:programUniform3ui[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  programUniform3ui64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:programUniform3ui64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  programUniform3ui64vARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform3ui64vARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform3uiv[Arg0, Arg1, Arg2, Out] :- gl:programUniform3uiv[Arg0, Arg1, Arg2, Out].
+
+  programUniform4d[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programUniform4d[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programUniform4dv[Arg0, Arg1, Arg2, Out] :- gl:programUniform4dv[Arg0, Arg1, Arg2, Out].
+
+  programUniform4f[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programUniform4f[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programUniform4fv[Arg0, Arg1, Arg2, Out] :- gl:programUniform4fv[Arg0, Arg1, Arg2, Out].
+
+  programUniform4i[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programUniform4i[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programUniform4i64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programUniform4i64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programUniform4i64vARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform4i64vARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform4iv[Arg0, Arg1, Arg2, Out] :- gl:programUniform4iv[Arg0, Arg1, Arg2, Out].
+
+  programUniform4ui[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programUniform4ui[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programUniform4ui64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:programUniform4ui64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  programUniform4ui64vARB[Arg0, Arg1, Arg2, Out] :- gl:programUniform4ui64vARB[Arg0, Arg1, Arg2, Out].
+
+  programUniform4uiv[Arg0, Arg1, Arg2, Out] :- gl:programUniform4uiv[Arg0, Arg1, Arg2, Out].
+
+  programUniformHandleui64ARB[Arg0, Arg1, Arg2, Out] :- gl:programUniformHandleui64ARB[Arg0, Arg1, Arg2, Out].
+
+  programUniformMatrix2dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix2dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix2fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix2fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix2x3dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix2x3dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix2x3fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix2x3fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix2x4dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix2x4dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix2x4fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix2x4fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix3dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix3dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix3fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix3fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix3x2dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix3x2dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix3x2fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix3x2fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix3x4dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix3x4dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix3x4fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix3x4fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix4dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix4dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix4fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix4fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix4x2dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix4x2dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix4x2fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix4x2fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix4x3dv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix4x3dv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  programUniformMatrix4x3fv[Arg0, Arg1, Arg2, Arg3, Out] :- gl:programUniformMatrix4x3fv[Arg0, Arg1, Arg2, Arg3, Out].
+
+  provokingVertex[Arg0, Out] :- gl:provokingVertex[Arg0, Out].
+
+  pushAttrib[Arg0, Out] :- gl:pushAttrib[Arg0, Out].
+
+  pushClientAttrib[Arg0, Out] :- gl:pushClientAttrib[Arg0, Out].
+
+  pushDebugGroup[Arg0, Arg1, Arg2, Arg3, Out] :- gl:pushDebugGroup[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pushMatrix[Out] :- gl:pushMatrix[Out].
+
+  pushName[Arg0, Out] :- gl:pushName[Arg0, Out].
+
+  queryCounter[Arg0, Arg1, Out] :- gl:queryCounter[Arg0, Arg1, Out].
+
+  rasterPos2d[Arg0, Arg1, Out] :- gl:rasterPos2d[Arg0, Arg1, Out].
+
+  rasterPos2dv[Arg0, Out] :- gl:rasterPos2dv[Arg0, Out].
+
+  rasterPos2f[Arg0, Arg1, Out] :- gl:rasterPos2f[Arg0, Arg1, Out].
+
+  rasterPos2fv[Arg0, Out] :- gl:rasterPos2fv[Arg0, Out].
+
+  rasterPos2i[Arg0, Arg1, Out] :- gl:rasterPos2i[Arg0, Arg1, Out].
+
+  rasterPos2iv[Arg0, Out] :- gl:rasterPos2iv[Arg0, Out].
+
+  rasterPos2s[Arg0, Arg1, Out] :- gl:rasterPos2s[Arg0, Arg1, Out].
+
+  rasterPos2sv[Arg0, Out] :- gl:rasterPos2sv[Arg0, Out].
+
+  rasterPos3d[Arg0, Arg1, Arg2, Out] :- gl:rasterPos3d[Arg0, Arg1, Arg2, Out].
+
+  rasterPos3dv[Arg0, Out] :- gl:rasterPos3dv[Arg0, Out].
+
+  rasterPos3f[Arg0, Arg1, Arg2, Out] :- gl:rasterPos3f[Arg0, Arg1, Arg2, Out].
+
+  rasterPos3fv[Arg0, Out] :- gl:rasterPos3fv[Arg0, Out].
+
+  rasterPos3i[Arg0, Arg1, Arg2, Out] :- gl:rasterPos3i[Arg0, Arg1, Arg2, Out].
+
+  rasterPos3iv[Arg0, Out] :- gl:rasterPos3iv[Arg0, Out].
+
+  rasterPos3s[Arg0, Arg1, Arg2, Out] :- gl:rasterPos3s[Arg0, Arg1, Arg2, Out].
+
+  rasterPos3sv[Arg0, Out] :- gl:rasterPos3sv[Arg0, Out].
+
+  rasterPos4d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rasterPos4d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rasterPos4dv[Arg0, Out] :- gl:rasterPos4dv[Arg0, Out].
+
+  rasterPos4f[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rasterPos4f[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rasterPos4fv[Arg0, Out] :- gl:rasterPos4fv[Arg0, Out].
+
+  rasterPos4i[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rasterPos4i[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rasterPos4iv[Arg0, Out] :- gl:rasterPos4iv[Arg0, Out].
+
+  rasterPos4s[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rasterPos4s[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rasterPos4sv[Arg0, Out] :- gl:rasterPos4sv[Arg0, Out].
+
+  readBuffer[Arg0, Out] :- gl:readBuffer[Arg0, Out].
+
+  readPixels[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:readPixels[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  rec[Arg0, Out] :- gl:rec[Arg0, Out].
+
+  rectd[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rectd[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rectdv[Arg0, Arg1, Out] :- gl:rectdv[Arg0, Arg1, Out].
+
+  rectf[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rectf[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rectfv[Arg0, Arg1, Out] :- gl:rectfv[Arg0, Arg1, Out].
+
+  recti[Arg0, Arg1, Arg2, Arg3, Out] :- gl:recti[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rectiv[Arg0, Arg1, Out] :- gl:rectiv[Arg0, Arg1, Out].
+
+  rects[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rects[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rectsv[Arg0, Arg1, Out] :- gl:rectsv[Arg0, Arg1, Out].
+
+  releaseShaderCompiler[Out] :- gl:releaseShaderCompiler[Out].
+
+  renderMode[Arg0, Out] :- gl:renderMode[Arg0, Out].
+
+  renderbufferStorage[Arg0, Arg1, Arg2, Arg3, Out] :- gl:renderbufferStorage[Arg0, Arg1, Arg2, Arg3, Out].
+
+  renderbufferStorageMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:renderbufferStorageMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  resetHistogram[Arg0, Out] :- gl:resetHistogram[Arg0, Out].
+
+  resetMinmax[Arg0, Out] :- gl:resetMinmax[Arg0, Out].
+
+  resumeTransformFeedback[Out] :- gl:resumeTransformFeedback[Out].
+
+  rotated[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rotated[Arg0, Arg1, Arg2, Arg3, Out].
+
+  rotatef[Arg0, Arg1, Arg2, Arg3, Out] :- gl:rotatef[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sampleCoverage[Arg0, Arg1, Out] :- gl:sampleCoverage[Arg0, Arg1, Out].
+
+  sampleCoverageARB[Arg0, Arg1, Out] :- gl:sampleCoverageARB[Arg0, Arg1, Out].
+
+  sampleMaski[Arg0, Arg1, Out] :- gl:sampleMaski[Arg0, Arg1, Out].
+
+  samplerParameterIiv[Arg0, Arg1, Arg2, Out] :- gl:samplerParameterIiv[Arg0, Arg1, Arg2, Out].
+
+  samplerParameterIuiv[Arg0, Arg1, Arg2, Out] :- gl:samplerParameterIuiv[Arg0, Arg1, Arg2, Out].
+
+  samplerParameterf[Arg0, Arg1, Arg2, Out] :- gl:samplerParameterf[Arg0, Arg1, Arg2, Out].
+
+  samplerParameterfv[Arg0, Arg1, Arg2, Out] :- gl:samplerParameterfv[Arg0, Arg1, Arg2, Out].
+
+  samplerParameteri[Arg0, Arg1, Arg2, Out] :- gl:samplerParameteri[Arg0, Arg1, Arg2, Out].
+
+  samplerParameteriv[Arg0, Arg1, Arg2, Out] :- gl:samplerParameteriv[Arg0, Arg1, Arg2, Out].
+
+  scaled[Arg0, Arg1, Arg2, Out] :- gl:scaled[Arg0, Arg1, Arg2, Out].
+
+  scalef[Arg0, Arg1, Arg2, Out] :- gl:scalef[Arg0, Arg1, Arg2, Out].
+
+  scissor[Arg0, Arg1, Arg2, Arg3, Out] :- gl:scissor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  scissorArrayv[Arg0, Arg1, Out] :- gl:scissorArrayv[Arg0, Arg1, Out].
+
+  scissorIndexed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:scissorIndexed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  scissorIndexedv[Arg0, Arg1, Out] :- gl:scissorIndexedv[Arg0, Arg1, Out].
+
+  secondaryColor3b[Arg0, Arg1, Arg2, Out] :- gl:secondaryColor3b[Arg0, Arg1, Arg2, Out].
+
+  secondaryColor3bv[Arg0, Out] :- gl:secondaryColor3bv[Arg0, Out].
+
+  secondaryColor3d[Arg0, Arg1, Arg2, Out] :- gl:secondaryColor3d[Arg0, Arg1, Arg2, Out].
+
+  secondaryColor3dv[Arg0, Out] :- gl:secondaryColor3dv[Arg0, Out].
+
+  secondaryColor3f[Arg0, Arg1, Arg2, Out] :- gl:secondaryColor3f[Arg0, Arg1, Arg2, Out].
+
+  secondaryColor3fv[Arg0, Out] :- gl:secondaryColor3fv[Arg0, Out].
+
+  secondaryColor3i[Arg0, Arg1, Arg2, Out] :- gl:secondaryColor3i[Arg0, Arg1, Arg2, Out].
+
+  secondaryColor3iv[Arg0, Out] :- gl:secondaryColor3iv[Arg0, Out].
+
+  secondaryColor3s[Arg0, Arg1, Arg2, Out] :- gl:secondaryColor3s[Arg0, Arg1, Arg2, Out].
+
+  secondaryColor3sv[Arg0, Out] :- gl:secondaryColor3sv[Arg0, Out].
+
+  secondaryColor3ub[Arg0, Arg1, Arg2, Out] :- gl:secondaryColor3ub[Arg0, Arg1, Arg2, Out].
+
+  secondaryColor3ubv[Arg0, Out] :- gl:secondaryColor3ubv[Arg0, Out].
+
+  secondaryColor3ui[Arg0, Arg1, Arg2, Out] :- gl:secondaryColor3ui[Arg0, Arg1, Arg2, Out].
+
+  secondaryColor3uiv[Arg0, Out] :- gl:secondaryColor3uiv[Arg0, Out].
+
+  secondaryColor3us[Arg0, Arg1, Arg2, Out] :- gl:secondaryColor3us[Arg0, Arg1, Arg2, Out].
+
+  secondaryColor3usv[Arg0, Out] :- gl:secondaryColor3usv[Arg0, Out].
+
+  secondaryColorPointer[Arg0, Arg1, Arg2, Arg3, Out] :- gl:secondaryColorPointer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  selectBuffer[Arg0, Arg1, Out] :- gl:selectBuffer[Arg0, Arg1, Out].
+
+  separableFilter2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- gl:separableFilter2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  shadeModel[Arg0, Out] :- gl:shadeModel[Arg0, Out].
+
+  shaderBinary[Arg0, Arg1, Arg2, Out] :- gl:shaderBinary[Arg0, Arg1, Arg2, Out].
+
+  shaderSource[Arg0, Arg1, Out] :- gl:shaderSource[Arg0, Arg1, Out].
+
+  shaderSourceARB[Arg0, Arg1, Out] :- gl:shaderSourceARB[Arg0, Arg1, Out].
+
+  shaderStorageBlockBinding[Arg0, Arg1, Arg2, Out] :- gl:shaderStorageBlockBinding[Arg0, Arg1, Arg2, Out].
+
+  stencilFunc[Arg0, Arg1, Arg2, Out] :- gl:stencilFunc[Arg0, Arg1, Arg2, Out].
+
+  stencilFuncSeparate[Arg0, Arg1, Arg2, Arg3, Out] :- gl:stencilFuncSeparate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stencilMask[Arg0, Out] :- gl:stencilMask[Arg0, Out].
+
+  stencilMaskSeparate[Arg0, Arg1, Out] :- gl:stencilMaskSeparate[Arg0, Arg1, Out].
+
+  stencilOp[Arg0, Arg1, Arg2, Out] :- gl:stencilOp[Arg0, Arg1, Arg2, Out].
+
+  stencilOpSeparate[Arg0, Arg1, Arg2, Arg3, Out] :- gl:stencilOpSeparate[Arg0, Arg1, Arg2, Arg3, Out].
+
+  texBuffer[Arg0, Arg1, Arg2, Out] :- gl:texBuffer[Arg0, Arg1, Arg2, Out].
+
+  texBufferRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:texBufferRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  texCoord1d[Arg0, Out] :- gl:texCoord1d[Arg0, Out].
+
+  texCoord1dv[Arg0, Out] :- gl:texCoord1dv[Arg0, Out].
+
+  texCoord1f[Arg0, Out] :- gl:texCoord1f[Arg0, Out].
+
+  texCoord1fv[Arg0, Out] :- gl:texCoord1fv[Arg0, Out].
+
+  texCoord1i[Arg0, Out] :- gl:texCoord1i[Arg0, Out].
+
+  texCoord1iv[Arg0, Out] :- gl:texCoord1iv[Arg0, Out].
+
+  texCoord1s[Arg0, Out] :- gl:texCoord1s[Arg0, Out].
+
+  texCoord1sv[Arg0, Out] :- gl:texCoord1sv[Arg0, Out].
+
+  texCoord2d[Arg0, Arg1, Out] :- gl:texCoord2d[Arg0, Arg1, Out].
+
+  texCoord2dv[Arg0, Out] :- gl:texCoord2dv[Arg0, Out].
+
+  texCoord2f[Arg0, Arg1, Out] :- gl:texCoord2f[Arg0, Arg1, Out].
+
+  texCoord2fv[Arg0, Out] :- gl:texCoord2fv[Arg0, Out].
+
+  texCoord2i[Arg0, Arg1, Out] :- gl:texCoord2i[Arg0, Arg1, Out].
+
+  texCoord2iv[Arg0, Out] :- gl:texCoord2iv[Arg0, Out].
+
+  texCoord2s[Arg0, Arg1, Out] :- gl:texCoord2s[Arg0, Arg1, Out].
+
+  texCoord2sv[Arg0, Out] :- gl:texCoord2sv[Arg0, Out].
+
+  texCoord3d[Arg0, Arg1, Arg2, Out] :- gl:texCoord3d[Arg0, Arg1, Arg2, Out].
+
+  texCoord3dv[Arg0, Out] :- gl:texCoord3dv[Arg0, Out].
+
+  texCoord3f[Arg0, Arg1, Arg2, Out] :- gl:texCoord3f[Arg0, Arg1, Arg2, Out].
+
+  texCoord3fv[Arg0, Out] :- gl:texCoord3fv[Arg0, Out].
+
+  texCoord3i[Arg0, Arg1, Arg2, Out] :- gl:texCoord3i[Arg0, Arg1, Arg2, Out].
+
+  texCoord3iv[Arg0, Out] :- gl:texCoord3iv[Arg0, Out].
+
+  texCoord3s[Arg0, Arg1, Arg2, Out] :- gl:texCoord3s[Arg0, Arg1, Arg2, Out].
+
+  texCoord3sv[Arg0, Out] :- gl:texCoord3sv[Arg0, Out].
+
+  texCoord4d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:texCoord4d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  texCoord4dv[Arg0, Out] :- gl:texCoord4dv[Arg0, Out].
+
+  texCoord4f[Arg0, Arg1, Arg2, Arg3, Out] :- gl:texCoord4f[Arg0, Arg1, Arg2, Arg3, Out].
+
+  texCoord4fv[Arg0, Out] :- gl:texCoord4fv[Arg0, Out].
+
+  texCoord4i[Arg0, Arg1, Arg2, Arg3, Out] :- gl:texCoord4i[Arg0, Arg1, Arg2, Arg3, Out].
+
+  texCoord4iv[Arg0, Out] :- gl:texCoord4iv[Arg0, Out].
+
+  texCoord4s[Arg0, Arg1, Arg2, Arg3, Out] :- gl:texCoord4s[Arg0, Arg1, Arg2, Arg3, Out].
+
+  texCoord4sv[Arg0, Out] :- gl:texCoord4sv[Arg0, Out].
+
+  texCoordPointer[Arg0, Arg1, Arg2, Arg3, Out] :- gl:texCoordPointer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  texEnvf[Arg0, Arg1, Arg2, Out] :- gl:texEnvf[Arg0, Arg1, Arg2, Out].
+
+  texEnvfv[Arg0, Arg1, Arg2, Out] :- gl:texEnvfv[Arg0, Arg1, Arg2, Out].
+
+  texEnvi[Arg0, Arg1, Arg2, Out] :- gl:texEnvi[Arg0, Arg1, Arg2, Out].
+
+  texEnviv[Arg0, Arg1, Arg2, Out] :- gl:texEnviv[Arg0, Arg1, Arg2, Out].
+
+  texGend[Arg0, Arg1, Arg2, Out] :- gl:texGend[Arg0, Arg1, Arg2, Out].
+
+  texGendv[Arg0, Arg1, Arg2, Out] :- gl:texGendv[Arg0, Arg1, Arg2, Out].
+
+  texGenf[Arg0, Arg1, Arg2, Out] :- gl:texGenf[Arg0, Arg1, Arg2, Out].
+
+  texGenfv[Arg0, Arg1, Arg2, Out] :- gl:texGenfv[Arg0, Arg1, Arg2, Out].
+
+  texGeni[Arg0, Arg1, Arg2, Out] :- gl:texGeni[Arg0, Arg1, Arg2, Out].
+
+  texGeniv[Arg0, Arg1, Arg2, Out] :- gl:texGeniv[Arg0, Arg1, Arg2, Out].
+
+  texImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- gl:texImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  texImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- gl:texImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  texImage2DMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:texImage2DMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  texImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out] :- gl:texImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Out].
+
+  texImage3DMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:texImage3DMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  texPageCommitmentARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- gl:texPageCommitmentARB[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  texParameterIiv[Arg0, Arg1, Arg2, Out] :- gl:texParameterIiv[Arg0, Arg1, Arg2, Out].
+
+  texParameterIuiv[Arg0, Arg1, Arg2, Out] :- gl:texParameterIuiv[Arg0, Arg1, Arg2, Out].
+
+  texParameterf[Arg0, Arg1, Arg2, Out] :- gl:texParameterf[Arg0, Arg1, Arg2, Out].
+
+  texParameterfv[Arg0, Arg1, Arg2, Out] :- gl:texParameterfv[Arg0, Arg1, Arg2, Out].
+
+  texParameteri[Arg0, Arg1, Arg2, Out] :- gl:texParameteri[Arg0, Arg1, Arg2, Out].
+
+  texParameteriv[Arg0, Arg1, Arg2, Out] :- gl:texParameteriv[Arg0, Arg1, Arg2, Out].
+
+  texStorage1D[Arg0, Arg1, Arg2, Arg3, Out] :- gl:texStorage1D[Arg0, Arg1, Arg2, Arg3, Out].
+
+  texStorage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:texStorage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  texStorage2DMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:texStorage2DMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  texStorage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:texStorage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  texStorage3DMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:texStorage3DMultisample[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  texSubImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gl:texSubImage1D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  texSubImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out] :- gl:texSubImage2D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Out].
+
+  texSubImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- gl:texSubImage3D[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  textureBarrier[Out] :- gl:textureBarrier[Out].
+
+  textureBuffer[Arg0, Arg1, Arg2, Out] :- gl:textureBuffer[Arg0, Arg1, Arg2, Out].
+
+  textureBufferRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:textureBufferRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  textureView[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- gl:textureView[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  transformFeedbackBufferBase[Arg0, Arg1, Arg2, Out] :- gl:transformFeedbackBufferBase[Arg0, Arg1, Arg2, Out].
+
+  transformFeedbackBufferRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:transformFeedbackBufferRange[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  transformFeedbackVaryings[Arg0, Arg1, Arg2, Out] :- gl:transformFeedbackVaryings[Arg0, Arg1, Arg2, Out].
+
+  translated[Arg0, Arg1, Arg2, Out] :- gl:translated[Arg0, Arg1, Arg2, Out].
+
+  translatef[Arg0, Arg1, Arg2, Out] :- gl:translatef[Arg0, Arg1, Arg2, Out].
+
+  uniform1d[Arg0, Arg1, Out] :- gl:uniform1d[Arg0, Arg1, Out].
+
+  uniform1dv[Arg0, Arg1, Out] :- gl:uniform1dv[Arg0, Arg1, Out].
+
+  uniform1f[Arg0, Arg1, Out] :- gl:uniform1f[Arg0, Arg1, Out].
+
+  uniform1fv[Arg0, Arg1, Out] :- gl:uniform1fv[Arg0, Arg1, Out].
+
+  uniform1i[Arg0, Arg1, Out] :- gl:uniform1i[Arg0, Arg1, Out].
+
+  uniform1i64ARB[Arg0, Arg1, Out] :- gl:uniform1i64ARB[Arg0, Arg1, Out].
+
+  uniform1i64vARB[Arg0, Arg1, Out] :- gl:uniform1i64vARB[Arg0, Arg1, Out].
+
+  uniform1iv[Arg0, Arg1, Out] :- gl:uniform1iv[Arg0, Arg1, Out].
+
+  uniform1ui[Arg0, Arg1, Out] :- gl:uniform1ui[Arg0, Arg1, Out].
+
+  uniform1ui64ARB[Arg0, Arg1, Out] :- gl:uniform1ui64ARB[Arg0, Arg1, Out].
+
+  uniform1ui64vARB[Arg0, Arg1, Out] :- gl:uniform1ui64vARB[Arg0, Arg1, Out].
+
+  uniform1uiv[Arg0, Arg1, Out] :- gl:uniform1uiv[Arg0, Arg1, Out].
+
+  uniform2d[Arg0, Arg1, Arg2, Out] :- gl:uniform2d[Arg0, Arg1, Arg2, Out].
+
+  uniform2dv[Arg0, Arg1, Out] :- gl:uniform2dv[Arg0, Arg1, Out].
+
+  uniform2f[Arg0, Arg1, Arg2, Out] :- gl:uniform2f[Arg0, Arg1, Arg2, Out].
+
+  uniform2fv[Arg0, Arg1, Out] :- gl:uniform2fv[Arg0, Arg1, Out].
+
+  uniform2i[Arg0, Arg1, Arg2, Out] :- gl:uniform2i[Arg0, Arg1, Arg2, Out].
+
+  uniform2i64ARB[Arg0, Arg1, Arg2, Out] :- gl:uniform2i64ARB[Arg0, Arg1, Arg2, Out].
+
+  uniform2i64vARB[Arg0, Arg1, Out] :- gl:uniform2i64vARB[Arg0, Arg1, Out].
+
+  uniform2iv[Arg0, Arg1, Out] :- gl:uniform2iv[Arg0, Arg1, Out].
+
+  uniform2ui[Arg0, Arg1, Arg2, Out] :- gl:uniform2ui[Arg0, Arg1, Arg2, Out].
+
+  uniform2ui64ARB[Arg0, Arg1, Arg2, Out] :- gl:uniform2ui64ARB[Arg0, Arg1, Arg2, Out].
+
+  uniform2ui64vARB[Arg0, Arg1, Out] :- gl:uniform2ui64vARB[Arg0, Arg1, Out].
+
+  uniform2uiv[Arg0, Arg1, Out] :- gl:uniform2uiv[Arg0, Arg1, Out].
+
+  uniform3d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:uniform3d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  uniform3dv[Arg0, Arg1, Out] :- gl:uniform3dv[Arg0, Arg1, Out].
+
+  uniform3f[Arg0, Arg1, Arg2, Arg3, Out] :- gl:uniform3f[Arg0, Arg1, Arg2, Arg3, Out].
+
+  uniform3fv[Arg0, Arg1, Out] :- gl:uniform3fv[Arg0, Arg1, Out].
+
+  uniform3i[Arg0, Arg1, Arg2, Arg3, Out] :- gl:uniform3i[Arg0, Arg1, Arg2, Arg3, Out].
+
+  uniform3i64ARB[Arg0, Arg1, Arg2, Arg3, Out] :- gl:uniform3i64ARB[Arg0, Arg1, Arg2, Arg3, Out].
+
+  uniform3i64vARB[Arg0, Arg1, Out] :- gl:uniform3i64vARB[Arg0, Arg1, Out].
+
+  uniform3iv[Arg0, Arg1, Out] :- gl:uniform3iv[Arg0, Arg1, Out].
+
+  uniform3ui[Arg0, Arg1, Arg2, Arg3, Out] :- gl:uniform3ui[Arg0, Arg1, Arg2, Arg3, Out].
+
+  uniform3ui64ARB[Arg0, Arg1, Arg2, Arg3, Out] :- gl:uniform3ui64ARB[Arg0, Arg1, Arg2, Arg3, Out].
+
+  uniform3ui64vARB[Arg0, Arg1, Out] :- gl:uniform3ui64vARB[Arg0, Arg1, Out].
+
+  uniform3uiv[Arg0, Arg1, Out] :- gl:uniform3uiv[Arg0, Arg1, Out].
+
+  uniform4d[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:uniform4d[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  uniform4dv[Arg0, Arg1, Out] :- gl:uniform4dv[Arg0, Arg1, Out].
+
+  uniform4f[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:uniform4f[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  uniform4fv[Arg0, Arg1, Out] :- gl:uniform4fv[Arg0, Arg1, Out].
+
+  uniform4i[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:uniform4i[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  uniform4i64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:uniform4i64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  uniform4i64vARB[Arg0, Arg1, Out] :- gl:uniform4i64vARB[Arg0, Arg1, Out].
+
+  uniform4iv[Arg0, Arg1, Out] :- gl:uniform4iv[Arg0, Arg1, Out].
+
+  uniform4ui[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:uniform4ui[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  uniform4ui64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:uniform4ui64ARB[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  uniform4ui64vARB[Arg0, Arg1, Out] :- gl:uniform4ui64vARB[Arg0, Arg1, Out].
+
+  uniform4uiv[Arg0, Arg1, Out] :- gl:uniform4uiv[Arg0, Arg1, Out].
+
+  uniformBlockBinding[Arg0, Arg1, Arg2, Out] :- gl:uniformBlockBinding[Arg0, Arg1, Arg2, Out].
+
+  uniformHandleui64ARB[Arg0, Arg1, Out] :- gl:uniformHandleui64ARB[Arg0, Arg1, Out].
+
+  uniformMatrix2dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix2dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix2fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix2fv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix2x3dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix2x3dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix2x3fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix2x3fv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix2x4dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix2x4dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix2x4fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix2x4fv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix3dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix3dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix3fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix3fv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix3x2dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix3x2dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix3x2fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix3x2fv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix3x4dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix3x4dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix3x4fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix3x4fv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix4dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix4dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix4fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix4fv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix4x2dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix4x2dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix4x2fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix4x2fv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix4x3dv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix4x3dv[Arg0, Arg1, Arg2, Out].
+
+  uniformMatrix4x3fv[Arg0, Arg1, Arg2, Out] :- gl:uniformMatrix4x3fv[Arg0, Arg1, Arg2, Out].
+
+  uniformSubroutinesuiv[Arg0, Arg1, Out] :- gl:uniformSubroutinesuiv[Arg0, Arg1, Out].
+
+  useProgram[Arg0, Out] :- gl:useProgram[Arg0, Out].
+
+  useProgramObjectARB[Arg0, Out] :- gl:useProgramObjectARB[Arg0, Out].
+
+  useProgramStages[Arg0, Arg1, Arg2, Out] :- gl:useProgramStages[Arg0, Arg1, Arg2, Out].
+
+  validateProgram[Arg0, Out] :- gl:validateProgram[Arg0, Out].
+
+  validateProgramARB[Arg0, Out] :- gl:validateProgramARB[Arg0, Out].
+
+  validateProgramPipeline[Arg0, Out] :- gl:validateProgramPipeline[Arg0, Out].
+
+  vertex2d[Arg0, Arg1, Out] :- gl:vertex2d[Arg0, Arg1, Out].
+
+  vertex2dv[Arg0, Out] :- gl:vertex2dv[Arg0, Out].
+
+  vertex2f[Arg0, Arg1, Out] :- gl:vertex2f[Arg0, Arg1, Out].
+
+  vertex2fv[Arg0, Out] :- gl:vertex2fv[Arg0, Out].
+
+  vertex2i[Arg0, Arg1, Out] :- gl:vertex2i[Arg0, Arg1, Out].
+
+  vertex2iv[Arg0, Out] :- gl:vertex2iv[Arg0, Out].
+
+  vertex2s[Arg0, Arg1, Out] :- gl:vertex2s[Arg0, Arg1, Out].
+
+  vertex2sv[Arg0, Out] :- gl:vertex2sv[Arg0, Out].
+
+  vertex3d[Arg0, Arg1, Arg2, Out] :- gl:vertex3d[Arg0, Arg1, Arg2, Out].
+
+  vertex3dv[Arg0, Out] :- gl:vertex3dv[Arg0, Out].
+
+  vertex3f[Arg0, Arg1, Arg2, Out] :- gl:vertex3f[Arg0, Arg1, Arg2, Out].
+
+  vertex3fv[Arg0, Out] :- gl:vertex3fv[Arg0, Out].
+
+  vertex3i[Arg0, Arg1, Arg2, Out] :- gl:vertex3i[Arg0, Arg1, Arg2, Out].
+
+  vertex3iv[Arg0, Out] :- gl:vertex3iv[Arg0, Out].
+
+  vertex3s[Arg0, Arg1, Arg2, Out] :- gl:vertex3s[Arg0, Arg1, Arg2, Out].
+
+  vertex3sv[Arg0, Out] :- gl:vertex3sv[Arg0, Out].
+
+  vertex4d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertex4d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertex4dv[Arg0, Out] :- gl:vertex4dv[Arg0, Out].
+
+  vertex4f[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertex4f[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertex4fv[Arg0, Out] :- gl:vertex4fv[Arg0, Out].
+
+  vertex4i[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertex4i[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertex4iv[Arg0, Out] :- gl:vertex4iv[Arg0, Out].
+
+  vertex4s[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertex4s[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertex4sv[Arg0, Out] :- gl:vertex4sv[Arg0, Out].
+
+  vertexArrayAttribBinding[Arg0, Arg1, Arg2, Out] :- gl:vertexArrayAttribBinding[Arg0, Arg1, Arg2, Out].
+
+  vertexArrayAttribFormat[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:vertexArrayAttribFormat[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  vertexArrayAttribIFormat[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexArrayAttribIFormat[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexArrayAttribLFormat[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexArrayAttribLFormat[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexArrayBindingDivisor[Arg0, Arg1, Arg2, Out] :- gl:vertexArrayBindingDivisor[Arg0, Arg1, Arg2, Out].
+
+  vertexArrayElementBuffer[Arg0, Arg1, Out] :- gl:vertexArrayElementBuffer[Arg0, Arg1, Out].
+
+  vertexArrayVertexBuffer[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexArrayVertexBuffer[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexArrayVertexBuffers[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexArrayVertexBuffers[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttrib1d[Arg0, Arg1, Out] :- gl:vertexAttrib1d[Arg0, Arg1, Out].
+
+  vertexAttrib1dv[Arg0, Arg1, Out] :- gl:vertexAttrib1dv[Arg0, Arg1, Out].
+
+  vertexAttrib1f[Arg0, Arg1, Out] :- gl:vertexAttrib1f[Arg0, Arg1, Out].
+
+  vertexAttrib1fv[Arg0, Arg1, Out] :- gl:vertexAttrib1fv[Arg0, Arg1, Out].
+
+  vertexAttrib1s[Arg0, Arg1, Out] :- gl:vertexAttrib1s[Arg0, Arg1, Out].
+
+  vertexAttrib1sv[Arg0, Arg1, Out] :- gl:vertexAttrib1sv[Arg0, Arg1, Out].
+
+  vertexAttrib2d[Arg0, Arg1, Arg2, Out] :- gl:vertexAttrib2d[Arg0, Arg1, Arg2, Out].
+
+  vertexAttrib2dv[Arg0, Arg1, Out] :- gl:vertexAttrib2dv[Arg0, Arg1, Out].
+
+  vertexAttrib2f[Arg0, Arg1, Arg2, Out] :- gl:vertexAttrib2f[Arg0, Arg1, Arg2, Out].
+
+  vertexAttrib2fv[Arg0, Arg1, Out] :- gl:vertexAttrib2fv[Arg0, Arg1, Out].
+
+  vertexAttrib2s[Arg0, Arg1, Arg2, Out] :- gl:vertexAttrib2s[Arg0, Arg1, Arg2, Out].
+
+  vertexAttrib2sv[Arg0, Arg1, Out] :- gl:vertexAttrib2sv[Arg0, Arg1, Out].
+
+  vertexAttrib3d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexAttrib3d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertexAttrib3dv[Arg0, Arg1, Out] :- gl:vertexAttrib3dv[Arg0, Arg1, Out].
+
+  vertexAttrib3f[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexAttrib3f[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertexAttrib3fv[Arg0, Arg1, Out] :- gl:vertexAttrib3fv[Arg0, Arg1, Out].
+
+  vertexAttrib3s[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexAttrib3s[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertexAttrib3sv[Arg0, Arg1, Out] :- gl:vertexAttrib3sv[Arg0, Arg1, Out].
+
+  vertexAttrib4Nbv[Arg0, Arg1, Out] :- gl:vertexAttrib4Nbv[Arg0, Arg1, Out].
+
+  vertexAttrib4Niv[Arg0, Arg1, Out] :- gl:vertexAttrib4Niv[Arg0, Arg1, Out].
+
+  vertexAttrib4Nsv[Arg0, Arg1, Out] :- gl:vertexAttrib4Nsv[Arg0, Arg1, Out].
+
+  vertexAttrib4Nub[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttrib4Nub[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttrib4Nubv[Arg0, Arg1, Out] :- gl:vertexAttrib4Nubv[Arg0, Arg1, Out].
+
+  vertexAttrib4Nuiv[Arg0, Arg1, Out] :- gl:vertexAttrib4Nuiv[Arg0, Arg1, Out].
+
+  vertexAttrib4Nusv[Arg0, Arg1, Out] :- gl:vertexAttrib4Nusv[Arg0, Arg1, Out].
+
+  vertexAttrib4bv[Arg0, Arg1, Out] :- gl:vertexAttrib4bv[Arg0, Arg1, Out].
+
+  vertexAttrib4d[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttrib4d[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttrib4dv[Arg0, Arg1, Out] :- gl:vertexAttrib4dv[Arg0, Arg1, Out].
+
+  vertexAttrib4f[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttrib4f[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttrib4fv[Arg0, Arg1, Out] :- gl:vertexAttrib4fv[Arg0, Arg1, Out].
+
+  vertexAttrib4iv[Arg0, Arg1, Out] :- gl:vertexAttrib4iv[Arg0, Arg1, Out].
+
+  vertexAttrib4s[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttrib4s[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttrib4sv[Arg0, Arg1, Out] :- gl:vertexAttrib4sv[Arg0, Arg1, Out].
+
+  vertexAttrib4ubv[Arg0, Arg1, Out] :- gl:vertexAttrib4ubv[Arg0, Arg1, Out].
+
+  vertexAttrib4uiv[Arg0, Arg1, Out] :- gl:vertexAttrib4uiv[Arg0, Arg1, Out].
+
+  vertexAttrib4usv[Arg0, Arg1, Out] :- gl:vertexAttrib4usv[Arg0, Arg1, Out].
+
+  vertexAttribBinding[Arg0, Arg1, Out] :- gl:vertexAttribBinding[Arg0, Arg1, Out].
+
+  vertexAttribDivisor[Arg0, Arg1, Out] :- gl:vertexAttribDivisor[Arg0, Arg1, Out].
+
+  vertexAttribFormat[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttribFormat[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttribI1i[Arg0, Arg1, Out] :- gl:vertexAttribI1i[Arg0, Arg1, Out].
+
+  vertexAttribI1iv[Arg0, Arg1, Out] :- gl:vertexAttribI1iv[Arg0, Arg1, Out].
+
+  vertexAttribI1ui[Arg0, Arg1, Out] :- gl:vertexAttribI1ui[Arg0, Arg1, Out].
+
+  vertexAttribI1uiv[Arg0, Arg1, Out] :- gl:vertexAttribI1uiv[Arg0, Arg1, Out].
+
+  vertexAttribI2i[Arg0, Arg1, Arg2, Out] :- gl:vertexAttribI2i[Arg0, Arg1, Arg2, Out].
+
+  vertexAttribI2iv[Arg0, Arg1, Out] :- gl:vertexAttribI2iv[Arg0, Arg1, Out].
+
+  vertexAttribI2ui[Arg0, Arg1, Arg2, Out] :- gl:vertexAttribI2ui[Arg0, Arg1, Arg2, Out].
+
+  vertexAttribI2uiv[Arg0, Arg1, Out] :- gl:vertexAttribI2uiv[Arg0, Arg1, Out].
+
+  vertexAttribI3i[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexAttribI3i[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertexAttribI3iv[Arg0, Arg1, Out] :- gl:vertexAttribI3iv[Arg0, Arg1, Out].
+
+  vertexAttribI3ui[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexAttribI3ui[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertexAttribI3uiv[Arg0, Arg1, Out] :- gl:vertexAttribI3uiv[Arg0, Arg1, Out].
+
+  vertexAttribI4bv[Arg0, Arg1, Out] :- gl:vertexAttribI4bv[Arg0, Arg1, Out].
+
+  vertexAttribI4i[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttribI4i[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttribI4iv[Arg0, Arg1, Out] :- gl:vertexAttribI4iv[Arg0, Arg1, Out].
+
+  vertexAttribI4sv[Arg0, Arg1, Out] :- gl:vertexAttribI4sv[Arg0, Arg1, Out].
+
+  vertexAttribI4ubv[Arg0, Arg1, Out] :- gl:vertexAttribI4ubv[Arg0, Arg1, Out].
+
+  vertexAttribI4ui[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttribI4ui[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttribI4uiv[Arg0, Arg1, Out] :- gl:vertexAttribI4uiv[Arg0, Arg1, Out].
+
+  vertexAttribI4usv[Arg0, Arg1, Out] :- gl:vertexAttribI4usv[Arg0, Arg1, Out].
+
+  vertexAttribIFormat[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexAttribIFormat[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertexAttribIPointer[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttribIPointer[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttribL1d[Arg0, Arg1, Out] :- gl:vertexAttribL1d[Arg0, Arg1, Out].
+
+  vertexAttribL1dv[Arg0, Arg1, Out] :- gl:vertexAttribL1dv[Arg0, Arg1, Out].
+
+  vertexAttribL2d[Arg0, Arg1, Arg2, Out] :- gl:vertexAttribL2d[Arg0, Arg1, Arg2, Out].
+
+  vertexAttribL2dv[Arg0, Arg1, Out] :- gl:vertexAttribL2dv[Arg0, Arg1, Out].
+
+  vertexAttribL3d[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexAttribL3d[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertexAttribL3dv[Arg0, Arg1, Out] :- gl:vertexAttribL3dv[Arg0, Arg1, Out].
+
+  vertexAttribL4d[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttribL4d[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttribL4dv[Arg0, Arg1, Out] :- gl:vertexAttribL4dv[Arg0, Arg1, Out].
+
+  vertexAttribLFormat[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexAttribLFormat[Arg0, Arg1, Arg2, Arg3, Out].
+
+  vertexAttribLPointer[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:vertexAttribLPointer[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  vertexAttribPointer[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gl:vertexAttribPointer[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  vertexBindingDivisor[Arg0, Arg1, Out] :- gl:vertexBindingDivisor[Arg0, Arg1, Out].
+
+  vertexBlendARB[Arg0, Out] :- gl:vertexBlendARB[Arg0, Out].
+
+  vertexPointer[Arg0, Arg1, Arg2, Arg3, Out] :- gl:vertexPointer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  viewport[Arg0, Arg1, Arg2, Arg3, Out] :- gl:viewport[Arg0, Arg1, Arg2, Arg3, Out].
+
+  viewportArrayv[Arg0, Arg1, Out] :- gl:viewportArrayv[Arg0, Arg1, Out].
+
+  viewportIndexedf[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gl:viewportIndexedf[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  viewportIndexedfv[Arg0, Arg1, Out] :- gl:viewportIndexedfv[Arg0, Arg1, Out].
+
+  waitSync[Arg0, Arg1, Arg2, Out] :- gl:waitSync[Arg0, Arg1, Arg2, Out].
+
+  weightbvARB[Arg0, Out] :- gl:weightbvARB[Arg0, Out].
+
+  weightdvARB[Arg0, Out] :- gl:weightdvARB[Arg0, Out].
+
+  weightfvARB[Arg0, Out] :- gl:weightfvARB[Arg0, Out].
+
+  weightivARB[Arg0, Out] :- gl:weightivARB[Arg0, Out].
+
+  weightsvARB[Arg0, Out] :- gl:weightsvARB[Arg0, Out].
+
+  weightubvARB[Arg0, Out] :- gl:weightubvARB[Arg0, Out].
+
+  weightuivARB[Arg0, Out] :- gl:weightuivARB[Arg0, Out].
+
+  weightusvARB[Arg0, Out] :- gl:weightusvARB[Arg0, Out].
+
+  windowPos2d[Arg0, Arg1, Out] :- gl:windowPos2d[Arg0, Arg1, Out].
+
+  windowPos2dv[Arg0, Out] :- gl:windowPos2dv[Arg0, Out].
+
+  windowPos2f[Arg0, Arg1, Out] :- gl:windowPos2f[Arg0, Arg1, Out].
+
+  windowPos2fv[Arg0, Out] :- gl:windowPos2fv[Arg0, Out].
+
+  windowPos2i[Arg0, Arg1, Out] :- gl:windowPos2i[Arg0, Arg1, Out].
+
+  windowPos2iv[Arg0, Out] :- gl:windowPos2iv[Arg0, Out].
+
+  windowPos2s[Arg0, Arg1, Out] :- gl:windowPos2s[Arg0, Arg1, Out].
+
+  windowPos2sv[Arg0, Out] :- gl:windowPos2sv[Arg0, Out].
+
+  windowPos3d[Arg0, Arg1, Arg2, Out] :- gl:windowPos3d[Arg0, Arg1, Arg2, Out].
+
+  windowPos3dv[Arg0, Out] :- gl:windowPos3dv[Arg0, Out].
+
+  windowPos3f[Arg0, Arg1, Arg2, Out] :- gl:windowPos3f[Arg0, Arg1, Arg2, Out].
+
+  windowPos3fv[Arg0, Out] :- gl:windowPos3fv[Arg0, Out].
+
+  windowPos3i[Arg0, Arg1, Arg2, Out] :- gl:windowPos3i[Arg0, Arg1, Arg2, Out].
+
+  windowPos3iv[Arg0, Out] :- gl:windowPos3iv[Arg0, Out].
+
+  windowPos3s[Arg0, Arg1, Arg2, Out] :- gl:windowPos3s[Arg0, Arg1, Arg2, Out].
+
+  windowPos3sv[Arg0, Out] :- gl:windowPos3sv[Arg0, Out].
+
+}.

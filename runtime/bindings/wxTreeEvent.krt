@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxTreeEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxTreeEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    allow[_, _].
+    getClientData[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getInt[_, _].
+    getItem[_, _].
+    getKeyCode[_, _].
+    getKeyEvent[_, _].
+    getLabel[_, _].
+    getOldItem[_, _].
+    getPoint[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getTimestamp[_, _].
+    isAllowed[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isEditCancelled[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setString[_, _, _].
+    setToolTip[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+    veto[_, _].
+  }.
+
+  allow[Arg0, Out] :- wxTreeEvent:allow[Arg0, Out].
+
+  getClientData[Arg0, Out] :- wxTreeEvent:getClientData[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxTreeEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxTreeEvent:getId[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxTreeEvent:getInt[Arg0, Out].
+
+  getItem[Arg0, Out] :- wxTreeEvent:getItem[Arg0, Out].
+
+  getKeyCode[Arg0, Out] :- wxTreeEvent:getKeyCode[Arg0, Out].
+
+  getKeyEvent[Arg0, Out] :- wxTreeEvent:getKeyEvent[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxTreeEvent:getLabel[Arg0, Out].
+
+  getOldItem[Arg0, Out] :- wxTreeEvent:getOldItem[Arg0, Out].
+
+  getPoint[Arg0, Out] :- wxTreeEvent:getPoint[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxTreeEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxTreeEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxTreeEvent:getString[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxTreeEvent:getTimestamp[Arg0, Out].
+
+  isAllowed[Arg0, Out] :- wxTreeEvent:isAllowed[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxTreeEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxTreeEvent:isCommandEvent[Arg0, Out].
+
+  isEditCancelled[Arg0, Out] :- wxTreeEvent:isEditCancelled[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxTreeEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxTreeEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxTreeEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxTreeEvent:setInt[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxTreeEvent:setString[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxTreeEvent:setToolTip[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxTreeEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxTreeEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxTreeEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxTreeEvent:stopPropagation[Arg0, Out].
+
+  veto[Arg0, Out] :- wxTreeEvent:veto[Arg0, Out].
+
+}.

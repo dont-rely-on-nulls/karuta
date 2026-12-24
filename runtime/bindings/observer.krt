@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[observer] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[observer, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    start[_].
+    start[_, _].
+    start_and_wait[_].
+    start_and_wait[_, _].
+    stop[_].
+  }.
+
+  start[Out] :- observer:start[Out].
+
+  start[Arg0, Out] :- observer:start[Arg0, Out].
+
+  start_and_wait[Out] :- observer:start_and_wait[Out].
+
+  start_and_wait[Arg0, Out] :- observer:start_and_wait[Arg0, Out].
+
+  stop[Out] :- observer:stop[Out].
+
+}.

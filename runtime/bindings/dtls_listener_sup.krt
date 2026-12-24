@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dtls_listener_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dtls_listener_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    init[_, _].
+    lookup_listener[_, _, _].
+    register_listener[_, _, _, _].
+    start_child[_, _].
+    start_link[_].
+  }.
+
+  init[Arg0, Out] :- dtls_listener_sup:init[Arg0, Out].
+
+  lookup_listener[Arg0, Arg1, Out] :- dtls_listener_sup:lookup_listener[Arg0, Arg1, Out].
+
+  register_listener[Arg0, Arg1, Arg2, Out] :- dtls_listener_sup:register_listener[Arg0, Arg1, Arg2, Out].
+
+  start_child[Arg0, Out] :- dtls_listener_sup:start_child[Arg0, Out].
+
+  start_link[Out] :- dtls_listener_sup:start_link[Out].
+
+}.

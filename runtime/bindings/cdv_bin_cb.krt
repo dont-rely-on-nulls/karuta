@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cdv_bin_cb] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cdv_bin_cb, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    detail_pages[_].
+    get_details[_, _, _].
+  }.
+
+  detail_pages[Out] :- cdv_bin_cb:detail_pages[Out].
+
+  get_details[Arg0, Arg1, Out] :- cdv_bin_cb:get_details[Arg0, Arg1, Out].
+
+}.

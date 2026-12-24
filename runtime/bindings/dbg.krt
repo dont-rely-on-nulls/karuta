@@ -1,0 +1,216 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/runtime_tools-2.1.1/ebin"]] {
+    c[_, _, _, _].
+    c[_, _, _, _, _].
+    cn[_, _].
+    ctp[_].
+    ctp[_, _].
+    ctp[_, _, _].
+    ctp[_, _, _, _].
+    ctpe[_, _].
+    ctpg[_].
+    ctpg[_, _].
+    ctpg[_, _, _].
+    ctpg[_, _, _, _].
+    ctpl[_].
+    ctpl[_, _].
+    ctpl[_, _, _].
+    ctpl[_, _, _, _].
+    deliver_and_flush[_, _].
+    deliver_and_flush[_, _, _].
+    dhandler[_, _, _].
+    do_relay[_, _, _, _].
+    dtp[_].
+    dtp[_, _].
+    erlang_trace[_, _, _, _, _].
+    flush_trace_port[_].
+    flush_trace_port[_, _].
+    fun2ms[_, _].
+    get_info[_].
+    get_tracer[_].
+    get_tracer[_, _].
+    h[_].
+    h[_, _].
+    i[_].
+    ln[_].
+    ltp[_].
+    match_0_9[_, _].
+    match_front[_, _, _].
+    match_rear[_, _, _].
+    n[_, _].
+    p[_, _].
+    p[_, _, _].
+    rtp[_, _].
+    session[_, _, _].
+    session_create[_, _].
+    session_destroy[_, _].
+    start[_].
+    stop[_].
+    stop_clear[_].
+    stop_trace_client[_, _].
+    tp[_, _, _].
+    tp[_, _, _, _].
+    tp[_, _, _, _, _].
+    tpe[_, _, _].
+    tpl[_, _, _].
+    tpl[_, _, _, _].
+    tpl[_, _, _, _, _].
+    trace_client[_, _, _].
+    trace_client[_, _, _, _].
+    trace_port[_, _, _].
+    trace_port_control[_, _].
+    trace_port_control[_, _, _].
+    tracer[_].
+    tracer[_, _, _].
+    tracer[_, _, _, _].
+    transform_flags[_, _].
+    wrap_postsort[_, _].
+    wrap_presort[_, _, _].
+    wrap_sort[_, _, _].
+    wrap_sortfix[_, _, _].
+    wtp[_, _].
+  }.
+
+  c[Arg0, Arg1, Arg2, Out] :- dbg:c[Arg0, Arg1, Arg2, Out].
+
+  c[Arg0, Arg1, Arg2, Arg3, Out] :- dbg:c[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cn[Arg0, Out] :- dbg:cn[Arg0, Out].
+
+  ctp[Out] :- dbg:ctp[Out].
+
+  ctp[Arg0, Out] :- dbg:ctp[Arg0, Out].
+
+  ctp[Arg0, Arg1, Out] :- dbg:ctp[Arg0, Arg1, Out].
+
+  ctp[Arg0, Arg1, Arg2, Out] :- dbg:ctp[Arg0, Arg1, Arg2, Out].
+
+  ctpe[Arg0, Out] :- dbg:ctpe[Arg0, Out].
+
+  ctpg[Out] :- dbg:ctpg[Out].
+
+  ctpg[Arg0, Out] :- dbg:ctpg[Arg0, Out].
+
+  ctpg[Arg0, Arg1, Out] :- dbg:ctpg[Arg0, Arg1, Out].
+
+  ctpg[Arg0, Arg1, Arg2, Out] :- dbg:ctpg[Arg0, Arg1, Arg2, Out].
+
+  ctpl[Out] :- dbg:ctpl[Out].
+
+  ctpl[Arg0, Out] :- dbg:ctpl[Arg0, Out].
+
+  ctpl[Arg0, Arg1, Out] :- dbg:ctpl[Arg0, Arg1, Out].
+
+  ctpl[Arg0, Arg1, Arg2, Out] :- dbg:ctpl[Arg0, Arg1, Arg2, Out].
+
+  deliver_and_flush[Arg0, Out] :- dbg:deliver_and_flush[Arg0, Out].
+
+  deliver_and_flush[Arg0, Arg1, Out] :- dbg:deliver_and_flush[Arg0, Arg1, Out].
+
+  dhandler[Arg0, Arg1, Out] :- dbg:dhandler[Arg0, Arg1, Out].
+
+  do_relay[Arg0, Arg1, Arg2, Out] :- dbg:do_relay[Arg0, Arg1, Arg2, Out].
+
+  dtp[Out] :- dbg:dtp[Out].
+
+  dtp[Arg0, Out] :- dbg:dtp[Arg0, Out].
+
+  erlang_trace[Arg0, Arg1, Arg2, Arg3, Out] :- dbg:erlang_trace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  flush_trace_port[Out] :- dbg:flush_trace_port[Out].
+
+  flush_trace_port[Arg0, Out] :- dbg:flush_trace_port[Arg0, Out].
+
+  fun2ms[Arg0, Out] :- dbg:fun2ms[Arg0, Out].
+
+  get_info[Out] :- dbg:get_info[Out].
+
+  get_tracer[Out] :- dbg:get_tracer[Out].
+
+  get_tracer[Arg0, Out] :- dbg:get_tracer[Arg0, Out].
+
+  h[Out] :- dbg:h[Out].
+
+  h[Arg0, Out] :- dbg:h[Arg0, Out].
+
+  i[Out] :- dbg:i[Out].
+
+  ln[Out] :- dbg:ln[Out].
+
+  ltp[Out] :- dbg:ltp[Out].
+
+  match_0_9[Arg0, Out] :- dbg:match_0_9[Arg0, Out].
+
+  match_front[Arg0, Arg1, Out] :- dbg:match_front[Arg0, Arg1, Out].
+
+  match_rear[Arg0, Arg1, Out] :- dbg:match_rear[Arg0, Arg1, Out].
+
+  n[Arg0, Out] :- dbg:n[Arg0, Out].
+
+  p[Arg0, Out] :- dbg:p[Arg0, Out].
+
+  p[Arg0, Arg1, Out] :- dbg:p[Arg0, Arg1, Out].
+
+  rtp[Arg0, Out] :- dbg:rtp[Arg0, Out].
+
+  session[Arg0, Arg1, Out] :- dbg:session[Arg0, Arg1, Out].
+
+  session_create[Arg0, Out] :- dbg:session_create[Arg0, Out].
+
+  session_destroy[Arg0, Out] :- dbg:session_destroy[Arg0, Out].
+
+  start[Out] :- dbg:start[Out].
+
+  stop[Out] :- dbg:stop[Out].
+
+  stop_clear[Out] :- dbg:stop_clear[Out].
+
+  stop_trace_client[Arg0, Out] :- dbg:stop_trace_client[Arg0, Out].
+
+  tp[Arg0, Arg1, Out] :- dbg:tp[Arg0, Arg1, Out].
+
+  tp[Arg0, Arg1, Arg2, Out] :- dbg:tp[Arg0, Arg1, Arg2, Out].
+
+  tp[Arg0, Arg1, Arg2, Arg3, Out] :- dbg:tp[Arg0, Arg1, Arg2, Arg3, Out].
+
+  tpe[Arg0, Arg1, Out] :- dbg:tpe[Arg0, Arg1, Out].
+
+  tpl[Arg0, Arg1, Out] :- dbg:tpl[Arg0, Arg1, Out].
+
+  tpl[Arg0, Arg1, Arg2, Out] :- dbg:tpl[Arg0, Arg1, Arg2, Out].
+
+  tpl[Arg0, Arg1, Arg2, Arg3, Out] :- dbg:tpl[Arg0, Arg1, Arg2, Arg3, Out].
+
+  trace_client[Arg0, Arg1, Out] :- dbg:trace_client[Arg0, Arg1, Out].
+
+  trace_client[Arg0, Arg1, Arg2, Out] :- dbg:trace_client[Arg0, Arg1, Arg2, Out].
+
+  trace_port[Arg0, Arg1, Out] :- dbg:trace_port[Arg0, Arg1, Out].
+
+  trace_port_control[Arg0, Out] :- dbg:trace_port_control[Arg0, Out].
+
+  trace_port_control[Arg0, Arg1, Out] :- dbg:trace_port_control[Arg0, Arg1, Out].
+
+  tracer[Out] :- dbg:tracer[Out].
+
+  tracer[Arg0, Arg1, Out] :- dbg:tracer[Arg0, Arg1, Out].
+
+  tracer[Arg0, Arg1, Arg2, Out] :- dbg:tracer[Arg0, Arg1, Arg2, Out].
+
+  transform_flags[Arg0, Out] :- dbg:transform_flags[Arg0, Out].
+
+  wrap_postsort[Arg0, Out] :- dbg:wrap_postsort[Arg0, Out].
+
+  wrap_presort[Arg0, Arg1, Out] :- dbg:wrap_presort[Arg0, Arg1, Out].
+
+  wrap_sort[Arg0, Arg1, Out] :- dbg:wrap_sort[Arg0, Arg1, Out].
+
+  wrap_sortfix[Arg0, Arg1, Out] :- dbg:wrap_sortfix[Arg0, Arg1, Out].
+
+  wtp[Arg0, Out] :- dbg:wtp[Arg0, Out].
+
+}.

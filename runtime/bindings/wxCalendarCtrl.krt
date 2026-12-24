@@ -1,0 +1,645 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxCalendarCtrl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxCalendarCtrl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    cacheBestSize[_, _, _].
+    canSetTransparent[_, _].
+    captureMouse[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    clearBackground[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    create[_, _, _, _].
+    create[_, _, _, _, _].
+    destroy[_, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    dragAcceptFiles[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    enableHolidayDisplay[_, _].
+    enableHolidayDisplay[_, _, _].
+    enableMonthChange[_, _].
+    enableMonthChange[_, _, _].
+    enableYearChange[_, _].
+    enableYearChange[_, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getAttr[_, _, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getCaret[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientSize[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDate[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHeaderColourBg[_, _].
+    getHeaderColourFg[_, _].
+    getHelpText[_, _].
+    getHighlightColourBg[_, _].
+    getHighlightColourFg[_, _].
+    getHolidayColourBg[_, _].
+    getHolidayColourFg[_, _].
+    getId[_, _].
+    getLabel[_, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getParent[_, _].
+    getPosition[_, _].
+    getRect[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    hitTest[_, _, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    invalidateBestSize[_, _].
+    isDoubleBuffered[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    lower[_, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    new[_].
+    new[_, _, _].
+    new[_, _, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    raise[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    releaseMouse[_, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    resetAttr[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    setAcceleratorTable[_, _, _].
+    setAttr[_, _, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setCaret[_, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDate[_, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHeaderColours[_, _, _, _].
+    setHelpText[_, _, _].
+    setHighlightColours[_, _, _, _].
+    setHoliday[_, _, _].
+    setHolidayColours[_, _, _, _].
+    setId[_, _, _].
+    setLabel[_, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPalette[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    thaw[_, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+  }.
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxCalendarCtrl:cacheBestSize[Arg0, Arg1, Out].
+
+  canSetTransparent[Arg0, Out] :- wxCalendarCtrl:canSetTransparent[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxCalendarCtrl:captureMouse[Arg0, Out].
+
+  center[Arg0, Out] :- wxCalendarCtrl:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxCalendarCtrl:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxCalendarCtrl:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxCalendarCtrl:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxCalendarCtrl:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxCalendarCtrl:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxCalendarCtrl:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxCalendarCtrl:centreOnParent[Arg0, Arg1, Out].
+
+  clearBackground[Arg0, Out] :- wxCalendarCtrl:clearBackground[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxCalendarCtrl:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxCalendarCtrl:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxCalendarCtrl:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxCalendarCtrl:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxCalendarCtrl:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxCalendarCtrl:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:create[Arg0, Arg1, Arg2, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxCalendarCtrl:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  destroy[Arg0, Out] :- wxCalendarCtrl:destroy[Arg0, Out].
+
+  destroyChildren[Arg0, Out] :- wxCalendarCtrl:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxCalendarCtrl:disable[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxCalendarCtrl:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxCalendarCtrl:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:disconnect[Arg0, Arg1, Arg2, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxCalendarCtrl:dragAcceptFiles[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxCalendarCtrl:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxCalendarCtrl:enable[Arg0, Arg1, Out].
+
+  enableHolidayDisplay[Arg0, Out] :- wxCalendarCtrl:enableHolidayDisplay[Arg0, Out].
+
+  enableHolidayDisplay[Arg0, Arg1, Out] :- wxCalendarCtrl:enableHolidayDisplay[Arg0, Arg1, Out].
+
+  enableMonthChange[Arg0, Out] :- wxCalendarCtrl:enableMonthChange[Arg0, Out].
+
+  enableMonthChange[Arg0, Arg1, Out] :- wxCalendarCtrl:enableMonthChange[Arg0, Arg1, Out].
+
+  enableYearChange[Arg0, Out] :- wxCalendarCtrl:enableYearChange[Arg0, Out].
+
+  enableYearChange[Arg0, Arg1, Out] :- wxCalendarCtrl:enableYearChange[Arg0, Arg1, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxCalendarCtrl:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxCalendarCtrl:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxCalendarCtrl:fitInside[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxCalendarCtrl:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxCalendarCtrl:getAcceleratorTable[Arg0, Out].
+
+  getAttr[Arg0, Arg1, Out] :- wxCalendarCtrl:getAttr[Arg0, Arg1, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxCalendarCtrl:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxCalendarCtrl:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxCalendarCtrl:getBestSize[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxCalendarCtrl:getCaret[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxCalendarCtrl:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxCalendarCtrl:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxCalendarCtrl:getChildren[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxCalendarCtrl:getClientSize[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxCalendarCtrl:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxCalendarCtrl:getContentScaleFactor[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxCalendarCtrl:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxCalendarCtrl:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxCalendarCtrl:getDPIScaleFactor[Arg0, Out].
+
+  getDate[Arg0, Out] :- wxCalendarCtrl:getDate[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxCalendarCtrl:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxCalendarCtrl:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxCalendarCtrl:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxCalendarCtrl:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxCalendarCtrl:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxCalendarCtrl:getHandle[Arg0, Out].
+
+  getHeaderColourBg[Arg0, Out] :- wxCalendarCtrl:getHeaderColourBg[Arg0, Out].
+
+  getHeaderColourFg[Arg0, Out] :- wxCalendarCtrl:getHeaderColourFg[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxCalendarCtrl:getHelpText[Arg0, Out].
+
+  getHighlightColourBg[Arg0, Out] :- wxCalendarCtrl:getHighlightColourBg[Arg0, Out].
+
+  getHighlightColourFg[Arg0, Out] :- wxCalendarCtrl:getHighlightColourFg[Arg0, Out].
+
+  getHolidayColourBg[Arg0, Out] :- wxCalendarCtrl:getHolidayColourBg[Arg0, Out].
+
+  getHolidayColourFg[Arg0, Out] :- wxCalendarCtrl:getHolidayColourFg[Arg0, Out].
+
+  getId[Arg0, Out] :- wxCalendarCtrl:getId[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxCalendarCtrl:getLabel[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxCalendarCtrl:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxCalendarCtrl:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxCalendarCtrl:getName[Arg0, Out].
+
+  getParent[Arg0, Out] :- wxCalendarCtrl:getParent[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxCalendarCtrl:getPosition[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxCalendarCtrl:getRect[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxCalendarCtrl:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxCalendarCtrl:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxCalendarCtrl:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxCalendarCtrl:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxCalendarCtrl:getScrollThumb[Arg0, Arg1, Out].
+
+  getSize[Arg0, Out] :- wxCalendarCtrl:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxCalendarCtrl:getSizer[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxCalendarCtrl:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxCalendarCtrl:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxCalendarCtrl:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxCalendarCtrl:getUpdateRegion[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxCalendarCtrl:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxCalendarCtrl:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxCalendarCtrl:getWindowVariant[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxCalendarCtrl:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxCalendarCtrl:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxCalendarCtrl:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxCalendarCtrl:hide[Arg0, Out].
+
+  hitTest[Arg0, Arg1, Out] :- wxCalendarCtrl:hitTest[Arg0, Arg1, Out].
+
+  inheritAttributes[Arg0, Out] :- wxCalendarCtrl:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxCalendarCtrl:initDialog[Arg0, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxCalendarCtrl:invalidateBestSize[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxCalendarCtrl:isDoubleBuffered[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxCalendarCtrl:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxCalendarCtrl:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxCalendarCtrl:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxCalendarCtrl:isFrozen[Arg0, Out].
+
+  isRetained[Arg0, Out] :- wxCalendarCtrl:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxCalendarCtrl:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxCalendarCtrl:isShownOnScreen[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxCalendarCtrl:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxCalendarCtrl:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxCalendarCtrl:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxCalendarCtrl:lineUp[Arg0, Out].
+
+  lower[Arg0, Out] :- wxCalendarCtrl:lower[Arg0, Out].
+
+  move[Arg0, Arg1, Out] :- wxCalendarCtrl:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxCalendarCtrl:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxCalendarCtrl:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxCalendarCtrl:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  navigate[Arg0, Out] :- wxCalendarCtrl:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxCalendarCtrl:navigate[Arg0, Arg1, Out].
+
+  new[Out] :- wxCalendarCtrl:new[Out].
+
+  new[Arg0, Arg1, Out] :- wxCalendarCtrl:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:new[Arg0, Arg1, Arg2, Out].
+
+  pageDown[Arg0, Out] :- wxCalendarCtrl:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxCalendarCtrl:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxCalendarCtrl:parent_class[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxCalendarCtrl:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxCalendarCtrl:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  raise[Arg0, Out] :- wxCalendarCtrl:raise[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxCalendarCtrl:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxCalendarCtrl:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxCalendarCtrl:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxCalendarCtrl:releaseMouse[Arg0, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxCalendarCtrl:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxCalendarCtrl:reparent[Arg0, Arg1, Out].
+
+  resetAttr[Arg0, Arg1, Out] :- wxCalendarCtrl:resetAttr[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxCalendarCtrl:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxCalendarCtrl:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxCalendarCtrl:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxCalendarCtrl:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxCalendarCtrl:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxCalendarCtrl:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAttr[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setAttr[Arg0, Arg1, Arg2, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxCalendarCtrl:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxCalendarCtrl:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxCalendarCtrl:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxCalendarCtrl:setCaret[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxCalendarCtrl:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxCalendarCtrl:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxCalendarCtrl:setCursor[Arg0, Arg1, Out].
+
+  setDate[Arg0, Arg1, Out] :- wxCalendarCtrl:setDate[Arg0, Arg1, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxCalendarCtrl:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxCalendarCtrl:setDropTarget[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxCalendarCtrl:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxCalendarCtrl:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxCalendarCtrl:setFocusFromKbd[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxCalendarCtrl:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxCalendarCtrl:setForegroundColour[Arg0, Arg1, Out].
+
+  setHeaderColours[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setHeaderColours[Arg0, Arg1, Arg2, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxCalendarCtrl:setHelpText[Arg0, Arg1, Out].
+
+  setHighlightColours[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setHighlightColours[Arg0, Arg1, Arg2, Out].
+
+  setHoliday[Arg0, Arg1, Out] :- wxCalendarCtrl:setHoliday[Arg0, Arg1, Out].
+
+  setHolidayColours[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setHolidayColours[Arg0, Arg1, Arg2, Out].
+
+  setId[Arg0, Arg1, Out] :- wxCalendarCtrl:setId[Arg0, Arg1, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxCalendarCtrl:setLabel[Arg0, Arg1, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxCalendarCtrl:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxCalendarCtrl:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxCalendarCtrl:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxCalendarCtrl:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxCalendarCtrl:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxCalendarCtrl:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxCalendarCtrl:setPalette[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxCalendarCtrl:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxCalendarCtrl:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxCalendarCtrl:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxCalendarCtrl:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxCalendarCtrl:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxCalendarCtrl:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxCalendarCtrl:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxCalendarCtrl:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxCalendarCtrl:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxCalendarCtrl:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxCalendarCtrl:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxCalendarCtrl:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxCalendarCtrl:setTransparent[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxCalendarCtrl:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxCalendarCtrl:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxCalendarCtrl:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxCalendarCtrl:setWindowVariant[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxCalendarCtrl:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxCalendarCtrl:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxCalendarCtrl:show[Arg0, Arg1, Out].
+
+  thaw[Arg0, Out] :- wxCalendarCtrl:thaw[Arg0, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxCalendarCtrl:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxCalendarCtrl:transferDataToWindow[Arg0, Out].
+
+  update[Arg0, Out] :- wxCalendarCtrl:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxCalendarCtrl:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxCalendarCtrl:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxCalendarCtrl:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxCalendarCtrl:warpPointer[Arg0, Arg1, Arg2, Out].
+
+}.

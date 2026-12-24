@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpa_acm] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpa_acm, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    error2status[_, _].
+    get_root_mib_view[_].
+    init_check_access[_, _, _].
+    invalidate_ca_cache[_].
+    is_definitely_not_in_mib_view[_, _, _].
+    validate_all_mib_view[_, _, _].
+    validate_mib_view[_, _, _].
+  }.
+
+  error2status[Arg0, Out] :- snmpa_acm:error2status[Arg0, Out].
+
+  get_root_mib_view[Out] :- snmpa_acm:get_root_mib_view[Out].
+
+  init_check_access[Arg0, Arg1, Out] :- snmpa_acm:init_check_access[Arg0, Arg1, Out].
+
+  invalidate_ca_cache[Out] :- snmpa_acm:invalidate_ca_cache[Out].
+
+  is_definitely_not_in_mib_view[Arg0, Arg1, Out] :- snmpa_acm:is_definitely_not_in_mib_view[Arg0, Arg1, Out].
+
+  validate_all_mib_view[Arg0, Arg1, Out] :- snmpa_acm:validate_all_mib_view[Arg0, Arg1, Out].
+
+  validate_mib_view[Arg0, Arg1, Out] :- snmpa_acm:validate_mib_view[Arg0, Arg1, Out].
+
+}.

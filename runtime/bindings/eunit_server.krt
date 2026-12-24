@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    main[_, _].
+    start[_, _].
+    start_test[_, _, _, _, _].
+    stop[_, _].
+    test[_].
+    watch[_, _, _, _].
+    watch_path[_, _, _, _].
+    watch_regexp[_, _, _, _].
+  }.
+
+  main[Arg0, Out] :- eunit_server:main[Arg0, Out].
+
+  start[Arg0, Out] :- eunit_server:start[Arg0, Out].
+
+  start_test[Arg0, Arg1, Arg2, Arg3, Out] :- eunit_server:start_test[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop[Arg0, Out] :- eunit_server:stop[Arg0, Out].
+
+  test[Out] :- eunit_server:test[Out].
+
+  watch[Arg0, Arg1, Arg2, Out] :- eunit_server:watch[Arg0, Arg1, Arg2, Out].
+
+  watch_path[Arg0, Arg1, Arg2, Out] :- eunit_server:watch_path[Arg0, Arg1, Arg2, Out].
+
+  watch_regexp[Arg0, Arg1, Arg2, Out] :- eunit_server:watch_regexp[Arg0, Arg1, Arg2, Out].
+
+}.

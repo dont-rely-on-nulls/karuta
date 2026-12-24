@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_default_gl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_default_gl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    start_link[_, _].
+    stop[_].
+    terminate[_, _, _].
+  }.
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ct_default_gl:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ct_default_gl:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ct_default_gl:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ct_default_gl:init[Arg0, Out].
+
+  start_link[Arg0, Out] :- ct_default_gl:start_link[Arg0, Out].
+
+  stop[Out] :- ct_default_gl:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_default_gl:terminate[Arg0, Arg1, Out].
+
+}.

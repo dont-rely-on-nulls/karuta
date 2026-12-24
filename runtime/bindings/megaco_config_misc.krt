@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_config_misc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_config_misc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    verify_bool[_, _].
+    verify_int[_, _].
+    verify_int[_, _, _].
+    verify_int[_, _, _, _].
+    verify_strict_int[_, _].
+    verify_strict_int[_, _, _].
+    verify_strict_int[_, _, _, _].
+    verify_strict_uint[_, _].
+    verify_strict_uint[_, _, _].
+    verify_uint[_, _].
+    verify_uint[_, _, _].
+  }.
+
+  verify_bool[Arg0, Out] :- megaco_config_misc:verify_bool[Arg0, Out].
+
+  verify_int[Arg0, Out] :- megaco_config_misc:verify_int[Arg0, Out].
+
+  verify_int[Arg0, Arg1, Out] :- megaco_config_misc:verify_int[Arg0, Arg1, Out].
+
+  verify_int[Arg0, Arg1, Arg2, Out] :- megaco_config_misc:verify_int[Arg0, Arg1, Arg2, Out].
+
+  verify_strict_int[Arg0, Out] :- megaco_config_misc:verify_strict_int[Arg0, Out].
+
+  verify_strict_int[Arg0, Arg1, Out] :- megaco_config_misc:verify_strict_int[Arg0, Arg1, Out].
+
+  verify_strict_int[Arg0, Arg1, Arg2, Out] :- megaco_config_misc:verify_strict_int[Arg0, Arg1, Arg2, Out].
+
+  verify_strict_uint[Arg0, Out] :- megaco_config_misc:verify_strict_uint[Arg0, Out].
+
+  verify_strict_uint[Arg0, Arg1, Out] :- megaco_config_misc:verify_strict_uint[Arg0, Arg1, Out].
+
+  verify_uint[Arg0, Out] :- megaco_config_misc:verify_uint[Arg0, Out].
+
+  verify_uint[Arg0, Arg1, Out] :- megaco_config_misc:verify_uint[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPrintDialogData] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPrintDialogData, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    destroy[_, _].
+    enableHelp[_, _, _].
+    enablePageNumbers[_, _, _].
+    enablePrintToFile[_, _, _].
+    enableSelection[_, _, _].
+    getAllPages[_, _].
+    getCollate[_, _].
+    getFromPage[_, _].
+    getMaxPage[_, _].
+    getMinPage[_, _].
+    getNoCopies[_, _].
+    getPrintData[_, _].
+    getPrintToFile[_, _].
+    getSelection[_, _].
+    getToPage[_, _].
+    isOk[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    setCollate[_, _, _].
+    setFromPage[_, _, _].
+    setMaxPage[_, _, _].
+    setMinPage[_, _, _].
+    setNoCopies[_, _, _].
+    setPrintData[_, _, _].
+    setPrintToFile[_, _, _].
+    setSelection[_, _, _].
+    setToPage[_, _, _].
+  }.
+
+  destroy[Arg0, Out] :- wxPrintDialogData:destroy[Arg0, Out].
+
+  enableHelp[Arg0, Arg1, Out] :- wxPrintDialogData:enableHelp[Arg0, Arg1, Out].
+
+  enablePageNumbers[Arg0, Arg1, Out] :- wxPrintDialogData:enablePageNumbers[Arg0, Arg1, Out].
+
+  enablePrintToFile[Arg0, Arg1, Out] :- wxPrintDialogData:enablePrintToFile[Arg0, Arg1, Out].
+
+  enableSelection[Arg0, Arg1, Out] :- wxPrintDialogData:enableSelection[Arg0, Arg1, Out].
+
+  getAllPages[Arg0, Out] :- wxPrintDialogData:getAllPages[Arg0, Out].
+
+  getCollate[Arg0, Out] :- wxPrintDialogData:getCollate[Arg0, Out].
+
+  getFromPage[Arg0, Out] :- wxPrintDialogData:getFromPage[Arg0, Out].
+
+  getMaxPage[Arg0, Out] :- wxPrintDialogData:getMaxPage[Arg0, Out].
+
+  getMinPage[Arg0, Out] :- wxPrintDialogData:getMinPage[Arg0, Out].
+
+  getNoCopies[Arg0, Out] :- wxPrintDialogData:getNoCopies[Arg0, Out].
+
+  getPrintData[Arg0, Out] :- wxPrintDialogData:getPrintData[Arg0, Out].
+
+  getPrintToFile[Arg0, Out] :- wxPrintDialogData:getPrintToFile[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxPrintDialogData:getSelection[Arg0, Out].
+
+  getToPage[Arg0, Out] :- wxPrintDialogData:getToPage[Arg0, Out].
+
+  isOk[Arg0, Out] :- wxPrintDialogData:isOk[Arg0, Out].
+
+  new[Out] :- wxPrintDialogData:new[Out].
+
+  new[Arg0, Out] :- wxPrintDialogData:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxPrintDialogData:parent_class[Arg0, Out].
+
+  setCollate[Arg0, Arg1, Out] :- wxPrintDialogData:setCollate[Arg0, Arg1, Out].
+
+  setFromPage[Arg0, Arg1, Out] :- wxPrintDialogData:setFromPage[Arg0, Arg1, Out].
+
+  setMaxPage[Arg0, Arg1, Out] :- wxPrintDialogData:setMaxPage[Arg0, Arg1, Out].
+
+  setMinPage[Arg0, Arg1, Out] :- wxPrintDialogData:setMinPage[Arg0, Arg1, Out].
+
+  setNoCopies[Arg0, Arg1, Out] :- wxPrintDialogData:setNoCopies[Arg0, Arg1, Out].
+
+  setPrintData[Arg0, Arg1, Out] :- wxPrintDialogData:setPrintData[Arg0, Arg1, Out].
+
+  setPrintToFile[Arg0, Arg1, Out] :- wxPrintDialogData:setPrintToFile[Arg0, Arg1, Out].
+
+  setSelection[Arg0, Arg1, Out] :- wxPrintDialogData:setSelection[Arg0, Arg1, Out].
+
+  setToPage[Arg0, Arg1, Out] :- wxPrintDialogData:setToPage[Arg0, Arg1, Out].
+
+}.

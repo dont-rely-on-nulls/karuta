@@ -1,0 +1,75 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[proplists] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[proplists, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    append_values[_, _, _].
+    compact[_, _].
+    delete[_, _, _].
+    expand[_, _, _].
+    from_map[_, _].
+    get_all_values[_, _, _].
+    get_bool[_, _, _].
+    get_keys[_, _].
+    get_value[_, _, _].
+    get_value[_, _, _, _].
+    is_defined[_, _, _].
+    lookup[_, _, _].
+    lookup_all[_, _, _].
+    normalize[_, _, _].
+    property[_, _].
+    property[_, _, _].
+    split[_, _, _].
+    substitute_aliases[_, _, _].
+    substitute_negations[_, _, _].
+    to_map[_, _].
+    to_map[_, _, _].
+    unfold[_, _].
+  }.
+
+  append_values[Arg0, Arg1, Out] :- proplists:append_values[Arg0, Arg1, Out].
+
+  compact[Arg0, Out] :- proplists:compact[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- proplists:delete[Arg0, Arg1, Out].
+
+  expand[Arg0, Arg1, Out] :- proplists:expand[Arg0, Arg1, Out].
+
+  from_map[Arg0, Out] :- proplists:from_map[Arg0, Out].
+
+  get_all_values[Arg0, Arg1, Out] :- proplists:get_all_values[Arg0, Arg1, Out].
+
+  get_bool[Arg0, Arg1, Out] :- proplists:get_bool[Arg0, Arg1, Out].
+
+  get_keys[Arg0, Out] :- proplists:get_keys[Arg0, Out].
+
+  get_value[Arg0, Arg1, Out] :- proplists:get_value[Arg0, Arg1, Out].
+
+  get_value[Arg0, Arg1, Arg2, Out] :- proplists:get_value[Arg0, Arg1, Arg2, Out].
+
+  is_defined[Arg0, Arg1, Out] :- proplists:is_defined[Arg0, Arg1, Out].
+
+  lookup[Arg0, Arg1, Out] :- proplists:lookup[Arg0, Arg1, Out].
+
+  lookup_all[Arg0, Arg1, Out] :- proplists:lookup_all[Arg0, Arg1, Out].
+
+  normalize[Arg0, Arg1, Out] :- proplists:normalize[Arg0, Arg1, Out].
+
+  property[Arg0, Out] :- proplists:property[Arg0, Out].
+
+  property[Arg0, Arg1, Out] :- proplists:property[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Out] :- proplists:split[Arg0, Arg1, Out].
+
+  substitute_aliases[Arg0, Arg1, Out] :- proplists:substitute_aliases[Arg0, Arg1, Out].
+
+  substitute_negations[Arg0, Arg1, Out] :- proplists:substitute_negations[Arg0, Arg1, Out].
+
+  to_map[Arg0, Out] :- proplists:to_map[Arg0, Out].
+
+  to_map[Arg0, Arg1, Out] :- proplists:to_map[Arg0, Arg1, Out].
+
+  unfold[Arg0, Out] :- proplists:unfold[Arg0, Out].
+
+}.

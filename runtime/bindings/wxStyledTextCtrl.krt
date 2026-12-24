@@ -1,0 +1,1893 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxStyledTextCtrl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxStyledTextCtrl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    addText[_, _, _].
+    addTextRaw[_, _, _].
+    addTextRaw[_, _, _, _].
+    allocate[_, _, _].
+    appendText[_, _, _].
+    appendTextRaw[_, _, _].
+    appendTextRaw[_, _, _, _].
+    autoCompActive[_, _].
+    autoCompCancel[_, _].
+    autoCompComplete[_, _].
+    autoCompGetAutoHide[_, _].
+    autoCompGetCancelAtStart[_, _].
+    autoCompGetChooseSingle[_, _].
+    autoCompGetCurrent[_, _].
+    autoCompGetDropRestOfWord[_, _].
+    autoCompGetIgnoreCase[_, _].
+    autoCompGetMaxHeight[_, _].
+    autoCompGetMaxWidth[_, _].
+    autoCompGetSeparator[_, _].
+    autoCompGetTypeSeparator[_, _].
+    autoCompPosStart[_, _].
+    autoCompSelect[_, _, _].
+    autoCompSetAutoHide[_, _, _].
+    autoCompSetCancelAtStart[_, _, _].
+    autoCompSetChooseSingle[_, _, _].
+    autoCompSetDropRestOfWord[_, _, _].
+    autoCompSetFillUps[_, _, _].
+    autoCompSetIgnoreCase[_, _, _].
+    autoCompSetMaxHeight[_, _, _].
+    autoCompSetMaxWidth[_, _, _].
+    autoCompSetSeparator[_, _, _].
+    autoCompSetTypeSeparator[_, _, _].
+    autoCompShow[_, _, _, _].
+    autoCompStops[_, _, _].
+    backTab[_, _].
+    beginUndoAction[_, _].
+    braceBadLight[_, _, _].
+    braceHighlight[_, _, _, _].
+    braceMatch[_, _, _].
+    cacheBestSize[_, _, _].
+    callTipActive[_, _].
+    callTipCancel[_, _].
+    callTipPosAtStart[_, _].
+    callTipSetBackground[_, _, _].
+    callTipSetForeground[_, _, _].
+    callTipSetForegroundHighlight[_, _, _].
+    callTipSetHighlight[_, _, _, _].
+    callTipShow[_, _, _, _].
+    callTipUseStyle[_, _, _].
+    canPaste[_, _].
+    canRedo[_, _].
+    canSetTransparent[_, _].
+    canUndo[_, _].
+    cancel[_, _].
+    captureMouse[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    charLeft[_, _].
+    charLeftExtend[_, _].
+    charLeftRectExtend[_, _].
+    charRight[_, _].
+    charRightExtend[_, _].
+    charRightRectExtend[_, _].
+    chooseCaretX[_, _].
+    clear[_, _].
+    clearAll[_, _].
+    clearBackground[_, _].
+    clearDocumentStyle[_, _].
+    clearRegisteredImages[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    cmdKeyAssign[_, _, _, _, _].
+    cmdKeyClear[_, _, _, _].
+    cmdKeyClearAll[_, _].
+    cmdKeyExecute[_, _, _].
+    colourise[_, _, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertEOLs[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    copy[_, _].
+    copyRange[_, _, _, _].
+    copyText[_, _, _, _].
+    create[_, _, _].
+    create[_, _, _, _].
+    cut[_, _].
+    delLineLeft[_, _].
+    delLineRight[_, _].
+    delWordLeft[_, _].
+    delWordRight[_, _].
+    deleteBack[_, _].
+    deleteBackNotLine[_, _].
+    destroy[_, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    doDragOver[_, _, _, _, _].
+    doDropText[_, _, _, _, _].
+    docLineFromVisible[_, _, _].
+    documentEnd[_, _].
+    documentEndExtend[_, _].
+    documentStart[_, _].
+    documentStartExtend[_, _].
+    dragAcceptFiles[_, _, _].
+    editToggleOvertype[_, _].
+    emptyUndoBuffer[_, _].
+    enable[_, _].
+    enable[_, _, _].
+    endUndoAction[_, _].
+    ensureCaretVisible[_, _].
+    ensureVisible[_, _, _].
+    ensureVisibleEnforcePolicy[_, _, _].
+    findColumn[_, _, _, _].
+    findText[_, _, _, _, _].
+    findText[_, _, _, _, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    formFeed[_, _].
+    formatRange[_, _, _, _, _, _, _, _, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getAnchor[_, _].
+    getBackSpaceUnIndents[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getBufferedDraw[_, _].
+    getCaret[_, _].
+    getCaretForeground[_, _].
+    getCaretLineBackAlpha[_, _].
+    getCaretLineBackground[_, _].
+    getCaretLineVisible[_, _].
+    getCaretPeriod[_, _].
+    getCaretSticky[_, _].
+    getCaretWidth[_, _].
+    getCharAt[_, _, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientSize[_, _].
+    getCodePage[_, _].
+    getColumn[_, _, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getControlCharSymbol[_, _].
+    getCurLine[_, _].
+    getCurLineRaw[_, _].
+    getCurrentLine[_, _].
+    getCurrentPos[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDropTarget[_, _].
+    getEOLMode[_, _].
+    getEdgeColour[_, _].
+    getEdgeColumn[_, _].
+    getEdgeMode[_, _].
+    getEndAtLastLine[_, _].
+    getEndStyled[_, _].
+    getExtraStyle[_, _].
+    getFirstVisibleLine[_, _].
+    getFoldExpanded[_, _, _].
+    getFoldLevel[_, _, _].
+    getFoldParent[_, _, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getHighlightGuide[_, _].
+    getId[_, _].
+    getIndent[_, _].
+    getIndentationGuides[_, _].
+    getLabel[_, _].
+    getLastChild[_, _, _, _].
+    getLastKeydownProcessed[_, _].
+    getLayoutCache[_, _].
+    getLength[_, _].
+    getLexer[_, _].
+    getLine[_, _, _].
+    getLineCount[_, _].
+    getLineEndPosition[_, _, _].
+    getLineIndentPosition[_, _, _].
+    getLineIndentation[_, _, _].
+    getLineRaw[_, _, _].
+    getLineState[_, _, _].
+    getLineVisible[_, _, _].
+    getMarginLeft[_, _].
+    getMarginMask[_, _, _].
+    getMarginRight[_, _].
+    getMarginSensitive[_, _, _].
+    getMarginType[_, _, _].
+    getMarginWidth[_, _, _].
+    getMaxLineState[_, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getModEventMask[_, _].
+    getModify[_, _].
+    getMouseDownCaptures[_, _].
+    getMouseDwellTime[_, _].
+    getName[_, _].
+    getOvertype[_, _].
+    getParent[_, _].
+    getPasteConvertEndings[_, _].
+    getPosition[_, _].
+    getPrintColourMode[_, _].
+    getPrintMagnification[_, _].
+    getPrintWrapMode[_, _].
+    getProperty[_, _, _].
+    getReadOnly[_, _].
+    getRect[_, _].
+    getSTCCursor[_, _].
+    getSTCFocus[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getScrollWidth[_, _].
+    getSearchFlags[_, _].
+    getSelAlpha[_, _].
+    getSelectedText[_, _].
+    getSelectedTextRaw[_, _].
+    getSelection[_, _].
+    getSelectionEnd[_, _].
+    getSelectionMode[_, _].
+    getSelectionStart[_, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getStatus[_, _].
+    getStyleAt[_, _, _].
+    getStyleBits[_, _].
+    getStyleBitsNeeded[_, _].
+    getTabIndents[_, _].
+    getTabWidth[_, _].
+    getTargetEnd[_, _].
+    getTargetStart[_, _].
+    getText[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getTextLength[_, _].
+    getTextRange[_, _, _, _].
+    getTextRangeRaw[_, _, _, _].
+    getTextRaw[_, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getTwoPhaseDraw[_, _].
+    getUndoCollection[_, _].
+    getUpdateRegion[_, _].
+    getUseAntiAliasing[_, _].
+    getUseHorizontalScrollBar[_, _].
+    getUseTabs[_, _].
+    getUseVerticalScrollBar[_, _].
+    getViewEOL[_, _].
+    getViewWhiteSpace[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    getWrapMode[_, _].
+    getWrapStartIndent[_, _].
+    getWrapVisualFlags[_, _].
+    getWrapVisualFlagsLocation[_, _].
+    getXOffset[_, _].
+    getZoom[_, _].
+    gotoLine[_, _, _].
+    gotoPos[_, _, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    hideLines[_, _, _, _].
+    hideSelection[_, _, _].
+    home[_, _].
+    homeDisplay[_, _].
+    homeDisplayExtend[_, _].
+    homeExtend[_, _].
+    homeRectExtend[_, _].
+    homeWrapExtend[_, _].
+    indicatorGetForeground[_, _, _].
+    indicatorGetStyle[_, _, _].
+    indicatorSetForeground[_, _, _, _].
+    indicatorSetStyle[_, _, _, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    insertText[_, _, _, _].
+    insertTextRaw[_, _, _, _].
+    invalidateBestSize[_, _].
+    isDoubleBuffered[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineCopy[_, _].
+    lineCut[_, _].
+    lineDelete[_, _].
+    lineDown[_, _].
+    lineDownExtend[_, _].
+    lineDownRectExtend[_, _].
+    lineDuplicate[_, _].
+    lineEnd[_, _].
+    lineEndDisplay[_, _].
+    lineEndDisplayExtend[_, _].
+    lineEndExtend[_, _].
+    lineEndRectExtend[_, _].
+    lineEndWrap[_, _].
+    lineEndWrapExtend[_, _].
+    lineFromPosition[_, _, _].
+    lineLength[_, _, _].
+    lineScroll[_, _, _, _].
+    lineScrollDown[_, _].
+    lineScrollUp[_, _].
+    lineTranspose[_, _].
+    lineUp[_, _].
+    lineUpExtend[_, _].
+    lineUpRectExtend[_, _].
+    linesJoin[_, _].
+    linesOnScreen[_, _].
+    linesSplit[_, _, _].
+    loadFile[_, _, _].
+    lower[_, _].
+    lowerCase[_, _].
+    markerAdd[_, _, _, _].
+    markerAddSet[_, _, _, _].
+    markerDefine[_, _, _, _].
+    markerDefine[_, _, _, _, _].
+    markerDefineBitmap[_, _, _, _].
+    markerDelete[_, _, _, _].
+    markerDeleteAll[_, _, _].
+    markerDeleteHandle[_, _, _].
+    markerGet[_, _, _].
+    markerLineFromHandle[_, _, _].
+    markerNext[_, _, _, _].
+    markerPrevious[_, _, _, _].
+    markerSetAlpha[_, _, _, _].
+    markerSetBackground[_, _, _, _].
+    markerSetForeground[_, _, _, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    moveCaretInsideView[_, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    newLine[_, _].
+    pageDown[_, _].
+    pageDownExtend[_, _].
+    pageDownRectExtend[_, _].
+    pageUp[_, _].
+    pageUpExtend[_, _].
+    pageUpRectExtend[_, _].
+    paraDownExtend[_, _].
+    paraUp[_, _].
+    paraUpExtend[_, _].
+    parent_class[_, _].
+    paste[_, _].
+    pointFromPosition[_, _, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    positionAfter[_, _, _].
+    positionBefore[_, _, _].
+    positionFromLine[_, _, _].
+    positionFromPoint[_, _, _].
+    positionFromPointClose[_, _, _, _].
+    raise[_, _].
+    redo[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    registerImage[_, _, _, _].
+    releaseMouse[_, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    replaceSelection[_, _, _].
+    replaceTarget[_, _, _].
+    saveFile[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollToColumn[_, _, _].
+    scrollToLine[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    searchAnchor[_, _].
+    searchInTarget[_, _, _].
+    searchNext[_, _, _, _].
+    searchPrev[_, _, _, _].
+    selectAll[_, _].
+    selectionDuplicate[_, _].
+    selectionIsRectangle[_, _].
+    setAcceleratorTable[_, _, _].
+    setAnchor[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackSpaceUnIndents[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setBufferedDraw[_, _, _].
+    setCaret[_, _, _].
+    setCaretForeground[_, _, _].
+    setCaretLineBackAlpha[_, _, _].
+    setCaretLineBackground[_, _, _].
+    setCaretLineVisible[_, _, _].
+    setCaretPeriod[_, _, _].
+    setCaretSticky[_, _, _].
+    setCaretWidth[_, _, _].
+    setCharsDefault[_, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setCodePage[_, _, _].
+    setContainingSizer[_, _, _].
+    setControlCharSymbol[_, _, _].
+    setCurrentPos[_, _, _].
+    setCursor[_, _, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setEOLMode[_, _, _].
+    setEdgeColour[_, _, _].
+    setEdgeColumn[_, _, _].
+    setEdgeMode[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFoldExpanded[_, _, _, _].
+    setFoldFlags[_, _, _].
+    setFoldLevel[_, _, _, _].
+    setFoldMarginColour[_, _, _, _].
+    setFoldMarginHiColour[_, _, _, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHScrollBar[_, _, _].
+    setHelpText[_, _, _].
+    setHighlightGuide[_, _, _].
+    setHotspotActiveBackground[_, _, _, _].
+    setHotspotActiveForeground[_, _, _, _].
+    setHotspotActiveUnderline[_, _, _].
+    setHotspotSingleLine[_, _, _].
+    setId[_, _, _].
+    setIndent[_, _, _].
+    setIndentationGuides[_, _, _].
+    setKeyWords[_, _, _, _].
+    setLabel[_, _, _].
+    setLastKeydownProcessed[_, _, _].
+    setLayoutCache[_, _, _].
+    setLexer[_, _, _].
+    setLexerLanguage[_, _, _].
+    setLineIndentation[_, _, _, _].
+    setLineState[_, _, _, _].
+    setMarginLeft[_, _, _].
+    setMarginMask[_, _, _, _].
+    setMarginRight[_, _, _].
+    setMarginSensitive[_, _, _, _].
+    setMarginType[_, _, _, _].
+    setMarginWidth[_, _, _, _].
+    setMargins[_, _, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setModEventMask[_, _, _].
+    setMouseDownCaptures[_, _, _].
+    setMouseDwellTime[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPalette[_, _, _].
+    setPasteConvertEndings[_, _, _].
+    setPrintColourMode[_, _, _].
+    setPrintMagnification[_, _, _].
+    setProperty[_, _, _, _].
+    setReadOnly[_, _, _].
+    setSTCCursor[_, _, _].
+    setSTCFocus[_, _, _].
+    setSavePoint[_, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollWidth[_, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setSearchFlags[_, _, _].
+    setSelAlpha[_, _, _].
+    setSelBackground[_, _, _, _].
+    setSelForeground[_, _, _, _].
+    setSelection[_, _, _, _].
+    setSelectionEnd[_, _, _].
+    setSelectionMode[_, _, _].
+    setSelectionStart[_, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setStatus[_, _, _].
+    setStyleBytes[_, _, _].
+    setStyling[_, _, _, _].
+    setTabIndents[_, _, _].
+    setTabWidth[_, _, _].
+    setTargetEnd[_, _, _].
+    setTargetStart[_, _, _].
+    setText[_, _, _].
+    setTextRaw[_, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setTwoPhaseDraw[_, _, _].
+    setUndoCollection[_, _, _].
+    setUseHorizontalScrollBar[_, _, _].
+    setUseTabs[_, _, _].
+    setUseVerticalScrollBar[_, _, _].
+    setVScrollBar[_, _, _].
+    setViewEOL[_, _, _].
+    setViewWhiteSpace[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setVisiblePolicy[_, _, _, _].
+    setWhitespaceBackground[_, _, _, _].
+    setWhitespaceChars[_, _, _].
+    setWhitespaceForeground[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    setWordChars[_, _, _].
+    setWrapMode[_, _, _].
+    setWrapStartIndent[_, _, _].
+    setWrapVisualFlags[_, _, _].
+    setWrapVisualFlagsLocation[_, _, _].
+    setXCaretPolicy[_, _, _, _].
+    setYCaretPolicy[_, _, _, _].
+    setZoom[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    showLines[_, _, _, _].
+    startRecord[_, _].
+    startStyling[_, _, _].
+    stopRecord[_, _].
+    stutteredPageDown[_, _].
+    stutteredPageDownExtend[_, _].
+    stutteredPageUp[_, _].
+    stutteredPageUpExtend[_, _].
+    styleClearAll[_, _].
+    styleResetDefault[_, _].
+    styleSetBackground[_, _, _, _].
+    styleSetBold[_, _, _, _].
+    styleSetCase[_, _, _, _].
+    styleSetCharacterSet[_, _, _, _].
+    styleSetEOLFilled[_, _, _, _].
+    styleSetFaceName[_, _, _, _].
+    styleSetFont[_, _, _, _].
+    styleSetFontAttr[_, _, _, _, _, _, _, _].
+    styleSetFontAttr[_, _, _, _, _, _, _, _, _].
+    styleSetFontEncoding[_, _, _, _].
+    styleSetForeground[_, _, _, _].
+    styleSetHotSpot[_, _, _, _].
+    styleSetItalic[_, _, _, _].
+    styleSetSize[_, _, _, _].
+    styleSetSpec[_, _, _, _].
+    styleSetUnderline[_, _, _, _].
+    styleSetVisible[_, _, _, _].
+    tab[_, _].
+    targetFromSelection[_, _].
+    textHeight[_, _, _].
+    textWidth[_, _, _, _].
+    thaw[_, _].
+    toggleCaretSticky[_, _].
+    toggleFold[_, _, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    undo[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    upperCase[_, _].
+    usePopUp[_, _, _].
+    userListShow[_, _, _, _].
+    vCHome[_, _].
+    vCHomeExtend[_, _].
+    vCHomeRectExtend[_, _].
+    vCHomeWrap[_, _].
+    vCHomeWrapExtend[_, _].
+    validate[_, _].
+    visibleFromDocLine[_, _, _].
+    warpPointer[_, _, _, _].
+    wordEndPosition[_, _, _, _].
+    wordLeft[_, _].
+    wordLeftEnd[_, _].
+    wordLeftEndExtend[_, _].
+    wordLeftExtend[_, _].
+    wordPartLeft[_, _].
+    wordPartLeftExtend[_, _].
+    wordPartRight[_, _].
+    wordPartRightExtend[_, _].
+    wordRight[_, _].
+    wordRightEnd[_, _].
+    wordRightEndExtend[_, _].
+    wordRightExtend[_, _].
+    wordStartPosition[_, _, _, _].
+    wrapCount[_, _, _].
+    zoomIn[_, _].
+    zoomOut[_, _].
+  }.
+
+  addText[Arg0, Arg1, Out] :- wxStyledTextCtrl:addText[Arg0, Arg1, Out].
+
+  addTextRaw[Arg0, Arg1, Out] :- wxStyledTextCtrl:addTextRaw[Arg0, Arg1, Out].
+
+  addTextRaw[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:addTextRaw[Arg0, Arg1, Arg2, Out].
+
+  allocate[Arg0, Arg1, Out] :- wxStyledTextCtrl:allocate[Arg0, Arg1, Out].
+
+  appendText[Arg0, Arg1, Out] :- wxStyledTextCtrl:appendText[Arg0, Arg1, Out].
+
+  appendTextRaw[Arg0, Arg1, Out] :- wxStyledTextCtrl:appendTextRaw[Arg0, Arg1, Out].
+
+  appendTextRaw[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:appendTextRaw[Arg0, Arg1, Arg2, Out].
+
+  autoCompActive[Arg0, Out] :- wxStyledTextCtrl:autoCompActive[Arg0, Out].
+
+  autoCompCancel[Arg0, Out] :- wxStyledTextCtrl:autoCompCancel[Arg0, Out].
+
+  autoCompComplete[Arg0, Out] :- wxStyledTextCtrl:autoCompComplete[Arg0, Out].
+
+  autoCompGetAutoHide[Arg0, Out] :- wxStyledTextCtrl:autoCompGetAutoHide[Arg0, Out].
+
+  autoCompGetCancelAtStart[Arg0, Out] :- wxStyledTextCtrl:autoCompGetCancelAtStart[Arg0, Out].
+
+  autoCompGetChooseSingle[Arg0, Out] :- wxStyledTextCtrl:autoCompGetChooseSingle[Arg0, Out].
+
+  autoCompGetCurrent[Arg0, Out] :- wxStyledTextCtrl:autoCompGetCurrent[Arg0, Out].
+
+  autoCompGetDropRestOfWord[Arg0, Out] :- wxStyledTextCtrl:autoCompGetDropRestOfWord[Arg0, Out].
+
+  autoCompGetIgnoreCase[Arg0, Out] :- wxStyledTextCtrl:autoCompGetIgnoreCase[Arg0, Out].
+
+  autoCompGetMaxHeight[Arg0, Out] :- wxStyledTextCtrl:autoCompGetMaxHeight[Arg0, Out].
+
+  autoCompGetMaxWidth[Arg0, Out] :- wxStyledTextCtrl:autoCompGetMaxWidth[Arg0, Out].
+
+  autoCompGetSeparator[Arg0, Out] :- wxStyledTextCtrl:autoCompGetSeparator[Arg0, Out].
+
+  autoCompGetTypeSeparator[Arg0, Out] :- wxStyledTextCtrl:autoCompGetTypeSeparator[Arg0, Out].
+
+  autoCompPosStart[Arg0, Out] :- wxStyledTextCtrl:autoCompPosStart[Arg0, Out].
+
+  autoCompSelect[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSelect[Arg0, Arg1, Out].
+
+  autoCompSetAutoHide[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetAutoHide[Arg0, Arg1, Out].
+
+  autoCompSetCancelAtStart[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetCancelAtStart[Arg0, Arg1, Out].
+
+  autoCompSetChooseSingle[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetChooseSingle[Arg0, Arg1, Out].
+
+  autoCompSetDropRestOfWord[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetDropRestOfWord[Arg0, Arg1, Out].
+
+  autoCompSetFillUps[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetFillUps[Arg0, Arg1, Out].
+
+  autoCompSetIgnoreCase[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetIgnoreCase[Arg0, Arg1, Out].
+
+  autoCompSetMaxHeight[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetMaxHeight[Arg0, Arg1, Out].
+
+  autoCompSetMaxWidth[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetMaxWidth[Arg0, Arg1, Out].
+
+  autoCompSetSeparator[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetSeparator[Arg0, Arg1, Out].
+
+  autoCompSetTypeSeparator[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompSetTypeSeparator[Arg0, Arg1, Out].
+
+  autoCompShow[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:autoCompShow[Arg0, Arg1, Arg2, Out].
+
+  autoCompStops[Arg0, Arg1, Out] :- wxStyledTextCtrl:autoCompStops[Arg0, Arg1, Out].
+
+  backTab[Arg0, Out] :- wxStyledTextCtrl:backTab[Arg0, Out].
+
+  beginUndoAction[Arg0, Out] :- wxStyledTextCtrl:beginUndoAction[Arg0, Out].
+
+  braceBadLight[Arg0, Arg1, Out] :- wxStyledTextCtrl:braceBadLight[Arg0, Arg1, Out].
+
+  braceHighlight[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:braceHighlight[Arg0, Arg1, Arg2, Out].
+
+  braceMatch[Arg0, Arg1, Out] :- wxStyledTextCtrl:braceMatch[Arg0, Arg1, Out].
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxStyledTextCtrl:cacheBestSize[Arg0, Arg1, Out].
+
+  callTipActive[Arg0, Out] :- wxStyledTextCtrl:callTipActive[Arg0, Out].
+
+  callTipCancel[Arg0, Out] :- wxStyledTextCtrl:callTipCancel[Arg0, Out].
+
+  callTipPosAtStart[Arg0, Out] :- wxStyledTextCtrl:callTipPosAtStart[Arg0, Out].
+
+  callTipSetBackground[Arg0, Arg1, Out] :- wxStyledTextCtrl:callTipSetBackground[Arg0, Arg1, Out].
+
+  callTipSetForeground[Arg0, Arg1, Out] :- wxStyledTextCtrl:callTipSetForeground[Arg0, Arg1, Out].
+
+  callTipSetForegroundHighlight[Arg0, Arg1, Out] :- wxStyledTextCtrl:callTipSetForegroundHighlight[Arg0, Arg1, Out].
+
+  callTipSetHighlight[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:callTipSetHighlight[Arg0, Arg1, Arg2, Out].
+
+  callTipShow[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:callTipShow[Arg0, Arg1, Arg2, Out].
+
+  callTipUseStyle[Arg0, Arg1, Out] :- wxStyledTextCtrl:callTipUseStyle[Arg0, Arg1, Out].
+
+  canPaste[Arg0, Out] :- wxStyledTextCtrl:canPaste[Arg0, Out].
+
+  canRedo[Arg0, Out] :- wxStyledTextCtrl:canRedo[Arg0, Out].
+
+  canSetTransparent[Arg0, Out] :- wxStyledTextCtrl:canSetTransparent[Arg0, Out].
+
+  canUndo[Arg0, Out] :- wxStyledTextCtrl:canUndo[Arg0, Out].
+
+  cancel[Arg0, Out] :- wxStyledTextCtrl:cancel[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxStyledTextCtrl:captureMouse[Arg0, Out].
+
+  center[Arg0, Out] :- wxStyledTextCtrl:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxStyledTextCtrl:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxStyledTextCtrl:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxStyledTextCtrl:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxStyledTextCtrl:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxStyledTextCtrl:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxStyledTextCtrl:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxStyledTextCtrl:centreOnParent[Arg0, Arg1, Out].
+
+  charLeft[Arg0, Out] :- wxStyledTextCtrl:charLeft[Arg0, Out].
+
+  charLeftExtend[Arg0, Out] :- wxStyledTextCtrl:charLeftExtend[Arg0, Out].
+
+  charLeftRectExtend[Arg0, Out] :- wxStyledTextCtrl:charLeftRectExtend[Arg0, Out].
+
+  charRight[Arg0, Out] :- wxStyledTextCtrl:charRight[Arg0, Out].
+
+  charRightExtend[Arg0, Out] :- wxStyledTextCtrl:charRightExtend[Arg0, Out].
+
+  charRightRectExtend[Arg0, Out] :- wxStyledTextCtrl:charRightRectExtend[Arg0, Out].
+
+  chooseCaretX[Arg0, Out] :- wxStyledTextCtrl:chooseCaretX[Arg0, Out].
+
+  clear[Arg0, Out] :- wxStyledTextCtrl:clear[Arg0, Out].
+
+  clearAll[Arg0, Out] :- wxStyledTextCtrl:clearAll[Arg0, Out].
+
+  clearBackground[Arg0, Out] :- wxStyledTextCtrl:clearBackground[Arg0, Out].
+
+  clearDocumentStyle[Arg0, Out] :- wxStyledTextCtrl:clearDocumentStyle[Arg0, Out].
+
+  clearRegisteredImages[Arg0, Out] :- wxStyledTextCtrl:clearRegisteredImages[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxStyledTextCtrl:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxStyledTextCtrl:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxStyledTextCtrl:close[Arg0, Arg1, Out].
+
+  cmdKeyAssign[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:cmdKeyAssign[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cmdKeyClear[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:cmdKeyClear[Arg0, Arg1, Arg2, Out].
+
+  cmdKeyClearAll[Arg0, Out] :- wxStyledTextCtrl:cmdKeyClearAll[Arg0, Out].
+
+  cmdKeyExecute[Arg0, Arg1, Out] :- wxStyledTextCtrl:cmdKeyExecute[Arg0, Arg1, Out].
+
+  colourise[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:colourise[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Out] :- wxStyledTextCtrl:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxStyledTextCtrl:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertEOLs[Arg0, Arg1, Out] :- wxStyledTextCtrl:convertEOLs[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxStyledTextCtrl:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  copy[Arg0, Out] :- wxStyledTextCtrl:copy[Arg0, Out].
+
+  copyRange[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:copyRange[Arg0, Arg1, Arg2, Out].
+
+  copyText[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:copyText[Arg0, Arg1, Arg2, Out].
+
+  create[Arg0, Arg1, Out] :- wxStyledTextCtrl:create[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:create[Arg0, Arg1, Arg2, Out].
+
+  cut[Arg0, Out] :- wxStyledTextCtrl:cut[Arg0, Out].
+
+  delLineLeft[Arg0, Out] :- wxStyledTextCtrl:delLineLeft[Arg0, Out].
+
+  delLineRight[Arg0, Out] :- wxStyledTextCtrl:delLineRight[Arg0, Out].
+
+  delWordLeft[Arg0, Out] :- wxStyledTextCtrl:delWordLeft[Arg0, Out].
+
+  delWordRight[Arg0, Out] :- wxStyledTextCtrl:delWordRight[Arg0, Out].
+
+  deleteBack[Arg0, Out] :- wxStyledTextCtrl:deleteBack[Arg0, Out].
+
+  deleteBackNotLine[Arg0, Out] :- wxStyledTextCtrl:deleteBackNotLine[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxStyledTextCtrl:destroy[Arg0, Out].
+
+  destroyChildren[Arg0, Out] :- wxStyledTextCtrl:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxStyledTextCtrl:disable[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxStyledTextCtrl:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxStyledTextCtrl:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:disconnect[Arg0, Arg1, Arg2, Out].
+
+  doDragOver[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:doDragOver[Arg0, Arg1, Arg2, Arg3, Out].
+
+  doDropText[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:doDropText[Arg0, Arg1, Arg2, Arg3, Out].
+
+  docLineFromVisible[Arg0, Arg1, Out] :- wxStyledTextCtrl:docLineFromVisible[Arg0, Arg1, Out].
+
+  documentEnd[Arg0, Out] :- wxStyledTextCtrl:documentEnd[Arg0, Out].
+
+  documentEndExtend[Arg0, Out] :- wxStyledTextCtrl:documentEndExtend[Arg0, Out].
+
+  documentStart[Arg0, Out] :- wxStyledTextCtrl:documentStart[Arg0, Out].
+
+  documentStartExtend[Arg0, Out] :- wxStyledTextCtrl:documentStartExtend[Arg0, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxStyledTextCtrl:dragAcceptFiles[Arg0, Arg1, Out].
+
+  editToggleOvertype[Arg0, Out] :- wxStyledTextCtrl:editToggleOvertype[Arg0, Out].
+
+  emptyUndoBuffer[Arg0, Out] :- wxStyledTextCtrl:emptyUndoBuffer[Arg0, Out].
+
+  enable[Arg0, Out] :- wxStyledTextCtrl:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxStyledTextCtrl:enable[Arg0, Arg1, Out].
+
+  endUndoAction[Arg0, Out] :- wxStyledTextCtrl:endUndoAction[Arg0, Out].
+
+  ensureCaretVisible[Arg0, Out] :- wxStyledTextCtrl:ensureCaretVisible[Arg0, Out].
+
+  ensureVisible[Arg0, Arg1, Out] :- wxStyledTextCtrl:ensureVisible[Arg0, Arg1, Out].
+
+  ensureVisibleEnforcePolicy[Arg0, Arg1, Out] :- wxStyledTextCtrl:ensureVisibleEnforcePolicy[Arg0, Arg1, Out].
+
+  findColumn[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:findColumn[Arg0, Arg1, Arg2, Out].
+
+  findText[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:findText[Arg0, Arg1, Arg2, Arg3, Out].
+
+  findText[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxStyledTextCtrl:findText[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxStyledTextCtrl:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxStyledTextCtrl:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxStyledTextCtrl:fitInside[Arg0, Out].
+
+  formFeed[Arg0, Out] :- wxStyledTextCtrl:formFeed[Arg0, Out].
+
+  formatRange[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- wxStyledTextCtrl:formatRange[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  freeze[Arg0, Out] :- wxStyledTextCtrl:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxStyledTextCtrl:getAcceleratorTable[Arg0, Out].
+
+  getAnchor[Arg0, Out] :- wxStyledTextCtrl:getAnchor[Arg0, Out].
+
+  getBackSpaceUnIndents[Arg0, Out] :- wxStyledTextCtrl:getBackSpaceUnIndents[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxStyledTextCtrl:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxStyledTextCtrl:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxStyledTextCtrl:getBestSize[Arg0, Out].
+
+  getBufferedDraw[Arg0, Out] :- wxStyledTextCtrl:getBufferedDraw[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxStyledTextCtrl:getCaret[Arg0, Out].
+
+  getCaretForeground[Arg0, Out] :- wxStyledTextCtrl:getCaretForeground[Arg0, Out].
+
+  getCaretLineBackAlpha[Arg0, Out] :- wxStyledTextCtrl:getCaretLineBackAlpha[Arg0, Out].
+
+  getCaretLineBackground[Arg0, Out] :- wxStyledTextCtrl:getCaretLineBackground[Arg0, Out].
+
+  getCaretLineVisible[Arg0, Out] :- wxStyledTextCtrl:getCaretLineVisible[Arg0, Out].
+
+  getCaretPeriod[Arg0, Out] :- wxStyledTextCtrl:getCaretPeriod[Arg0, Out].
+
+  getCaretSticky[Arg0, Out] :- wxStyledTextCtrl:getCaretSticky[Arg0, Out].
+
+  getCaretWidth[Arg0, Out] :- wxStyledTextCtrl:getCaretWidth[Arg0, Out].
+
+  getCharAt[Arg0, Arg1, Out] :- wxStyledTextCtrl:getCharAt[Arg0, Arg1, Out].
+
+  getCharHeight[Arg0, Out] :- wxStyledTextCtrl:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxStyledTextCtrl:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxStyledTextCtrl:getChildren[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxStyledTextCtrl:getClientSize[Arg0, Out].
+
+  getCodePage[Arg0, Out] :- wxStyledTextCtrl:getCodePage[Arg0, Out].
+
+  getColumn[Arg0, Arg1, Out] :- wxStyledTextCtrl:getColumn[Arg0, Arg1, Out].
+
+  getContainingSizer[Arg0, Out] :- wxStyledTextCtrl:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxStyledTextCtrl:getContentScaleFactor[Arg0, Out].
+
+  getControlCharSymbol[Arg0, Out] :- wxStyledTextCtrl:getControlCharSymbol[Arg0, Out].
+
+  getCurLine[Arg0, Out] :- wxStyledTextCtrl:getCurLine[Arg0, Out].
+
+  getCurLineRaw[Arg0, Out] :- wxStyledTextCtrl:getCurLineRaw[Arg0, Out].
+
+  getCurrentLine[Arg0, Out] :- wxStyledTextCtrl:getCurrentLine[Arg0, Out].
+
+  getCurrentPos[Arg0, Out] :- wxStyledTextCtrl:getCurrentPos[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxStyledTextCtrl:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxStyledTextCtrl:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxStyledTextCtrl:getDPIScaleFactor[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxStyledTextCtrl:getDropTarget[Arg0, Out].
+
+  getEOLMode[Arg0, Out] :- wxStyledTextCtrl:getEOLMode[Arg0, Out].
+
+  getEdgeColour[Arg0, Out] :- wxStyledTextCtrl:getEdgeColour[Arg0, Out].
+
+  getEdgeColumn[Arg0, Out] :- wxStyledTextCtrl:getEdgeColumn[Arg0, Out].
+
+  getEdgeMode[Arg0, Out] :- wxStyledTextCtrl:getEdgeMode[Arg0, Out].
+
+  getEndAtLastLine[Arg0, Out] :- wxStyledTextCtrl:getEndAtLastLine[Arg0, Out].
+
+  getEndStyled[Arg0, Out] :- wxStyledTextCtrl:getEndStyled[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxStyledTextCtrl:getExtraStyle[Arg0, Out].
+
+  getFirstVisibleLine[Arg0, Out] :- wxStyledTextCtrl:getFirstVisibleLine[Arg0, Out].
+
+  getFoldExpanded[Arg0, Arg1, Out] :- wxStyledTextCtrl:getFoldExpanded[Arg0, Arg1, Out].
+
+  getFoldLevel[Arg0, Arg1, Out] :- wxStyledTextCtrl:getFoldLevel[Arg0, Arg1, Out].
+
+  getFoldParent[Arg0, Arg1, Out] :- wxStyledTextCtrl:getFoldParent[Arg0, Arg1, Out].
+
+  getFont[Arg0, Out] :- wxStyledTextCtrl:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxStyledTextCtrl:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxStyledTextCtrl:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxStyledTextCtrl:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxStyledTextCtrl:getHelpText[Arg0, Out].
+
+  getHighlightGuide[Arg0, Out] :- wxStyledTextCtrl:getHighlightGuide[Arg0, Out].
+
+  getId[Arg0, Out] :- wxStyledTextCtrl:getId[Arg0, Out].
+
+  getIndent[Arg0, Out] :- wxStyledTextCtrl:getIndent[Arg0, Out].
+
+  getIndentationGuides[Arg0, Out] :- wxStyledTextCtrl:getIndentationGuides[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxStyledTextCtrl:getLabel[Arg0, Out].
+
+  getLastChild[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:getLastChild[Arg0, Arg1, Arg2, Out].
+
+  getLastKeydownProcessed[Arg0, Out] :- wxStyledTextCtrl:getLastKeydownProcessed[Arg0, Out].
+
+  getLayoutCache[Arg0, Out] :- wxStyledTextCtrl:getLayoutCache[Arg0, Out].
+
+  getLength[Arg0, Out] :- wxStyledTextCtrl:getLength[Arg0, Out].
+
+  getLexer[Arg0, Out] :- wxStyledTextCtrl:getLexer[Arg0, Out].
+
+  getLine[Arg0, Arg1, Out] :- wxStyledTextCtrl:getLine[Arg0, Arg1, Out].
+
+  getLineCount[Arg0, Out] :- wxStyledTextCtrl:getLineCount[Arg0, Out].
+
+  getLineEndPosition[Arg0, Arg1, Out] :- wxStyledTextCtrl:getLineEndPosition[Arg0, Arg1, Out].
+
+  getLineIndentPosition[Arg0, Arg1, Out] :- wxStyledTextCtrl:getLineIndentPosition[Arg0, Arg1, Out].
+
+  getLineIndentation[Arg0, Arg1, Out] :- wxStyledTextCtrl:getLineIndentation[Arg0, Arg1, Out].
+
+  getLineRaw[Arg0, Arg1, Out] :- wxStyledTextCtrl:getLineRaw[Arg0, Arg1, Out].
+
+  getLineState[Arg0, Arg1, Out] :- wxStyledTextCtrl:getLineState[Arg0, Arg1, Out].
+
+  getLineVisible[Arg0, Arg1, Out] :- wxStyledTextCtrl:getLineVisible[Arg0, Arg1, Out].
+
+  getMarginLeft[Arg0, Out] :- wxStyledTextCtrl:getMarginLeft[Arg0, Out].
+
+  getMarginMask[Arg0, Arg1, Out] :- wxStyledTextCtrl:getMarginMask[Arg0, Arg1, Out].
+
+  getMarginRight[Arg0, Out] :- wxStyledTextCtrl:getMarginRight[Arg0, Out].
+
+  getMarginSensitive[Arg0, Arg1, Out] :- wxStyledTextCtrl:getMarginSensitive[Arg0, Arg1, Out].
+
+  getMarginType[Arg0, Arg1, Out] :- wxStyledTextCtrl:getMarginType[Arg0, Arg1, Out].
+
+  getMarginWidth[Arg0, Arg1, Out] :- wxStyledTextCtrl:getMarginWidth[Arg0, Arg1, Out].
+
+  getMaxLineState[Arg0, Out] :- wxStyledTextCtrl:getMaxLineState[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxStyledTextCtrl:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxStyledTextCtrl:getMinSize[Arg0, Out].
+
+  getModEventMask[Arg0, Out] :- wxStyledTextCtrl:getModEventMask[Arg0, Out].
+
+  getModify[Arg0, Out] :- wxStyledTextCtrl:getModify[Arg0, Out].
+
+  getMouseDownCaptures[Arg0, Out] :- wxStyledTextCtrl:getMouseDownCaptures[Arg0, Out].
+
+  getMouseDwellTime[Arg0, Out] :- wxStyledTextCtrl:getMouseDwellTime[Arg0, Out].
+
+  getName[Arg0, Out] :- wxStyledTextCtrl:getName[Arg0, Out].
+
+  getOvertype[Arg0, Out] :- wxStyledTextCtrl:getOvertype[Arg0, Out].
+
+  getParent[Arg0, Out] :- wxStyledTextCtrl:getParent[Arg0, Out].
+
+  getPasteConvertEndings[Arg0, Out] :- wxStyledTextCtrl:getPasteConvertEndings[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxStyledTextCtrl:getPosition[Arg0, Out].
+
+  getPrintColourMode[Arg0, Out] :- wxStyledTextCtrl:getPrintColourMode[Arg0, Out].
+
+  getPrintMagnification[Arg0, Out] :- wxStyledTextCtrl:getPrintMagnification[Arg0, Out].
+
+  getPrintWrapMode[Arg0, Out] :- wxStyledTextCtrl:getPrintWrapMode[Arg0, Out].
+
+  getProperty[Arg0, Arg1, Out] :- wxStyledTextCtrl:getProperty[Arg0, Arg1, Out].
+
+  getReadOnly[Arg0, Out] :- wxStyledTextCtrl:getReadOnly[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxStyledTextCtrl:getRect[Arg0, Out].
+
+  getSTCCursor[Arg0, Out] :- wxStyledTextCtrl:getSTCCursor[Arg0, Out].
+
+  getSTCFocus[Arg0, Out] :- wxStyledTextCtrl:getSTCFocus[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxStyledTextCtrl:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxStyledTextCtrl:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxStyledTextCtrl:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxStyledTextCtrl:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxStyledTextCtrl:getScrollThumb[Arg0, Arg1, Out].
+
+  getScrollWidth[Arg0, Out] :- wxStyledTextCtrl:getScrollWidth[Arg0, Out].
+
+  getSearchFlags[Arg0, Out] :- wxStyledTextCtrl:getSearchFlags[Arg0, Out].
+
+  getSelAlpha[Arg0, Out] :- wxStyledTextCtrl:getSelAlpha[Arg0, Out].
+
+  getSelectedText[Arg0, Out] :- wxStyledTextCtrl:getSelectedText[Arg0, Out].
+
+  getSelectedTextRaw[Arg0, Out] :- wxStyledTextCtrl:getSelectedTextRaw[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxStyledTextCtrl:getSelection[Arg0, Out].
+
+  getSelectionEnd[Arg0, Out] :- wxStyledTextCtrl:getSelectionEnd[Arg0, Out].
+
+  getSelectionMode[Arg0, Out] :- wxStyledTextCtrl:getSelectionMode[Arg0, Out].
+
+  getSelectionStart[Arg0, Out] :- wxStyledTextCtrl:getSelectionStart[Arg0, Out].
+
+  getSize[Arg0, Out] :- wxStyledTextCtrl:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxStyledTextCtrl:getSizer[Arg0, Out].
+
+  getStatus[Arg0, Out] :- wxStyledTextCtrl:getStatus[Arg0, Out].
+
+  getStyleAt[Arg0, Arg1, Out] :- wxStyledTextCtrl:getStyleAt[Arg0, Arg1, Out].
+
+  getStyleBits[Arg0, Out] :- wxStyledTextCtrl:getStyleBits[Arg0, Out].
+
+  getStyleBitsNeeded[Arg0, Out] :- wxStyledTextCtrl:getStyleBitsNeeded[Arg0, Out].
+
+  getTabIndents[Arg0, Out] :- wxStyledTextCtrl:getTabIndents[Arg0, Out].
+
+  getTabWidth[Arg0, Out] :- wxStyledTextCtrl:getTabWidth[Arg0, Out].
+
+  getTargetEnd[Arg0, Out] :- wxStyledTextCtrl:getTargetEnd[Arg0, Out].
+
+  getTargetStart[Arg0, Out] :- wxStyledTextCtrl:getTargetStart[Arg0, Out].
+
+  getText[Arg0, Out] :- wxStyledTextCtrl:getText[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxStyledTextCtrl:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getTextLength[Arg0, Out] :- wxStyledTextCtrl:getTextLength[Arg0, Out].
+
+  getTextRange[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:getTextRange[Arg0, Arg1, Arg2, Out].
+
+  getTextRangeRaw[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:getTextRangeRaw[Arg0, Arg1, Arg2, Out].
+
+  getTextRaw[Arg0, Out] :- wxStyledTextCtrl:getTextRaw[Arg0, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxStyledTextCtrl:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxStyledTextCtrl:getToolTip[Arg0, Out].
+
+  getTwoPhaseDraw[Arg0, Out] :- wxStyledTextCtrl:getTwoPhaseDraw[Arg0, Out].
+
+  getUndoCollection[Arg0, Out] :- wxStyledTextCtrl:getUndoCollection[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxStyledTextCtrl:getUpdateRegion[Arg0, Out].
+
+  getUseAntiAliasing[Arg0, Out] :- wxStyledTextCtrl:getUseAntiAliasing[Arg0, Out].
+
+  getUseHorizontalScrollBar[Arg0, Out] :- wxStyledTextCtrl:getUseHorizontalScrollBar[Arg0, Out].
+
+  getUseTabs[Arg0, Out] :- wxStyledTextCtrl:getUseTabs[Arg0, Out].
+
+  getUseVerticalScrollBar[Arg0, Out] :- wxStyledTextCtrl:getUseVerticalScrollBar[Arg0, Out].
+
+  getViewEOL[Arg0, Out] :- wxStyledTextCtrl:getViewEOL[Arg0, Out].
+
+  getViewWhiteSpace[Arg0, Out] :- wxStyledTextCtrl:getViewWhiteSpace[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxStyledTextCtrl:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxStyledTextCtrl:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxStyledTextCtrl:getWindowVariant[Arg0, Out].
+
+  getWrapMode[Arg0, Out] :- wxStyledTextCtrl:getWrapMode[Arg0, Out].
+
+  getWrapStartIndent[Arg0, Out] :- wxStyledTextCtrl:getWrapStartIndent[Arg0, Out].
+
+  getWrapVisualFlags[Arg0, Out] :- wxStyledTextCtrl:getWrapVisualFlags[Arg0, Out].
+
+  getWrapVisualFlagsLocation[Arg0, Out] :- wxStyledTextCtrl:getWrapVisualFlagsLocation[Arg0, Out].
+
+  getXOffset[Arg0, Out] :- wxStyledTextCtrl:getXOffset[Arg0, Out].
+
+  getZoom[Arg0, Out] :- wxStyledTextCtrl:getZoom[Arg0, Out].
+
+  gotoLine[Arg0, Arg1, Out] :- wxStyledTextCtrl:gotoLine[Arg0, Arg1, Out].
+
+  gotoPos[Arg0, Arg1, Out] :- wxStyledTextCtrl:gotoPos[Arg0, Arg1, Out].
+
+  hasCapture[Arg0, Out] :- wxStyledTextCtrl:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxStyledTextCtrl:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxStyledTextCtrl:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxStyledTextCtrl:hide[Arg0, Out].
+
+  hideLines[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:hideLines[Arg0, Arg1, Arg2, Out].
+
+  hideSelection[Arg0, Arg1, Out] :- wxStyledTextCtrl:hideSelection[Arg0, Arg1, Out].
+
+  home[Arg0, Out] :- wxStyledTextCtrl:home[Arg0, Out].
+
+  homeDisplay[Arg0, Out] :- wxStyledTextCtrl:homeDisplay[Arg0, Out].
+
+  homeDisplayExtend[Arg0, Out] :- wxStyledTextCtrl:homeDisplayExtend[Arg0, Out].
+
+  homeExtend[Arg0, Out] :- wxStyledTextCtrl:homeExtend[Arg0, Out].
+
+  homeRectExtend[Arg0, Out] :- wxStyledTextCtrl:homeRectExtend[Arg0, Out].
+
+  homeWrapExtend[Arg0, Out] :- wxStyledTextCtrl:homeWrapExtend[Arg0, Out].
+
+  indicatorGetForeground[Arg0, Arg1, Out] :- wxStyledTextCtrl:indicatorGetForeground[Arg0, Arg1, Out].
+
+  indicatorGetStyle[Arg0, Arg1, Out] :- wxStyledTextCtrl:indicatorGetStyle[Arg0, Arg1, Out].
+
+  indicatorSetForeground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:indicatorSetForeground[Arg0, Arg1, Arg2, Out].
+
+  indicatorSetStyle[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:indicatorSetStyle[Arg0, Arg1, Arg2, Out].
+
+  inheritAttributes[Arg0, Out] :- wxStyledTextCtrl:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxStyledTextCtrl:initDialog[Arg0, Out].
+
+  insertText[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:insertText[Arg0, Arg1, Arg2, Out].
+
+  insertTextRaw[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:insertTextRaw[Arg0, Arg1, Arg2, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxStyledTextCtrl:invalidateBestSize[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxStyledTextCtrl:isDoubleBuffered[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxStyledTextCtrl:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxStyledTextCtrl:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxStyledTextCtrl:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxStyledTextCtrl:isFrozen[Arg0, Out].
+
+  isRetained[Arg0, Out] :- wxStyledTextCtrl:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxStyledTextCtrl:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxStyledTextCtrl:isShownOnScreen[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxStyledTextCtrl:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxStyledTextCtrl:layout[Arg0, Out].
+
+  lineCopy[Arg0, Out] :- wxStyledTextCtrl:lineCopy[Arg0, Out].
+
+  lineCut[Arg0, Out] :- wxStyledTextCtrl:lineCut[Arg0, Out].
+
+  lineDelete[Arg0, Out] :- wxStyledTextCtrl:lineDelete[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxStyledTextCtrl:lineDown[Arg0, Out].
+
+  lineDownExtend[Arg0, Out] :- wxStyledTextCtrl:lineDownExtend[Arg0, Out].
+
+  lineDownRectExtend[Arg0, Out] :- wxStyledTextCtrl:lineDownRectExtend[Arg0, Out].
+
+  lineDuplicate[Arg0, Out] :- wxStyledTextCtrl:lineDuplicate[Arg0, Out].
+
+  lineEnd[Arg0, Out] :- wxStyledTextCtrl:lineEnd[Arg0, Out].
+
+  lineEndDisplay[Arg0, Out] :- wxStyledTextCtrl:lineEndDisplay[Arg0, Out].
+
+  lineEndDisplayExtend[Arg0, Out] :- wxStyledTextCtrl:lineEndDisplayExtend[Arg0, Out].
+
+  lineEndExtend[Arg0, Out] :- wxStyledTextCtrl:lineEndExtend[Arg0, Out].
+
+  lineEndRectExtend[Arg0, Out] :- wxStyledTextCtrl:lineEndRectExtend[Arg0, Out].
+
+  lineEndWrap[Arg0, Out] :- wxStyledTextCtrl:lineEndWrap[Arg0, Out].
+
+  lineEndWrapExtend[Arg0, Out] :- wxStyledTextCtrl:lineEndWrapExtend[Arg0, Out].
+
+  lineFromPosition[Arg0, Arg1, Out] :- wxStyledTextCtrl:lineFromPosition[Arg0, Arg1, Out].
+
+  lineLength[Arg0, Arg1, Out] :- wxStyledTextCtrl:lineLength[Arg0, Arg1, Out].
+
+  lineScroll[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:lineScroll[Arg0, Arg1, Arg2, Out].
+
+  lineScrollDown[Arg0, Out] :- wxStyledTextCtrl:lineScrollDown[Arg0, Out].
+
+  lineScrollUp[Arg0, Out] :- wxStyledTextCtrl:lineScrollUp[Arg0, Out].
+
+  lineTranspose[Arg0, Out] :- wxStyledTextCtrl:lineTranspose[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxStyledTextCtrl:lineUp[Arg0, Out].
+
+  lineUpExtend[Arg0, Out] :- wxStyledTextCtrl:lineUpExtend[Arg0, Out].
+
+  lineUpRectExtend[Arg0, Out] :- wxStyledTextCtrl:lineUpRectExtend[Arg0, Out].
+
+  linesJoin[Arg0, Out] :- wxStyledTextCtrl:linesJoin[Arg0, Out].
+
+  linesOnScreen[Arg0, Out] :- wxStyledTextCtrl:linesOnScreen[Arg0, Out].
+
+  linesSplit[Arg0, Arg1, Out] :- wxStyledTextCtrl:linesSplit[Arg0, Arg1, Out].
+
+  loadFile[Arg0, Arg1, Out] :- wxStyledTextCtrl:loadFile[Arg0, Arg1, Out].
+
+  lower[Arg0, Out] :- wxStyledTextCtrl:lower[Arg0, Out].
+
+  lowerCase[Arg0, Out] :- wxStyledTextCtrl:lowerCase[Arg0, Out].
+
+  markerAdd[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerAdd[Arg0, Arg1, Arg2, Out].
+
+  markerAddSet[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerAddSet[Arg0, Arg1, Arg2, Out].
+
+  markerDefine[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerDefine[Arg0, Arg1, Arg2, Out].
+
+  markerDefine[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:markerDefine[Arg0, Arg1, Arg2, Arg3, Out].
+
+  markerDefineBitmap[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerDefineBitmap[Arg0, Arg1, Arg2, Out].
+
+  markerDelete[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerDelete[Arg0, Arg1, Arg2, Out].
+
+  markerDeleteAll[Arg0, Arg1, Out] :- wxStyledTextCtrl:markerDeleteAll[Arg0, Arg1, Out].
+
+  markerDeleteHandle[Arg0, Arg1, Out] :- wxStyledTextCtrl:markerDeleteHandle[Arg0, Arg1, Out].
+
+  markerGet[Arg0, Arg1, Out] :- wxStyledTextCtrl:markerGet[Arg0, Arg1, Out].
+
+  markerLineFromHandle[Arg0, Arg1, Out] :- wxStyledTextCtrl:markerLineFromHandle[Arg0, Arg1, Out].
+
+  markerNext[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerNext[Arg0, Arg1, Arg2, Out].
+
+  markerPrevious[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerPrevious[Arg0, Arg1, Arg2, Out].
+
+  markerSetAlpha[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerSetAlpha[Arg0, Arg1, Arg2, Out].
+
+  markerSetBackground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerSetBackground[Arg0, Arg1, Arg2, Out].
+
+  markerSetForeground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:markerSetForeground[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Out] :- wxStyledTextCtrl:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxStyledTextCtrl:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxStyledTextCtrl:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  moveCaretInsideView[Arg0, Out] :- wxStyledTextCtrl:moveCaretInsideView[Arg0, Out].
+
+  navigate[Arg0, Out] :- wxStyledTextCtrl:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxStyledTextCtrl:navigate[Arg0, Arg1, Out].
+
+  new[Out] :- wxStyledTextCtrl:new[Out].
+
+  new[Arg0, Out] :- wxStyledTextCtrl:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxStyledTextCtrl:new[Arg0, Arg1, Out].
+
+  newLine[Arg0, Out] :- wxStyledTextCtrl:newLine[Arg0, Out].
+
+  pageDown[Arg0, Out] :- wxStyledTextCtrl:pageDown[Arg0, Out].
+
+  pageDownExtend[Arg0, Out] :- wxStyledTextCtrl:pageDownExtend[Arg0, Out].
+
+  pageDownRectExtend[Arg0, Out] :- wxStyledTextCtrl:pageDownRectExtend[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxStyledTextCtrl:pageUp[Arg0, Out].
+
+  pageUpExtend[Arg0, Out] :- wxStyledTextCtrl:pageUpExtend[Arg0, Out].
+
+  pageUpRectExtend[Arg0, Out] :- wxStyledTextCtrl:pageUpRectExtend[Arg0, Out].
+
+  paraDownExtend[Arg0, Out] :- wxStyledTextCtrl:paraDownExtend[Arg0, Out].
+
+  paraUp[Arg0, Out] :- wxStyledTextCtrl:paraUp[Arg0, Out].
+
+  paraUpExtend[Arg0, Out] :- wxStyledTextCtrl:paraUpExtend[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxStyledTextCtrl:parent_class[Arg0, Out].
+
+  paste[Arg0, Out] :- wxStyledTextCtrl:paste[Arg0, Out].
+
+  pointFromPosition[Arg0, Arg1, Out] :- wxStyledTextCtrl:pointFromPosition[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxStyledTextCtrl:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  positionAfter[Arg0, Arg1, Out] :- wxStyledTextCtrl:positionAfter[Arg0, Arg1, Out].
+
+  positionBefore[Arg0, Arg1, Out] :- wxStyledTextCtrl:positionBefore[Arg0, Arg1, Out].
+
+  positionFromLine[Arg0, Arg1, Out] :- wxStyledTextCtrl:positionFromLine[Arg0, Arg1, Out].
+
+  positionFromPoint[Arg0, Arg1, Out] :- wxStyledTextCtrl:positionFromPoint[Arg0, Arg1, Out].
+
+  positionFromPointClose[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:positionFromPointClose[Arg0, Arg1, Arg2, Out].
+
+  raise[Arg0, Out] :- wxStyledTextCtrl:raise[Arg0, Out].
+
+  redo[Arg0, Out] :- wxStyledTextCtrl:redo[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxStyledTextCtrl:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxStyledTextCtrl:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxStyledTextCtrl:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  registerImage[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:registerImage[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxStyledTextCtrl:releaseMouse[Arg0, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxStyledTextCtrl:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxStyledTextCtrl:reparent[Arg0, Arg1, Out].
+
+  replaceSelection[Arg0, Arg1, Out] :- wxStyledTextCtrl:replaceSelection[Arg0, Arg1, Out].
+
+  replaceTarget[Arg0, Arg1, Out] :- wxStyledTextCtrl:replaceTarget[Arg0, Arg1, Out].
+
+  saveFile[Arg0, Arg1, Out] :- wxStyledTextCtrl:saveFile[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxStyledTextCtrl:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxStyledTextCtrl:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxStyledTextCtrl:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxStyledTextCtrl:scrollPages[Arg0, Arg1, Out].
+
+  scrollToColumn[Arg0, Arg1, Out] :- wxStyledTextCtrl:scrollToColumn[Arg0, Arg1, Out].
+
+  scrollToLine[Arg0, Arg1, Out] :- wxStyledTextCtrl:scrollToLine[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  searchAnchor[Arg0, Out] :- wxStyledTextCtrl:searchAnchor[Arg0, Out].
+
+  searchInTarget[Arg0, Arg1, Out] :- wxStyledTextCtrl:searchInTarget[Arg0, Arg1, Out].
+
+  searchNext[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:searchNext[Arg0, Arg1, Arg2, Out].
+
+  searchPrev[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:searchPrev[Arg0, Arg1, Arg2, Out].
+
+  selectAll[Arg0, Out] :- wxStyledTextCtrl:selectAll[Arg0, Out].
+
+  selectionDuplicate[Arg0, Out] :- wxStyledTextCtrl:selectionDuplicate[Arg0, Out].
+
+  selectionIsRectangle[Arg0, Out] :- wxStyledTextCtrl:selectionIsRectangle[Arg0, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxStyledTextCtrl:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAnchor[Arg0, Arg1, Out] :- wxStyledTextCtrl:setAnchor[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxStyledTextCtrl:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackSpaceUnIndents[Arg0, Arg1, Out] :- wxStyledTextCtrl:setBackSpaceUnIndents[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxStyledTextCtrl:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxStyledTextCtrl:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setBufferedDraw[Arg0, Arg1, Out] :- wxStyledTextCtrl:setBufferedDraw[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCaret[Arg0, Arg1, Out].
+
+  setCaretForeground[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCaretForeground[Arg0, Arg1, Out].
+
+  setCaretLineBackAlpha[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCaretLineBackAlpha[Arg0, Arg1, Out].
+
+  setCaretLineBackground[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCaretLineBackground[Arg0, Arg1, Out].
+
+  setCaretLineVisible[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCaretLineVisible[Arg0, Arg1, Out].
+
+  setCaretPeriod[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCaretPeriod[Arg0, Arg1, Out].
+
+  setCaretSticky[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCaretSticky[Arg0, Arg1, Out].
+
+  setCaretWidth[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCaretWidth[Arg0, Arg1, Out].
+
+  setCharsDefault[Arg0, Out] :- wxStyledTextCtrl:setCharsDefault[Arg0, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxStyledTextCtrl:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setCodePage[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCodePage[Arg0, Arg1, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxStyledTextCtrl:setContainingSizer[Arg0, Arg1, Out].
+
+  setControlCharSymbol[Arg0, Arg1, Out] :- wxStyledTextCtrl:setControlCharSymbol[Arg0, Arg1, Out].
+
+  setCurrentPos[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCurrentPos[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxStyledTextCtrl:setCursor[Arg0, Arg1, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxStyledTextCtrl:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxStyledTextCtrl:setDropTarget[Arg0, Arg1, Out].
+
+  setEOLMode[Arg0, Arg1, Out] :- wxStyledTextCtrl:setEOLMode[Arg0, Arg1, Out].
+
+  setEdgeColour[Arg0, Arg1, Out] :- wxStyledTextCtrl:setEdgeColour[Arg0, Arg1, Out].
+
+  setEdgeColumn[Arg0, Arg1, Out] :- wxStyledTextCtrl:setEdgeColumn[Arg0, Arg1, Out].
+
+  setEdgeMode[Arg0, Arg1, Out] :- wxStyledTextCtrl:setEdgeMode[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxStyledTextCtrl:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxStyledTextCtrl:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxStyledTextCtrl:setFocusFromKbd[Arg0, Out].
+
+  setFoldExpanded[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setFoldExpanded[Arg0, Arg1, Arg2, Out].
+
+  setFoldFlags[Arg0, Arg1, Out] :- wxStyledTextCtrl:setFoldFlags[Arg0, Arg1, Out].
+
+  setFoldLevel[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setFoldLevel[Arg0, Arg1, Arg2, Out].
+
+  setFoldMarginColour[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setFoldMarginColour[Arg0, Arg1, Arg2, Out].
+
+  setFoldMarginHiColour[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setFoldMarginHiColour[Arg0, Arg1, Arg2, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxStyledTextCtrl:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxStyledTextCtrl:setForegroundColour[Arg0, Arg1, Out].
+
+  setHScrollBar[Arg0, Arg1, Out] :- wxStyledTextCtrl:setHScrollBar[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxStyledTextCtrl:setHelpText[Arg0, Arg1, Out].
+
+  setHighlightGuide[Arg0, Arg1, Out] :- wxStyledTextCtrl:setHighlightGuide[Arg0, Arg1, Out].
+
+  setHotspotActiveBackground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setHotspotActiveBackground[Arg0, Arg1, Arg2, Out].
+
+  setHotspotActiveForeground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setHotspotActiveForeground[Arg0, Arg1, Arg2, Out].
+
+  setHotspotActiveUnderline[Arg0, Arg1, Out] :- wxStyledTextCtrl:setHotspotActiveUnderline[Arg0, Arg1, Out].
+
+  setHotspotSingleLine[Arg0, Arg1, Out] :- wxStyledTextCtrl:setHotspotSingleLine[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxStyledTextCtrl:setId[Arg0, Arg1, Out].
+
+  setIndent[Arg0, Arg1, Out] :- wxStyledTextCtrl:setIndent[Arg0, Arg1, Out].
+
+  setIndentationGuides[Arg0, Arg1, Out] :- wxStyledTextCtrl:setIndentationGuides[Arg0, Arg1, Out].
+
+  setKeyWords[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setKeyWords[Arg0, Arg1, Arg2, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxStyledTextCtrl:setLabel[Arg0, Arg1, Out].
+
+  setLastKeydownProcessed[Arg0, Arg1, Out] :- wxStyledTextCtrl:setLastKeydownProcessed[Arg0, Arg1, Out].
+
+  setLayoutCache[Arg0, Arg1, Out] :- wxStyledTextCtrl:setLayoutCache[Arg0, Arg1, Out].
+
+  setLexer[Arg0, Arg1, Out] :- wxStyledTextCtrl:setLexer[Arg0, Arg1, Out].
+
+  setLexerLanguage[Arg0, Arg1, Out] :- wxStyledTextCtrl:setLexerLanguage[Arg0, Arg1, Out].
+
+  setLineIndentation[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setLineIndentation[Arg0, Arg1, Arg2, Out].
+
+  setLineState[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setLineState[Arg0, Arg1, Arg2, Out].
+
+  setMarginLeft[Arg0, Arg1, Out] :- wxStyledTextCtrl:setMarginLeft[Arg0, Arg1, Out].
+
+  setMarginMask[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setMarginMask[Arg0, Arg1, Arg2, Out].
+
+  setMarginRight[Arg0, Arg1, Out] :- wxStyledTextCtrl:setMarginRight[Arg0, Arg1, Out].
+
+  setMarginSensitive[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setMarginSensitive[Arg0, Arg1, Arg2, Out].
+
+  setMarginType[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setMarginType[Arg0, Arg1, Arg2, Out].
+
+  setMarginWidth[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setMarginWidth[Arg0, Arg1, Arg2, Out].
+
+  setMargins[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setMargins[Arg0, Arg1, Arg2, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxStyledTextCtrl:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxStyledTextCtrl:setMinSize[Arg0, Arg1, Out].
+
+  setModEventMask[Arg0, Arg1, Out] :- wxStyledTextCtrl:setModEventMask[Arg0, Arg1, Out].
+
+  setMouseDownCaptures[Arg0, Arg1, Out] :- wxStyledTextCtrl:setMouseDownCaptures[Arg0, Arg1, Out].
+
+  setMouseDwellTime[Arg0, Arg1, Out] :- wxStyledTextCtrl:setMouseDwellTime[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxStyledTextCtrl:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxStyledTextCtrl:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxStyledTextCtrl:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxStyledTextCtrl:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxStyledTextCtrl:setPalette[Arg0, Arg1, Out].
+
+  setPasteConvertEndings[Arg0, Arg1, Out] :- wxStyledTextCtrl:setPasteConvertEndings[Arg0, Arg1, Out].
+
+  setPrintColourMode[Arg0, Arg1, Out] :- wxStyledTextCtrl:setPrintColourMode[Arg0, Arg1, Out].
+
+  setPrintMagnification[Arg0, Arg1, Out] :- wxStyledTextCtrl:setPrintMagnification[Arg0, Arg1, Out].
+
+  setProperty[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setProperty[Arg0, Arg1, Arg2, Out].
+
+  setReadOnly[Arg0, Arg1, Out] :- wxStyledTextCtrl:setReadOnly[Arg0, Arg1, Out].
+
+  setSTCCursor[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSTCCursor[Arg0, Arg1, Out].
+
+  setSTCFocus[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSTCFocus[Arg0, Arg1, Out].
+
+  setSavePoint[Arg0, Out] :- wxStyledTextCtrl:setSavePoint[Arg0, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollWidth[Arg0, Arg1, Out] :- wxStyledTextCtrl:setScrollWidth[Arg0, Arg1, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxStyledTextCtrl:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxStyledTextCtrl:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSearchFlags[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSearchFlags[Arg0, Arg1, Out].
+
+  setSelAlpha[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSelAlpha[Arg0, Arg1, Out].
+
+  setSelBackground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setSelBackground[Arg0, Arg1, Arg2, Out].
+
+  setSelForeground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setSelForeground[Arg0, Arg1, Arg2, Out].
+
+  setSelection[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setSelection[Arg0, Arg1, Arg2, Out].
+
+  setSelectionEnd[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSelectionEnd[Arg0, Arg1, Out].
+
+  setSelectionMode[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSelectionMode[Arg0, Arg1, Out].
+
+  setSelectionStart[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSelectionStart[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxStyledTextCtrl:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxStyledTextCtrl:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxStyledTextCtrl:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxStyledTextCtrl:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setStatus[Arg0, Arg1, Out] :- wxStyledTextCtrl:setStatus[Arg0, Arg1, Out].
+
+  setStyleBytes[Arg0, Arg1, Out] :- wxStyledTextCtrl:setStyleBytes[Arg0, Arg1, Out].
+
+  setStyling[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setStyling[Arg0, Arg1, Arg2, Out].
+
+  setTabIndents[Arg0, Arg1, Out] :- wxStyledTextCtrl:setTabIndents[Arg0, Arg1, Out].
+
+  setTabWidth[Arg0, Arg1, Out] :- wxStyledTextCtrl:setTabWidth[Arg0, Arg1, Out].
+
+  setTargetEnd[Arg0, Arg1, Out] :- wxStyledTextCtrl:setTargetEnd[Arg0, Arg1, Out].
+
+  setTargetStart[Arg0, Arg1, Out] :- wxStyledTextCtrl:setTargetStart[Arg0, Arg1, Out].
+
+  setText[Arg0, Arg1, Out] :- wxStyledTextCtrl:setText[Arg0, Arg1, Out].
+
+  setTextRaw[Arg0, Arg1, Out] :- wxStyledTextCtrl:setTextRaw[Arg0, Arg1, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxStyledTextCtrl:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxStyledTextCtrl:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxStyledTextCtrl:setTransparent[Arg0, Arg1, Out].
+
+  setTwoPhaseDraw[Arg0, Arg1, Out] :- wxStyledTextCtrl:setTwoPhaseDraw[Arg0, Arg1, Out].
+
+  setUndoCollection[Arg0, Arg1, Out] :- wxStyledTextCtrl:setUndoCollection[Arg0, Arg1, Out].
+
+  setUseHorizontalScrollBar[Arg0, Arg1, Out] :- wxStyledTextCtrl:setUseHorizontalScrollBar[Arg0, Arg1, Out].
+
+  setUseTabs[Arg0, Arg1, Out] :- wxStyledTextCtrl:setUseTabs[Arg0, Arg1, Out].
+
+  setUseVerticalScrollBar[Arg0, Arg1, Out] :- wxStyledTextCtrl:setUseVerticalScrollBar[Arg0, Arg1, Out].
+
+  setVScrollBar[Arg0, Arg1, Out] :- wxStyledTextCtrl:setVScrollBar[Arg0, Arg1, Out].
+
+  setViewEOL[Arg0, Arg1, Out] :- wxStyledTextCtrl:setViewEOL[Arg0, Arg1, Out].
+
+  setViewWhiteSpace[Arg0, Arg1, Out] :- wxStyledTextCtrl:setViewWhiteSpace[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxStyledTextCtrl:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setVisiblePolicy[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setVisiblePolicy[Arg0, Arg1, Arg2, Out].
+
+  setWhitespaceBackground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setWhitespaceBackground[Arg0, Arg1, Arg2, Out].
+
+  setWhitespaceChars[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWhitespaceChars[Arg0, Arg1, Out].
+
+  setWhitespaceForeground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setWhitespaceForeground[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWindowVariant[Arg0, Arg1, Out].
+
+  setWordChars[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWordChars[Arg0, Arg1, Out].
+
+  setWrapMode[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWrapMode[Arg0, Arg1, Out].
+
+  setWrapStartIndent[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWrapStartIndent[Arg0, Arg1, Out].
+
+  setWrapVisualFlags[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWrapVisualFlags[Arg0, Arg1, Out].
+
+  setWrapVisualFlagsLocation[Arg0, Arg1, Out] :- wxStyledTextCtrl:setWrapVisualFlagsLocation[Arg0, Arg1, Out].
+
+  setXCaretPolicy[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setXCaretPolicy[Arg0, Arg1, Arg2, Out].
+
+  setYCaretPolicy[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:setYCaretPolicy[Arg0, Arg1, Arg2, Out].
+
+  setZoom[Arg0, Arg1, Out] :- wxStyledTextCtrl:setZoom[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxStyledTextCtrl:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxStyledTextCtrl:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxStyledTextCtrl:show[Arg0, Arg1, Out].
+
+  showLines[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:showLines[Arg0, Arg1, Arg2, Out].
+
+  startRecord[Arg0, Out] :- wxStyledTextCtrl:startRecord[Arg0, Out].
+
+  startStyling[Arg0, Arg1, Out] :- wxStyledTextCtrl:startStyling[Arg0, Arg1, Out].
+
+  stopRecord[Arg0, Out] :- wxStyledTextCtrl:stopRecord[Arg0, Out].
+
+  stutteredPageDown[Arg0, Out] :- wxStyledTextCtrl:stutteredPageDown[Arg0, Out].
+
+  stutteredPageDownExtend[Arg0, Out] :- wxStyledTextCtrl:stutteredPageDownExtend[Arg0, Out].
+
+  stutteredPageUp[Arg0, Out] :- wxStyledTextCtrl:stutteredPageUp[Arg0, Out].
+
+  stutteredPageUpExtend[Arg0, Out] :- wxStyledTextCtrl:stutteredPageUpExtend[Arg0, Out].
+
+  styleClearAll[Arg0, Out] :- wxStyledTextCtrl:styleClearAll[Arg0, Out].
+
+  styleResetDefault[Arg0, Out] :- wxStyledTextCtrl:styleResetDefault[Arg0, Out].
+
+  styleSetBackground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetBackground[Arg0, Arg1, Arg2, Out].
+
+  styleSetBold[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetBold[Arg0, Arg1, Arg2, Out].
+
+  styleSetCase[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetCase[Arg0, Arg1, Arg2, Out].
+
+  styleSetCharacterSet[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetCharacterSet[Arg0, Arg1, Arg2, Out].
+
+  styleSetEOLFilled[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetEOLFilled[Arg0, Arg1, Arg2, Out].
+
+  styleSetFaceName[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetFaceName[Arg0, Arg1, Arg2, Out].
+
+  styleSetFont[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetFont[Arg0, Arg1, Arg2, Out].
+
+  styleSetFontAttr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- wxStyledTextCtrl:styleSetFontAttr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  styleSetFontAttr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- wxStyledTextCtrl:styleSetFontAttr[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  styleSetFontEncoding[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetFontEncoding[Arg0, Arg1, Arg2, Out].
+
+  styleSetForeground[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetForeground[Arg0, Arg1, Arg2, Out].
+
+  styleSetHotSpot[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetHotSpot[Arg0, Arg1, Arg2, Out].
+
+  styleSetItalic[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetItalic[Arg0, Arg1, Arg2, Out].
+
+  styleSetSize[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetSize[Arg0, Arg1, Arg2, Out].
+
+  styleSetSpec[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetSpec[Arg0, Arg1, Arg2, Out].
+
+  styleSetUnderline[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetUnderline[Arg0, Arg1, Arg2, Out].
+
+  styleSetVisible[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:styleSetVisible[Arg0, Arg1, Arg2, Out].
+
+  tab[Arg0, Out] :- wxStyledTextCtrl:tab[Arg0, Out].
+
+  targetFromSelection[Arg0, Out] :- wxStyledTextCtrl:targetFromSelection[Arg0, Out].
+
+  textHeight[Arg0, Arg1, Out] :- wxStyledTextCtrl:textHeight[Arg0, Arg1, Out].
+
+  textWidth[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:textWidth[Arg0, Arg1, Arg2, Out].
+
+  thaw[Arg0, Out] :- wxStyledTextCtrl:thaw[Arg0, Out].
+
+  toggleCaretSticky[Arg0, Out] :- wxStyledTextCtrl:toggleCaretSticky[Arg0, Out].
+
+  toggleFold[Arg0, Arg1, Out] :- wxStyledTextCtrl:toggleFold[Arg0, Arg1, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxStyledTextCtrl:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxStyledTextCtrl:transferDataToWindow[Arg0, Out].
+
+  undo[Arg0, Out] :- wxStyledTextCtrl:undo[Arg0, Out].
+
+  update[Arg0, Out] :- wxStyledTextCtrl:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxStyledTextCtrl:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxStyledTextCtrl:updateWindowUI[Arg0, Arg1, Out].
+
+  upperCase[Arg0, Out] :- wxStyledTextCtrl:upperCase[Arg0, Out].
+
+  usePopUp[Arg0, Arg1, Out] :- wxStyledTextCtrl:usePopUp[Arg0, Arg1, Out].
+
+  userListShow[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:userListShow[Arg0, Arg1, Arg2, Out].
+
+  vCHome[Arg0, Out] :- wxStyledTextCtrl:vCHome[Arg0, Out].
+
+  vCHomeExtend[Arg0, Out] :- wxStyledTextCtrl:vCHomeExtend[Arg0, Out].
+
+  vCHomeRectExtend[Arg0, Out] :- wxStyledTextCtrl:vCHomeRectExtend[Arg0, Out].
+
+  vCHomeWrap[Arg0, Out] :- wxStyledTextCtrl:vCHomeWrap[Arg0, Out].
+
+  vCHomeWrapExtend[Arg0, Out] :- wxStyledTextCtrl:vCHomeWrapExtend[Arg0, Out].
+
+  validate[Arg0, Out] :- wxStyledTextCtrl:validate[Arg0, Out].
+
+  visibleFromDocLine[Arg0, Arg1, Out] :- wxStyledTextCtrl:visibleFromDocLine[Arg0, Arg1, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:warpPointer[Arg0, Arg1, Arg2, Out].
+
+  wordEndPosition[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:wordEndPosition[Arg0, Arg1, Arg2, Out].
+
+  wordLeft[Arg0, Out] :- wxStyledTextCtrl:wordLeft[Arg0, Out].
+
+  wordLeftEnd[Arg0, Out] :- wxStyledTextCtrl:wordLeftEnd[Arg0, Out].
+
+  wordLeftEndExtend[Arg0, Out] :- wxStyledTextCtrl:wordLeftEndExtend[Arg0, Out].
+
+  wordLeftExtend[Arg0, Out] :- wxStyledTextCtrl:wordLeftExtend[Arg0, Out].
+
+  wordPartLeft[Arg0, Out] :- wxStyledTextCtrl:wordPartLeft[Arg0, Out].
+
+  wordPartLeftExtend[Arg0, Out] :- wxStyledTextCtrl:wordPartLeftExtend[Arg0, Out].
+
+  wordPartRight[Arg0, Out] :- wxStyledTextCtrl:wordPartRight[Arg0, Out].
+
+  wordPartRightExtend[Arg0, Out] :- wxStyledTextCtrl:wordPartRightExtend[Arg0, Out].
+
+  wordRight[Arg0, Out] :- wxStyledTextCtrl:wordRight[Arg0, Out].
+
+  wordRightEnd[Arg0, Out] :- wxStyledTextCtrl:wordRightEnd[Arg0, Out].
+
+  wordRightEndExtend[Arg0, Out] :- wxStyledTextCtrl:wordRightEndExtend[Arg0, Out].
+
+  wordRightExtend[Arg0, Out] :- wxStyledTextCtrl:wordRightExtend[Arg0, Out].
+
+  wordStartPosition[Arg0, Arg1, Arg2, Out] :- wxStyledTextCtrl:wordStartPosition[Arg0, Arg1, Arg2, Out].
+
+  wrapCount[Arg0, Arg1, Out] :- wxStyledTextCtrl:wrapCount[Arg0, Arg1, Out].
+
+  zoomIn[Arg0, Out] :- wxStyledTextCtrl:zoomIn[Arg0, Out].
+
+  zoomOut[Arg0, Out] :- wxStyledTextCtrl:zoomOut[Arg0, Out].
+
+}.

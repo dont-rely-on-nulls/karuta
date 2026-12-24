@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[tls_record] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[tls_record, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    build_tls_record[_, _].
+    decode_cipher_text[_, _, _, _, _].
+    encode_alert_record[_, _, _, _].
+    encode_change_cipher_spec[_, _, _].
+    encode_data[_, _, _, _].
+    encode_handshake[_, _, _, _].
+    encode_plain_text[_, _, _, _, _].
+    get_tls_records[_, _, _, _, _, _].
+    hello_version[_, _].
+    highest_protocol_version[_, _].
+    highest_protocol_version[_, _, _].
+    init_connection_states[_, _, _, _].
+    init_connection_states[_, _, _, _, _].
+    is_acceptable_version[_, _].
+    is_acceptable_version[_, _, _].
+    is_higher[_, _, _].
+    lowest_protocol_version[_, _].
+    lowest_protocol_version[_, _, _].
+    protocol_version[_, _].
+    protocol_version_name[_, _].
+    split_iovec[_, _, _].
+    sufficient_crypto_support[_, _].
+    supported_protocol_versions[_].
+  }.
+
+  build_tls_record[Arg0, Out] :- tls_record:build_tls_record[Arg0, Out].
+
+  decode_cipher_text[Arg0, Arg1, Arg2, Arg3, Out] :- tls_record:decode_cipher_text[Arg0, Arg1, Arg2, Arg3, Out].
+
+  encode_alert_record[Arg0, Arg1, Arg2, Out] :- tls_record:encode_alert_record[Arg0, Arg1, Arg2, Out].
+
+  encode_change_cipher_spec[Arg0, Arg1, Out] :- tls_record:encode_change_cipher_spec[Arg0, Arg1, Out].
+
+  encode_data[Arg0, Arg1, Arg2, Out] :- tls_record:encode_data[Arg0, Arg1, Arg2, Out].
+
+  encode_handshake[Arg0, Arg1, Arg2, Out] :- tls_record:encode_handshake[Arg0, Arg1, Arg2, Out].
+
+  encode_plain_text[Arg0, Arg1, Arg2, Arg3, Out] :- tls_record:encode_plain_text[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_tls_records[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- tls_record:get_tls_records[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  hello_version[Arg0, Out] :- tls_record:hello_version[Arg0, Out].
+
+  highest_protocol_version[Arg0, Out] :- tls_record:highest_protocol_version[Arg0, Out].
+
+  highest_protocol_version[Arg0, Arg1, Out] :- tls_record:highest_protocol_version[Arg0, Arg1, Out].
+
+  init_connection_states[Arg0, Arg1, Arg2, Out] :- tls_record:init_connection_states[Arg0, Arg1, Arg2, Out].
+
+  init_connection_states[Arg0, Arg1, Arg2, Arg3, Out] :- tls_record:init_connection_states[Arg0, Arg1, Arg2, Arg3, Out].
+
+  is_acceptable_version[Arg0, Out] :- tls_record:is_acceptable_version[Arg0, Out].
+
+  is_acceptable_version[Arg0, Arg1, Out] :- tls_record:is_acceptable_version[Arg0, Arg1, Out].
+
+  is_higher[Arg0, Arg1, Out] :- tls_record:is_higher[Arg0, Arg1, Out].
+
+  lowest_protocol_version[Arg0, Out] :- tls_record:lowest_protocol_version[Arg0, Out].
+
+  lowest_protocol_version[Arg0, Arg1, Out] :- tls_record:lowest_protocol_version[Arg0, Arg1, Out].
+
+  protocol_version[Arg0, Out] :- tls_record:protocol_version[Arg0, Out].
+
+  protocol_version_name[Arg0, Out] :- tls_record:protocol_version_name[Arg0, Out].
+
+  split_iovec[Arg0, Arg1, Out] :- tls_record:split_iovec[Arg0, Arg1, Out].
+
+  sufficient_crypto_support[Arg0, Out] :- tls_record:sufficient_crypto_support[Arg0, Out].
+
+  supported_protocol_versions[Out] :- tls_record:supported_protocol_versions[Out].
+
+}.

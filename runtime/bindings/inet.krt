@@ -1,0 +1,306 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[inet] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[inet, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    cancel_monitor[_, _].
+    close[_, _].
+    connect_options[_, _, _].
+    ensure_sockaddr[_, _].
+    fdopen[_, _, _, _, _, _, _].
+    format_error[_, _].
+    gen_tcp_module[_, _].
+    gen_udp_module[_, _].
+    get_rc[_].
+    getaddr[_, _, _].
+    getaddr[_, _, _, _].
+    getaddr_tm[_, _, _, _].
+    getaddrs[_, _, _].
+    getaddrs[_, _, _, _].
+    getaddrs_tm[_, _, _, _].
+    getfd[_, _].
+    gethostbyaddr[_, _].
+    gethostbyaddr[_, _, _].
+    gethostbyaddr_tm[_, _, _].
+    gethostbyname[_, _].
+    gethostbyname[_, _, _].
+    gethostbyname[_, _, _, _].
+    gethostbyname_self[_, _, _].
+    gethostbyname_string[_, _, _].
+    gethostbyname_tm[_, _, _, _].
+    gethostname[_].
+    gethostname[_, _].
+    getif[_].
+    getif[_, _].
+    getifaddrs[_].
+    getifaddrs[_, _].
+    getiflist[_].
+    getiflist[_, _].
+    getll[_, _].
+    getopts[_, _, _].
+    getservbyname[_, _, _].
+    getservbyport[_, _, _].
+    getstat[_, _].
+    getstat[_, _, _].
+    i[_].
+    i[_, _].
+    i[_, _, _].
+    ifget[_, _, _].
+    ifget[_, _, _, _].
+    ifset[_, _, _].
+    ifset[_, _, _, _].
+    inet_backend[_].
+    info[_, _].
+    ip[_, _].
+    ipv4_mapped_ipv6_address[_, _].
+    is_ip_address[_, _].
+    is_ipv4_address[_, _].
+    is_ipv6_address[_, _].
+    listen_options[_, _, _].
+    lock_socket[_, _, _].
+    monitor[_, _].
+    ntoa[_, _].
+    open[_, _, _, _, _, _, _, _, _].
+    open_bind[_, _, _, _, _, _, _, _, _].
+    options[_].
+    parse_address[_, _].
+    parse_address[_, _, _].
+    parse_ipv4_address[_, _].
+    parse_ipv4strict_address[_, _].
+    parse_ipv6_address[_, _].
+    parse_ipv6strict_address[_, _].
+    parse_strict_address[_, _].
+    parse_strict_address[_, _, _].
+    peername[_, _].
+    peernames[_, _].
+    peernames[_, _, _].
+    popf[_, _].
+    port[_, _].
+    pushf[_, _, _, _].
+    sctp_module[_, _].
+    sctp_options[_, _, _].
+    send[_, _, _].
+    setopts[_, _, _].
+    setpeername[_, _, _].
+    setsockname[_, _, _].
+    socket_to_list[_, _].
+    sockname[_, _].
+    socknames[_, _].
+    socknames[_, _, _].
+    start_timer[_, _].
+    stats[_].
+    stop_timer[_, _].
+    tcp_close[_, _].
+    tcp_controlling_process[_, _, _].
+    tcp_module[_, _].
+    tcp_module[_, _, _].
+    timeout[_, _].
+    timeout[_, _, _].
+    translate_ip[_, _, _].
+    udp_close[_, _].
+    udp_controlling_process[_, _, _].
+    udp_module[_, _].
+    udp_module[_, _, _].
+    udp_options[_, _, _].
+  }.
+
+  cancel_monitor[Arg0, Out] :- inet:cancel_monitor[Arg0, Out].
+
+  close[Arg0, Out] :- inet:close[Arg0, Out].
+
+  connect_options[Arg0, Arg1, Out] :- inet:connect_options[Arg0, Arg1, Out].
+
+  ensure_sockaddr[Arg0, Out] :- inet:ensure_sockaddr[Arg0, Out].
+
+  fdopen[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- inet:fdopen[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  format_error[Arg0, Out] :- inet:format_error[Arg0, Out].
+
+  gen_tcp_module[Arg0, Out] :- inet:gen_tcp_module[Arg0, Out].
+
+  gen_udp_module[Arg0, Out] :- inet:gen_udp_module[Arg0, Out].
+
+  get_rc[Out] :- inet:get_rc[Out].
+
+  getaddr[Arg0, Arg1, Out] :- inet:getaddr[Arg0, Arg1, Out].
+
+  getaddr[Arg0, Arg1, Arg2, Out] :- inet:getaddr[Arg0, Arg1, Arg2, Out].
+
+  getaddr_tm[Arg0, Arg1, Arg2, Out] :- inet:getaddr_tm[Arg0, Arg1, Arg2, Out].
+
+  getaddrs[Arg0, Arg1, Out] :- inet:getaddrs[Arg0, Arg1, Out].
+
+  getaddrs[Arg0, Arg1, Arg2, Out] :- inet:getaddrs[Arg0, Arg1, Arg2, Out].
+
+  getaddrs_tm[Arg0, Arg1, Arg2, Out] :- inet:getaddrs_tm[Arg0, Arg1, Arg2, Out].
+
+  getfd[Arg0, Out] :- inet:getfd[Arg0, Out].
+
+  gethostbyaddr[Arg0, Out] :- inet:gethostbyaddr[Arg0, Out].
+
+  gethostbyaddr[Arg0, Arg1, Out] :- inet:gethostbyaddr[Arg0, Arg1, Out].
+
+  gethostbyaddr_tm[Arg0, Arg1, Out] :- inet:gethostbyaddr_tm[Arg0, Arg1, Out].
+
+  gethostbyname[Arg0, Out] :- inet:gethostbyname[Arg0, Out].
+
+  gethostbyname[Arg0, Arg1, Out] :- inet:gethostbyname[Arg0, Arg1, Out].
+
+  gethostbyname[Arg0, Arg1, Arg2, Out] :- inet:gethostbyname[Arg0, Arg1, Arg2, Out].
+
+  gethostbyname_self[Arg0, Arg1, Out] :- inet:gethostbyname_self[Arg0, Arg1, Out].
+
+  gethostbyname_string[Arg0, Arg1, Out] :- inet:gethostbyname_string[Arg0, Arg1, Out].
+
+  gethostbyname_tm[Arg0, Arg1, Arg2, Out] :- inet:gethostbyname_tm[Arg0, Arg1, Arg2, Out].
+
+  gethostname[Out] :- inet:gethostname[Out].
+
+  gethostname[Arg0, Out] :- inet:gethostname[Arg0, Out].
+
+  getif[Out] :- inet:getif[Out].
+
+  getif[Arg0, Out] :- inet:getif[Arg0, Out].
+
+  getifaddrs[Out] :- inet:getifaddrs[Out].
+
+  getifaddrs[Arg0, Out] :- inet:getifaddrs[Arg0, Out].
+
+  getiflist[Out] :- inet:getiflist[Out].
+
+  getiflist[Arg0, Out] :- inet:getiflist[Arg0, Out].
+
+  getll[Arg0, Out] :- inet:getll[Arg0, Out].
+
+  getopts[Arg0, Arg1, Out] :- inet:getopts[Arg0, Arg1, Out].
+
+  getservbyname[Arg0, Arg1, Out] :- inet:getservbyname[Arg0, Arg1, Out].
+
+  getservbyport[Arg0, Arg1, Out] :- inet:getservbyport[Arg0, Arg1, Out].
+
+  getstat[Arg0, Out] :- inet:getstat[Arg0, Out].
+
+  getstat[Arg0, Arg1, Out] :- inet:getstat[Arg0, Arg1, Out].
+
+  i[Out] :- inet:i[Out].
+
+  i[Arg0, Out] :- inet:i[Arg0, Out].
+
+  i[Arg0, Arg1, Out] :- inet:i[Arg0, Arg1, Out].
+
+  ifget[Arg0, Arg1, Out] :- inet:ifget[Arg0, Arg1, Out].
+
+  ifget[Arg0, Arg1, Arg2, Out] :- inet:ifget[Arg0, Arg1, Arg2, Out].
+
+  ifset[Arg0, Arg1, Out] :- inet:ifset[Arg0, Arg1, Out].
+
+  ifset[Arg0, Arg1, Arg2, Out] :- inet:ifset[Arg0, Arg1, Arg2, Out].
+
+  inet_backend[Out] :- inet:inet_backend[Out].
+
+  info[Arg0, Out] :- inet:info[Arg0, Out].
+
+  ip[Arg0, Out] :- inet:ip[Arg0, Out].
+
+  ipv4_mapped_ipv6_address[Arg0, Out] :- inet:ipv4_mapped_ipv6_address[Arg0, Out].
+
+  is_ip_address[Arg0, Out] :- inet:is_ip_address[Arg0, Out].
+
+  is_ipv4_address[Arg0, Out] :- inet:is_ipv4_address[Arg0, Out].
+
+  is_ipv6_address[Arg0, Out] :- inet:is_ipv6_address[Arg0, Out].
+
+  listen_options[Arg0, Arg1, Out] :- inet:listen_options[Arg0, Arg1, Out].
+
+  lock_socket[Arg0, Arg1, Out] :- inet:lock_socket[Arg0, Arg1, Out].
+
+  monitor[Arg0, Out] :- inet:monitor[Arg0, Out].
+
+  ntoa[Arg0, Out] :- inet:ntoa[Arg0, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- inet:open[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  open_bind[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- inet:open_bind[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  options[Out] :- inet:options[Out].
+
+  parse_address[Arg0, Out] :- inet:parse_address[Arg0, Out].
+
+  parse_address[Arg0, Arg1, Out] :- inet:parse_address[Arg0, Arg1, Out].
+
+  parse_ipv4_address[Arg0, Out] :- inet:parse_ipv4_address[Arg0, Out].
+
+  parse_ipv4strict_address[Arg0, Out] :- inet:parse_ipv4strict_address[Arg0, Out].
+
+  parse_ipv6_address[Arg0, Out] :- inet:parse_ipv6_address[Arg0, Out].
+
+  parse_ipv6strict_address[Arg0, Out] :- inet:parse_ipv6strict_address[Arg0, Out].
+
+  parse_strict_address[Arg0, Out] :- inet:parse_strict_address[Arg0, Out].
+
+  parse_strict_address[Arg0, Arg1, Out] :- inet:parse_strict_address[Arg0, Arg1, Out].
+
+  peername[Arg0, Out] :- inet:peername[Arg0, Out].
+
+  peernames[Arg0, Out] :- inet:peernames[Arg0, Out].
+
+  peernames[Arg0, Arg1, Out] :- inet:peernames[Arg0, Arg1, Out].
+
+  popf[Arg0, Out] :- inet:popf[Arg0, Out].
+
+  port[Arg0, Out] :- inet:port[Arg0, Out].
+
+  pushf[Arg0, Arg1, Arg2, Out] :- inet:pushf[Arg0, Arg1, Arg2, Out].
+
+  sctp_module[Arg0, Out] :- inet:sctp_module[Arg0, Out].
+
+  sctp_options[Arg0, Arg1, Out] :- inet:sctp_options[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Out] :- inet:send[Arg0, Arg1, Out].
+
+  setopts[Arg0, Arg1, Out] :- inet:setopts[Arg0, Arg1, Out].
+
+  setpeername[Arg0, Arg1, Out] :- inet:setpeername[Arg0, Arg1, Out].
+
+  setsockname[Arg0, Arg1, Out] :- inet:setsockname[Arg0, Arg1, Out].
+
+  socket_to_list[Arg0, Out] :- inet:socket_to_list[Arg0, Out].
+
+  sockname[Arg0, Out] :- inet:sockname[Arg0, Out].
+
+  socknames[Arg0, Out] :- inet:socknames[Arg0, Out].
+
+  socknames[Arg0, Arg1, Out] :- inet:socknames[Arg0, Arg1, Out].
+
+  start_timer[Arg0, Out] :- inet:start_timer[Arg0, Out].
+
+  stats[Out] :- inet:stats[Out].
+
+  stop_timer[Arg0, Out] :- inet:stop_timer[Arg0, Out].
+
+  tcp_close[Arg0, Out] :- inet:tcp_close[Arg0, Out].
+
+  tcp_controlling_process[Arg0, Arg1, Out] :- inet:tcp_controlling_process[Arg0, Arg1, Out].
+
+  tcp_module[Arg0, Out] :- inet:tcp_module[Arg0, Out].
+
+  tcp_module[Arg0, Arg1, Out] :- inet:tcp_module[Arg0, Arg1, Out].
+
+  timeout[Arg0, Out] :- inet:timeout[Arg0, Out].
+
+  timeout[Arg0, Arg1, Out] :- inet:timeout[Arg0, Arg1, Out].
+
+  translate_ip[Arg0, Arg1, Out] :- inet:translate_ip[Arg0, Arg1, Out].
+
+  udp_close[Arg0, Out] :- inet:udp_close[Arg0, Out].
+
+  udp_controlling_process[Arg0, Arg1, Out] :- inet:udp_controlling_process[Arg0, Arg1, Out].
+
+  udp_module[Arg0, Out] :- inet:udp_module[Arg0, Out].
+
+  udp_module[Arg0, Arg1, Out] :- inet:udp_module[Arg0, Arg1, Out].
+
+  udp_options[Arg0, Arg1, Out] :- inet:udp_options[Arg0, Arg1, Out].
+
+}.

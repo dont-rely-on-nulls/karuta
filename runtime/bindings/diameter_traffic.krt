@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_traffic] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_traffic, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    incr[_, _, _, _, _].
+    incr_error[_, _, _, _, _].
+    incr_rc[_, _, _, _, _].
+    init[_, _].
+    make_recvdata[_, _].
+    peer_down[_, _].
+    peer_up[_, _].
+    receive_message[_, _, _, _, _, _].
+    request[_, _].
+    request_info[_, _].
+    send[_, _].
+    send_request[_, _, _, _, _].
+  }.
+
+  incr[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_traffic:incr[Arg0, Arg1, Arg2, Arg3, Out].
+
+  incr_error[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_traffic:incr_error[Arg0, Arg1, Arg2, Arg3, Out].
+
+  incr_rc[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_traffic:incr_rc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  init[Arg0, Out] :- diameter_traffic:init[Arg0, Out].
+
+  make_recvdata[Arg0, Out] :- diameter_traffic:make_recvdata[Arg0, Out].
+
+  peer_down[Arg0, Out] :- diameter_traffic:peer_down[Arg0, Out].
+
+  peer_up[Arg0, Out] :- diameter_traffic:peer_up[Arg0, Out].
+
+  receive_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- diameter_traffic:receive_message[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  request[Arg0, Out] :- diameter_traffic:request[Arg0, Out].
+
+  request_info[Arg0, Out] :- diameter_traffic:request_info[Arg0, Out].
+
+  send[Arg0, Out] :- diameter_traffic:send[Arg0, Out].
+
+  send_request[Arg0, Arg1, Arg2, Arg3, Out] :- diameter_traffic:send_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

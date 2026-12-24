@@ -1,0 +1,96 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gen_tcp_socket] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gen_tcp_socket, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    accept[_, _, _].
+    callback_mode[_].
+    cancel_monitor[_, _].
+    close[_, _].
+    connect[_, _, _, _].
+    connect[_, _, _, _, _].
+    controlling_process[_, _, _].
+    fdopen[_, _, _].
+    getopts[_, _, _].
+    getstat[_, _, _].
+    handle_event[_, _, _, _, _].
+    info[_, _].
+    init[_, _].
+    listen[_, _, _].
+    monitor[_, _].
+    peername[_, _].
+    recv[_, _, _, _].
+    send[_, _, _].
+    sendfile[_, _, _, _, _].
+    setopts[_, _, _].
+    shutdown[_, _, _].
+    socket_setopts[_, _, _].
+    socket_to_list[_, _].
+    sockname[_, _].
+    socknames[_, _].
+    terminate[_, _, _, _].
+    unrecv[_, _, _].
+    which_packet_type[_, _].
+    which_sockets[_].
+  }.
+
+  accept[Arg0, Arg1, Out] :- gen_tcp_socket:accept[Arg0, Arg1, Out].
+
+  callback_mode[Out] :- gen_tcp_socket:callback_mode[Out].
+
+  cancel_monitor[Arg0, Out] :- gen_tcp_socket:cancel_monitor[Arg0, Out].
+
+  close[Arg0, Out] :- gen_tcp_socket:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- gen_tcp_socket:connect[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- gen_tcp_socket:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  controlling_process[Arg0, Arg1, Out] :- gen_tcp_socket:controlling_process[Arg0, Arg1, Out].
+
+  fdopen[Arg0, Arg1, Out] :- gen_tcp_socket:fdopen[Arg0, Arg1, Out].
+
+  getopts[Arg0, Arg1, Out] :- gen_tcp_socket:getopts[Arg0, Arg1, Out].
+
+  getstat[Arg0, Arg1, Out] :- gen_tcp_socket:getstat[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Arg2, Arg3, Out] :- gen_tcp_socket:handle_event[Arg0, Arg1, Arg2, Arg3, Out].
+
+  info[Arg0, Out] :- gen_tcp_socket:info[Arg0, Out].
+
+  init[Arg0, Out] :- gen_tcp_socket:init[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- gen_tcp_socket:listen[Arg0, Arg1, Out].
+
+  monitor[Arg0, Out] :- gen_tcp_socket:monitor[Arg0, Out].
+
+  peername[Arg0, Out] :- gen_tcp_socket:peername[Arg0, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- gen_tcp_socket:recv[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Out] :- gen_tcp_socket:send[Arg0, Arg1, Out].
+
+  sendfile[Arg0, Arg1, Arg2, Arg3, Out] :- gen_tcp_socket:sendfile[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setopts[Arg0, Arg1, Out] :- gen_tcp_socket:setopts[Arg0, Arg1, Out].
+
+  shutdown[Arg0, Arg1, Out] :- gen_tcp_socket:shutdown[Arg0, Arg1, Out].
+
+  socket_setopts[Arg0, Arg1, Out] :- gen_tcp_socket:socket_setopts[Arg0, Arg1, Out].
+
+  socket_to_list[Arg0, Out] :- gen_tcp_socket:socket_to_list[Arg0, Out].
+
+  sockname[Arg0, Out] :- gen_tcp_socket:sockname[Arg0, Out].
+
+  socknames[Arg0, Out] :- gen_tcp_socket:socknames[Arg0, Out].
+
+  terminate[Arg0, Arg1, Arg2, Out] :- gen_tcp_socket:terminate[Arg0, Arg1, Arg2, Out].
+
+  unrecv[Arg0, Arg1, Out] :- gen_tcp_socket:unrecv[Arg0, Arg1, Out].
+
+  which_packet_type[Arg0, Out] :- gen_tcp_socket:which_packet_type[Arg0, Out].
+
+  which_sockets[Out] :- gen_tcp_socket:which_sockets[Out].
+
+}.

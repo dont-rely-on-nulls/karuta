@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[http_util] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[http_util, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    connection_tokens[_, _].
+    convert_month[_, _].
+    convert_netscapecookie_date[_, _].
+    hexlist_to_integer[_, _].
+    html_encode[_, _].
+    integer_to_hexlist[_, _].
+    is_hostname[_, _].
+    maybe_add_brackets[_, _, _].
+    timeout[_, _, _].
+    timestamp[_].
+    to_lower[_, _].
+    to_upper[_, _].
+  }.
+
+  connection_tokens[Arg0, Out] :- http_util:connection_tokens[Arg0, Out].
+
+  convert_month[Arg0, Out] :- http_util:convert_month[Arg0, Out].
+
+  convert_netscapecookie_date[Arg0, Out] :- http_util:convert_netscapecookie_date[Arg0, Out].
+
+  hexlist_to_integer[Arg0, Out] :- http_util:hexlist_to_integer[Arg0, Out].
+
+  html_encode[Arg0, Out] :- http_util:html_encode[Arg0, Out].
+
+  integer_to_hexlist[Arg0, Out] :- http_util:integer_to_hexlist[Arg0, Out].
+
+  is_hostname[Arg0, Out] :- http_util:is_hostname[Arg0, Out].
+
+  maybe_add_brackets[Arg0, Arg1, Out] :- http_util:maybe_add_brackets[Arg0, Arg1, Out].
+
+  timeout[Arg0, Arg1, Out] :- http_util:timeout[Arg0, Arg1, Out].
+
+  timestamp[Out] :- http_util:timestamp[Out].
+
+  to_lower[Arg0, Out] :- http_util:to_lower[Arg0, Out].
+
+  to_upper[Arg0, Out] :- http_util:to_upper[Arg0, Out].
+
+}.

@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_iplt] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_iplt, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    check_incremental_plt[_, _, _, _].
+    from_file[_, _].
+    get_default_iplt_filename[_].
+    included_modules[_, _].
+    is_iplt[_, _].
+    merge_warnings[_, _, _, _].
+    plt_and_info_from_file[_, _].
+    pp_mod[_, _].
+    pp_non_returning[_].
+    to_file[_, _, _, _, _].
+    to_file_custom_vsn[_, _, _, _, _, _, _].
+  }.
+
+  check_incremental_plt[Arg0, Arg1, Arg2, Out] :- dialyzer_iplt:check_incremental_plt[Arg0, Arg1, Arg2, Out].
+
+  from_file[Arg0, Out] :- dialyzer_iplt:from_file[Arg0, Out].
+
+  get_default_iplt_filename[Out] :- dialyzer_iplt:get_default_iplt_filename[Out].
+
+  included_modules[Arg0, Out] :- dialyzer_iplt:included_modules[Arg0, Out].
+
+  is_iplt[Arg0, Out] :- dialyzer_iplt:is_iplt[Arg0, Out].
+
+  merge_warnings[Arg0, Arg1, Arg2, Out] :- dialyzer_iplt:merge_warnings[Arg0, Arg1, Arg2, Out].
+
+  plt_and_info_from_file[Arg0, Out] :- dialyzer_iplt:plt_and_info_from_file[Arg0, Out].
+
+  pp_mod[Arg0, Out] :- dialyzer_iplt:pp_mod[Arg0, Out].
+
+  pp_non_returning[Out] :- dialyzer_iplt:pp_non_returning[Out].
+
+  to_file[Arg0, Arg1, Arg2, Arg3, Out] :- dialyzer_iplt:to_file[Arg0, Arg1, Arg2, Arg3, Out].
+
+  to_file_custom_vsn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- dialyzer_iplt:to_file_custom_vsn[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+}.

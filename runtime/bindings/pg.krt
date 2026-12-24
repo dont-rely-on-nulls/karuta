@@ -1,0 +1,87 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[pg] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[pg, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    demonitor[_, _].
+    demonitor[_, _, _].
+    get_local_members[_, _].
+    get_local_members[_, _, _].
+    get_members[_, _].
+    get_members[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    join[_, _, _].
+    join[_, _, _, _].
+    leave[_, _, _].
+    leave[_, _, _, _].
+    monitor[_, _].
+    monitor[_, _, _].
+    monitor_scope[_].
+    monitor_scope[_, _].
+    start[_, _].
+    start_link[_].
+    start_link[_, _].
+    terminate[_, _, _].
+    which_groups[_].
+    which_groups[_, _].
+    which_local_groups[_].
+    which_local_groups[_, _].
+  }.
+
+  demonitor[Arg0, Out] :- pg:demonitor[Arg0, Out].
+
+  demonitor[Arg0, Arg1, Out] :- pg:demonitor[Arg0, Arg1, Out].
+
+  get_local_members[Arg0, Out] :- pg:get_local_members[Arg0, Out].
+
+  get_local_members[Arg0, Arg1, Out] :- pg:get_local_members[Arg0, Arg1, Out].
+
+  get_members[Arg0, Out] :- pg:get_members[Arg0, Out].
+
+  get_members[Arg0, Arg1, Out] :- pg:get_members[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- pg:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- pg:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- pg:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- pg:init[Arg0, Out].
+
+  join[Arg0, Arg1, Out] :- pg:join[Arg0, Arg1, Out].
+
+  join[Arg0, Arg1, Arg2, Out] :- pg:join[Arg0, Arg1, Arg2, Out].
+
+  leave[Arg0, Arg1, Out] :- pg:leave[Arg0, Arg1, Out].
+
+  leave[Arg0, Arg1, Arg2, Out] :- pg:leave[Arg0, Arg1, Arg2, Out].
+
+  monitor[Arg0, Out] :- pg:monitor[Arg0, Out].
+
+  monitor[Arg0, Arg1, Out] :- pg:monitor[Arg0, Arg1, Out].
+
+  monitor_scope[Out] :- pg:monitor_scope[Out].
+
+  monitor_scope[Arg0, Out] :- pg:monitor_scope[Arg0, Out].
+
+  start[Arg0, Out] :- pg:start[Arg0, Out].
+
+  start_link[Out] :- pg:start_link[Out].
+
+  start_link[Arg0, Out] :- pg:start_link[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- pg:terminate[Arg0, Arg1, Out].
+
+  which_groups[Out] :- pg:which_groups[Out].
+
+  which_groups[Arg0, Out] :- pg:which_groups[Arg0, Out].
+
+  which_local_groups[Out] :- pg:which_local_groups[Out].
+
+  which_local_groups[Arg0, Out] :- pg:which_local_groups[Arg0, Out].
+
+}.

@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[reltool_fgraph_win] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[reltool_fgraph_win, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/reltool-1.0.1/ebin"]] {
+    add_link[_, _, _].
+    add_node[_, _, _].
+    add_node[_, _, _, _].
+    change_node[_, _, _, _].
+    del_link[_, _, _].
+    del_node[_, _, _].
+    new[_, _, _].
+    set_dbl_click[_, _, _].
+    stop[_, _, _].
+  }.
+
+  add_link[Arg0, Arg1, Out] :- reltool_fgraph_win:add_link[Arg0, Arg1, Out].
+
+  add_node[Arg0, Arg1, Out] :- reltool_fgraph_win:add_node[Arg0, Arg1, Out].
+
+  add_node[Arg0, Arg1, Arg2, Out] :- reltool_fgraph_win:add_node[Arg0, Arg1, Arg2, Out].
+
+  change_node[Arg0, Arg1, Arg2, Out] :- reltool_fgraph_win:change_node[Arg0, Arg1, Arg2, Out].
+
+  del_link[Arg0, Arg1, Out] :- reltool_fgraph_win:del_link[Arg0, Arg1, Out].
+
+  del_node[Arg0, Arg1, Out] :- reltool_fgraph_win:del_node[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Out] :- reltool_fgraph_win:new[Arg0, Arg1, Out].
+
+  set_dbl_click[Arg0, Arg1, Out] :- reltool_fgraph_win:set_dbl_click[Arg0, Arg1, Out].
+
+  stop[Arg0, Arg1, Out] :- reltool_fgraph_win:stop[Arg0, Arg1, Out].
+
+}.

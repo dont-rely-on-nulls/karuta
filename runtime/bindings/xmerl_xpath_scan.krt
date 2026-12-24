@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_xpath_scan] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_xpath_scan, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    scan_number[_, _].
+    tokens[_, _].
+  }.
+
+  scan_number[Arg0, Out] :- xmerl_xpath_scan:scan_number[Arg0, Out].
+
+  tokens[Arg0, Out] :- xmerl_xpath_scan:tokens[Arg0, Out].
+
+}.

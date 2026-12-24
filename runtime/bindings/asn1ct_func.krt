@@ -1,0 +1,42 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1ct_func] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1ct_func, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    call[_, _, _, _].
+    call_gen[_, _, _, _].
+    call_gen[_, _, _, _, _].
+    generate[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    init[_, _].
+    is_used[_, _].
+    need[_, _].
+    start_link[_].
+    terminate[_, _, _].
+  }.
+
+  call[Arg0, Arg1, Arg2, Out] :- asn1ct_func:call[Arg0, Arg1, Arg2, Out].
+
+  call_gen[Arg0, Arg1, Arg2, Out] :- asn1ct_func:call_gen[Arg0, Arg1, Arg2, Out].
+
+  call_gen[Arg0, Arg1, Arg2, Arg3, Out] :- asn1ct_func:call_gen[Arg0, Arg1, Arg2, Arg3, Out].
+
+  generate[Arg0, Out] :- asn1ct_func:generate[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- asn1ct_func:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- asn1ct_func:handle_cast[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- asn1ct_func:init[Arg0, Out].
+
+  is_used[Arg0, Out] :- asn1ct_func:is_used[Arg0, Out].
+
+  need[Arg0, Out] :- asn1ct_func:need[Arg0, Out].
+
+  start_link[Out] :- asn1ct_func:start_link[Out].
+
+  terminate[Arg0, Arg1, Out] :- asn1ct_func:terminate[Arg0, Arg1, Out].
+
+}.

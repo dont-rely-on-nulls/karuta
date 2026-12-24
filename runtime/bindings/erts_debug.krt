@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erts_debug] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erts_debug, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    alloc_blocks_size[_, _].
+    breakpoint[_, _, _].
+    copy_shared[_, _].
+    copy_shared[_, _, _].
+    df[_, _].
+    df[_, _, _].
+    df[_, _, _, _].
+    dirty[_, _, _, _].
+    dirty_cpu[_, _, _].
+    dirty_io[_, _, _].
+    dis_to_file[_, _, _].
+    disassemble[_, _].
+    dist_ext_to_term[_, _, _].
+    flat_size[_, _].
+    get_internal_state[_, _].
+    ic[_, _].
+    instructions[_].
+    interpreter_size[_].
+    lc_graph[_].
+    lc_graph_merge[_, _, _].
+    lc_graph_to_dot[_, _, _].
+    lcnt_clear[_].
+    lcnt_collect[_].
+    lcnt_control[_, _].
+    lcnt_control[_, _, _].
+    map_info[_, _].
+    same[_, _, _].
+    set_internal_state[_, _, _].
+    size[_, _].
+    size_shared[_, _].
+  }.
+
+  alloc_blocks_size[Arg0, Out] :- erts_debug:alloc_blocks_size[Arg0, Out].
+
+  breakpoint[Arg0, Arg1, Out] :- erts_debug:breakpoint[Arg0, Arg1, Out].
+
+  copy_shared[Arg0, Out] :- erts_debug:copy_shared[Arg0, Out].
+
+  copy_shared[Arg0, Arg1, Out] :- erts_debug:copy_shared[Arg0, Arg1, Out].
+
+  df[Arg0, Out] :- erts_debug:df[Arg0, Out].
+
+  df[Arg0, Arg1, Out] :- erts_debug:df[Arg0, Arg1, Out].
+
+  df[Arg0, Arg1, Arg2, Out] :- erts_debug:df[Arg0, Arg1, Arg2, Out].
+
+  dirty[Arg0, Arg1, Arg2, Out] :- erts_debug:dirty[Arg0, Arg1, Arg2, Out].
+
+  dirty_cpu[Arg0, Arg1, Out] :- erts_debug:dirty_cpu[Arg0, Arg1, Out].
+
+  dirty_io[Arg0, Arg1, Out] :- erts_debug:dirty_io[Arg0, Arg1, Out].
+
+  dis_to_file[Arg0, Arg1, Out] :- erts_debug:dis_to_file[Arg0, Arg1, Out].
+
+  disassemble[Arg0, Out] :- erts_debug:disassemble[Arg0, Out].
+
+  dist_ext_to_term[Arg0, Arg1, Out] :- erts_debug:dist_ext_to_term[Arg0, Arg1, Out].
+
+  flat_size[Arg0, Out] :- erts_debug:flat_size[Arg0, Out].
+
+  get_internal_state[Arg0, Out] :- erts_debug:get_internal_state[Arg0, Out].
+
+  ic[Arg0, Out] :- erts_debug:ic[Arg0, Out].
+
+  instructions[Out] :- erts_debug:instructions[Out].
+
+  interpreter_size[Out] :- erts_debug:interpreter_size[Out].
+
+  lc_graph[Out] :- erts_debug:lc_graph[Out].
+
+  lc_graph_merge[Arg0, Arg1, Out] :- erts_debug:lc_graph_merge[Arg0, Arg1, Out].
+
+  lc_graph_to_dot[Arg0, Arg1, Out] :- erts_debug:lc_graph_to_dot[Arg0, Arg1, Out].
+
+  lcnt_clear[Out] :- erts_debug:lcnt_clear[Out].
+
+  lcnt_collect[Out] :- erts_debug:lcnt_collect[Out].
+
+  lcnt_control[Arg0, Out] :- erts_debug:lcnt_control[Arg0, Out].
+
+  lcnt_control[Arg0, Arg1, Out] :- erts_debug:lcnt_control[Arg0, Arg1, Out].
+
+  map_info[Arg0, Out] :- erts_debug:map_info[Arg0, Out].
+
+  same[Arg0, Arg1, Out] :- erts_debug:same[Arg0, Arg1, Out].
+
+  set_internal_state[Arg0, Arg1, Out] :- erts_debug:set_internal_state[Arg0, Arg1, Out].
+
+  size[Arg0, Out] :- erts_debug:size[Arg0, Out].
+
+  size_shared[Arg0, Out] :- erts_debug:size_shared[Arg0, Out].
+
+}.

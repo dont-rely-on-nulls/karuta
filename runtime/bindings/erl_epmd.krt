@@ -1,0 +1,69 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_epmd] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_epmd, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    address_please[_, _, _, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    listen_port_please[_, _, _].
+    names[_].
+    names[_, _].
+    open[_].
+    open[_, _].
+    open[_, _, _].
+    port_please[_, _, _].
+    port_please[_, _, _, _].
+    register_node[_, _, _].
+    register_node[_, _, _, _].
+    start[_].
+    start_link[_].
+    stop[_].
+    terminate[_, _, _].
+  }.
+
+  address_please[Arg0, Arg1, Arg2, Out] :- erl_epmd:address_please[Arg0, Arg1, Arg2, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- erl_epmd:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- erl_epmd:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- erl_epmd:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- erl_epmd:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- erl_epmd:init[Arg0, Out].
+
+  listen_port_please[Arg0, Arg1, Out] :- erl_epmd:listen_port_please[Arg0, Arg1, Out].
+
+  names[Out] :- erl_epmd:names[Out].
+
+  names[Arg0, Out] :- erl_epmd:names[Arg0, Out].
+
+  open[Out] :- erl_epmd:open[Out].
+
+  open[Arg0, Out] :- erl_epmd:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- erl_epmd:open[Arg0, Arg1, Out].
+
+  port_please[Arg0, Arg1, Out] :- erl_epmd:port_please[Arg0, Arg1, Out].
+
+  port_please[Arg0, Arg1, Arg2, Out] :- erl_epmd:port_please[Arg0, Arg1, Arg2, Out].
+
+  register_node[Arg0, Arg1, Out] :- erl_epmd:register_node[Arg0, Arg1, Out].
+
+  register_node[Arg0, Arg1, Arg2, Out] :- erl_epmd:register_node[Arg0, Arg1, Arg2, Out].
+
+  start[Out] :- erl_epmd:start[Out].
+
+  start_link[Out] :- erl_epmd:start_link[Out].
+
+  stop[Out] :- erl_epmd:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- erl_epmd:terminate[Arg0, Arg1, Out].
+
+}.

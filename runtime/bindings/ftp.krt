@@ -1,0 +1,135 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ftp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ftp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ftp-1.2.3/ebin"]] {
+    account[_, _, _].
+    append[_, _, _].
+    append[_, _, _, _].
+    append_bin[_, _, _, _].
+    append_chunk[_, _, _].
+    append_chunk_end[_, _].
+    append_chunk_start[_, _, _].
+    cd[_, _, _].
+    close[_, _].
+    delete[_, _, _].
+    formaterror[_, _].
+    info[_, _].
+    latest_ctrl_response[_, _].
+    lcd[_, _, _].
+    lpwd[_, _].
+    ls[_, _].
+    ls[_, _, _].
+    mkdir[_, _, _].
+    nlist[_, _].
+    nlist[_, _, _].
+    open[_, _].
+    open[_, _, _].
+    pwd[_, _].
+    quote[_, _, _].
+    recv[_, _, _].
+    recv[_, _, _, _].
+    recv_bin[_, _, _].
+    recv_chunk[_, _].
+    recv_chunk_start[_, _, _].
+    rename[_, _, _, _].
+    rmdir[_, _, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    send_bin[_, _, _, _].
+    send_chunk[_, _, _].
+    send_chunk_end[_, _].
+    send_chunk_start[_, _, _].
+    start[_].
+    stop[_].
+    type[_, _, _].
+    user[_, _, _, _].
+    user[_, _, _, _, _].
+  }.
+
+  account[Arg0, Arg1, Out] :- ftp:account[Arg0, Arg1, Out].
+
+  append[Arg0, Arg1, Out] :- ftp:append[Arg0, Arg1, Out].
+
+  append[Arg0, Arg1, Arg2, Out] :- ftp:append[Arg0, Arg1, Arg2, Out].
+
+  append_bin[Arg0, Arg1, Arg2, Out] :- ftp:append_bin[Arg0, Arg1, Arg2, Out].
+
+  append_chunk[Arg0, Arg1, Out] :- ftp:append_chunk[Arg0, Arg1, Out].
+
+  append_chunk_end[Arg0, Out] :- ftp:append_chunk_end[Arg0, Out].
+
+  append_chunk_start[Arg0, Arg1, Out] :- ftp:append_chunk_start[Arg0, Arg1, Out].
+
+  cd[Arg0, Arg1, Out] :- ftp:cd[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- ftp:close[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- ftp:delete[Arg0, Arg1, Out].
+
+  formaterror[Arg0, Out] :- ftp:formaterror[Arg0, Out].
+
+  info[Arg0, Out] :- ftp:info[Arg0, Out].
+
+  latest_ctrl_response[Arg0, Out] :- ftp:latest_ctrl_response[Arg0, Out].
+
+  lcd[Arg0, Arg1, Out] :- ftp:lcd[Arg0, Arg1, Out].
+
+  lpwd[Arg0, Out] :- ftp:lpwd[Arg0, Out].
+
+  ls[Arg0, Out] :- ftp:ls[Arg0, Out].
+
+  ls[Arg0, Arg1, Out] :- ftp:ls[Arg0, Arg1, Out].
+
+  mkdir[Arg0, Arg1, Out] :- ftp:mkdir[Arg0, Arg1, Out].
+
+  nlist[Arg0, Out] :- ftp:nlist[Arg0, Out].
+
+  nlist[Arg0, Arg1, Out] :- ftp:nlist[Arg0, Arg1, Out].
+
+  open[Arg0, Out] :- ftp:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- ftp:open[Arg0, Arg1, Out].
+
+  pwd[Arg0, Out] :- ftp:pwd[Arg0, Out].
+
+  quote[Arg0, Arg1, Out] :- ftp:quote[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Out] :- ftp:recv[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- ftp:recv[Arg0, Arg1, Arg2, Out].
+
+  recv_bin[Arg0, Arg1, Out] :- ftp:recv_bin[Arg0, Arg1, Out].
+
+  recv_chunk[Arg0, Out] :- ftp:recv_chunk[Arg0, Out].
+
+  recv_chunk_start[Arg0, Arg1, Out] :- ftp:recv_chunk_start[Arg0, Arg1, Out].
+
+  rename[Arg0, Arg1, Arg2, Out] :- ftp:rename[Arg0, Arg1, Arg2, Out].
+
+  rmdir[Arg0, Arg1, Out] :- ftp:rmdir[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Out] :- ftp:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- ftp:send[Arg0, Arg1, Arg2, Out].
+
+  send_bin[Arg0, Arg1, Arg2, Out] :- ftp:send_bin[Arg0, Arg1, Arg2, Out].
+
+  send_chunk[Arg0, Arg1, Out] :- ftp:send_chunk[Arg0, Arg1, Out].
+
+  send_chunk_end[Arg0, Out] :- ftp:send_chunk_end[Arg0, Out].
+
+  send_chunk_start[Arg0, Arg1, Out] :- ftp:send_chunk_start[Arg0, Arg1, Out].
+
+  start[Out] :- ftp:start[Out].
+
+  stop[Out] :- ftp:stop[Out].
+
+  type[Arg0, Arg1, Out] :- ftp:type[Arg0, Arg1, Out].
+
+  user[Arg0, Arg1, Arg2, Out] :- ftp:user[Arg0, Arg1, Arg2, Out].
+
+  user[Arg0, Arg1, Arg2, Arg3, Out] :- ftp:user[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

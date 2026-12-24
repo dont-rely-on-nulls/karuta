@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[atomics] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[atomics, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/erts-15.2.7.7/ebin"]] {
+    add[_, _, _, _].
+    add_get[_, _, _, _].
+    compare_exchange[_, _, _, _, _].
+    exchange[_, _, _, _].
+    get[_, _, _].
+    info[_, _].
+    new[_, _, _].
+    put[_, _, _, _].
+    sub[_, _, _, _].
+    sub_get[_, _, _, _].
+  }.
+
+  add[Arg0, Arg1, Arg2, Out] :- atomics:add[Arg0, Arg1, Arg2, Out].
+
+  add_get[Arg0, Arg1, Arg2, Out] :- atomics:add_get[Arg0, Arg1, Arg2, Out].
+
+  compare_exchange[Arg0, Arg1, Arg2, Arg3, Out] :- atomics:compare_exchange[Arg0, Arg1, Arg2, Arg3, Out].
+
+  exchange[Arg0, Arg1, Arg2, Out] :- atomics:exchange[Arg0, Arg1, Arg2, Out].
+
+  get[Arg0, Arg1, Out] :- atomics:get[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- atomics:info[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- atomics:new[Arg0, Arg1, Out].
+
+  put[Arg0, Arg1, Arg2, Out] :- atomics:put[Arg0, Arg1, Arg2, Out].
+
+  sub[Arg0, Arg1, Arg2, Out] :- atomics:sub[Arg0, Arg1, Arg2, Out].
+
+  sub_get[Arg0, Arg1, Arg2, Out] :- atomics:sub_get[Arg0, Arg1, Arg2, Out].
+
+}.

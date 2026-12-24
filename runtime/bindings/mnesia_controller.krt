@@ -1,0 +1,162 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_controller] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_controller, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    add_active_replica[_, _, _].
+    add_active_replica[_, _, _, _].
+    add_active_replica[_, _, _, _, _].
+    async_dump_log[_, _].
+    block_controller[_].
+    block_table[_, _].
+    call[_, _].
+    cast[_, _].
+    change_table_access_mode[_, _].
+    change_table_majority[_, _].
+    code_change[_, _, _, _].
+    connect_nodes[_, _].
+    connect_nodes[_, _, _].
+    connect_nodes2[_, _, _, _].
+    create_table[_, _].
+    del_active_replica[_, _, _].
+    dump_and_reply[_, _, _].
+    force_load_table[_, _].
+    get_cstructs[_].
+    get_disc_copy[_, _].
+    get_info[_, _].
+    get_network_copy[_, _, _, _].
+    get_remote_cstructs[_].
+    get_workers[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    i_have_tab[_, _, _].
+    info[_].
+    init[_, _].
+    load_and_reply[_, _, _].
+    master_nodes_updated[_, _, _].
+    merge_schema[_].
+    mnesia_down[_, _].
+    release_schema_commit_lock[_].
+    schedule_late_disc_load[_, _, _].
+    send_and_reply[_, _, _].
+    snapshot_dcd[_, _].
+    start[_].
+    start_remote_sender[_, _, _, _, _, _].
+    sync_and_block_table_whereabouts[_, _, _, _, _].
+    sync_del_table_copy_whereabouts[_, _, _].
+    sync_dump_log[_, _].
+    terminate[_, _, _].
+    unannounce_add_table_copy[_, _, _].
+    unblock_controller[_].
+    unblock_table[_, _].
+    update[_, _].
+    wait_for_schema_commit_lock[_].
+    wait_for_tables[_, _, _].
+    wait_for_tables_init[_, _, _].
+  }.
+
+  add_active_replica[Arg0, Arg1, Out] :- mnesia_controller:add_active_replica[Arg0, Arg1, Out].
+
+  add_active_replica[Arg0, Arg1, Arg2, Out] :- mnesia_controller:add_active_replica[Arg0, Arg1, Arg2, Out].
+
+  add_active_replica[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_controller:add_active_replica[Arg0, Arg1, Arg2, Arg3, Out].
+
+  async_dump_log[Arg0, Out] :- mnesia_controller:async_dump_log[Arg0, Out].
+
+  block_controller[Out] :- mnesia_controller:block_controller[Out].
+
+  block_table[Arg0, Out] :- mnesia_controller:block_table[Arg0, Out].
+
+  call[Arg0, Out] :- mnesia_controller:call[Arg0, Out].
+
+  cast[Arg0, Out] :- mnesia_controller:cast[Arg0, Out].
+
+  change_table_access_mode[Arg0, Out] :- mnesia_controller:change_table_access_mode[Arg0, Out].
+
+  change_table_majority[Arg0, Out] :- mnesia_controller:change_table_majority[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- mnesia_controller:code_change[Arg0, Arg1, Arg2, Out].
+
+  connect_nodes[Arg0, Out] :- mnesia_controller:connect_nodes[Arg0, Out].
+
+  connect_nodes[Arg0, Arg1, Out] :- mnesia_controller:connect_nodes[Arg0, Arg1, Out].
+
+  connect_nodes2[Arg0, Arg1, Arg2, Out] :- mnesia_controller:connect_nodes2[Arg0, Arg1, Arg2, Out].
+
+  create_table[Arg0, Out] :- mnesia_controller:create_table[Arg0, Out].
+
+  del_active_replica[Arg0, Arg1, Out] :- mnesia_controller:del_active_replica[Arg0, Arg1, Out].
+
+  dump_and_reply[Arg0, Arg1, Out] :- mnesia_controller:dump_and_reply[Arg0, Arg1, Out].
+
+  force_load_table[Arg0, Out] :- mnesia_controller:force_load_table[Arg0, Out].
+
+  get_cstructs[Out] :- mnesia_controller:get_cstructs[Out].
+
+  get_disc_copy[Arg0, Out] :- mnesia_controller:get_disc_copy[Arg0, Out].
+
+  get_info[Arg0, Out] :- mnesia_controller:get_info[Arg0, Out].
+
+  get_network_copy[Arg0, Arg1, Arg2, Out] :- mnesia_controller:get_network_copy[Arg0, Arg1, Arg2, Out].
+
+  get_remote_cstructs[Out] :- mnesia_controller:get_remote_cstructs[Out].
+
+  get_workers[Arg0, Out] :- mnesia_controller:get_workers[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- mnesia_controller:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- mnesia_controller:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- mnesia_controller:handle_info[Arg0, Arg1, Out].
+
+  i_have_tab[Arg0, Arg1, Out] :- mnesia_controller:i_have_tab[Arg0, Arg1, Out].
+
+  info[Out] :- mnesia_controller:info[Out].
+
+  init[Arg0, Out] :- mnesia_controller:init[Arg0, Out].
+
+  load_and_reply[Arg0, Arg1, Out] :- mnesia_controller:load_and_reply[Arg0, Arg1, Out].
+
+  master_nodes_updated[Arg0, Arg1, Out] :- mnesia_controller:master_nodes_updated[Arg0, Arg1, Out].
+
+  merge_schema[Out] :- mnesia_controller:merge_schema[Out].
+
+  mnesia_down[Arg0, Out] :- mnesia_controller:mnesia_down[Arg0, Out].
+
+  release_schema_commit_lock[Out] :- mnesia_controller:release_schema_commit_lock[Out].
+
+  schedule_late_disc_load[Arg0, Arg1, Out] :- mnesia_controller:schedule_late_disc_load[Arg0, Arg1, Out].
+
+  send_and_reply[Arg0, Arg1, Out] :- mnesia_controller:send_and_reply[Arg0, Arg1, Out].
+
+  snapshot_dcd[Arg0, Out] :- mnesia_controller:snapshot_dcd[Arg0, Out].
+
+  start[Out] :- mnesia_controller:start[Out].
+
+  start_remote_sender[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- mnesia_controller:start_remote_sender[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  sync_and_block_table_whereabouts[Arg0, Arg1, Arg2, Arg3, Out] :- mnesia_controller:sync_and_block_table_whereabouts[Arg0, Arg1, Arg2, Arg3, Out].
+
+  sync_del_table_copy_whereabouts[Arg0, Arg1, Out] :- mnesia_controller:sync_del_table_copy_whereabouts[Arg0, Arg1, Out].
+
+  sync_dump_log[Arg0, Out] :- mnesia_controller:sync_dump_log[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- mnesia_controller:terminate[Arg0, Arg1, Out].
+
+  unannounce_add_table_copy[Arg0, Arg1, Out] :- mnesia_controller:unannounce_add_table_copy[Arg0, Arg1, Out].
+
+  unblock_controller[Out] :- mnesia_controller:unblock_controller[Out].
+
+  unblock_table[Arg0, Out] :- mnesia_controller:unblock_table[Arg0, Out].
+
+  update[Arg0, Out] :- mnesia_controller:update[Arg0, Out].
+
+  wait_for_schema_commit_lock[Out] :- mnesia_controller:wait_for_schema_commit_lock[Out].
+
+  wait_for_tables[Arg0, Arg1, Out] :- mnesia_controller:wait_for_tables[Arg0, Arg1, Out].
+
+  wait_for_tables_init[Arg0, Arg1, Out] :- mnesia_controller:wait_for_tables_init[Arg0, Arg1, Out].
+
+}.

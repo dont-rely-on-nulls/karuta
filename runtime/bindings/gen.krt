@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gen] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gen, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    '@wait_response_recv_opt'[_, _, _, _].
+    call[_, _, _, _].
+    call[_, _, _, _, _].
+    check_response[_, _, _].
+    check_response[_, _, _, _].
+    debug_options[_, _, _].
+    format_status[_, _, _, _, _].
+    format_status_header[_, _, _].
+    get_parent[_].
+    get_proc_name[_, _].
+    hibernate_after[_, _].
+    init_it[_, _, _, _, _, _, _].
+    init_it[_, _, _, _, _, _, _, _].
+    name[_, _].
+    receive_response[_, _, _].
+    receive_response[_, _, _, _].
+    reply[_, _, _].
+    reqids_add[_, _, _, _].
+    reqids_new[_].
+    reqids_size[_, _].
+    reqids_to_list[_, _].
+    send_request[_, _, _, _].
+    send_request[_, _, _, _, _, _].
+    start[_, _, _, _, _, _].
+    start[_, _, _, _, _, _, _].
+    stop[_, _].
+    stop[_, _, _, _].
+    unregister_name[_, _].
+    wait_response[_, _, _].
+    wait_response[_, _, _, _].
+  }.
+
+  '@wait_response_recv_opt'[Arg0, Arg1, Arg2, Out] :- gen:'@wait_response_recv_opt'[Arg0, Arg1, Arg2, Out].
+
+  call[Arg0, Arg1, Arg2, Out] :- gen:call[Arg0, Arg1, Arg2, Out].
+
+  call[Arg0, Arg1, Arg2, Arg3, Out] :- gen:call[Arg0, Arg1, Arg2, Arg3, Out].
+
+  check_response[Arg0, Arg1, Out] :- gen:check_response[Arg0, Arg1, Out].
+
+  check_response[Arg0, Arg1, Arg2, Out] :- gen:check_response[Arg0, Arg1, Arg2, Out].
+
+  debug_options[Arg0, Arg1, Out] :- gen:debug_options[Arg0, Arg1, Out].
+
+  format_status[Arg0, Arg1, Arg2, Arg3, Out] :- gen:format_status[Arg0, Arg1, Arg2, Arg3, Out].
+
+  format_status_header[Arg0, Arg1, Out] :- gen:format_status_header[Arg0, Arg1, Out].
+
+  get_parent[Out] :- gen:get_parent[Out].
+
+  get_proc_name[Arg0, Out] :- gen:get_proc_name[Arg0, Out].
+
+  hibernate_after[Arg0, Out] :- gen:hibernate_after[Arg0, Out].
+
+  init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gen:init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- gen:init_it[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  name[Arg0, Out] :- gen:name[Arg0, Out].
+
+  receive_response[Arg0, Arg1, Out] :- gen:receive_response[Arg0, Arg1, Out].
+
+  receive_response[Arg0, Arg1, Arg2, Out] :- gen:receive_response[Arg0, Arg1, Arg2, Out].
+
+  reply[Arg0, Arg1, Out] :- gen:reply[Arg0, Arg1, Out].
+
+  reqids_add[Arg0, Arg1, Arg2, Out] :- gen:reqids_add[Arg0, Arg1, Arg2, Out].
+
+  reqids_new[Out] :- gen:reqids_new[Out].
+
+  reqids_size[Arg0, Out] :- gen:reqids_size[Arg0, Out].
+
+  reqids_to_list[Arg0, Out] :- gen:reqids_to_list[Arg0, Out].
+
+  send_request[Arg0, Arg1, Arg2, Out] :- gen:send_request[Arg0, Arg1, Arg2, Out].
+
+  send_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen:send_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen:start[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- gen:start[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  stop[Arg0, Out] :- gen:stop[Arg0, Out].
+
+  stop[Arg0, Arg1, Arg2, Out] :- gen:stop[Arg0, Arg1, Arg2, Out].
+
+  unregister_name[Arg0, Out] :- gen:unregister_name[Arg0, Out].
+
+  wait_response[Arg0, Arg1, Out] :- gen:wait_response[Arg0, Arg1, Out].
+
+  wait_response[Arg0, Arg1, Arg2, Out] :- gen:wait_response[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,90 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_telnet] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_telnet, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    close[_, _].
+    cmd[_, _, _].
+    cmd[_, _, _, _].
+    cmdf[_, _, _, _].
+    cmdf[_, _, _, _, _].
+    end_gen_log[_].
+    expect[_, _, _].
+    expect[_, _, _, _].
+    format_data[_, _, _].
+    get_data[_, _].
+    handle_msg[_, _, _].
+    init[_, _, _, _].
+    log[_, _, _, _].
+    log[_, _, _, _, _].
+    open[_, _].
+    open[_, _, _].
+    open[_, _, _, _].
+    open[_, _, _, _, _].
+    reconnect[_, _, _].
+    send[_, _, _].
+    send[_, _, _, _].
+    sendf[_, _, _, _].
+    sendf[_, _, _, _, _].
+    silent_teln_expect[_, _, _, _, _, _, _].
+    start_gen_log[_, _].
+    teln_receive_until_prompt[_, _, _, _].
+    terminate[_, _, _].
+  }.
+
+  close[Arg0, Out] :- ct_telnet:close[Arg0, Out].
+
+  cmd[Arg0, Arg1, Out] :- ct_telnet:cmd[Arg0, Arg1, Out].
+
+  cmd[Arg0, Arg1, Arg2, Out] :- ct_telnet:cmd[Arg0, Arg1, Arg2, Out].
+
+  cmdf[Arg0, Arg1, Arg2, Out] :- ct_telnet:cmdf[Arg0, Arg1, Arg2, Out].
+
+  cmdf[Arg0, Arg1, Arg2, Arg3, Out] :- ct_telnet:cmdf[Arg0, Arg1, Arg2, Arg3, Out].
+
+  end_gen_log[Out] :- ct_telnet:end_gen_log[Out].
+
+  expect[Arg0, Arg1, Out] :- ct_telnet:expect[Arg0, Arg1, Out].
+
+  expect[Arg0, Arg1, Arg2, Out] :- ct_telnet:expect[Arg0, Arg1, Arg2, Out].
+
+  format_data[Arg0, Arg1, Out] :- ct_telnet:format_data[Arg0, Arg1, Out].
+
+  get_data[Arg0, Out] :- ct_telnet:get_data[Arg0, Out].
+
+  handle_msg[Arg0, Arg1, Out] :- ct_telnet:handle_msg[Arg0, Arg1, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- ct_telnet:init[Arg0, Arg1, Arg2, Out].
+
+  log[Arg0, Arg1, Arg2, Out] :- ct_telnet:log[Arg0, Arg1, Arg2, Out].
+
+  log[Arg0, Arg1, Arg2, Arg3, Out] :- ct_telnet:log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  open[Arg0, Out] :- ct_telnet:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- ct_telnet:open[Arg0, Arg1, Out].
+
+  open[Arg0, Arg1, Arg2, Out] :- ct_telnet:open[Arg0, Arg1, Arg2, Out].
+
+  open[Arg0, Arg1, Arg2, Arg3, Out] :- ct_telnet:open[Arg0, Arg1, Arg2, Arg3, Out].
+
+  reconnect[Arg0, Arg1, Out] :- ct_telnet:reconnect[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Out] :- ct_telnet:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- ct_telnet:send[Arg0, Arg1, Arg2, Out].
+
+  sendf[Arg0, Arg1, Arg2, Out] :- ct_telnet:sendf[Arg0, Arg1, Arg2, Out].
+
+  sendf[Arg0, Arg1, Arg2, Arg3, Out] :- ct_telnet:sendf[Arg0, Arg1, Arg2, Arg3, Out].
+
+  silent_teln_expect[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- ct_telnet:silent_teln_expect[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  start_gen_log[Arg0, Out] :- ct_telnet:start_gen_log[Arg0, Out].
+
+  teln_receive_until_prompt[Arg0, Arg1, Arg2, Out] :- ct_telnet:teln_receive_until_prompt[Arg0, Arg1, Arg2, Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_telnet:terminate[Arg0, Arg1, Out].
+
+}.

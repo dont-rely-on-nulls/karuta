@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[asn1ct_partial_decode] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[asn1ct_partial_decode, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/asn1-5.3.4.2/ebin"]] {
+    format_error[_, _].
+    prepare[_, _, _].
+  }.
+
+  format_error[Arg0, Out] :- asn1ct_partial_decode:format_error[Arg0, Out].
+
+  prepare[Arg0, Arg1, Out] :- asn1ct_partial_decode:prepare[Arg0, Arg1, Out].
+
+}.

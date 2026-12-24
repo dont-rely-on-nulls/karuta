@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_ssa_ss] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_ssa_ss, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/compiler-8.6.1.4/ebin"]] {
+    add_var[_, _, _, _].
+    derive_from[_, _, _, _].
+    embed_in[_, _, _, _].
+    extract[_, _, _, _, _].
+    forward_status[_, _, _].
+    get_status[_, _, _].
+    initialize_in_args[_, _].
+    meet_in_args[_, _].
+    merge[_, _, _].
+    merge_in_args[_, _, _, _].
+    new[_].
+    new[_, _, _, _].
+    prune[_, _, _].
+    set_call_result[_, _, _, _, _].
+    set_status[_, _, _, _].
+    variables[_, _].
+  }.
+
+  add_var[Arg0, Arg1, Arg2, Out] :- beam_ssa_ss:add_var[Arg0, Arg1, Arg2, Out].
+
+  derive_from[Arg0, Arg1, Arg2, Out] :- beam_ssa_ss:derive_from[Arg0, Arg1, Arg2, Out].
+
+  embed_in[Arg0, Arg1, Arg2, Out] :- beam_ssa_ss:embed_in[Arg0, Arg1, Arg2, Out].
+
+  extract[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa_ss:extract[Arg0, Arg1, Arg2, Arg3, Out].
+
+  forward_status[Arg0, Arg1, Out] :- beam_ssa_ss:forward_status[Arg0, Arg1, Out].
+
+  get_status[Arg0, Arg1, Out] :- beam_ssa_ss:get_status[Arg0, Arg1, Out].
+
+  initialize_in_args[Arg0, Out] :- beam_ssa_ss:initialize_in_args[Arg0, Out].
+
+  meet_in_args[Arg0, Out] :- beam_ssa_ss:meet_in_args[Arg0, Out].
+
+  merge[Arg0, Arg1, Out] :- beam_ssa_ss:merge[Arg0, Arg1, Out].
+
+  merge_in_args[Arg0, Arg1, Arg2, Out] :- beam_ssa_ss:merge_in_args[Arg0, Arg1, Arg2, Out].
+
+  new[Out] :- beam_ssa_ss:new[Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- beam_ssa_ss:new[Arg0, Arg1, Arg2, Out].
+
+  prune[Arg0, Arg1, Out] :- beam_ssa_ss:prune[Arg0, Arg1, Out].
+
+  set_call_result[Arg0, Arg1, Arg2, Arg3, Out] :- beam_ssa_ss:set_call_result[Arg0, Arg1, Arg2, Arg3, Out].
+
+  set_status[Arg0, Arg1, Arg2, Out] :- beam_ssa_ss:set_status[Arg0, Arg1, Arg2, Out].
+
+  variables[Arg0, Out] :- beam_ssa_ss:variables[Arg0, Out].
+
+}.

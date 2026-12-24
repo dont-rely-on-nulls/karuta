@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_dict_scanner] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_dict_scanner, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    format_error[_, _].
+    is_name[_, _].
+    scan[_, _].
+  }.
+
+  format_error[Arg0, Out] :- diameter_dict_scanner:format_error[Arg0, Out].
+
+  is_name[Arg0, Out] :- diameter_dict_scanner:is_name[Arg0, Out].
+
+  scan[Arg0, Out] :- diameter_dict_scanner:scan[Arg0, Out].
+
+}.

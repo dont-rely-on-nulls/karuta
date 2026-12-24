@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[et_collector] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[et_collector, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/et-1.7.1/ebin"]] {
+    change_pattern[_, _, _].
+    clear_table[_, _].
+    code_change[_, _, _, _].
+    dict_delete[_, _, _].
+    dict_insert[_, _, _, _].
+    dict_lookup[_, _, _].
+    dict_match[_, _, _].
+    get_global_pid[_].
+    get_table_size[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    iterate[_, _, _, _].
+    iterate[_, _, _, _, _, _].
+    lookup[_, _, _].
+    make_key[_, _, _].
+    monitor_trace_port[_, _, _].
+    multicast[_, _, _].
+    report[_, _, _].
+    report_event[_, _, _, _, _, _].
+    report_event[_, _, _, _, _, _, _].
+    save_event_file[_, _, _, _].
+    start_link[_, _].
+    start_trace_client[_, _, _, _].
+    start_trace_port[_, _].
+    stop[_, _].
+    terminate[_, _, _].
+  }.
+
+  change_pattern[Arg0, Arg1, Out] :- et_collector:change_pattern[Arg0, Arg1, Out].
+
+  clear_table[Arg0, Out] :- et_collector:clear_table[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- et_collector:code_change[Arg0, Arg1, Arg2, Out].
+
+  dict_delete[Arg0, Arg1, Out] :- et_collector:dict_delete[Arg0, Arg1, Out].
+
+  dict_insert[Arg0, Arg1, Arg2, Out] :- et_collector:dict_insert[Arg0, Arg1, Arg2, Out].
+
+  dict_lookup[Arg0, Arg1, Out] :- et_collector:dict_lookup[Arg0, Arg1, Out].
+
+  dict_match[Arg0, Arg1, Out] :- et_collector:dict_match[Arg0, Arg1, Out].
+
+  get_global_pid[Out] :- et_collector:get_global_pid[Out].
+
+  get_table_size[Arg0, Out] :- et_collector:get_table_size[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- et_collector:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- et_collector:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- et_collector:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- et_collector:init[Arg0, Out].
+
+  iterate[Arg0, Arg1, Arg2, Out] :- et_collector:iterate[Arg0, Arg1, Arg2, Out].
+
+  iterate[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- et_collector:iterate[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  lookup[Arg0, Arg1, Out] :- et_collector:lookup[Arg0, Arg1, Out].
+
+  make_key[Arg0, Arg1, Out] :- et_collector:make_key[Arg0, Arg1, Out].
+
+  monitor_trace_port[Arg0, Arg1, Out] :- et_collector:monitor_trace_port[Arg0, Arg1, Out].
+
+  multicast[Arg0, Arg1, Out] :- et_collector:multicast[Arg0, Arg1, Out].
+
+  report[Arg0, Arg1, Out] :- et_collector:report[Arg0, Arg1, Out].
+
+  report_event[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- et_collector:report_event[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  report_event[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- et_collector:report_event[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  save_event_file[Arg0, Arg1, Arg2, Out] :- et_collector:save_event_file[Arg0, Arg1, Arg2, Out].
+
+  start_link[Arg0, Out] :- et_collector:start_link[Arg0, Out].
+
+  start_trace_client[Arg0, Arg1, Arg2, Out] :- et_collector:start_trace_client[Arg0, Arg1, Arg2, Out].
+
+  start_trace_port[Arg0, Out] :- et_collector:start_trace_port[Arg0, Out].
+
+  stop[Arg0, Out] :- et_collector:stop[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- et_collector:terminate[Arg0, Arg1, Out].
+
+}.

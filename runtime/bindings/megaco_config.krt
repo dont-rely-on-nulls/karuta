@@ -1,0 +1,126 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_config] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_config, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    autoconnect[_, _, _, _, _].
+    code_change[_, _, _, _].
+    conn_info[_, _, _].
+    connect[_, _, _, _, _].
+    connect_remote[_, _, _, _].
+    cre_pending_counter[_, _].
+    cre_pending_counter[_, _, _, _].
+    cre_reply_counter[_, _, _].
+    del_pending_counter[_, _].
+    del_pending_counter[_, _, _].
+    del_reply_counter[_, _, _].
+    disconnect[_, _].
+    disconnect_remote[_, _, _].
+    finish_connect[_, _, _, _, _].
+    get_pending_counter[_, _].
+    get_pending_counter[_, _, _].
+    get_reply_counter[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    incr_pending_counter[_, _].
+    incr_pending_counter[_, _, _].
+    incr_reply_counter[_, _, _].
+    incr_trans_id_counter[_, _].
+    incr_trans_id_counter[_, _, _].
+    init[_, _].
+    init_conn_data[_, _, _, _, _].
+    lookup_local_conn[_, _].
+    start_link[_].
+    start_user[_, _, _].
+    stop[_].
+    stop_user[_, _].
+    system_info[_, _].
+    terminate[_, _, _].
+    trans_sender_exit[_, _, _].
+    update_conn_info[_, _, _, _].
+    update_user_info[_, _, _, _].
+    user_info[_, _, _].
+    verify_val[_, _, _].
+  }.
+
+  autoconnect[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_config:autoconnect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- megaco_config:code_change[Arg0, Arg1, Arg2, Out].
+
+  conn_info[Arg0, Arg1, Out] :- megaco_config:conn_info[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_config:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connect_remote[Arg0, Arg1, Arg2, Out] :- megaco_config:connect_remote[Arg0, Arg1, Arg2, Out].
+
+  cre_pending_counter[Arg0, Out] :- megaco_config:cre_pending_counter[Arg0, Out].
+
+  cre_pending_counter[Arg0, Arg1, Arg2, Out] :- megaco_config:cre_pending_counter[Arg0, Arg1, Arg2, Out].
+
+  cre_reply_counter[Arg0, Arg1, Out] :- megaco_config:cre_reply_counter[Arg0, Arg1, Out].
+
+  del_pending_counter[Arg0, Out] :- megaco_config:del_pending_counter[Arg0, Out].
+
+  del_pending_counter[Arg0, Arg1, Out] :- megaco_config:del_pending_counter[Arg0, Arg1, Out].
+
+  del_reply_counter[Arg0, Arg1, Out] :- megaco_config:del_reply_counter[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Out] :- megaco_config:disconnect[Arg0, Out].
+
+  disconnect_remote[Arg0, Arg1, Out] :- megaco_config:disconnect_remote[Arg0, Arg1, Out].
+
+  finish_connect[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_config:finish_connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_pending_counter[Arg0, Out] :- megaco_config:get_pending_counter[Arg0, Out].
+
+  get_pending_counter[Arg0, Arg1, Out] :- megaco_config:get_pending_counter[Arg0, Arg1, Out].
+
+  get_reply_counter[Arg0, Arg1, Out] :- megaco_config:get_reply_counter[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- megaco_config:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- megaco_config:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- megaco_config:handle_info[Arg0, Arg1, Out].
+
+  incr_pending_counter[Arg0, Out] :- megaco_config:incr_pending_counter[Arg0, Out].
+
+  incr_pending_counter[Arg0, Arg1, Out] :- megaco_config:incr_pending_counter[Arg0, Arg1, Out].
+
+  incr_reply_counter[Arg0, Arg1, Out] :- megaco_config:incr_reply_counter[Arg0, Arg1, Out].
+
+  incr_trans_id_counter[Arg0, Out] :- megaco_config:incr_trans_id_counter[Arg0, Out].
+
+  incr_trans_id_counter[Arg0, Arg1, Out] :- megaco_config:incr_trans_id_counter[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- megaco_config:init[Arg0, Out].
+
+  init_conn_data[Arg0, Arg1, Arg2, Arg3, Out] :- megaco_config:init_conn_data[Arg0, Arg1, Arg2, Arg3, Out].
+
+  lookup_local_conn[Arg0, Out] :- megaco_config:lookup_local_conn[Arg0, Out].
+
+  start_link[Out] :- megaco_config:start_link[Out].
+
+  start_user[Arg0, Arg1, Out] :- megaco_config:start_user[Arg0, Arg1, Out].
+
+  stop[Out] :- megaco_config:stop[Out].
+
+  stop_user[Arg0, Out] :- megaco_config:stop_user[Arg0, Out].
+
+  system_info[Arg0, Out] :- megaco_config:system_info[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- megaco_config:terminate[Arg0, Arg1, Out].
+
+  trans_sender_exit[Arg0, Arg1, Out] :- megaco_config:trans_sender_exit[Arg0, Arg1, Out].
+
+  update_conn_info[Arg0, Arg1, Arg2, Out] :- megaco_config:update_conn_info[Arg0, Arg1, Arg2, Out].
+
+  update_user_info[Arg0, Arg1, Arg2, Out] :- megaco_config:update_user_info[Arg0, Arg1, Arg2, Out].
+
+  user_info[Arg0, Arg1, Out] :- megaco_config:user_info[Arg0, Arg1, Out].
+
+  verify_val[Arg0, Arg1, Out] :- megaco_config:verify_val[Arg0, Arg1, Out].
+
+}.

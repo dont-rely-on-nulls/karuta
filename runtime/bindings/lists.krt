@@ -1,0 +1,282 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[lists] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[lists, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    all[_, _, _].
+    any[_, _, _].
+    append[_, _].
+    append[_, _, _].
+    concat[_, _].
+    delete[_, _, _].
+    droplast[_, _].
+    dropwhile[_, _, _].
+    duplicate[_, _, _].
+    enumerate[_, _].
+    enumerate[_, _, _].
+    enumerate[_, _, _, _].
+    filter[_, _, _].
+    filtermap[_, _, _].
+    flatlength[_, _].
+    flatmap[_, _, _].
+    flatten[_, _].
+    flatten[_, _, _].
+    foldl[_, _, _, _].
+    foldr[_, _, _, _].
+    foreach[_, _, _].
+    join[_, _, _].
+    keydelete[_, _, _, _].
+    keyfind[_, _, _, _].
+    keymap[_, _, _, _].
+    keymember[_, _, _, _].
+    keymerge[_, _, _, _].
+    keyreplace[_, _, _, _, _].
+    keysearch[_, _, _, _].
+    keysort[_, _, _].
+    keystore[_, _, _, _, _].
+    keytake[_, _, _, _].
+    last[_, _].
+    map[_, _, _].
+    mapfoldl[_, _, _, _].
+    mapfoldr[_, _, _, _].
+    max[_, _].
+    member[_, _, _].
+    merge[_, _].
+    merge[_, _, _].
+    merge[_, _, _, _].
+    merge3[_, _, _, _].
+    min[_, _].
+    nth[_, _, _].
+    nthtail[_, _, _].
+    partition[_, _, _].
+    prefix[_, _, _].
+    reverse[_, _].
+    reverse[_, _, _].
+    rkeymerge[_, _, _, _].
+    rmerge[_, _, _].
+    rmerge[_, _, _, _].
+    rmerge3[_, _, _, _].
+    rukeymerge[_, _, _, _].
+    rumerge[_, _, _].
+    rumerge[_, _, _, _].
+    rumerge3[_, _, _, _].
+    search[_, _, _].
+    seq[_, _, _].
+    seq[_, _, _, _].
+    sort[_, _].
+    sort[_, _, _].
+    split[_, _, _].
+    splitwith[_, _, _].
+    sublist[_, _, _].
+    sublist[_, _, _, _].
+    subtract[_, _, _].
+    suffix[_, _, _].
+    sum[_, _].
+    takewhile[_, _, _].
+    ukeymerge[_, _, _, _].
+    ukeysort[_, _, _].
+    umerge[_, _].
+    umerge[_, _, _].
+    umerge[_, _, _, _].
+    umerge3[_, _, _, _].
+    uniq[_, _].
+    uniq[_, _, _].
+    unzip[_, _].
+    unzip3[_, _].
+    usort[_, _].
+    usort[_, _, _].
+    zf[_, _, _].
+    zip[_, _, _].
+    zip[_, _, _, _].
+    zip3[_, _, _, _].
+    zip3[_, _, _, _, _].
+    zipwith[_, _, _, _].
+    zipwith[_, _, _, _, _].
+    zipwith3[_, _, _, _, _].
+    zipwith3[_, _, _, _, _, _].
+  }.
+
+  all[Arg0, Arg1, Out] :- lists:all[Arg0, Arg1, Out].
+
+  any[Arg0, Arg1, Out] :- lists:any[Arg0, Arg1, Out].
+
+  append[Arg0, Out] :- lists:append[Arg0, Out].
+
+  append[Arg0, Arg1, Out] :- lists:append[Arg0, Arg1, Out].
+
+  concat[Arg0, Out] :- lists:concat[Arg0, Out].
+
+  delete[Arg0, Arg1, Out] :- lists:delete[Arg0, Arg1, Out].
+
+  droplast[Arg0, Out] :- lists:droplast[Arg0, Out].
+
+  dropwhile[Arg0, Arg1, Out] :- lists:dropwhile[Arg0, Arg1, Out].
+
+  duplicate[Arg0, Arg1, Out] :- lists:duplicate[Arg0, Arg1, Out].
+
+  enumerate[Arg0, Out] :- lists:enumerate[Arg0, Out].
+
+  enumerate[Arg0, Arg1, Out] :- lists:enumerate[Arg0, Arg1, Out].
+
+  enumerate[Arg0, Arg1, Arg2, Out] :- lists:enumerate[Arg0, Arg1, Arg2, Out].
+
+  filter[Arg0, Arg1, Out] :- lists:filter[Arg0, Arg1, Out].
+
+  filtermap[Arg0, Arg1, Out] :- lists:filtermap[Arg0, Arg1, Out].
+
+  flatlength[Arg0, Out] :- lists:flatlength[Arg0, Out].
+
+  flatmap[Arg0, Arg1, Out] :- lists:flatmap[Arg0, Arg1, Out].
+
+  flatten[Arg0, Out] :- lists:flatten[Arg0, Out].
+
+  flatten[Arg0, Arg1, Out] :- lists:flatten[Arg0, Arg1, Out].
+
+  foldl[Arg0, Arg1, Arg2, Out] :- lists:foldl[Arg0, Arg1, Arg2, Out].
+
+  foldr[Arg0, Arg1, Arg2, Out] :- lists:foldr[Arg0, Arg1, Arg2, Out].
+
+  foreach[Arg0, Arg1, Out] :- lists:foreach[Arg0, Arg1, Out].
+
+  join[Arg0, Arg1, Out] :- lists:join[Arg0, Arg1, Out].
+
+  keydelete[Arg0, Arg1, Arg2, Out] :- lists:keydelete[Arg0, Arg1, Arg2, Out].
+
+  keyfind[Arg0, Arg1, Arg2, Out] :- lists:keyfind[Arg0, Arg1, Arg2, Out].
+
+  keymap[Arg0, Arg1, Arg2, Out] :- lists:keymap[Arg0, Arg1, Arg2, Out].
+
+  keymember[Arg0, Arg1, Arg2, Out] :- lists:keymember[Arg0, Arg1, Arg2, Out].
+
+  keymerge[Arg0, Arg1, Arg2, Out] :- lists:keymerge[Arg0, Arg1, Arg2, Out].
+
+  keyreplace[Arg0, Arg1, Arg2, Arg3, Out] :- lists:keyreplace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  keysearch[Arg0, Arg1, Arg2, Out] :- lists:keysearch[Arg0, Arg1, Arg2, Out].
+
+  keysort[Arg0, Arg1, Out] :- lists:keysort[Arg0, Arg1, Out].
+
+  keystore[Arg0, Arg1, Arg2, Arg3, Out] :- lists:keystore[Arg0, Arg1, Arg2, Arg3, Out].
+
+  keytake[Arg0, Arg1, Arg2, Out] :- lists:keytake[Arg0, Arg1, Arg2, Out].
+
+  last[Arg0, Out] :- lists:last[Arg0, Out].
+
+  map[Arg0, Arg1, Out] :- lists:map[Arg0, Arg1, Out].
+
+  mapfoldl[Arg0, Arg1, Arg2, Out] :- lists:mapfoldl[Arg0, Arg1, Arg2, Out].
+
+  mapfoldr[Arg0, Arg1, Arg2, Out] :- lists:mapfoldr[Arg0, Arg1, Arg2, Out].
+
+  max[Arg0, Out] :- lists:max[Arg0, Out].
+
+  member[Arg0, Arg1, Out] :- lists:member[Arg0, Arg1, Out].
+
+  merge[Arg0, Out] :- lists:merge[Arg0, Out].
+
+  merge[Arg0, Arg1, Out] :- lists:merge[Arg0, Arg1, Out].
+
+  merge[Arg0, Arg1, Arg2, Out] :- lists:merge[Arg0, Arg1, Arg2, Out].
+
+  merge3[Arg0, Arg1, Arg2, Out] :- lists:merge3[Arg0, Arg1, Arg2, Out].
+
+  min[Arg0, Out] :- lists:min[Arg0, Out].
+
+  nth[Arg0, Arg1, Out] :- lists:nth[Arg0, Arg1, Out].
+
+  nthtail[Arg0, Arg1, Out] :- lists:nthtail[Arg0, Arg1, Out].
+
+  partition[Arg0, Arg1, Out] :- lists:partition[Arg0, Arg1, Out].
+
+  prefix[Arg0, Arg1, Out] :- lists:prefix[Arg0, Arg1, Out].
+
+  reverse[Arg0, Out] :- lists:reverse[Arg0, Out].
+
+  reverse[Arg0, Arg1, Out] :- lists:reverse[Arg0, Arg1, Out].
+
+  rkeymerge[Arg0, Arg1, Arg2, Out] :- lists:rkeymerge[Arg0, Arg1, Arg2, Out].
+
+  rmerge[Arg0, Arg1, Out] :- lists:rmerge[Arg0, Arg1, Out].
+
+  rmerge[Arg0, Arg1, Arg2, Out] :- lists:rmerge[Arg0, Arg1, Arg2, Out].
+
+  rmerge3[Arg0, Arg1, Arg2, Out] :- lists:rmerge3[Arg0, Arg1, Arg2, Out].
+
+  rukeymerge[Arg0, Arg1, Arg2, Out] :- lists:rukeymerge[Arg0, Arg1, Arg2, Out].
+
+  rumerge[Arg0, Arg1, Out] :- lists:rumerge[Arg0, Arg1, Out].
+
+  rumerge[Arg0, Arg1, Arg2, Out] :- lists:rumerge[Arg0, Arg1, Arg2, Out].
+
+  rumerge3[Arg0, Arg1, Arg2, Out] :- lists:rumerge3[Arg0, Arg1, Arg2, Out].
+
+  search[Arg0, Arg1, Out] :- lists:search[Arg0, Arg1, Out].
+
+  seq[Arg0, Arg1, Out] :- lists:seq[Arg0, Arg1, Out].
+
+  seq[Arg0, Arg1, Arg2, Out] :- lists:seq[Arg0, Arg1, Arg2, Out].
+
+  sort[Arg0, Out] :- lists:sort[Arg0, Out].
+
+  sort[Arg0, Arg1, Out] :- lists:sort[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Out] :- lists:split[Arg0, Arg1, Out].
+
+  splitwith[Arg0, Arg1, Out] :- lists:splitwith[Arg0, Arg1, Out].
+
+  sublist[Arg0, Arg1, Out] :- lists:sublist[Arg0, Arg1, Out].
+
+  sublist[Arg0, Arg1, Arg2, Out] :- lists:sublist[Arg0, Arg1, Arg2, Out].
+
+  subtract[Arg0, Arg1, Out] :- lists:subtract[Arg0, Arg1, Out].
+
+  suffix[Arg0, Arg1, Out] :- lists:suffix[Arg0, Arg1, Out].
+
+  sum[Arg0, Out] :- lists:sum[Arg0, Out].
+
+  takewhile[Arg0, Arg1, Out] :- lists:takewhile[Arg0, Arg1, Out].
+
+  ukeymerge[Arg0, Arg1, Arg2, Out] :- lists:ukeymerge[Arg0, Arg1, Arg2, Out].
+
+  ukeysort[Arg0, Arg1, Out] :- lists:ukeysort[Arg0, Arg1, Out].
+
+  umerge[Arg0, Out] :- lists:umerge[Arg0, Out].
+
+  umerge[Arg0, Arg1, Out] :- lists:umerge[Arg0, Arg1, Out].
+
+  umerge[Arg0, Arg1, Arg2, Out] :- lists:umerge[Arg0, Arg1, Arg2, Out].
+
+  umerge3[Arg0, Arg1, Arg2, Out] :- lists:umerge3[Arg0, Arg1, Arg2, Out].
+
+  uniq[Arg0, Out] :- lists:uniq[Arg0, Out].
+
+  uniq[Arg0, Arg1, Out] :- lists:uniq[Arg0, Arg1, Out].
+
+  unzip[Arg0, Out] :- lists:unzip[Arg0, Out].
+
+  unzip3[Arg0, Out] :- lists:unzip3[Arg0, Out].
+
+  usort[Arg0, Out] :- lists:usort[Arg0, Out].
+
+  usort[Arg0, Arg1, Out] :- lists:usort[Arg0, Arg1, Out].
+
+  zf[Arg0, Arg1, Out] :- lists:zf[Arg0, Arg1, Out].
+
+  zip[Arg0, Arg1, Out] :- lists:zip[Arg0, Arg1, Out].
+
+  zip[Arg0, Arg1, Arg2, Out] :- lists:zip[Arg0, Arg1, Arg2, Out].
+
+  zip3[Arg0, Arg1, Arg2, Out] :- lists:zip3[Arg0, Arg1, Arg2, Out].
+
+  zip3[Arg0, Arg1, Arg2, Arg3, Out] :- lists:zip3[Arg0, Arg1, Arg2, Arg3, Out].
+
+  zipwith[Arg0, Arg1, Arg2, Out] :- lists:zipwith[Arg0, Arg1, Arg2, Out].
+
+  zipwith[Arg0, Arg1, Arg2, Arg3, Out] :- lists:zipwith[Arg0, Arg1, Arg2, Arg3, Out].
+
+  zipwith3[Arg0, Arg1, Arg2, Arg3, Out] :- lists:zipwith3[Arg0, Arg1, Arg2, Arg3, Out].
+
+  zipwith3[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- lists:zipwith3[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+}.

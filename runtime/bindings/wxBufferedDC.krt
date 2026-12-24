@@ -1,0 +1,318 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxBufferedDC] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxBufferedDC, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    blit[_, _, _, _, _, _].
+    blit[_, _, _, _, _, _, _].
+    calcBoundingBox[_, _, _, _].
+    clear[_, _].
+    crossHair[_, _, _].
+    destroy[_, _].
+    destroyClippingRegion[_, _].
+    deviceToLogicalX[_, _, _].
+    deviceToLogicalXRel[_, _, _].
+    deviceToLogicalY[_, _, _].
+    deviceToLogicalYRel[_, _, _].
+    drawArc[_, _, _, _, _].
+    drawBitmap[_, _, _, _].
+    drawBitmap[_, _, _, _, _].
+    drawCheckMark[_, _, _].
+    drawCircle[_, _, _, _].
+    drawEllipse[_, _, _].
+    drawEllipse[_, _, _, _].
+    drawEllipticArc[_, _, _, _, _, _].
+    drawIcon[_, _, _, _].
+    drawLabel[_, _, _, _].
+    drawLabel[_, _, _, _, _].
+    drawLine[_, _, _, _].
+    drawLines[_, _, _].
+    drawLines[_, _, _, _].
+    drawPoint[_, _, _].
+    drawPolygon[_, _, _].
+    drawPolygon[_, _, _, _].
+    drawRectangle[_, _, _].
+    drawRectangle[_, _, _, _].
+    drawRotatedText[_, _, _, _, _].
+    drawRoundedRectangle[_, _, _, _].
+    drawRoundedRectangle[_, _, _, _, _].
+    drawText[_, _, _, _].
+    endDoc[_, _].
+    endPage[_, _].
+    floodFill[_, _, _, _].
+    floodFill[_, _, _, _, _].
+    getBackground[_, _].
+    getBackgroundMode[_, _].
+    getBrush[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getClippingBox[_, _].
+    getFont[_, _].
+    getLayoutDirection[_, _].
+    getLogicalFunction[_, _].
+    getMapMode[_, _].
+    getMultiLineTextExtent[_, _, _].
+    getMultiLineTextExtent[_, _, _, _].
+    getPPI[_, _].
+    getPartialTextExtents[_, _, _].
+    getPen[_, _].
+    getPixel[_, _, _].
+    getSize[_, _].
+    getSizeMM[_, _].
+    getTextBackground[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getTextForeground[_, _].
+    getUserScale[_, _].
+    gradientFillConcentric[_, _, _, _, _].
+    gradientFillConcentric[_, _, _, _, _, _].
+    gradientFillLinear[_, _, _, _, _].
+    gradientFillLinear[_, _, _, _, _, _].
+    init[_, _, _].
+    init[_, _, _, _].
+    init[_, _, _, _, _].
+    isOk[_, _].
+    logicalToDeviceX[_, _, _].
+    logicalToDeviceXRel[_, _, _].
+    logicalToDeviceY[_, _, _].
+    logicalToDeviceYRel[_, _, _].
+    maxX[_, _].
+    maxY[_, _].
+    minX[_, _].
+    minY[_, _].
+    new[_].
+    new[_, _].
+    new[_, _, _].
+    new[_, _, _, _].
+    parent_class[_, _].
+    resetBoundingBox[_, _].
+    selectObject[_, _, _].
+    selectObjectAsSource[_, _, _].
+    setAxisOrientation[_, _, _, _].
+    setBackground[_, _, _].
+    setBackgroundMode[_, _, _].
+    setBrush[_, _, _].
+    setClippingRegion[_, _, _].
+    setClippingRegion[_, _, _, _].
+    setDeviceOrigin[_, _, _, _].
+    setFont[_, _, _].
+    setLayoutDirection[_, _, _].
+    setLogicalFunction[_, _, _].
+    setMapMode[_, _, _].
+    setPalette[_, _, _].
+    setPen[_, _, _].
+    setTextBackground[_, _, _].
+    setTextForeground[_, _, _].
+    setUserScale[_, _, _, _].
+    startDoc[_, _, _].
+    startPage[_, _].
+  }.
+
+  blit[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxBufferedDC:blit[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  blit[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxBufferedDC:blit[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  calcBoundingBox[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:calcBoundingBox[Arg0, Arg1, Arg2, Out].
+
+  clear[Arg0, Out] :- wxBufferedDC:clear[Arg0, Out].
+
+  crossHair[Arg0, Arg1, Out] :- wxBufferedDC:crossHair[Arg0, Arg1, Out].
+
+  destroy[Arg0, Out] :- wxBufferedDC:destroy[Arg0, Out].
+
+  destroyClippingRegion[Arg0, Out] :- wxBufferedDC:destroyClippingRegion[Arg0, Out].
+
+  deviceToLogicalX[Arg0, Arg1, Out] :- wxBufferedDC:deviceToLogicalX[Arg0, Arg1, Out].
+
+  deviceToLogicalXRel[Arg0, Arg1, Out] :- wxBufferedDC:deviceToLogicalXRel[Arg0, Arg1, Out].
+
+  deviceToLogicalY[Arg0, Arg1, Out] :- wxBufferedDC:deviceToLogicalY[Arg0, Arg1, Out].
+
+  deviceToLogicalYRel[Arg0, Arg1, Out] :- wxBufferedDC:deviceToLogicalYRel[Arg0, Arg1, Out].
+
+  drawArc[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:drawArc[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawBitmap[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawBitmap[Arg0, Arg1, Arg2, Out].
+
+  drawBitmap[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:drawBitmap[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawCheckMark[Arg0, Arg1, Out] :- wxBufferedDC:drawCheckMark[Arg0, Arg1, Out].
+
+  drawCircle[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawCircle[Arg0, Arg1, Arg2, Out].
+
+  drawEllipse[Arg0, Arg1, Out] :- wxBufferedDC:drawEllipse[Arg0, Arg1, Out].
+
+  drawEllipse[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawEllipse[Arg0, Arg1, Arg2, Out].
+
+  drawEllipticArc[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxBufferedDC:drawEllipticArc[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  drawIcon[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawIcon[Arg0, Arg1, Arg2, Out].
+
+  drawLabel[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawLabel[Arg0, Arg1, Arg2, Out].
+
+  drawLabel[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:drawLabel[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawLine[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawLine[Arg0, Arg1, Arg2, Out].
+
+  drawLines[Arg0, Arg1, Out] :- wxBufferedDC:drawLines[Arg0, Arg1, Out].
+
+  drawLines[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawLines[Arg0, Arg1, Arg2, Out].
+
+  drawPoint[Arg0, Arg1, Out] :- wxBufferedDC:drawPoint[Arg0, Arg1, Out].
+
+  drawPolygon[Arg0, Arg1, Out] :- wxBufferedDC:drawPolygon[Arg0, Arg1, Out].
+
+  drawPolygon[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawPolygon[Arg0, Arg1, Arg2, Out].
+
+  drawRectangle[Arg0, Arg1, Out] :- wxBufferedDC:drawRectangle[Arg0, Arg1, Out].
+
+  drawRectangle[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawRectangle[Arg0, Arg1, Arg2, Out].
+
+  drawRotatedText[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:drawRotatedText[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawRoundedRectangle[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawRoundedRectangle[Arg0, Arg1, Arg2, Out].
+
+  drawRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:drawRoundedRectangle[Arg0, Arg1, Arg2, Arg3, Out].
+
+  drawText[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:drawText[Arg0, Arg1, Arg2, Out].
+
+  endDoc[Arg0, Out] :- wxBufferedDC:endDoc[Arg0, Out].
+
+  endPage[Arg0, Out] :- wxBufferedDC:endPage[Arg0, Out].
+
+  floodFill[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:floodFill[Arg0, Arg1, Arg2, Out].
+
+  floodFill[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:floodFill[Arg0, Arg1, Arg2, Arg3, Out].
+
+  getBackground[Arg0, Out] :- wxBufferedDC:getBackground[Arg0, Out].
+
+  getBackgroundMode[Arg0, Out] :- wxBufferedDC:getBackgroundMode[Arg0, Out].
+
+  getBrush[Arg0, Out] :- wxBufferedDC:getBrush[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxBufferedDC:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxBufferedDC:getCharWidth[Arg0, Out].
+
+  getClippingBox[Arg0, Out] :- wxBufferedDC:getClippingBox[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxBufferedDC:getFont[Arg0, Out].
+
+  getLayoutDirection[Arg0, Out] :- wxBufferedDC:getLayoutDirection[Arg0, Out].
+
+  getLogicalFunction[Arg0, Out] :- wxBufferedDC:getLogicalFunction[Arg0, Out].
+
+  getMapMode[Arg0, Out] :- wxBufferedDC:getMapMode[Arg0, Out].
+
+  getMultiLineTextExtent[Arg0, Arg1, Out] :- wxBufferedDC:getMultiLineTextExtent[Arg0, Arg1, Out].
+
+  getMultiLineTextExtent[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:getMultiLineTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getPPI[Arg0, Out] :- wxBufferedDC:getPPI[Arg0, Out].
+
+  getPartialTextExtents[Arg0, Arg1, Out] :- wxBufferedDC:getPartialTextExtents[Arg0, Arg1, Out].
+
+  getPen[Arg0, Out] :- wxBufferedDC:getPen[Arg0, Out].
+
+  getPixel[Arg0, Arg1, Out] :- wxBufferedDC:getPixel[Arg0, Arg1, Out].
+
+  getSize[Arg0, Out] :- wxBufferedDC:getSize[Arg0, Out].
+
+  getSizeMM[Arg0, Out] :- wxBufferedDC:getSizeMM[Arg0, Out].
+
+  getTextBackground[Arg0, Out] :- wxBufferedDC:getTextBackground[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxBufferedDC:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getTextForeground[Arg0, Out] :- wxBufferedDC:getTextForeground[Arg0, Out].
+
+  getUserScale[Arg0, Out] :- wxBufferedDC:getUserScale[Arg0, Out].
+
+  gradientFillConcentric[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:gradientFillConcentric[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gradientFillConcentric[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxBufferedDC:gradientFillConcentric[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  gradientFillLinear[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:gradientFillLinear[Arg0, Arg1, Arg2, Arg3, Out].
+
+  gradientFillLinear[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxBufferedDC:gradientFillLinear[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  init[Arg0, Arg1, Out] :- wxBufferedDC:init[Arg0, Arg1, Out].
+
+  init[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:init[Arg0, Arg1, Arg2, Out].
+
+  init[Arg0, Arg1, Arg2, Arg3, Out] :- wxBufferedDC:init[Arg0, Arg1, Arg2, Arg3, Out].
+
+  isOk[Arg0, Out] :- wxBufferedDC:isOk[Arg0, Out].
+
+  logicalToDeviceX[Arg0, Arg1, Out] :- wxBufferedDC:logicalToDeviceX[Arg0, Arg1, Out].
+
+  logicalToDeviceXRel[Arg0, Arg1, Out] :- wxBufferedDC:logicalToDeviceXRel[Arg0, Arg1, Out].
+
+  logicalToDeviceY[Arg0, Arg1, Out] :- wxBufferedDC:logicalToDeviceY[Arg0, Arg1, Out].
+
+  logicalToDeviceYRel[Arg0, Arg1, Out] :- wxBufferedDC:logicalToDeviceYRel[Arg0, Arg1, Out].
+
+  maxX[Arg0, Out] :- wxBufferedDC:maxX[Arg0, Out].
+
+  maxY[Arg0, Out] :- wxBufferedDC:maxY[Arg0, Out].
+
+  minX[Arg0, Out] :- wxBufferedDC:minX[Arg0, Out].
+
+  minY[Arg0, Out] :- wxBufferedDC:minY[Arg0, Out].
+
+  new[Out] :- wxBufferedDC:new[Out].
+
+  new[Arg0, Out] :- wxBufferedDC:new[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxBufferedDC:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:new[Arg0, Arg1, Arg2, Out].
+
+  parent_class[Arg0, Out] :- wxBufferedDC:parent_class[Arg0, Out].
+
+  resetBoundingBox[Arg0, Out] :- wxBufferedDC:resetBoundingBox[Arg0, Out].
+
+  selectObject[Arg0, Arg1, Out] :- wxBufferedDC:selectObject[Arg0, Arg1, Out].
+
+  selectObjectAsSource[Arg0, Arg1, Out] :- wxBufferedDC:selectObjectAsSource[Arg0, Arg1, Out].
+
+  setAxisOrientation[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:setAxisOrientation[Arg0, Arg1, Arg2, Out].
+
+  setBackground[Arg0, Arg1, Out] :- wxBufferedDC:setBackground[Arg0, Arg1, Out].
+
+  setBackgroundMode[Arg0, Arg1, Out] :- wxBufferedDC:setBackgroundMode[Arg0, Arg1, Out].
+
+  setBrush[Arg0, Arg1, Out] :- wxBufferedDC:setBrush[Arg0, Arg1, Out].
+
+  setClippingRegion[Arg0, Arg1, Out] :- wxBufferedDC:setClippingRegion[Arg0, Arg1, Out].
+
+  setClippingRegion[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:setClippingRegion[Arg0, Arg1, Arg2, Out].
+
+  setDeviceOrigin[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:setDeviceOrigin[Arg0, Arg1, Arg2, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxBufferedDC:setFont[Arg0, Arg1, Out].
+
+  setLayoutDirection[Arg0, Arg1, Out] :- wxBufferedDC:setLayoutDirection[Arg0, Arg1, Out].
+
+  setLogicalFunction[Arg0, Arg1, Out] :- wxBufferedDC:setLogicalFunction[Arg0, Arg1, Out].
+
+  setMapMode[Arg0, Arg1, Out] :- wxBufferedDC:setMapMode[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxBufferedDC:setPalette[Arg0, Arg1, Out].
+
+  setPen[Arg0, Arg1, Out] :- wxBufferedDC:setPen[Arg0, Arg1, Out].
+
+  setTextBackground[Arg0, Arg1, Out] :- wxBufferedDC:setTextBackground[Arg0, Arg1, Out].
+
+  setTextForeground[Arg0, Arg1, Out] :- wxBufferedDC:setTextForeground[Arg0, Arg1, Out].
+
+  setUserScale[Arg0, Arg1, Arg2, Out] :- wxBufferedDC:setUserScale[Arg0, Arg1, Arg2, Out].
+
+  startDoc[Arg0, Arg1, Out] :- wxBufferedDC:startDoc[Arg0, Arg1, Out].
+
+  startPage[Arg0, Out] :- wxBufferedDC:startPage[Arg0, Out].
+
+}.

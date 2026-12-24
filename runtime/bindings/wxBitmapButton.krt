@@ -1,0 +1,603 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxBitmapButton] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxBitmapButton, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    cacheBestSize[_, _, _].
+    canSetTransparent[_, _].
+    captureMouse[_, _].
+    center[_, _].
+    center[_, _, _].
+    centerOnParent[_, _].
+    centerOnParent[_, _, _].
+    centre[_, _].
+    centre[_, _, _].
+    centreOnParent[_, _].
+    centreOnParent[_, _, _].
+    clearBackground[_, _].
+    clientToScreen[_, _, _].
+    clientToScreen[_, _, _, _].
+    close[_, _].
+    close[_, _, _].
+    connect[_, _, _].
+    connect[_, _, _, _].
+    convertDialogToPixels[_, _, _].
+    convertPixelsToDialog[_, _, _].
+    create[_, _, _, _, _].
+    create[_, _, _, _, _, _].
+    destroy[_, _].
+    destroyChildren[_, _].
+    disable[_, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    dragAcceptFiles[_, _, _].
+    enable[_, _].
+    enable[_, _, _].
+    findWindow[_, _, _].
+    fit[_, _].
+    fitInside[_, _].
+    freeze[_, _].
+    getAcceleratorTable[_, _].
+    getBackgroundColour[_, _].
+    getBackgroundStyle[_, _].
+    getBestSize[_, _].
+    getBitmapDisabled[_, _].
+    getBitmapFocus[_, _].
+    getBitmapLabel[_, _].
+    getCaret[_, _].
+    getCharHeight[_, _].
+    getCharWidth[_, _].
+    getChildren[_, _].
+    getClientSize[_, _].
+    getContainingSizer[_, _].
+    getContentScaleFactor[_, _].
+    getCursor[_, _].
+    getDPI[_, _].
+    getDPIScaleFactor[_, _].
+    getDropTarget[_, _].
+    getExtraStyle[_, _].
+    getFont[_, _].
+    getForegroundColour[_, _].
+    getGrandParent[_, _].
+    getHandle[_, _].
+    getHelpText[_, _].
+    getId[_, _].
+    getLabel[_, _].
+    getMaxSize[_, _].
+    getMinSize[_, _].
+    getName[_, _].
+    getParent[_, _].
+    getPosition[_, _].
+    getRect[_, _].
+    getScreenPosition[_, _].
+    getScreenRect[_, _].
+    getScrollPos[_, _, _].
+    getScrollRange[_, _, _].
+    getScrollThumb[_, _, _].
+    getSize[_, _].
+    getSizer[_, _].
+    getTextExtent[_, _, _].
+    getTextExtent[_, _, _, _].
+    getThemeEnabled[_, _].
+    getToolTip[_, _].
+    getUpdateRegion[_, _].
+    getVirtualSize[_, _].
+    getWindowStyleFlag[_, _].
+    getWindowVariant[_, _].
+    hasCapture[_, _].
+    hasScrollbar[_, _, _].
+    hasTransparentBackground[_, _].
+    hide[_, _].
+    inheritAttributes[_, _].
+    initDialog[_, _].
+    invalidateBestSize[_, _].
+    isDoubleBuffered[_, _].
+    isEnabled[_, _].
+    isExposed[_, _, _].
+    isExposed[_, _, _, _].
+    isExposed[_, _, _, _, _, _].
+    isFrozen[_, _].
+    isRetained[_, _].
+    isShown[_, _].
+    isShownOnScreen[_, _].
+    isTopLevel[_, _].
+    layout[_, _].
+    lineDown[_, _].
+    lineUp[_, _].
+    lower[_, _].
+    move[_, _, _].
+    move[_, _, _, _].
+    move[_, _, _, _, _].
+    moveAfterInTabOrder[_, _, _].
+    moveBeforeInTabOrder[_, _, _].
+    navigate[_, _].
+    navigate[_, _, _].
+    new[_].
+    new[_, _, _, _].
+    new[_, _, _, _, _].
+    newCloseButton[_, _, _].
+    pageDown[_, _].
+    pageUp[_, _].
+    parent_class[_, _].
+    popupMenu[_, _, _].
+    popupMenu[_, _, _, _].
+    popupMenu[_, _, _, _, _].
+    raise[_, _].
+    refresh[_, _].
+    refresh[_, _, _].
+    refreshRect[_, _, _].
+    refreshRect[_, _, _, _].
+    releaseMouse[_, _].
+    removeChild[_, _, _].
+    reparent[_, _, _].
+    screenToClient[_, _].
+    screenToClient[_, _, _].
+    scrollLines[_, _, _].
+    scrollPages[_, _, _].
+    scrollWindow[_, _, _, _].
+    scrollWindow[_, _, _, _, _].
+    setAcceleratorTable[_, _, _].
+    setAutoLayout[_, _, _].
+    setBackgroundColour[_, _, _].
+    setBackgroundStyle[_, _, _].
+    setBitmapDisabled[_, _, _].
+    setBitmapFocus[_, _, _].
+    setBitmapLabel[_, _, _].
+    setCaret[_, _, _].
+    setClientSize[_, _, _].
+    setClientSize[_, _, _, _].
+    setContainingSizer[_, _, _].
+    setCursor[_, _, _].
+    setDefault[_, _].
+    setDoubleBuffered[_, _, _].
+    setDropTarget[_, _, _].
+    setExtraStyle[_, _, _].
+    setFocus[_, _].
+    setFocusFromKbd[_, _].
+    setFont[_, _, _].
+    setForegroundColour[_, _, _].
+    setHelpText[_, _, _].
+    setId[_, _, _].
+    setLabel[_, _, _].
+    setMaxSize[_, _, _].
+    setMinSize[_, _, _].
+    setName[_, _, _].
+    setOwnBackgroundColour[_, _, _].
+    setOwnFont[_, _, _].
+    setOwnForegroundColour[_, _, _].
+    setPalette[_, _, _].
+    setScrollPos[_, _, _, _].
+    setScrollPos[_, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _].
+    setScrollbar[_, _, _, _, _, _, _].
+    setSize[_, _, _].
+    setSize[_, _, _, _].
+    setSize[_, _, _, _, _, _].
+    setSize[_, _, _, _, _, _, _].
+    setSizeHints[_, _, _].
+    setSizeHints[_, _, _, _].
+    setSizeHints[_, _, _, _, _].
+    setSizer[_, _, _].
+    setSizer[_, _, _, _].
+    setSizerAndFit[_, _, _].
+    setSizerAndFit[_, _, _, _].
+    setThemeEnabled[_, _, _].
+    setToolTip[_, _, _].
+    setTransparent[_, _, _].
+    setVirtualSize[_, _, _].
+    setVirtualSize[_, _, _, _].
+    setWindowStyle[_, _, _].
+    setWindowStyleFlag[_, _, _].
+    setWindowVariant[_, _, _].
+    shouldInheritColours[_, _].
+    show[_, _].
+    show[_, _, _].
+    thaw[_, _].
+    transferDataFromWindow[_, _].
+    transferDataToWindow[_, _].
+    update[_, _].
+    updateWindowUI[_, _].
+    updateWindowUI[_, _, _].
+    validate[_, _].
+    warpPointer[_, _, _, _].
+  }.
+
+  cacheBestSize[Arg0, Arg1, Out] :- wxBitmapButton:cacheBestSize[Arg0, Arg1, Out].
+
+  canSetTransparent[Arg0, Out] :- wxBitmapButton:canSetTransparent[Arg0, Out].
+
+  captureMouse[Arg0, Out] :- wxBitmapButton:captureMouse[Arg0, Out].
+
+  center[Arg0, Out] :- wxBitmapButton:center[Arg0, Out].
+
+  center[Arg0, Arg1, Out] :- wxBitmapButton:center[Arg0, Arg1, Out].
+
+  centerOnParent[Arg0, Out] :- wxBitmapButton:centerOnParent[Arg0, Out].
+
+  centerOnParent[Arg0, Arg1, Out] :- wxBitmapButton:centerOnParent[Arg0, Arg1, Out].
+
+  centre[Arg0, Out] :- wxBitmapButton:centre[Arg0, Out].
+
+  centre[Arg0, Arg1, Out] :- wxBitmapButton:centre[Arg0, Arg1, Out].
+
+  centreOnParent[Arg0, Out] :- wxBitmapButton:centreOnParent[Arg0, Out].
+
+  centreOnParent[Arg0, Arg1, Out] :- wxBitmapButton:centreOnParent[Arg0, Arg1, Out].
+
+  clearBackground[Arg0, Out] :- wxBitmapButton:clearBackground[Arg0, Out].
+
+  clientToScreen[Arg0, Arg1, Out] :- wxBitmapButton:clientToScreen[Arg0, Arg1, Out].
+
+  clientToScreen[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:clientToScreen[Arg0, Arg1, Arg2, Out].
+
+  close[Arg0, Out] :- wxBitmapButton:close[Arg0, Out].
+
+  close[Arg0, Arg1, Out] :- wxBitmapButton:close[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Out] :- wxBitmapButton:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:connect[Arg0, Arg1, Arg2, Out].
+
+  convertDialogToPixels[Arg0, Arg1, Out] :- wxBitmapButton:convertDialogToPixels[Arg0, Arg1, Out].
+
+  convertPixelsToDialog[Arg0, Arg1, Out] :- wxBitmapButton:convertPixelsToDialog[Arg0, Arg1, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Out] :- wxBitmapButton:create[Arg0, Arg1, Arg2, Arg3, Out].
+
+  create[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxBitmapButton:create[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  destroy[Arg0, Out] :- wxBitmapButton:destroy[Arg0, Out].
+
+  destroyChildren[Arg0, Out] :- wxBitmapButton:destroyChildren[Arg0, Out].
+
+  disable[Arg0, Out] :- wxBitmapButton:disable[Arg0, Out].
+
+  disconnect[Arg0, Out] :- wxBitmapButton:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxBitmapButton:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:disconnect[Arg0, Arg1, Arg2, Out].
+
+  dragAcceptFiles[Arg0, Arg1, Out] :- wxBitmapButton:dragAcceptFiles[Arg0, Arg1, Out].
+
+  enable[Arg0, Out] :- wxBitmapButton:enable[Arg0, Out].
+
+  enable[Arg0, Arg1, Out] :- wxBitmapButton:enable[Arg0, Arg1, Out].
+
+  findWindow[Arg0, Arg1, Out] :- wxBitmapButton:findWindow[Arg0, Arg1, Out].
+
+  fit[Arg0, Out] :- wxBitmapButton:fit[Arg0, Out].
+
+  fitInside[Arg0, Out] :- wxBitmapButton:fitInside[Arg0, Out].
+
+  freeze[Arg0, Out] :- wxBitmapButton:freeze[Arg0, Out].
+
+  getAcceleratorTable[Arg0, Out] :- wxBitmapButton:getAcceleratorTable[Arg0, Out].
+
+  getBackgroundColour[Arg0, Out] :- wxBitmapButton:getBackgroundColour[Arg0, Out].
+
+  getBackgroundStyle[Arg0, Out] :- wxBitmapButton:getBackgroundStyle[Arg0, Out].
+
+  getBestSize[Arg0, Out] :- wxBitmapButton:getBestSize[Arg0, Out].
+
+  getBitmapDisabled[Arg0, Out] :- wxBitmapButton:getBitmapDisabled[Arg0, Out].
+
+  getBitmapFocus[Arg0, Out] :- wxBitmapButton:getBitmapFocus[Arg0, Out].
+
+  getBitmapLabel[Arg0, Out] :- wxBitmapButton:getBitmapLabel[Arg0, Out].
+
+  getCaret[Arg0, Out] :- wxBitmapButton:getCaret[Arg0, Out].
+
+  getCharHeight[Arg0, Out] :- wxBitmapButton:getCharHeight[Arg0, Out].
+
+  getCharWidth[Arg0, Out] :- wxBitmapButton:getCharWidth[Arg0, Out].
+
+  getChildren[Arg0, Out] :- wxBitmapButton:getChildren[Arg0, Out].
+
+  getClientSize[Arg0, Out] :- wxBitmapButton:getClientSize[Arg0, Out].
+
+  getContainingSizer[Arg0, Out] :- wxBitmapButton:getContainingSizer[Arg0, Out].
+
+  getContentScaleFactor[Arg0, Out] :- wxBitmapButton:getContentScaleFactor[Arg0, Out].
+
+  getCursor[Arg0, Out] :- wxBitmapButton:getCursor[Arg0, Out].
+
+  getDPI[Arg0, Out] :- wxBitmapButton:getDPI[Arg0, Out].
+
+  getDPIScaleFactor[Arg0, Out] :- wxBitmapButton:getDPIScaleFactor[Arg0, Out].
+
+  getDropTarget[Arg0, Out] :- wxBitmapButton:getDropTarget[Arg0, Out].
+
+  getExtraStyle[Arg0, Out] :- wxBitmapButton:getExtraStyle[Arg0, Out].
+
+  getFont[Arg0, Out] :- wxBitmapButton:getFont[Arg0, Out].
+
+  getForegroundColour[Arg0, Out] :- wxBitmapButton:getForegroundColour[Arg0, Out].
+
+  getGrandParent[Arg0, Out] :- wxBitmapButton:getGrandParent[Arg0, Out].
+
+  getHandle[Arg0, Out] :- wxBitmapButton:getHandle[Arg0, Out].
+
+  getHelpText[Arg0, Out] :- wxBitmapButton:getHelpText[Arg0, Out].
+
+  getId[Arg0, Out] :- wxBitmapButton:getId[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxBitmapButton:getLabel[Arg0, Out].
+
+  getMaxSize[Arg0, Out] :- wxBitmapButton:getMaxSize[Arg0, Out].
+
+  getMinSize[Arg0, Out] :- wxBitmapButton:getMinSize[Arg0, Out].
+
+  getName[Arg0, Out] :- wxBitmapButton:getName[Arg0, Out].
+
+  getParent[Arg0, Out] :- wxBitmapButton:getParent[Arg0, Out].
+
+  getPosition[Arg0, Out] :- wxBitmapButton:getPosition[Arg0, Out].
+
+  getRect[Arg0, Out] :- wxBitmapButton:getRect[Arg0, Out].
+
+  getScreenPosition[Arg0, Out] :- wxBitmapButton:getScreenPosition[Arg0, Out].
+
+  getScreenRect[Arg0, Out] :- wxBitmapButton:getScreenRect[Arg0, Out].
+
+  getScrollPos[Arg0, Arg1, Out] :- wxBitmapButton:getScrollPos[Arg0, Arg1, Out].
+
+  getScrollRange[Arg0, Arg1, Out] :- wxBitmapButton:getScrollRange[Arg0, Arg1, Out].
+
+  getScrollThumb[Arg0, Arg1, Out] :- wxBitmapButton:getScrollThumb[Arg0, Arg1, Out].
+
+  getSize[Arg0, Out] :- wxBitmapButton:getSize[Arg0, Out].
+
+  getSizer[Arg0, Out] :- wxBitmapButton:getSizer[Arg0, Out].
+
+  getTextExtent[Arg0, Arg1, Out] :- wxBitmapButton:getTextExtent[Arg0, Arg1, Out].
+
+  getTextExtent[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:getTextExtent[Arg0, Arg1, Arg2, Out].
+
+  getThemeEnabled[Arg0, Out] :- wxBitmapButton:getThemeEnabled[Arg0, Out].
+
+  getToolTip[Arg0, Out] :- wxBitmapButton:getToolTip[Arg0, Out].
+
+  getUpdateRegion[Arg0, Out] :- wxBitmapButton:getUpdateRegion[Arg0, Out].
+
+  getVirtualSize[Arg0, Out] :- wxBitmapButton:getVirtualSize[Arg0, Out].
+
+  getWindowStyleFlag[Arg0, Out] :- wxBitmapButton:getWindowStyleFlag[Arg0, Out].
+
+  getWindowVariant[Arg0, Out] :- wxBitmapButton:getWindowVariant[Arg0, Out].
+
+  hasCapture[Arg0, Out] :- wxBitmapButton:hasCapture[Arg0, Out].
+
+  hasScrollbar[Arg0, Arg1, Out] :- wxBitmapButton:hasScrollbar[Arg0, Arg1, Out].
+
+  hasTransparentBackground[Arg0, Out] :- wxBitmapButton:hasTransparentBackground[Arg0, Out].
+
+  hide[Arg0, Out] :- wxBitmapButton:hide[Arg0, Out].
+
+  inheritAttributes[Arg0, Out] :- wxBitmapButton:inheritAttributes[Arg0, Out].
+
+  initDialog[Arg0, Out] :- wxBitmapButton:initDialog[Arg0, Out].
+
+  invalidateBestSize[Arg0, Out] :- wxBitmapButton:invalidateBestSize[Arg0, Out].
+
+  isDoubleBuffered[Arg0, Out] :- wxBitmapButton:isDoubleBuffered[Arg0, Out].
+
+  isEnabled[Arg0, Out] :- wxBitmapButton:isEnabled[Arg0, Out].
+
+  isExposed[Arg0, Arg1, Out] :- wxBitmapButton:isExposed[Arg0, Arg1, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:isExposed[Arg0, Arg1, Arg2, Out].
+
+  isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxBitmapButton:isExposed[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  isFrozen[Arg0, Out] :- wxBitmapButton:isFrozen[Arg0, Out].
+
+  isRetained[Arg0, Out] :- wxBitmapButton:isRetained[Arg0, Out].
+
+  isShown[Arg0, Out] :- wxBitmapButton:isShown[Arg0, Out].
+
+  isShownOnScreen[Arg0, Out] :- wxBitmapButton:isShownOnScreen[Arg0, Out].
+
+  isTopLevel[Arg0, Out] :- wxBitmapButton:isTopLevel[Arg0, Out].
+
+  layout[Arg0, Out] :- wxBitmapButton:layout[Arg0, Out].
+
+  lineDown[Arg0, Out] :- wxBitmapButton:lineDown[Arg0, Out].
+
+  lineUp[Arg0, Out] :- wxBitmapButton:lineUp[Arg0, Out].
+
+  lower[Arg0, Out] :- wxBitmapButton:lower[Arg0, Out].
+
+  move[Arg0, Arg1, Out] :- wxBitmapButton:move[Arg0, Arg1, Out].
+
+  move[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:move[Arg0, Arg1, Arg2, Out].
+
+  move[Arg0, Arg1, Arg2, Arg3, Out] :- wxBitmapButton:move[Arg0, Arg1, Arg2, Arg3, Out].
+
+  moveAfterInTabOrder[Arg0, Arg1, Out] :- wxBitmapButton:moveAfterInTabOrder[Arg0, Arg1, Out].
+
+  moveBeforeInTabOrder[Arg0, Arg1, Out] :- wxBitmapButton:moveBeforeInTabOrder[Arg0, Arg1, Out].
+
+  navigate[Arg0, Out] :- wxBitmapButton:navigate[Arg0, Out].
+
+  navigate[Arg0, Arg1, Out] :- wxBitmapButton:navigate[Arg0, Arg1, Out].
+
+  new[Out] :- wxBitmapButton:new[Out].
+
+  new[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:new[Arg0, Arg1, Arg2, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Out] :- wxBitmapButton:new[Arg0, Arg1, Arg2, Arg3, Out].
+
+  newCloseButton[Arg0, Arg1, Out] :- wxBitmapButton:newCloseButton[Arg0, Arg1, Out].
+
+  pageDown[Arg0, Out] :- wxBitmapButton:pageDown[Arg0, Out].
+
+  pageUp[Arg0, Out] :- wxBitmapButton:pageUp[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxBitmapButton:parent_class[Arg0, Out].
+
+  popupMenu[Arg0, Arg1, Out] :- wxBitmapButton:popupMenu[Arg0, Arg1, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:popupMenu[Arg0, Arg1, Arg2, Out].
+
+  popupMenu[Arg0, Arg1, Arg2, Arg3, Out] :- wxBitmapButton:popupMenu[Arg0, Arg1, Arg2, Arg3, Out].
+
+  raise[Arg0, Out] :- wxBitmapButton:raise[Arg0, Out].
+
+  refresh[Arg0, Out] :- wxBitmapButton:refresh[Arg0, Out].
+
+  refresh[Arg0, Arg1, Out] :- wxBitmapButton:refresh[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Out] :- wxBitmapButton:refreshRect[Arg0, Arg1, Out].
+
+  refreshRect[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:refreshRect[Arg0, Arg1, Arg2, Out].
+
+  releaseMouse[Arg0, Out] :- wxBitmapButton:releaseMouse[Arg0, Out].
+
+  removeChild[Arg0, Arg1, Out] :- wxBitmapButton:removeChild[Arg0, Arg1, Out].
+
+  reparent[Arg0, Arg1, Out] :- wxBitmapButton:reparent[Arg0, Arg1, Out].
+
+  screenToClient[Arg0, Out] :- wxBitmapButton:screenToClient[Arg0, Out].
+
+  screenToClient[Arg0, Arg1, Out] :- wxBitmapButton:screenToClient[Arg0, Arg1, Out].
+
+  scrollLines[Arg0, Arg1, Out] :- wxBitmapButton:scrollLines[Arg0, Arg1, Out].
+
+  scrollPages[Arg0, Arg1, Out] :- wxBitmapButton:scrollPages[Arg0, Arg1, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:scrollWindow[Arg0, Arg1, Arg2, Out].
+
+  scrollWindow[Arg0, Arg1, Arg2, Arg3, Out] :- wxBitmapButton:scrollWindow[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setAcceleratorTable[Arg0, Arg1, Out] :- wxBitmapButton:setAcceleratorTable[Arg0, Arg1, Out].
+
+  setAutoLayout[Arg0, Arg1, Out] :- wxBitmapButton:setAutoLayout[Arg0, Arg1, Out].
+
+  setBackgroundColour[Arg0, Arg1, Out] :- wxBitmapButton:setBackgroundColour[Arg0, Arg1, Out].
+
+  setBackgroundStyle[Arg0, Arg1, Out] :- wxBitmapButton:setBackgroundStyle[Arg0, Arg1, Out].
+
+  setBitmapDisabled[Arg0, Arg1, Out] :- wxBitmapButton:setBitmapDisabled[Arg0, Arg1, Out].
+
+  setBitmapFocus[Arg0, Arg1, Out] :- wxBitmapButton:setBitmapFocus[Arg0, Arg1, Out].
+
+  setBitmapLabel[Arg0, Arg1, Out] :- wxBitmapButton:setBitmapLabel[Arg0, Arg1, Out].
+
+  setCaret[Arg0, Arg1, Out] :- wxBitmapButton:setCaret[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Out] :- wxBitmapButton:setClientSize[Arg0, Arg1, Out].
+
+  setClientSize[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:setClientSize[Arg0, Arg1, Arg2, Out].
+
+  setContainingSizer[Arg0, Arg1, Out] :- wxBitmapButton:setContainingSizer[Arg0, Arg1, Out].
+
+  setCursor[Arg0, Arg1, Out] :- wxBitmapButton:setCursor[Arg0, Arg1, Out].
+
+  setDefault[Arg0, Out] :- wxBitmapButton:setDefault[Arg0, Out].
+
+  setDoubleBuffered[Arg0, Arg1, Out] :- wxBitmapButton:setDoubleBuffered[Arg0, Arg1, Out].
+
+  setDropTarget[Arg0, Arg1, Out] :- wxBitmapButton:setDropTarget[Arg0, Arg1, Out].
+
+  setExtraStyle[Arg0, Arg1, Out] :- wxBitmapButton:setExtraStyle[Arg0, Arg1, Out].
+
+  setFocus[Arg0, Out] :- wxBitmapButton:setFocus[Arg0, Out].
+
+  setFocusFromKbd[Arg0, Out] :- wxBitmapButton:setFocusFromKbd[Arg0, Out].
+
+  setFont[Arg0, Arg1, Out] :- wxBitmapButton:setFont[Arg0, Arg1, Out].
+
+  setForegroundColour[Arg0, Arg1, Out] :- wxBitmapButton:setForegroundColour[Arg0, Arg1, Out].
+
+  setHelpText[Arg0, Arg1, Out] :- wxBitmapButton:setHelpText[Arg0, Arg1, Out].
+
+  setId[Arg0, Arg1, Out] :- wxBitmapButton:setId[Arg0, Arg1, Out].
+
+  setLabel[Arg0, Arg1, Out] :- wxBitmapButton:setLabel[Arg0, Arg1, Out].
+
+  setMaxSize[Arg0, Arg1, Out] :- wxBitmapButton:setMaxSize[Arg0, Arg1, Out].
+
+  setMinSize[Arg0, Arg1, Out] :- wxBitmapButton:setMinSize[Arg0, Arg1, Out].
+
+  setName[Arg0, Arg1, Out] :- wxBitmapButton:setName[Arg0, Arg1, Out].
+
+  setOwnBackgroundColour[Arg0, Arg1, Out] :- wxBitmapButton:setOwnBackgroundColour[Arg0, Arg1, Out].
+
+  setOwnFont[Arg0, Arg1, Out] :- wxBitmapButton:setOwnFont[Arg0, Arg1, Out].
+
+  setOwnForegroundColour[Arg0, Arg1, Out] :- wxBitmapButton:setOwnForegroundColour[Arg0, Arg1, Out].
+
+  setPalette[Arg0, Arg1, Out] :- wxBitmapButton:setPalette[Arg0, Arg1, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:setScrollPos[Arg0, Arg1, Arg2, Out].
+
+  setScrollPos[Arg0, Arg1, Arg2, Arg3, Out] :- wxBitmapButton:setScrollPos[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxBitmapButton:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxBitmapButton:setScrollbar[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSize[Arg0, Arg1, Out] :- wxBitmapButton:setSize[Arg0, Arg1, Out].
+
+  setSize[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:setSize[Arg0, Arg1, Arg2, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- wxBitmapButton:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxBitmapButton:setSize[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  setSizeHints[Arg0, Arg1, Out] :- wxBitmapButton:setSizeHints[Arg0, Arg1, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:setSizeHints[Arg0, Arg1, Arg2, Out].
+
+  setSizeHints[Arg0, Arg1, Arg2, Arg3, Out] :- wxBitmapButton:setSizeHints[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setSizer[Arg0, Arg1, Out] :- wxBitmapButton:setSizer[Arg0, Arg1, Out].
+
+  setSizer[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:setSizer[Arg0, Arg1, Arg2, Out].
+
+  setSizerAndFit[Arg0, Arg1, Out] :- wxBitmapButton:setSizerAndFit[Arg0, Arg1, Out].
+
+  setSizerAndFit[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:setSizerAndFit[Arg0, Arg1, Arg2, Out].
+
+  setThemeEnabled[Arg0, Arg1, Out] :- wxBitmapButton:setThemeEnabled[Arg0, Arg1, Out].
+
+  setToolTip[Arg0, Arg1, Out] :- wxBitmapButton:setToolTip[Arg0, Arg1, Out].
+
+  setTransparent[Arg0, Arg1, Out] :- wxBitmapButton:setTransparent[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Out] :- wxBitmapButton:setVirtualSize[Arg0, Arg1, Out].
+
+  setVirtualSize[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:setVirtualSize[Arg0, Arg1, Arg2, Out].
+
+  setWindowStyle[Arg0, Arg1, Out] :- wxBitmapButton:setWindowStyle[Arg0, Arg1, Out].
+
+  setWindowStyleFlag[Arg0, Arg1, Out] :- wxBitmapButton:setWindowStyleFlag[Arg0, Arg1, Out].
+
+  setWindowVariant[Arg0, Arg1, Out] :- wxBitmapButton:setWindowVariant[Arg0, Arg1, Out].
+
+  shouldInheritColours[Arg0, Out] :- wxBitmapButton:shouldInheritColours[Arg0, Out].
+
+  show[Arg0, Out] :- wxBitmapButton:show[Arg0, Out].
+
+  show[Arg0, Arg1, Out] :- wxBitmapButton:show[Arg0, Arg1, Out].
+
+  thaw[Arg0, Out] :- wxBitmapButton:thaw[Arg0, Out].
+
+  transferDataFromWindow[Arg0, Out] :- wxBitmapButton:transferDataFromWindow[Arg0, Out].
+
+  transferDataToWindow[Arg0, Out] :- wxBitmapButton:transferDataToWindow[Arg0, Out].
+
+  update[Arg0, Out] :- wxBitmapButton:update[Arg0, Out].
+
+  updateWindowUI[Arg0, Out] :- wxBitmapButton:updateWindowUI[Arg0, Out].
+
+  updateWindowUI[Arg0, Arg1, Out] :- wxBitmapButton:updateWindowUI[Arg0, Arg1, Out].
+
+  validate[Arg0, Out] :- wxBitmapButton:validate[Arg0, Out].
+
+  warpPointer[Arg0, Arg1, Arg2, Out] :- wxBitmapButton:warpPointer[Arg0, Arg1, Arg2, Out].
+
+}.

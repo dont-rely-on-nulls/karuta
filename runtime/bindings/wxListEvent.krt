@@ -1,0 +1,114 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxListEvent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxListEvent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    allow[_, _].
+    getCacheFrom[_, _].
+    getCacheTo[_, _].
+    getClientData[_, _].
+    getColumn[_, _].
+    getData[_, _].
+    getExtraLong[_, _].
+    getId[_, _].
+    getImage[_, _].
+    getIndex[_, _].
+    getInt[_, _].
+    getItem[_, _].
+    getKeyCode[_, _].
+    getLabel[_, _].
+    getMask[_, _].
+    getPoint[_, _].
+    getSelection[_, _].
+    getSkipped[_, _].
+    getString[_, _].
+    getText[_, _].
+    getTimestamp[_, _].
+    isAllowed[_, _].
+    isChecked[_, _].
+    isCommandEvent[_, _].
+    isEditCancelled[_, _].
+    isSelection[_, _].
+    parent_class[_, _].
+    resumePropagation[_, _, _].
+    setInt[_, _, _].
+    setString[_, _, _].
+    shouldPropagate[_, _].
+    skip[_, _].
+    skip[_, _, _].
+    stopPropagation[_, _].
+    veto[_, _].
+  }.
+
+  allow[Arg0, Out] :- wxListEvent:allow[Arg0, Out].
+
+  getCacheFrom[Arg0, Out] :- wxListEvent:getCacheFrom[Arg0, Out].
+
+  getCacheTo[Arg0, Out] :- wxListEvent:getCacheTo[Arg0, Out].
+
+  getClientData[Arg0, Out] :- wxListEvent:getClientData[Arg0, Out].
+
+  getColumn[Arg0, Out] :- wxListEvent:getColumn[Arg0, Out].
+
+  getData[Arg0, Out] :- wxListEvent:getData[Arg0, Out].
+
+  getExtraLong[Arg0, Out] :- wxListEvent:getExtraLong[Arg0, Out].
+
+  getId[Arg0, Out] :- wxListEvent:getId[Arg0, Out].
+
+  getImage[Arg0, Out] :- wxListEvent:getImage[Arg0, Out].
+
+  getIndex[Arg0, Out] :- wxListEvent:getIndex[Arg0, Out].
+
+  getInt[Arg0, Out] :- wxListEvent:getInt[Arg0, Out].
+
+  getItem[Arg0, Out] :- wxListEvent:getItem[Arg0, Out].
+
+  getKeyCode[Arg0, Out] :- wxListEvent:getKeyCode[Arg0, Out].
+
+  getLabel[Arg0, Out] :- wxListEvent:getLabel[Arg0, Out].
+
+  getMask[Arg0, Out] :- wxListEvent:getMask[Arg0, Out].
+
+  getPoint[Arg0, Out] :- wxListEvent:getPoint[Arg0, Out].
+
+  getSelection[Arg0, Out] :- wxListEvent:getSelection[Arg0, Out].
+
+  getSkipped[Arg0, Out] :- wxListEvent:getSkipped[Arg0, Out].
+
+  getString[Arg0, Out] :- wxListEvent:getString[Arg0, Out].
+
+  getText[Arg0, Out] :- wxListEvent:getText[Arg0, Out].
+
+  getTimestamp[Arg0, Out] :- wxListEvent:getTimestamp[Arg0, Out].
+
+  isAllowed[Arg0, Out] :- wxListEvent:isAllowed[Arg0, Out].
+
+  isChecked[Arg0, Out] :- wxListEvent:isChecked[Arg0, Out].
+
+  isCommandEvent[Arg0, Out] :- wxListEvent:isCommandEvent[Arg0, Out].
+
+  isEditCancelled[Arg0, Out] :- wxListEvent:isEditCancelled[Arg0, Out].
+
+  isSelection[Arg0, Out] :- wxListEvent:isSelection[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxListEvent:parent_class[Arg0, Out].
+
+  resumePropagation[Arg0, Arg1, Out] :- wxListEvent:resumePropagation[Arg0, Arg1, Out].
+
+  setInt[Arg0, Arg1, Out] :- wxListEvent:setInt[Arg0, Arg1, Out].
+
+  setString[Arg0, Arg1, Out] :- wxListEvent:setString[Arg0, Arg1, Out].
+
+  shouldPropagate[Arg0, Out] :- wxListEvent:shouldPropagate[Arg0, Out].
+
+  skip[Arg0, Out] :- wxListEvent:skip[Arg0, Out].
+
+  skip[Arg0, Arg1, Out] :- wxListEvent:skip[Arg0, Arg1, Out].
+
+  stopPropagation[Arg0, Out] :- wxListEvent:stopPropagation[Arg0, Out].
+
+  veto[Arg0, Out] :- wxListEvent:veto[Arg0, Out].
+
+}.

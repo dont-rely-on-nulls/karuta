@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[error_handler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[error_handler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    breakpoint[_, _, _, _].
+    raise_undef_exception[_, _, _, _].
+    stub_function[_, _, _, _].
+    undefined_function[_, _, _, _].
+    undefined_lambda[_, _, _, _].
+  }.
+
+  breakpoint[Arg0, Arg1, Arg2, Out] :- error_handler:breakpoint[Arg0, Arg1, Arg2, Out].
+
+  raise_undef_exception[Arg0, Arg1, Arg2, Out] :- error_handler:raise_undef_exception[Arg0, Arg1, Arg2, Out].
+
+  stub_function[Arg0, Arg1, Arg2, Out] :- error_handler:stub_function[Arg0, Arg1, Arg2, Out].
+
+  undefined_function[Arg0, Arg1, Arg2, Out] :- error_handler:undefined_function[Arg0, Arg1, Arg2, Out].
+
+  undefined_lambda[Arg0, Arg1, Arg2, Out] :- error_handler:undefined_lambda[Arg0, Arg1, Arg2, Out].
+
+}.

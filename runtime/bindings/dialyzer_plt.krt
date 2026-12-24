@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_plt] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_plt, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    all_modules[_, _].
+    contains_mfa[_, _, _].
+    delete[_, _].
+    delete_list[_, _, _].
+    delete_module[_, _, _].
+    get_all_callbacks[_, _].
+    get_all_contracts[_, _].
+    get_all_types[_, _].
+    get_exported_types[_, _].
+    get_module_types[_, _, _].
+    insert_callbacks[_, _, _].
+    insert_contract_list[_, _, _].
+    insert_exported_types[_, _, _].
+    insert_list[_, _, _].
+    insert_types[_, _, _].
+    is_contract[_, _, _].
+    lookup[_, _, _].
+    lookup_callbacks[_, _, _].
+    lookup_contract[_, _, _].
+    lookup_module[_, _, _].
+    merge_plts[_, _].
+    new[_].
+    plt_kind[_, _].
+  }.
+
+  all_modules[Arg0, Out] :- dialyzer_plt:all_modules[Arg0, Out].
+
+  contains_mfa[Arg0, Arg1, Out] :- dialyzer_plt:contains_mfa[Arg0, Arg1, Out].
+
+  delete[Arg0, Out] :- dialyzer_plt:delete[Arg0, Out].
+
+  delete_list[Arg0, Arg1, Out] :- dialyzer_plt:delete_list[Arg0, Arg1, Out].
+
+  delete_module[Arg0, Arg1, Out] :- dialyzer_plt:delete_module[Arg0, Arg1, Out].
+
+  get_all_callbacks[Arg0, Out] :- dialyzer_plt:get_all_callbacks[Arg0, Out].
+
+  get_all_contracts[Arg0, Out] :- dialyzer_plt:get_all_contracts[Arg0, Out].
+
+  get_all_types[Arg0, Out] :- dialyzer_plt:get_all_types[Arg0, Out].
+
+  get_exported_types[Arg0, Out] :- dialyzer_plt:get_exported_types[Arg0, Out].
+
+  get_module_types[Arg0, Arg1, Out] :- dialyzer_plt:get_module_types[Arg0, Arg1, Out].
+
+  insert_callbacks[Arg0, Arg1, Out] :- dialyzer_plt:insert_callbacks[Arg0, Arg1, Out].
+
+  insert_contract_list[Arg0, Arg1, Out] :- dialyzer_plt:insert_contract_list[Arg0, Arg1, Out].
+
+  insert_exported_types[Arg0, Arg1, Out] :- dialyzer_plt:insert_exported_types[Arg0, Arg1, Out].
+
+  insert_list[Arg0, Arg1, Out] :- dialyzer_plt:insert_list[Arg0, Arg1, Out].
+
+  insert_types[Arg0, Arg1, Out] :- dialyzer_plt:insert_types[Arg0, Arg1, Out].
+
+  is_contract[Arg0, Arg1, Out] :- dialyzer_plt:is_contract[Arg0, Arg1, Out].
+
+  lookup[Arg0, Arg1, Out] :- dialyzer_plt:lookup[Arg0, Arg1, Out].
+
+  lookup_callbacks[Arg0, Arg1, Out] :- dialyzer_plt:lookup_callbacks[Arg0, Arg1, Out].
+
+  lookup_contract[Arg0, Arg1, Out] :- dialyzer_plt:lookup_contract[Arg0, Arg1, Out].
+
+  lookup_module[Arg0, Arg1, Out] :- dialyzer_plt:lookup_module[Arg0, Arg1, Out].
+
+  merge_plts[Arg0, Out] :- dialyzer_plt:merge_plts[Arg0, Out].
+
+  new[Out] :- dialyzer_plt:new[Out].
+
+  plt_kind[Arg0, Out] :- dialyzer_plt:plt_kind[Arg0, Out].
+
+}.

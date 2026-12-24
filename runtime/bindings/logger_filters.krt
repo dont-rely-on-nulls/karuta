@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[logger_filters] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[logger_filters, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    domain[_, _, _].
+    level[_, _, _].
+    progress[_, _, _].
+    remote_gl[_, _, _].
+  }.
+
+  domain[Arg0, Arg1, Out] :- logger_filters:domain[Arg0, Arg1, Out].
+
+  level[Arg0, Arg1, Out] :- logger_filters:level[Arg0, Arg1, Out].
+
+  progress[Arg0, Arg1, Out] :- logger_filters:progress[Arg0, Arg1, Out].
+
+  remote_gl[Arg0, Arg1, Out] :- logger_filters:remote_gl[Arg0, Arg1, Out].
+
+}.

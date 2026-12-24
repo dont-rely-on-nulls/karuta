@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit_proc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit_proc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    child_test_[_].
+    get_output[_].
+    get_output_test[_].
+    group_leader_process[_, _].
+    io_error_test_[_].
+    start[_, _, _, _, _, _].
+    test[_].
+  }.
+
+  child_test_[Out] :- eunit_proc:child_test_[Out].
+
+  get_output[Out] :- eunit_proc:get_output[Out].
+
+  get_output_test[Out] :- eunit_proc:get_output_test[Out].
+
+  group_leader_process[Arg0, Out] :- eunit_proc:group_leader_process[Arg0, Out].
+
+  io_error_test_[Out] :- eunit_proc:io_error_test_[Out].
+
+  start[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- eunit_proc:start[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  test[Out] :- eunit_proc:test[Out].
+
+}.

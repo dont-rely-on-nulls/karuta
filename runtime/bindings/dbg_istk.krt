@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dbg_istk] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dbg_istk, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/debugger-5.5.0.1/ebin"]] {
+    backtrace[_, _, _].
+    bindings[_, _].
+    delayed_stacktrace[_].
+    delayed_stacktrace[_, _, _].
+    delayed_to_external[_].
+    from_external[_, _].
+    in_use_p[_, _, _].
+    init[_].
+    pop[_].
+    pop[_, _].
+    push[_, _, _, _].
+    stack_frame[_, _, _].
+    stack_level[_].
+  }.
+
+  backtrace[Arg0, Arg1, Out] :- dbg_istk:backtrace[Arg0, Arg1, Out].
+
+  bindings[Arg0, Out] :- dbg_istk:bindings[Arg0, Out].
+
+  delayed_stacktrace[Out] :- dbg_istk:delayed_stacktrace[Out].
+
+  delayed_stacktrace[Arg0, Arg1, Out] :- dbg_istk:delayed_stacktrace[Arg0, Arg1, Out].
+
+  delayed_to_external[Out] :- dbg_istk:delayed_to_external[Out].
+
+  from_external[Arg0, Out] :- dbg_istk:from_external[Arg0, Out].
+
+  in_use_p[Arg0, Arg1, Out] :- dbg_istk:in_use_p[Arg0, Arg1, Out].
+
+  init[Out] :- dbg_istk:init[Out].
+
+  pop[Out] :- dbg_istk:pop[Out].
+
+  pop[Arg0, Out] :- dbg_istk:pop[Arg0, Out].
+
+  push[Arg0, Arg1, Arg2, Out] :- dbg_istk:push[Arg0, Arg1, Arg2, Out].
+
+  stack_frame[Arg0, Arg1, Out] :- dbg_istk:stack_frame[Arg0, Arg1, Out].
+
+  stack_level[Out] :- dbg_istk:stack_level[Out].
+
+}.

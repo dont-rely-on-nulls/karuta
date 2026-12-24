@@ -1,0 +1,129 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erl_syntax_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erl_syntax_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/syntax_tools-3.2.2.2/ebin"]] {
+    analyze_application[_, _].
+    analyze_attribute[_, _].
+    analyze_export_attribute[_, _].
+    analyze_file_attribute[_, _].
+    analyze_form[_, _].
+    analyze_forms[_, _].
+    analyze_function[_, _].
+    analyze_function_name[_, _].
+    analyze_implicit_fun[_, _].
+    analyze_import_attribute[_, _].
+    analyze_module_attribute[_, _].
+    analyze_record_attribute[_, _].
+    analyze_record_expr[_, _].
+    analyze_record_field[_, _].
+    analyze_type_application[_, _].
+    analyze_type_name[_, _].
+    analyze_wild_attribute[_, _].
+    annotate_bindings[_, _].
+    annotate_bindings[_, _, _].
+    fold[_, _, _, _].
+    fold_subtrees[_, _, _, _].
+    foldl_listlist[_, _, _, _].
+    function_name_expansions[_, _].
+    is_fail_expr[_, _].
+    limit[_, _, _].
+    limit[_, _, _, _].
+    map[_, _, _].
+    map_subtrees[_, _, _].
+    mapfold[_, _, _, _].
+    mapfold_subtrees[_, _, _, _].
+    mapfoldl_listlist[_, _, _, _].
+    new_variable_name[_, _].
+    new_variable_name[_, _, _].
+    new_variable_names[_, _, _].
+    new_variable_names[_, _, _, _].
+    strip_comments[_, _].
+    to_comment[_, _].
+    to_comment[_, _, _].
+    to_comment[_, _, _, _].
+    variables[_, _].
+  }.
+
+  analyze_application[Arg0, Out] :- erl_syntax_lib:analyze_application[Arg0, Out].
+
+  analyze_attribute[Arg0, Out] :- erl_syntax_lib:analyze_attribute[Arg0, Out].
+
+  analyze_export_attribute[Arg0, Out] :- erl_syntax_lib:analyze_export_attribute[Arg0, Out].
+
+  analyze_file_attribute[Arg0, Out] :- erl_syntax_lib:analyze_file_attribute[Arg0, Out].
+
+  analyze_form[Arg0, Out] :- erl_syntax_lib:analyze_form[Arg0, Out].
+
+  analyze_forms[Arg0, Out] :- erl_syntax_lib:analyze_forms[Arg0, Out].
+
+  analyze_function[Arg0, Out] :- erl_syntax_lib:analyze_function[Arg0, Out].
+
+  analyze_function_name[Arg0, Out] :- erl_syntax_lib:analyze_function_name[Arg0, Out].
+
+  analyze_implicit_fun[Arg0, Out] :- erl_syntax_lib:analyze_implicit_fun[Arg0, Out].
+
+  analyze_import_attribute[Arg0, Out] :- erl_syntax_lib:analyze_import_attribute[Arg0, Out].
+
+  analyze_module_attribute[Arg0, Out] :- erl_syntax_lib:analyze_module_attribute[Arg0, Out].
+
+  analyze_record_attribute[Arg0, Out] :- erl_syntax_lib:analyze_record_attribute[Arg0, Out].
+
+  analyze_record_expr[Arg0, Out] :- erl_syntax_lib:analyze_record_expr[Arg0, Out].
+
+  analyze_record_field[Arg0, Out] :- erl_syntax_lib:analyze_record_field[Arg0, Out].
+
+  analyze_type_application[Arg0, Out] :- erl_syntax_lib:analyze_type_application[Arg0, Out].
+
+  analyze_type_name[Arg0, Out] :- erl_syntax_lib:analyze_type_name[Arg0, Out].
+
+  analyze_wild_attribute[Arg0, Out] :- erl_syntax_lib:analyze_wild_attribute[Arg0, Out].
+
+  annotate_bindings[Arg0, Out] :- erl_syntax_lib:annotate_bindings[Arg0, Out].
+
+  annotate_bindings[Arg0, Arg1, Out] :- erl_syntax_lib:annotate_bindings[Arg0, Arg1, Out].
+
+  fold[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:fold[Arg0, Arg1, Arg2, Out].
+
+  fold_subtrees[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:fold_subtrees[Arg0, Arg1, Arg2, Out].
+
+  foldl_listlist[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:foldl_listlist[Arg0, Arg1, Arg2, Out].
+
+  function_name_expansions[Arg0, Out] :- erl_syntax_lib:function_name_expansions[Arg0, Out].
+
+  is_fail_expr[Arg0, Out] :- erl_syntax_lib:is_fail_expr[Arg0, Out].
+
+  limit[Arg0, Arg1, Out] :- erl_syntax_lib:limit[Arg0, Arg1, Out].
+
+  limit[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:limit[Arg0, Arg1, Arg2, Out].
+
+  map[Arg0, Arg1, Out] :- erl_syntax_lib:map[Arg0, Arg1, Out].
+
+  map_subtrees[Arg0, Arg1, Out] :- erl_syntax_lib:map_subtrees[Arg0, Arg1, Out].
+
+  mapfold[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:mapfold[Arg0, Arg1, Arg2, Out].
+
+  mapfold_subtrees[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:mapfold_subtrees[Arg0, Arg1, Arg2, Out].
+
+  mapfoldl_listlist[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:mapfoldl_listlist[Arg0, Arg1, Arg2, Out].
+
+  new_variable_name[Arg0, Out] :- erl_syntax_lib:new_variable_name[Arg0, Out].
+
+  new_variable_name[Arg0, Arg1, Out] :- erl_syntax_lib:new_variable_name[Arg0, Arg1, Out].
+
+  new_variable_names[Arg0, Arg1, Out] :- erl_syntax_lib:new_variable_names[Arg0, Arg1, Out].
+
+  new_variable_names[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:new_variable_names[Arg0, Arg1, Arg2, Out].
+
+  strip_comments[Arg0, Out] :- erl_syntax_lib:strip_comments[Arg0, Out].
+
+  to_comment[Arg0, Out] :- erl_syntax_lib:to_comment[Arg0, Out].
+
+  to_comment[Arg0, Arg1, Out] :- erl_syntax_lib:to_comment[Arg0, Arg1, Out].
+
+  to_comment[Arg0, Arg1, Arg2, Out] :- erl_syntax_lib:to_comment[Arg0, Arg1, Arg2, Out].
+
+  variables[Arg0, Out] :- erl_syntax_lib:variables[Arg0, Out].
+
+}.

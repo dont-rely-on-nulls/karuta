@@ -1,0 +1,102 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_framework_mib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_framework_mib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    add_context[_, _].
+    check_agent[_, _, _].
+    check_context[_, _].
+    check_status[_, _, _, _].
+    configure[_, _].
+    delete_context[_, _].
+    get_engine_boots[_].
+    get_engine_id[_].
+    get_engine_max_message_size[_].
+    get_engine_time[_].
+    init[_].
+    intAgentIpAddress[_, _].
+    intAgentTransportDomain[_, _].
+    intAgentTransports[_, _].
+    intAgentUDPPort[_, _].
+    intContextTable[_, _].
+    intContextTable[_, _, _, _].
+    message_processing_models[_].
+    order_agent[_, _, _].
+    security_levels[_].
+    security_models[_].
+    set_engine_boots[_, _].
+    set_engine_time[_, _].
+    snmpEngineBoots[_, _].
+    snmpEngineID[_, _].
+    snmpEngineMaxMessageSize[_, _].
+    snmpEngineTime[_, _].
+    table_next[_, _, _].
+    which_req_transport[_, _].
+    which_transport[_, _, _].
+    which_trap_transport[_, _].
+  }.
+
+  add_context[Arg0, Out] :- snmp_framework_mib:add_context[Arg0, Out].
+
+  check_agent[Arg0, Arg1, Out] :- snmp_framework_mib:check_agent[Arg0, Arg1, Out].
+
+  check_context[Arg0, Out] :- snmp_framework_mib:check_context[Arg0, Out].
+
+  check_status[Arg0, Arg1, Arg2, Out] :- snmp_framework_mib:check_status[Arg0, Arg1, Arg2, Out].
+
+  configure[Arg0, Out] :- snmp_framework_mib:configure[Arg0, Out].
+
+  delete_context[Arg0, Out] :- snmp_framework_mib:delete_context[Arg0, Out].
+
+  get_engine_boots[Out] :- snmp_framework_mib:get_engine_boots[Out].
+
+  get_engine_id[Out] :- snmp_framework_mib:get_engine_id[Out].
+
+  get_engine_max_message_size[Out] :- snmp_framework_mib:get_engine_max_message_size[Out].
+
+  get_engine_time[Out] :- snmp_framework_mib:get_engine_time[Out].
+
+  init[Out] :- snmp_framework_mib:init[Out].
+
+  intAgentIpAddress[Arg0, Out] :- snmp_framework_mib:intAgentIpAddress[Arg0, Out].
+
+  intAgentTransportDomain[Arg0, Out] :- snmp_framework_mib:intAgentTransportDomain[Arg0, Out].
+
+  intAgentTransports[Arg0, Out] :- snmp_framework_mib:intAgentTransports[Arg0, Out].
+
+  intAgentUDPPort[Arg0, Out] :- snmp_framework_mib:intAgentUDPPort[Arg0, Out].
+
+  intContextTable[Arg0, Out] :- snmp_framework_mib:intContextTable[Arg0, Out].
+
+  intContextTable[Arg0, Arg1, Arg2, Out] :- snmp_framework_mib:intContextTable[Arg0, Arg1, Arg2, Out].
+
+  message_processing_models[Out] :- snmp_framework_mib:message_processing_models[Out].
+
+  order_agent[Arg0, Arg1, Out] :- snmp_framework_mib:order_agent[Arg0, Arg1, Out].
+
+  security_levels[Out] :- snmp_framework_mib:security_levels[Out].
+
+  security_models[Out] :- snmp_framework_mib:security_models[Out].
+
+  set_engine_boots[Arg0, Out] :- snmp_framework_mib:set_engine_boots[Arg0, Out].
+
+  set_engine_time[Arg0, Out] :- snmp_framework_mib:set_engine_time[Arg0, Out].
+
+  snmpEngineBoots[Arg0, Out] :- snmp_framework_mib:snmpEngineBoots[Arg0, Out].
+
+  snmpEngineID[Arg0, Out] :- snmp_framework_mib:snmpEngineID[Arg0, Out].
+
+  snmpEngineMaxMessageSize[Arg0, Out] :- snmp_framework_mib:snmpEngineMaxMessageSize[Arg0, Out].
+
+  snmpEngineTime[Arg0, Out] :- snmp_framework_mib:snmpEngineTime[Arg0, Out].
+
+  table_next[Arg0, Arg1, Out] :- snmp_framework_mib:table_next[Arg0, Arg1, Out].
+
+  which_req_transport[Arg0, Out] :- snmp_framework_mib:which_req_transport[Arg0, Out].
+
+  which_transport[Arg0, Arg1, Out] :- snmp_framework_mib:which_transport[Arg0, Arg1, Out].
+
+  which_trap_transport[Arg0, Out] :- snmp_framework_mib:which_trap_transport[Arg0, Out].
+
+}.

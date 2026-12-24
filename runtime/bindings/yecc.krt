@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[yecc] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[yecc, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/parsetools-2.6/ebin"]] {
+    compile[_, _, _, _].
+    file[_, _].
+    file[_, _, _].
+    format_error[_, _].
+    yecc[_, _, _].
+    yecc[_, _, _, _].
+    yecc[_, _, _, _, _].
+  }.
+
+  compile[Arg0, Arg1, Arg2, Out] :- yecc:compile[Arg0, Arg1, Arg2, Out].
+
+  file[Arg0, Out] :- yecc:file[Arg0, Out].
+
+  file[Arg0, Arg1, Out] :- yecc:file[Arg0, Arg1, Out].
+
+  format_error[Arg0, Out] :- yecc:format_error[Arg0, Out].
+
+  yecc[Arg0, Arg1, Out] :- yecc:yecc[Arg0, Arg1, Out].
+
+  yecc[Arg0, Arg1, Arg2, Out] :- yecc:yecc[Arg0, Arg1, Arg2, Out].
+
+  yecc[Arg0, Arg1, Arg2, Arg3, Out] :- yecc:yecc[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

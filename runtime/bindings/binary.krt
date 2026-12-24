@@ -1,0 +1,99 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[binary] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[binary, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    at[_, _, _].
+    bin_to_list[_, _].
+    bin_to_list[_, _, _].
+    bin_to_list[_, _, _, _].
+    compile_pattern[_, _].
+    copy[_, _].
+    copy[_, _, _].
+    decode_hex[_, _].
+    decode_unsigned[_, _].
+    decode_unsigned[_, _, _].
+    encode_hex[_, _].
+    encode_hex[_, _, _].
+    encode_unsigned[_, _].
+    encode_unsigned[_, _, _].
+    first[_, _].
+    last[_, _].
+    list_to_bin[_, _].
+    longest_common_prefix[_, _].
+    longest_common_suffix[_, _].
+    match[_, _, _].
+    match[_, _, _, _].
+    matches[_, _, _].
+    matches[_, _, _, _].
+    part[_, _, _].
+    part[_, _, _, _].
+    referenced_byte_size[_, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    split[_, _, _].
+    split[_, _, _, _].
+  }.
+
+  at[Arg0, Arg1, Out] :- binary:at[Arg0, Arg1, Out].
+
+  bin_to_list[Arg0, Out] :- binary:bin_to_list[Arg0, Out].
+
+  bin_to_list[Arg0, Arg1, Out] :- binary:bin_to_list[Arg0, Arg1, Out].
+
+  bin_to_list[Arg0, Arg1, Arg2, Out] :- binary:bin_to_list[Arg0, Arg1, Arg2, Out].
+
+  compile_pattern[Arg0, Out] :- binary:compile_pattern[Arg0, Out].
+
+  copy[Arg0, Out] :- binary:copy[Arg0, Out].
+
+  copy[Arg0, Arg1, Out] :- binary:copy[Arg0, Arg1, Out].
+
+  decode_hex[Arg0, Out] :- binary:decode_hex[Arg0, Out].
+
+  decode_unsigned[Arg0, Out] :- binary:decode_unsigned[Arg0, Out].
+
+  decode_unsigned[Arg0, Arg1, Out] :- binary:decode_unsigned[Arg0, Arg1, Out].
+
+  encode_hex[Arg0, Out] :- binary:encode_hex[Arg0, Out].
+
+  encode_hex[Arg0, Arg1, Out] :- binary:encode_hex[Arg0, Arg1, Out].
+
+  encode_unsigned[Arg0, Out] :- binary:encode_unsigned[Arg0, Out].
+
+  encode_unsigned[Arg0, Arg1, Out] :- binary:encode_unsigned[Arg0, Arg1, Out].
+
+  first[Arg0, Out] :- binary:first[Arg0, Out].
+
+  last[Arg0, Out] :- binary:last[Arg0, Out].
+
+  list_to_bin[Arg0, Out] :- binary:list_to_bin[Arg0, Out].
+
+  longest_common_prefix[Arg0, Out] :- binary:longest_common_prefix[Arg0, Out].
+
+  longest_common_suffix[Arg0, Out] :- binary:longest_common_suffix[Arg0, Out].
+
+  match[Arg0, Arg1, Out] :- binary:match[Arg0, Arg1, Out].
+
+  match[Arg0, Arg1, Arg2, Out] :- binary:match[Arg0, Arg1, Arg2, Out].
+
+  matches[Arg0, Arg1, Out] :- binary:matches[Arg0, Arg1, Out].
+
+  matches[Arg0, Arg1, Arg2, Out] :- binary:matches[Arg0, Arg1, Arg2, Out].
+
+  part[Arg0, Arg1, Out] :- binary:part[Arg0, Arg1, Out].
+
+  part[Arg0, Arg1, Arg2, Out] :- binary:part[Arg0, Arg1, Arg2, Out].
+
+  referenced_byte_size[Arg0, Out] :- binary:referenced_byte_size[Arg0, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- binary:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- binary:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  split[Arg0, Arg1, Out] :- binary:split[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Arg2, Out] :- binary:split[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,78 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[gen_sctp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[gen_sctp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    abort[_, _, _].
+    close[_, _].
+    connect[_, _, _, _].
+    connect[_, _, _, _, _].
+    connect[_, _, _, _, _, _].
+    connect_init[_, _, _, _].
+    connect_init[_, _, _, _, _].
+    connect_init[_, _, _, _, _, _].
+    connectx_init[_, _, _, _].
+    connectx_init[_, _, _, _, _].
+    connectx_init[_, _, _, _, _, _].
+    controlling_process[_, _, _].
+    eof[_, _, _].
+    error_string[_, _].
+    listen[_, _, _].
+    open[_].
+    open[_, _].
+    open[_, _, _].
+    peeloff[_, _, _].
+    recv[_, _].
+    recv[_, _, _].
+    send[_, _, _, _].
+    send[_, _, _, _, _].
+  }.
+
+  abort[Arg0, Arg1, Out] :- gen_sctp:abort[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- gen_sctp:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- gen_sctp:connect[Arg0, Arg1, Arg2, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Out] :- gen_sctp:connect[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connect[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen_sctp:connect[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  connect_init[Arg0, Arg1, Arg2, Out] :- gen_sctp:connect_init[Arg0, Arg1, Arg2, Out].
+
+  connect_init[Arg0, Arg1, Arg2, Arg3, Out] :- gen_sctp:connect_init[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connect_init[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen_sctp:connect_init[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  connectx_init[Arg0, Arg1, Arg2, Out] :- gen_sctp:connectx_init[Arg0, Arg1, Arg2, Out].
+
+  connectx_init[Arg0, Arg1, Arg2, Arg3, Out] :- gen_sctp:connectx_init[Arg0, Arg1, Arg2, Arg3, Out].
+
+  connectx_init[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- gen_sctp:connectx_init[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  controlling_process[Arg0, Arg1, Out] :- gen_sctp:controlling_process[Arg0, Arg1, Out].
+
+  eof[Arg0, Arg1, Out] :- gen_sctp:eof[Arg0, Arg1, Out].
+
+  error_string[Arg0, Out] :- gen_sctp:error_string[Arg0, Out].
+
+  listen[Arg0, Arg1, Out] :- gen_sctp:listen[Arg0, Arg1, Out].
+
+  open[Out] :- gen_sctp:open[Out].
+
+  open[Arg0, Out] :- gen_sctp:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- gen_sctp:open[Arg0, Arg1, Out].
+
+  peeloff[Arg0, Arg1, Out] :- gen_sctp:peeloff[Arg0, Arg1, Out].
+
+  recv[Arg0, Out] :- gen_sctp:recv[Arg0, Out].
+
+  recv[Arg0, Arg1, Out] :- gen_sctp:recv[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- gen_sctp:send[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Out] :- gen_sctp:send[Arg0, Arg1, Arg2, Arg3, Out].
+
+}.

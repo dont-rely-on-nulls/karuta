@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[win32reg] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[win32reg, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    change_key[_, _, _].
+    change_key_create[_, _, _].
+    close[_, _].
+    current_key[_, _].
+    delete_key[_, _].
+    delete_value[_, _, _].
+    expand[_, _].
+    format_error[_, _].
+    open[_, _].
+    set_value[_, _, _, _].
+    sub_keys[_, _].
+    value[_, _, _].
+    values[_, _].
+  }.
+
+  change_key[Arg0, Arg1, Out] :- win32reg:change_key[Arg0, Arg1, Out].
+
+  change_key_create[Arg0, Arg1, Out] :- win32reg:change_key_create[Arg0, Arg1, Out].
+
+  close[Arg0, Out] :- win32reg:close[Arg0, Out].
+
+  current_key[Arg0, Out] :- win32reg:current_key[Arg0, Out].
+
+  delete_key[Arg0, Out] :- win32reg:delete_key[Arg0, Out].
+
+  delete_value[Arg0, Arg1, Out] :- win32reg:delete_value[Arg0, Arg1, Out].
+
+  expand[Arg0, Out] :- win32reg:expand[Arg0, Out].
+
+  format_error[Arg0, Out] :- win32reg:format_error[Arg0, Out].
+
+  open[Arg0, Out] :- win32reg:open[Arg0, Out].
+
+  set_value[Arg0, Arg1, Arg2, Out] :- win32reg:set_value[Arg0, Arg1, Arg2, Out].
+
+  sub_keys[Arg0, Out] :- win32reg:sub_keys[Arg0, Out].
+
+  value[Arg0, Arg1, Out] :- win32reg:value[Arg0, Arg1, Out].
+
+  values[Arg0, Out] :- win32reg:values[Arg0, Out].
+
+}.

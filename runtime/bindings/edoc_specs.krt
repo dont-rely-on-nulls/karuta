@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_specs] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_specs, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    add_type_data[_, _, _, _, _].
+    docs[_, _, _].
+    dummy_spec[_, _].
+    is_tag[_, _].
+    spec[_, _].
+    tag[_, _].
+    type[_, _, _].
+  }.
+
+  add_type_data[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_specs:add_type_data[Arg0, Arg1, Arg2, Arg3, Out].
+
+  docs[Arg0, Arg1, Out] :- edoc_specs:docs[Arg0, Arg1, Out].
+
+  dummy_spec[Arg0, Out] :- edoc_specs:dummy_spec[Arg0, Out].
+
+  is_tag[Arg0, Out] :- edoc_specs:is_tag[Arg0, Out].
+
+  spec[Arg0, Out] :- edoc_specs:spec[Arg0, Out].
+
+  tag[Arg0, Out] :- edoc_specs:tag[Arg0, Out].
+
+  type[Arg0, Arg1, Out] :- edoc_specs:type[Arg0, Arg1, Out].
+
+}.

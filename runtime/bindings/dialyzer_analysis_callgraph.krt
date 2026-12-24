@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dialyzer_analysis_callgraph] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dialyzer_analysis_callgraph, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/dialyzer-5.3.1/ebin"]] {
+    add_to_result[_, _, _, _, _].
+    compile_init_result[_].
+    continue_compilation[_, _, _].
+    start[_, _, _, _].
+    start_compilation[_, _, _].
+  }.
+
+  add_to_result[Arg0, Arg1, Arg2, Arg3, Out] :- dialyzer_analysis_callgraph:add_to_result[Arg0, Arg1, Arg2, Arg3, Out].
+
+  compile_init_result[Out] :- dialyzer_analysis_callgraph:compile_init_result[Out].
+
+  continue_compilation[Arg0, Arg1, Out] :- dialyzer_analysis_callgraph:continue_compilation[Arg0, Arg1, Out].
+
+  start[Arg0, Arg1, Arg2, Out] :- dialyzer_analysis_callgraph:start[Arg0, Arg1, Arg2, Out].
+
+  start_compilation[Arg0, Arg1, Out] :- dialyzer_analysis_callgraph:start_compilation[Arg0, Arg1, Out].
+
+}.

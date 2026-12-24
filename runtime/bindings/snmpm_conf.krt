@@ -1,0 +1,81 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmpm_conf] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmpm_conf, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    agents_entry[_, _, _, _, _, _, _, _, _, _, _, _, _].
+    append_agents_config[_, _, _].
+    append_manager_config[_, _, _].
+    append_users_config[_, _, _].
+    append_usm_config[_, _, _].
+    manager_entry[_, _, _].
+    read_agents_config[_, _].
+    read_manager_config[_, _].
+    read_users_config[_, _].
+    read_usm_config[_, _].
+    users_entry[_, _].
+    users_entry[_, _, _].
+    users_entry[_, _, _, _].
+    users_entry[_, _, _, _, _].
+    usm_entry[_, _, _, _, _, _, _].
+    usm_entry[_, _, _, _, _, _, _, _].
+    write_agents_config[_, _, _].
+    write_agents_config[_, _, _, _].
+    write_manager_config[_, _, _].
+    write_manager_config[_, _, _, _].
+    write_users_config[_, _, _].
+    write_users_config[_, _, _, _].
+    write_usm_config[_, _, _].
+    write_usm_config[_, _, _, _].
+  }.
+
+  agents_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Out] :- snmpm_conf:agents_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Out].
+
+  append_agents_config[Arg0, Arg1, Out] :- snmpm_conf:append_agents_config[Arg0, Arg1, Out].
+
+  append_manager_config[Arg0, Arg1, Out] :- snmpm_conf:append_manager_config[Arg0, Arg1, Out].
+
+  append_users_config[Arg0, Arg1, Out] :- snmpm_conf:append_users_config[Arg0, Arg1, Out].
+
+  append_usm_config[Arg0, Arg1, Out] :- snmpm_conf:append_usm_config[Arg0, Arg1, Out].
+
+  manager_entry[Arg0, Arg1, Out] :- snmpm_conf:manager_entry[Arg0, Arg1, Out].
+
+  read_agents_config[Arg0, Out] :- snmpm_conf:read_agents_config[Arg0, Out].
+
+  read_manager_config[Arg0, Out] :- snmpm_conf:read_manager_config[Arg0, Out].
+
+  read_users_config[Arg0, Out] :- snmpm_conf:read_users_config[Arg0, Out].
+
+  read_usm_config[Arg0, Out] :- snmpm_conf:read_usm_config[Arg0, Out].
+
+  users_entry[Arg0, Out] :- snmpm_conf:users_entry[Arg0, Out].
+
+  users_entry[Arg0, Arg1, Out] :- snmpm_conf:users_entry[Arg0, Arg1, Out].
+
+  users_entry[Arg0, Arg1, Arg2, Out] :- snmpm_conf:users_entry[Arg0, Arg1, Arg2, Out].
+
+  users_entry[Arg0, Arg1, Arg2, Arg3, Out] :- snmpm_conf:users_entry[Arg0, Arg1, Arg2, Arg3, Out].
+
+  usm_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmpm_conf:usm_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  usm_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmpm_conf:usm_entry[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  write_agents_config[Arg0, Arg1, Out] :- snmpm_conf:write_agents_config[Arg0, Arg1, Out].
+
+  write_agents_config[Arg0, Arg1, Arg2, Out] :- snmpm_conf:write_agents_config[Arg0, Arg1, Arg2, Out].
+
+  write_manager_config[Arg0, Arg1, Out] :- snmpm_conf:write_manager_config[Arg0, Arg1, Out].
+
+  write_manager_config[Arg0, Arg1, Arg2, Out] :- snmpm_conf:write_manager_config[Arg0, Arg1, Arg2, Out].
+
+  write_users_config[Arg0, Arg1, Out] :- snmpm_conf:write_users_config[Arg0, Arg1, Out].
+
+  write_users_config[Arg0, Arg1, Arg2, Out] :- snmpm_conf:write_users_config[Arg0, Arg1, Arg2, Out].
+
+  write_usm_config[Arg0, Arg1, Out] :- snmpm_conf:write_usm_config[Arg0, Arg1, Out].
+
+  write_usm_config[Arg0, Arg1, Arg2, Out] :- snmpm_conf:write_usm_config[Arg0, Arg1, Arg2, Out].
+
+}.

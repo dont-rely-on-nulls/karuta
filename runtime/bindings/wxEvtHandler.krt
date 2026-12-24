@@ -1,0 +1,30 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxEvtHandler] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxEvtHandler, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    connect[_, _, _].
+    connect[_, _, _, _].
+    connect_impl[_, _, _].
+    disconnect[_, _].
+    disconnect[_, _, _].
+    disconnect[_, _, _, _].
+    disconnect_impl[_, _, _].
+  }.
+
+  connect[Arg0, Arg1, Out] :- wxEvtHandler:connect[Arg0, Arg1, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- wxEvtHandler:connect[Arg0, Arg1, Arg2, Out].
+
+  connect_impl[Arg0, Arg1, Out] :- wxEvtHandler:connect_impl[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Out] :- wxEvtHandler:disconnect[Arg0, Out].
+
+  disconnect[Arg0, Arg1, Out] :- wxEvtHandler:disconnect[Arg0, Arg1, Out].
+
+  disconnect[Arg0, Arg1, Arg2, Out] :- wxEvtHandler:disconnect[Arg0, Arg1, Arg2, Out].
+
+  disconnect_impl[Arg0, Arg1, Out] :- wxEvtHandler:disconnect_impl[Arg0, Arg1, Out].
+
+}.

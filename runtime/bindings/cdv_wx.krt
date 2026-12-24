@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[cdv_wx] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[cdv_wx, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/observer-2.17/ebin"]] {
+    check_page_title[_, _].
+    code_change[_, _, _, _].
+    create_txt_dialog[_, _, _, _, _].
+    get_attrib[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    set_status[_, _].
+    start[_, _].
+    terminate[_, _, _].
+  }.
+
+  check_page_title[Arg0, Out] :- cdv_wx:check_page_title[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- cdv_wx:code_change[Arg0, Arg1, Arg2, Out].
+
+  create_txt_dialog[Arg0, Arg1, Arg2, Arg3, Out] :- cdv_wx:create_txt_dialog[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_attrib[Arg0, Out] :- cdv_wx:get_attrib[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- cdv_wx:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- cdv_wx:handle_cast[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- cdv_wx:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- cdv_wx:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- cdv_wx:init[Arg0, Out].
+
+  set_status[Arg0, Out] :- cdv_wx:set_status[Arg0, Out].
+
+  start[Arg0, Out] :- cdv_wx:start[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- cdv_wx:terminate[Arg0, Arg1, Out].
+
+}.

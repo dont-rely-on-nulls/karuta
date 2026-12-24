@@ -1,0 +1,225 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    abort_current_testcase[_, _].
+    add_config[_, _, _].
+    break[_, _].
+    break[_, _, _].
+    capture_get[_].
+    capture_get[_, _].
+    capture_start[_].
+    capture_stop[_].
+    comment[_, _].
+    comment[_, _, _].
+    continue[_].
+    continue[_, _].
+    decrypt_config_file[_, _, _].
+    decrypt_config_file[_, _, _, _].
+    encrypt_config_file[_, _, _].
+    encrypt_config_file[_, _, _, _].
+    escape_chars[_, _].
+    escape_chars[_, _, _].
+    fail[_, _].
+    fail[_, _, _].
+    get_config[_, _].
+    get_config[_, _, _].
+    get_config[_, _, _, _].
+    get_event_mgr_ref[_].
+    get_progname[_].
+    get_status[_].
+    get_target_name[_, _].
+    get_testspec_terms[_].
+    get_testspec_terms[_, _].
+    get_timetrap_info[_].
+    get_verbosity[_, _].
+    install[_, _].
+    listenv[_, _].
+    log[_, _].
+    log[_, _, _].
+    log[_, _, _, _].
+    log[_, _, _, _, _].
+    log[_, _, _, _, _, _].
+    make_priv_dir[_].
+    notify[_, _, _].
+    pal[_, _].
+    pal[_, _, _].
+    pal[_, _, _, _].
+    pal[_, _, _, _, _].
+    pal[_, _, _, _, _, _].
+    parse_table[_, _].
+    print[_, _].
+    print[_, _, _].
+    print[_, _, _, _].
+    print[_, _, _, _, _].
+    print[_, _, _, _, _, _].
+    reload_config[_, _].
+    remaining_test_procs[_].
+    remove_config[_, _, _].
+    require[_, _].
+    require[_, _, _].
+    run[_, _].
+    run[_, _, _].
+    run[_, _, _, _].
+    run_test[_, _].
+    run_testspec[_, _].
+    set_verbosity[_, _, _].
+    sleep[_, _].
+    start_interactive[_].
+    step[_, _, _, _].
+    step[_, _, _, _, _].
+    stop_interactive[_].
+    sync_notify[_, _, _].
+    testcases[_, _, _].
+    timetrap[_, _].
+    userdata[_, _, _].
+    userdata[_, _, _, _].
+  }.
+
+  abort_current_testcase[Arg0, Out] :- ct:abort_current_testcase[Arg0, Out].
+
+  add_config[Arg0, Arg1, Out] :- ct:add_config[Arg0, Arg1, Out].
+
+  break[Arg0, Out] :- ct:break[Arg0, Out].
+
+  break[Arg0, Arg1, Out] :- ct:break[Arg0, Arg1, Out].
+
+  capture_get[Out] :- ct:capture_get[Out].
+
+  capture_get[Arg0, Out] :- ct:capture_get[Arg0, Out].
+
+  capture_start[Out] :- ct:capture_start[Out].
+
+  capture_stop[Out] :- ct:capture_stop[Out].
+
+  comment[Arg0, Out] :- ct:comment[Arg0, Out].
+
+  comment[Arg0, Arg1, Out] :- ct:comment[Arg0, Arg1, Out].
+
+  continue[Out] :- ct:continue[Out].
+
+  continue[Arg0, Out] :- ct:continue[Arg0, Out].
+
+  decrypt_config_file[Arg0, Arg1, Out] :- ct:decrypt_config_file[Arg0, Arg1, Out].
+
+  decrypt_config_file[Arg0, Arg1, Arg2, Out] :- ct:decrypt_config_file[Arg0, Arg1, Arg2, Out].
+
+  encrypt_config_file[Arg0, Arg1, Out] :- ct:encrypt_config_file[Arg0, Arg1, Out].
+
+  encrypt_config_file[Arg0, Arg1, Arg2, Out] :- ct:encrypt_config_file[Arg0, Arg1, Arg2, Out].
+
+  escape_chars[Arg0, Out] :- ct:escape_chars[Arg0, Out].
+
+  escape_chars[Arg0, Arg1, Out] :- ct:escape_chars[Arg0, Arg1, Out].
+
+  fail[Arg0, Out] :- ct:fail[Arg0, Out].
+
+  fail[Arg0, Arg1, Out] :- ct:fail[Arg0, Arg1, Out].
+
+  get_config[Arg0, Out] :- ct:get_config[Arg0, Out].
+
+  get_config[Arg0, Arg1, Out] :- ct:get_config[Arg0, Arg1, Out].
+
+  get_config[Arg0, Arg1, Arg2, Out] :- ct:get_config[Arg0, Arg1, Arg2, Out].
+
+  get_event_mgr_ref[Out] :- ct:get_event_mgr_ref[Out].
+
+  get_progname[Out] :- ct:get_progname[Out].
+
+  get_status[Out] :- ct:get_status[Out].
+
+  get_target_name[Arg0, Out] :- ct:get_target_name[Arg0, Out].
+
+  get_testspec_terms[Out] :- ct:get_testspec_terms[Out].
+
+  get_testspec_terms[Arg0, Out] :- ct:get_testspec_terms[Arg0, Out].
+
+  get_timetrap_info[Out] :- ct:get_timetrap_info[Out].
+
+  get_verbosity[Arg0, Out] :- ct:get_verbosity[Arg0, Out].
+
+  install[Arg0, Out] :- ct:install[Arg0, Out].
+
+  listenv[Arg0, Out] :- ct:listenv[Arg0, Out].
+
+  log[Arg0, Out] :- ct:log[Arg0, Out].
+
+  log[Arg0, Arg1, Out] :- ct:log[Arg0, Arg1, Out].
+
+  log[Arg0, Arg1, Arg2, Out] :- ct:log[Arg0, Arg1, Arg2, Out].
+
+  log[Arg0, Arg1, Arg2, Arg3, Out] :- ct:log[Arg0, Arg1, Arg2, Arg3, Out].
+
+  log[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct:log[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  make_priv_dir[Out] :- ct:make_priv_dir[Out].
+
+  notify[Arg0, Arg1, Out] :- ct:notify[Arg0, Arg1, Out].
+
+  pal[Arg0, Out] :- ct:pal[Arg0, Out].
+
+  pal[Arg0, Arg1, Out] :- ct:pal[Arg0, Arg1, Out].
+
+  pal[Arg0, Arg1, Arg2, Out] :- ct:pal[Arg0, Arg1, Arg2, Out].
+
+  pal[Arg0, Arg1, Arg2, Arg3, Out] :- ct:pal[Arg0, Arg1, Arg2, Arg3, Out].
+
+  pal[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct:pal[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  parse_table[Arg0, Out] :- ct:parse_table[Arg0, Out].
+
+  print[Arg0, Out] :- ct:print[Arg0, Out].
+
+  print[Arg0, Arg1, Out] :- ct:print[Arg0, Arg1, Out].
+
+  print[Arg0, Arg1, Arg2, Out] :- ct:print[Arg0, Arg1, Arg2, Out].
+
+  print[Arg0, Arg1, Arg2, Arg3, Out] :- ct:print[Arg0, Arg1, Arg2, Arg3, Out].
+
+  print[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ct:print[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  reload_config[Arg0, Out] :- ct:reload_config[Arg0, Out].
+
+  remaining_test_procs[Out] :- ct:remaining_test_procs[Out].
+
+  remove_config[Arg0, Arg1, Out] :- ct:remove_config[Arg0, Arg1, Out].
+
+  require[Arg0, Out] :- ct:require[Arg0, Out].
+
+  require[Arg0, Arg1, Out] :- ct:require[Arg0, Arg1, Out].
+
+  run[Arg0, Out] :- ct:run[Arg0, Out].
+
+  run[Arg0, Arg1, Out] :- ct:run[Arg0, Arg1, Out].
+
+  run[Arg0, Arg1, Arg2, Out] :- ct:run[Arg0, Arg1, Arg2, Out].
+
+  run_test[Arg0, Out] :- ct:run_test[Arg0, Out].
+
+  run_testspec[Arg0, Out] :- ct:run_testspec[Arg0, Out].
+
+  set_verbosity[Arg0, Arg1, Out] :- ct:set_verbosity[Arg0, Arg1, Out].
+
+  sleep[Arg0, Out] :- ct:sleep[Arg0, Out].
+
+  start_interactive[Out] :- ct:start_interactive[Out].
+
+  step[Arg0, Arg1, Arg2, Out] :- ct:step[Arg0, Arg1, Arg2, Out].
+
+  step[Arg0, Arg1, Arg2, Arg3, Out] :- ct:step[Arg0, Arg1, Arg2, Arg3, Out].
+
+  stop_interactive[Out] :- ct:stop_interactive[Out].
+
+  sync_notify[Arg0, Arg1, Out] :- ct:sync_notify[Arg0, Arg1, Out].
+
+  testcases[Arg0, Arg1, Out] :- ct:testcases[Arg0, Arg1, Out].
+
+  timetrap[Arg0, Out] :- ct:timetrap[Arg0, Out].
+
+  userdata[Arg0, Arg1, Out] :- ct:userdata[Arg0, Arg1, Out].
+
+  userdata[Arg0, Arg1, Arg2, Out] :- ct:userdata[Arg0, Arg1, Arg2, Out].
+
+}.

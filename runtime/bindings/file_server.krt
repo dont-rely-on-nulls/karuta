@@ -1,0 +1,39 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[file_server] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[file_server, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    code_change[_, _, _, _].
+    format_error[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    start[_].
+    start_link[_].
+    stop[_].
+    terminate[_, _, _].
+  }.
+
+  code_change[Arg0, Arg1, Arg2, Out] :- file_server:code_change[Arg0, Arg1, Arg2, Out].
+
+  format_error[Arg0, Out] :- file_server:format_error[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- file_server:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- file_server:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- file_server:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- file_server:init[Arg0, Out].
+
+  start[Out] :- file_server:start[Out].
+
+  start_link[Out] :- file_server:start_link[Out].
+
+  stop[Out] :- file_server:stop[Out].
+
+  terminate[Arg0, Arg1, Out] :- file_server:terminate[Arg0, Arg1, Out].
+
+}.

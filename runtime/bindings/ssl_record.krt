@@ -1,0 +1,87 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_record] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_record, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    activate_pending_connection_state[_, _, _, _].
+    cipher[_, _, _, _, _].
+    cipher[_, _, _, _, _, _].
+    cipher_aead[_, _, _, _, _].
+    cipher_aead[_, _, _, _, _, _].
+    current_connection_state[_, _, _].
+    decipher[_, _, _, _, _].
+    decipher_aead[_, _, _, _, _, _].
+    empty_connection_state[_, _].
+    empty_connection_state[_, _, _, _].
+    initial_security_params[_, _].
+    is_correct_mac[_, _, _].
+    maybe_set_max_fragment_length[_, _, _].
+    nonce_seed[_, _, _, _].
+    pending_connection_state[_, _, _].
+    record_protocol_role[_, _].
+    set_client_verify_data[_, _, _, _].
+    set_mac_secret[_, _, _, _, _].
+    set_master_secret[_, _, _].
+    set_pending_cipher_state[_, _, _, _, _].
+    set_renegotiation_flag[_, _, _].
+    set_security_params[_, _, _, _].
+    set_server_verify_data[_, _, _, _].
+    step_encryption_state[_, _].
+    step_encryption_state_read[_, _].
+    step_encryption_state_write[_, _].
+  }.
+
+  activate_pending_connection_state[Arg0, Arg1, Arg2, Out] :- ssl_record:activate_pending_connection_state[Arg0, Arg1, Arg2, Out].
+
+  cipher[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_record:cipher[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cipher[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_record:cipher[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  cipher_aead[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_record:cipher_aead[Arg0, Arg1, Arg2, Arg3, Out].
+
+  cipher_aead[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_record:cipher_aead[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  current_connection_state[Arg0, Arg1, Out] :- ssl_record:current_connection_state[Arg0, Arg1, Out].
+
+  decipher[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_record:decipher[Arg0, Arg1, Arg2, Arg3, Out].
+
+  decipher_aead[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- ssl_record:decipher_aead[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  empty_connection_state[Arg0, Out] :- ssl_record:empty_connection_state[Arg0, Out].
+
+  empty_connection_state[Arg0, Arg1, Arg2, Out] :- ssl_record:empty_connection_state[Arg0, Arg1, Arg2, Out].
+
+  initial_security_params[Arg0, Out] :- ssl_record:initial_security_params[Arg0, Out].
+
+  is_correct_mac[Arg0, Arg1, Out] :- ssl_record:is_correct_mac[Arg0, Arg1, Out].
+
+  maybe_set_max_fragment_length[Arg0, Arg1, Out] :- ssl_record:maybe_set_max_fragment_length[Arg0, Arg1, Out].
+
+  nonce_seed[Arg0, Arg1, Arg2, Out] :- ssl_record:nonce_seed[Arg0, Arg1, Arg2, Out].
+
+  pending_connection_state[Arg0, Arg1, Out] :- ssl_record:pending_connection_state[Arg0, Arg1, Out].
+
+  record_protocol_role[Arg0, Out] :- ssl_record:record_protocol_role[Arg0, Out].
+
+  set_client_verify_data[Arg0, Arg1, Arg2, Out] :- ssl_record:set_client_verify_data[Arg0, Arg1, Arg2, Out].
+
+  set_mac_secret[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_record:set_mac_secret[Arg0, Arg1, Arg2, Arg3, Out].
+
+  set_master_secret[Arg0, Arg1, Out] :- ssl_record:set_master_secret[Arg0, Arg1, Out].
+
+  set_pending_cipher_state[Arg0, Arg1, Arg2, Arg3, Out] :- ssl_record:set_pending_cipher_state[Arg0, Arg1, Arg2, Arg3, Out].
+
+  set_renegotiation_flag[Arg0, Arg1, Out] :- ssl_record:set_renegotiation_flag[Arg0, Arg1, Out].
+
+  set_security_params[Arg0, Arg1, Arg2, Out] :- ssl_record:set_security_params[Arg0, Arg1, Arg2, Out].
+
+  set_server_verify_data[Arg0, Arg1, Arg2, Out] :- ssl_record:set_server_verify_data[Arg0, Arg1, Arg2, Out].
+
+  step_encryption_state[Arg0, Out] :- ssl_record:step_encryption_state[Arg0, Out].
+
+  step_encryption_state_read[Arg0, Out] :- ssl_record:step_encryption_state_read[Arg0, Out].
+
+  step_encryption_state_write[Arg0, Out] :- ssl_record:step_encryption_state_write[Arg0, Out].
+
+}.

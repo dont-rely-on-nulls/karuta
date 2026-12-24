@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[local_udp] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[local_udp, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    close[_, _].
+    connect[_, _, _, _].
+    controlling_process[_, _, _].
+    fdopen[_, _, _].
+    getaddr[_, _].
+    getaddr[_, _, _].
+    getserv[_, _].
+    open[_, _].
+    open[_, _, _].
+    recv[_, _, _].
+    recv[_, _, _, _].
+    send[_, _, _].
+    send[_, _, _, _, _].
+    translate_ip[_, _].
+  }.
+
+  close[Arg0, Out] :- local_udp:close[Arg0, Out].
+
+  connect[Arg0, Arg1, Arg2, Out] :- local_udp:connect[Arg0, Arg1, Arg2, Out].
+
+  controlling_process[Arg0, Arg1, Out] :- local_udp:controlling_process[Arg0, Arg1, Out].
+
+  fdopen[Arg0, Arg1, Out] :- local_udp:fdopen[Arg0, Arg1, Out].
+
+  getaddr[Arg0, Out] :- local_udp:getaddr[Arg0, Out].
+
+  getaddr[Arg0, Arg1, Out] :- local_udp:getaddr[Arg0, Arg1, Out].
+
+  getserv[Arg0, Out] :- local_udp:getserv[Arg0, Out].
+
+  open[Arg0, Out] :- local_udp:open[Arg0, Out].
+
+  open[Arg0, Arg1, Out] :- local_udp:open[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Out] :- local_udp:recv[Arg0, Arg1, Out].
+
+  recv[Arg0, Arg1, Arg2, Out] :- local_udp:recv[Arg0, Arg1, Arg2, Out].
+
+  send[Arg0, Arg1, Out] :- local_udp:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Arg3, Out] :- local_udp:send[Arg0, Arg1, Arg2, Arg3, Out].
+
+  translate_ip[Arg0, Out] :- local_udp:translate_ip[Arg0, Out].
+
+}.

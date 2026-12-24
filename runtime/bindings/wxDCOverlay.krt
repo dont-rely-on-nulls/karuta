@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxDCOverlay] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxDCOverlay, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    clear[_, _].
+    destroy[_, _].
+    new[_, _, _].
+    new[_, _, _, _, _, _, _].
+    parent_class[_, _].
+  }.
+
+  clear[Arg0, Out] :- wxDCOverlay:clear[Arg0, Out].
+
+  destroy[Arg0, Out] :- wxDCOverlay:destroy[Arg0, Out].
+
+  new[Arg0, Arg1, Out] :- wxDCOverlay:new[Arg0, Arg1, Out].
+
+  new[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- wxDCOverlay:new[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  parent_class[Arg0, Out] :- wxDCOverlay:parent_class[Arg0, Out].
+
+}.

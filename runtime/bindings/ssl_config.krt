@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_config] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_config, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    get_internal_active_n[_].
+    get_internal_active_n[_, _].
+    get_max_early_data_size[_].
+    get_ticket_lifetime[_].
+    get_ticket_store_size[_].
+    init[_, _, _].
+    new_emulated[_, _, _].
+    pre_1_3_session_opts[_, _].
+  }.
+
+  get_internal_active_n[Out] :- ssl_config:get_internal_active_n[Out].
+
+  get_internal_active_n[Arg0, Out] :- ssl_config:get_internal_active_n[Arg0, Out].
+
+  get_max_early_data_size[Out] :- ssl_config:get_max_early_data_size[Out].
+
+  get_ticket_lifetime[Out] :- ssl_config:get_ticket_lifetime[Out].
+
+  get_ticket_store_size[Out] :- ssl_config:get_ticket_store_size[Out].
+
+  init[Arg0, Arg1, Out] :- ssl_config:init[Arg0, Arg1, Out].
+
+  new_emulated[Arg0, Arg1, Out] :- ssl_config:new_emulated[Arg0, Arg1, Out].
+
+  pre_1_3_session_opts[Arg0, Out] :- ssl_config:pre_1_3_session_opts[Arg0, Out].
+
+}.

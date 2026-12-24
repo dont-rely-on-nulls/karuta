@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[megaco_binary_name_resolver_v3] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[megaco_binary_name_resolver_v3, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/megaco-4.7.2.1/ebin"]] {
+    capabilities[_].
+    capabilities[_, _].
+    decode_name[_, _, _, _].
+    encode_name[_, _, _, _].
+    packages[_].
+  }.
+
+  capabilities[Out] :- megaco_binary_name_resolver_v3:capabilities[Out].
+
+  capabilities[Arg0, Out] :- megaco_binary_name_resolver_v3:capabilities[Arg0, Out].
+
+  decode_name[Arg0, Arg1, Arg2, Out] :- megaco_binary_name_resolver_v3:decode_name[Arg0, Arg1, Arg2, Out].
+
+  encode_name[Arg0, Arg1, Arg2, Out] :- megaco_binary_name_resolver_v3:encode_name[Arg0, Arg1, Arg2, Out].
+
+  packages[Out] :- megaco_binary_name_resolver_v3:packages[Out].
+
+}.

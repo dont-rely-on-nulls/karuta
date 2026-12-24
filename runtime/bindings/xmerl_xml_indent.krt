@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_xml_indent] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_xml_indent, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    '#element#'[_, _, _, _, _, _].
+    '#root#'[_, _, _, _, _].
+    '#text#'[_, _].
+    '#xml-inheritance#'[_].
+  }.
+
+  '#element#'[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- xmerl_xml_indent:'#element#'[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  '#root#'[Arg0, Arg1, Arg2, Arg3, Out] :- xmerl_xml_indent:'#root#'[Arg0, Arg1, Arg2, Arg3, Out].
+
+  '#text#'[Arg0, Out] :- xmerl_xml_indent:'#text#'[Arg0, Out].
+
+  '#xml-inheritance#'[Out] :- xmerl_xml_indent:'#xml-inheritance#'[Out].
+
+}.

@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[xmerl_xsd] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[xmerl_xsd, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/xmerl-2.1.3.3/ebin"]] {
+    file2state[_, _].
+    format_error[_, _].
+    print_table[_, _].
+    process_schema[_, _].
+    process_schema[_, _, _].
+    process_schemas[_, _].
+    process_schemas[_, _, _].
+    process_validate[_, _, _].
+    process_validate[_, _, _, _].
+    state2file[_, _].
+    state2file[_, _, _].
+    validate[_, _, _].
+    validate[_, _, _, _].
+  }.
+
+  file2state[Arg0, Out] :- xmerl_xsd:file2state[Arg0, Out].
+
+  format_error[Arg0, Out] :- xmerl_xsd:format_error[Arg0, Out].
+
+  print_table[Arg0, Out] :- xmerl_xsd:print_table[Arg0, Out].
+
+  process_schema[Arg0, Out] :- xmerl_xsd:process_schema[Arg0, Out].
+
+  process_schema[Arg0, Arg1, Out] :- xmerl_xsd:process_schema[Arg0, Arg1, Out].
+
+  process_schemas[Arg0, Out] :- xmerl_xsd:process_schemas[Arg0, Out].
+
+  process_schemas[Arg0, Arg1, Out] :- xmerl_xsd:process_schemas[Arg0, Arg1, Out].
+
+  process_validate[Arg0, Arg1, Out] :- xmerl_xsd:process_validate[Arg0, Arg1, Out].
+
+  process_validate[Arg0, Arg1, Arg2, Out] :- xmerl_xsd:process_validate[Arg0, Arg1, Arg2, Out].
+
+  state2file[Arg0, Out] :- xmerl_xsd:state2file[Arg0, Out].
+
+  state2file[Arg0, Arg1, Out] :- xmerl_xsd:state2file[Arg0, Arg1, Out].
+
+  validate[Arg0, Arg1, Out] :- xmerl_xsd:validate[Arg0, Arg1, Out].
+
+  validate[Arg0, Arg1, Arg2, Out] :- xmerl_xsd:validate[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,60 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ssl_trace] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ssl_trace, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/ssl-11.2.12.7/ebin"]] {
+    ets_delete[_, _, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    is_off[_].
+    is_on[_].
+    off[_].
+    off[_, _].
+    on[_].
+    on[_, _].
+    start[_].
+    start[_, _].
+    start[_, _, _].
+    stop[_].
+    trace_profiles[_].
+    write[_, _, _].
+  }.
+
+  ets_delete[Arg0, Arg1, Out] :- ssl_trace:ets_delete[Arg0, Arg1, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- ssl_trace:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- ssl_trace:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ssl_trace:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ssl_trace:init[Arg0, Out].
+
+  is_off[Out] :- ssl_trace:is_off[Out].
+
+  is_on[Out] :- ssl_trace:is_on[Out].
+
+  off[Out] :- ssl_trace:off[Out].
+
+  off[Arg0, Out] :- ssl_trace:off[Arg0, Out].
+
+  on[Out] :- ssl_trace:on[Out].
+
+  on[Arg0, Out] :- ssl_trace:on[Arg0, Out].
+
+  start[Out] :- ssl_trace:start[Out].
+
+  start[Arg0, Out] :- ssl_trace:start[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- ssl_trace:start[Arg0, Arg1, Out].
+
+  stop[Out] :- ssl_trace:stop[Out].
+
+  trace_profiles[Out] :- ssl_trace:trace_profiles[Out].
+
+  write[Arg0, Arg1, Out] :- ssl_trace:write[Arg0, Arg1, Out].
+
+}.

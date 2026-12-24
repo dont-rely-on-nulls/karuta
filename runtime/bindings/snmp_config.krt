@@ -1,0 +1,177 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[snmp_config] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[snmp_config, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/snmp-5.18.2/ebin"]] {
+    append_config_file[_, _, _, _, _, _, _].
+    config[_].
+    read_config_file[_, _, _, _, _].
+    update_agent_community_config[_, _, _].
+    update_agent_config[_, _, _].
+    update_agent_context_config[_, _, _].
+    update_agent_notify_config[_, _, _].
+    update_agent_standard_config[_, _, _].
+    update_agent_target_addr_config[_, _, _].
+    update_agent_target_params_config[_, _, _].
+    update_agent_usm_config[_, _, _].
+    update_agent_vacm_config[_, _, _].
+    update_manager_agents_config[_, _, _].
+    update_manager_config[_, _, _].
+    update_manager_users_config[_, _, _].
+    update_manager_usm_config[_, _, _].
+    write_agent_community_config[_, _, _, _].
+    write_agent_config[_, _, _, _].
+    write_agent_context_config[_, _, _, _].
+    write_agent_notify_config[_, _, _, _].
+    write_agent_snmp_community_conf[_, _].
+    write_agent_snmp_conf[_, _, _, _, _].
+    write_agent_snmp_conf[_, _, _, _, _, _].
+    write_agent_snmp_context_conf[_, _].
+    write_agent_snmp_files[_, _, _, _, _, _, _].
+    write_agent_snmp_files[_, _, _, _, _, _, _, _].
+    write_agent_snmp_files[_, _, _, _, _, _, _, _, _, _, _, _].
+    write_agent_snmp_files[_, _, _, _, _, _, _, _, _, _, _, _, _].
+    write_agent_snmp_notify_conf[_, _, _].
+    write_agent_snmp_standard_conf[_, _, _].
+    write_agent_snmp_target_addr_conf[_, _, _, _].
+    write_agent_snmp_target_addr_conf[_, _, _, _, _].
+    write_agent_snmp_target_addr_conf[_, _, _, _, _, _].
+    write_agent_snmp_target_addr_conf[_, _, _, _, _, _, _].
+    write_agent_snmp_target_params_conf[_, _, _].
+    write_agent_snmp_usm_conf[_, _, _, _, _, _].
+    write_agent_snmp_vacm_conf[_, _, _, _].
+    write_agent_standard_config[_, _, _, _].
+    write_agent_target_addr_config[_, _, _, _].
+    write_agent_target_params_config[_, _, _, _].
+    write_agent_usm_config[_, _, _, _].
+    write_agent_vacm_config[_, _, _, _].
+    write_config_file[_, _, _, _, _, _, _].
+    write_manager_agents_config[_, _, _, _].
+    write_manager_config[_, _, _, _].
+    write_manager_snmp_agents_conf[_, _, _].
+    write_manager_snmp_conf[_, _, _, _, _].
+    write_manager_snmp_conf[_, _, _, _, _, _].
+    write_manager_snmp_files[_, _, _, _, _].
+    write_manager_snmp_files[_, _, _, _, _, _].
+    write_manager_snmp_files[_, _, _, _, _, _, _, _].
+    write_manager_snmp_files[_, _, _, _, _, _, _, _, _].
+    write_manager_snmp_users_conf[_, _, _].
+    write_manager_snmp_usm_conf[_, _, _].
+    write_manager_users_config[_, _, _, _].
+    write_manager_usm_config[_, _, _, _].
+  }.
+
+  append_config_file[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_config:append_config_file[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  config[Out] :- snmp_config:config[Out].
+
+  read_config_file[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_config:read_config_file[Arg0, Arg1, Arg2, Arg3, Out].
+
+  update_agent_community_config[Arg0, Arg1, Out] :- snmp_config:update_agent_community_config[Arg0, Arg1, Out].
+
+  update_agent_config[Arg0, Arg1, Out] :- snmp_config:update_agent_config[Arg0, Arg1, Out].
+
+  update_agent_context_config[Arg0, Arg1, Out] :- snmp_config:update_agent_context_config[Arg0, Arg1, Out].
+
+  update_agent_notify_config[Arg0, Arg1, Out] :- snmp_config:update_agent_notify_config[Arg0, Arg1, Out].
+
+  update_agent_standard_config[Arg0, Arg1, Out] :- snmp_config:update_agent_standard_config[Arg0, Arg1, Out].
+
+  update_agent_target_addr_config[Arg0, Arg1, Out] :- snmp_config:update_agent_target_addr_config[Arg0, Arg1, Out].
+
+  update_agent_target_params_config[Arg0, Arg1, Out] :- snmp_config:update_agent_target_params_config[Arg0, Arg1, Out].
+
+  update_agent_usm_config[Arg0, Arg1, Out] :- snmp_config:update_agent_usm_config[Arg0, Arg1, Out].
+
+  update_agent_vacm_config[Arg0, Arg1, Out] :- snmp_config:update_agent_vacm_config[Arg0, Arg1, Out].
+
+  update_manager_agents_config[Arg0, Arg1, Out] :- snmp_config:update_manager_agents_config[Arg0, Arg1, Out].
+
+  update_manager_config[Arg0, Arg1, Out] :- snmp_config:update_manager_config[Arg0, Arg1, Out].
+
+  update_manager_users_config[Arg0, Arg1, Out] :- snmp_config:update_manager_users_config[Arg0, Arg1, Out].
+
+  update_manager_usm_config[Arg0, Arg1, Out] :- snmp_config:update_manager_usm_config[Arg0, Arg1, Out].
+
+  write_agent_community_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_community_config[Arg0, Arg1, Arg2, Out].
+
+  write_agent_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_config[Arg0, Arg1, Arg2, Out].
+
+  write_agent_context_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_context_config[Arg0, Arg1, Arg2, Out].
+
+  write_agent_notify_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_notify_config[Arg0, Arg1, Arg2, Out].
+
+  write_agent_snmp_community_conf[Arg0, Out] :- snmp_config:write_agent_snmp_community_conf[Arg0, Out].
+
+  write_agent_snmp_conf[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_config:write_agent_snmp_conf[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_agent_snmp_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_config:write_agent_snmp_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  write_agent_snmp_context_conf[Arg0, Out] :- snmp_config:write_agent_snmp_context_conf[Arg0, Out].
+
+  write_agent_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_config:write_agent_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  write_agent_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmp_config:write_agent_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  write_agent_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out] :- snmp_config:write_agent_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Out].
+
+  write_agent_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Out] :- snmp_config:write_agent_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Arg8, Arg9, Arg10, Arg11, Out].
+
+  write_agent_snmp_notify_conf[Arg0, Arg1, Out] :- snmp_config:write_agent_snmp_notify_conf[Arg0, Arg1, Out].
+
+  write_agent_snmp_standard_conf[Arg0, Arg1, Out] :- snmp_config:write_agent_snmp_standard_conf[Arg0, Arg1, Out].
+
+  write_agent_snmp_target_addr_conf[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_snmp_target_addr_conf[Arg0, Arg1, Arg2, Out].
+
+  write_agent_snmp_target_addr_conf[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_config:write_agent_snmp_target_addr_conf[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_agent_snmp_target_addr_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_config:write_agent_snmp_target_addr_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  write_agent_snmp_target_addr_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_config:write_agent_snmp_target_addr_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  write_agent_snmp_target_params_conf[Arg0, Arg1, Out] :- snmp_config:write_agent_snmp_target_params_conf[Arg0, Arg1, Out].
+
+  write_agent_snmp_usm_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_config:write_agent_snmp_usm_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  write_agent_snmp_vacm_conf[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_snmp_vacm_conf[Arg0, Arg1, Arg2, Out].
+
+  write_agent_standard_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_standard_config[Arg0, Arg1, Arg2, Out].
+
+  write_agent_target_addr_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_target_addr_config[Arg0, Arg1, Arg2, Out].
+
+  write_agent_target_params_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_target_params_config[Arg0, Arg1, Arg2, Out].
+
+  write_agent_usm_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_usm_config[Arg0, Arg1, Arg2, Out].
+
+  write_agent_vacm_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_agent_vacm_config[Arg0, Arg1, Arg2, Out].
+
+  write_config_file[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out] :- snmp_config:write_config_file[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Out].
+
+  write_manager_agents_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_manager_agents_config[Arg0, Arg1, Arg2, Out].
+
+  write_manager_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_manager_config[Arg0, Arg1, Arg2, Out].
+
+  write_manager_snmp_agents_conf[Arg0, Arg1, Out] :- snmp_config:write_manager_snmp_agents_conf[Arg0, Arg1, Out].
+
+  write_manager_snmp_conf[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_config:write_manager_snmp_conf[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_manager_snmp_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_config:write_manager_snmp_conf[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  write_manager_snmp_files[Arg0, Arg1, Arg2, Arg3, Out] :- snmp_config:write_manager_snmp_files[Arg0, Arg1, Arg2, Arg3, Out].
+
+  write_manager_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- snmp_config:write_manager_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  write_manager_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out] :- snmp_config:write_manager_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Out].
+
+  write_manager_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out] :- snmp_config:write_manager_snmp_files[Arg0, Arg1, Arg2, Arg3, Arg4, Arg5, Arg6, Arg7, Out].
+
+  write_manager_snmp_users_conf[Arg0, Arg1, Out] :- snmp_config:write_manager_snmp_users_conf[Arg0, Arg1, Out].
+
+  write_manager_snmp_usm_conf[Arg0, Arg1, Out] :- snmp_config:write_manager_snmp_usm_conf[Arg0, Arg1, Out].
+
+  write_manager_users_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_manager_users_config[Arg0, Arg1, Arg2, Out].
+
+  write_manager_usm_config[Arg0, Arg1, Arg2, Out] :- snmp_config:write_manager_usm_config[Arg0, Arg1, Arg2, Out].
+
+}.

@@ -1,0 +1,57 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edoc_refs] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edoc_refs, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/edoc-1.3.2/ebin"]] {
+    app[_, _].
+    app[_, _, _].
+    function[_, _, _].
+    function[_, _, _, _].
+    function[_, _, _, _, _].
+    get_docgen_link[_, _].
+    get_uri[_, _, _].
+    is_top[_, _, _].
+    module[_, _].
+    module[_, _, _].
+    module[_, _, _, _].
+    to_label[_, _].
+    to_string[_, _].
+    type[_, _].
+    type[_, _, _].
+    type[_, _, _, _].
+  }.
+
+  app[Arg0, Out] :- edoc_refs:app[Arg0, Out].
+
+  app[Arg0, Arg1, Out] :- edoc_refs:app[Arg0, Arg1, Out].
+
+  function[Arg0, Arg1, Out] :- edoc_refs:function[Arg0, Arg1, Out].
+
+  function[Arg0, Arg1, Arg2, Out] :- edoc_refs:function[Arg0, Arg1, Arg2, Out].
+
+  function[Arg0, Arg1, Arg2, Arg3, Out] :- edoc_refs:function[Arg0, Arg1, Arg2, Arg3, Out].
+
+  get_docgen_link[Arg0, Out] :- edoc_refs:get_docgen_link[Arg0, Out].
+
+  get_uri[Arg0, Arg1, Out] :- edoc_refs:get_uri[Arg0, Arg1, Out].
+
+  is_top[Arg0, Arg1, Out] :- edoc_refs:is_top[Arg0, Arg1, Out].
+
+  module[Arg0, Out] :- edoc_refs:module[Arg0, Out].
+
+  module[Arg0, Arg1, Out] :- edoc_refs:module[Arg0, Arg1, Out].
+
+  module[Arg0, Arg1, Arg2, Out] :- edoc_refs:module[Arg0, Arg1, Arg2, Out].
+
+  to_label[Arg0, Out] :- edoc_refs:to_label[Arg0, Out].
+
+  to_string[Arg0, Out] :- edoc_refs:to_string[Arg0, Out].
+
+  type[Arg0, Out] :- edoc_refs:type[Arg0, Out].
+
+  type[Arg0, Arg1, Out] :- edoc_refs:type[Arg0, Arg1, Out].
+
+  type[Arg0, Arg1, Arg2, Out] :- edoc_refs:type[Arg0, Arg1, Arg2, Out].
+
+}.

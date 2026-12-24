@@ -1,0 +1,48 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[wxPrinter] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[wxPrinter, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/wx-2.4.3.1/ebin"]] {
+    createAbortWindow[_, _, _, _].
+    destroy[_, _].
+    getAbort[_, _].
+    getLastError[_].
+    getPrintDialogData[_, _].
+    new[_].
+    new[_, _].
+    parent_class[_, _].
+    print[_, _, _, _].
+    print[_, _, _, _, _].
+    printDialog[_, _, _].
+    reportError[_, _, _, _, _].
+    setup[_, _, _].
+  }.
+
+  createAbortWindow[Arg0, Arg1, Arg2, Out] :- wxPrinter:createAbortWindow[Arg0, Arg1, Arg2, Out].
+
+  destroy[Arg0, Out] :- wxPrinter:destroy[Arg0, Out].
+
+  getAbort[Arg0, Out] :- wxPrinter:getAbort[Arg0, Out].
+
+  getLastError[Out] :- wxPrinter:getLastError[Out].
+
+  getPrintDialogData[Arg0, Out] :- wxPrinter:getPrintDialogData[Arg0, Out].
+
+  new[Out] :- wxPrinter:new[Out].
+
+  new[Arg0, Out] :- wxPrinter:new[Arg0, Out].
+
+  parent_class[Arg0, Out] :- wxPrinter:parent_class[Arg0, Out].
+
+  print[Arg0, Arg1, Arg2, Out] :- wxPrinter:print[Arg0, Arg1, Arg2, Out].
+
+  print[Arg0, Arg1, Arg2, Arg3, Out] :- wxPrinter:print[Arg0, Arg1, Arg2, Arg3, Out].
+
+  printDialog[Arg0, Arg1, Out] :- wxPrinter:printDialog[Arg0, Arg1, Out].
+
+  reportError[Arg0, Arg1, Arg2, Arg3, Out] :- wxPrinter:reportError[Arg0, Arg1, Arg2, Arg3, Out].
+
+  setup[Arg0, Arg1, Out] :- wxPrinter:setup[Arg0, Arg1, Out].
+
+}.

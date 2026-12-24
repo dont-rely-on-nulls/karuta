@@ -1,0 +1,45 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[ct_master_event] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[ct_master_event, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/common_test-1.27.7/ebin"]] {
+    add_handler[_].
+    add_handler[_, _].
+    code_change[_, _, _, _].
+    handle_call[_, _, _].
+    handle_event[_, _, _].
+    handle_info[_, _, _].
+    init[_, _].
+    notify[_, _].
+    start_link[_].
+    stop[_].
+    sync_notify[_, _].
+    terminate[_, _, _].
+  }.
+
+  add_handler[Out] :- ct_master_event:add_handler[Out].
+
+  add_handler[Arg0, Out] :- ct_master_event:add_handler[Arg0, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- ct_master_event:code_change[Arg0, Arg1, Arg2, Out].
+
+  handle_call[Arg0, Arg1, Out] :- ct_master_event:handle_call[Arg0, Arg1, Out].
+
+  handle_event[Arg0, Arg1, Out] :- ct_master_event:handle_event[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- ct_master_event:handle_info[Arg0, Arg1, Out].
+
+  init[Arg0, Out] :- ct_master_event:init[Arg0, Out].
+
+  notify[Arg0, Out] :- ct_master_event:notify[Arg0, Out].
+
+  start_link[Out] :- ct_master_event:start_link[Out].
+
+  stop[Out] :- ct_master_event:stop[Out].
+
+  sync_notify[Arg0, Out] :- ct_master_event:sync_notify[Arg0, Out].
+
+  terminate[Arg0, Arg1, Out] :- ct_master_event:terminate[Arg0, Arg1, Out].
+
+}.

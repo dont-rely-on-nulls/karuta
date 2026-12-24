@@ -1,0 +1,33 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[eunit_test] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[eunit_test, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/eunit-2.9.1/ebin"]] {
+    enter_context[_, _, _, _, _].
+    macro_test_[_].
+    mf_wrapper[_, _, _].
+    multi_setup[_, _].
+    run_testfun[_, _].
+    test[_].
+    wrapper_test_[_].
+    wrapper_test_exported_[_].
+  }.
+
+  enter_context[Arg0, Arg1, Arg2, Arg3, Out] :- eunit_test:enter_context[Arg0, Arg1, Arg2, Arg3, Out].
+
+  macro_test_[Out] :- eunit_test:macro_test_[Out].
+
+  mf_wrapper[Arg0, Arg1, Out] :- eunit_test:mf_wrapper[Arg0, Arg1, Out].
+
+  multi_setup[Arg0, Out] :- eunit_test:multi_setup[Arg0, Out].
+
+  run_testfun[Arg0, Out] :- eunit_test:run_testfun[Arg0, Out].
+
+  test[Out] :- eunit_test:test[Out].
+
+  wrapper_test_[Out] :- eunit_test:wrapper_test_[Out].
+
+  wrapper_test_exported_[Out] :- eunit_test:wrapper_test_exported_[Out].
+
+}.

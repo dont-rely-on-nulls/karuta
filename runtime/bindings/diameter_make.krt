@@ -1,0 +1,24 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[diameter_make] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[diameter_make, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/diameter-2.4.1.1/ebin"]] {
+    codec[_, _].
+    codec[_, _, _].
+    flatten[_, _].
+    format[_, _].
+    format_error[_, _].
+  }.
+
+  codec[Arg0, Out] :- diameter_make:codec[Arg0, Out].
+
+  codec[Arg0, Arg1, Out] :- diameter_make:codec[Arg0, Arg1, Out].
+
+  flatten[Arg0, Out] :- diameter_make:flatten[Arg0, Out].
+
+  format[Arg0, Out] :- diameter_make:format[Arg0, Out].
+
+  format_error[Arg0, Out] :- diameter_make:format_error[Arg0, Out].
+
+}.

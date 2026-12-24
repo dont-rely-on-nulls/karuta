@@ -1,0 +1,93 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[beam_lib] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[beam_lib, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    all_chunks[_, _].
+    build_module[_, _].
+    chunks[_, _, _].
+    chunks[_, _, _, _].
+    clear_crypto_key_fun[_].
+    cmp[_, _, _].
+    cmp_dirs[_, _, _].
+    code_change[_, _, _, _].
+    crypto_key_fun[_, _].
+    diff_dirs[_, _, _].
+    format_error[_, _].
+    get_crypto_key[_, _].
+    handle_call[_, _, _, _].
+    handle_cast[_, _, _].
+    handle_info[_, _, _].
+    info[_, _].
+    init[_, _].
+    make_crypto_key[_, _, _].
+    md5[_, _].
+    significant_chunks[_].
+    strip[_, _].
+    strip[_, _, _].
+    strip_files[_, _].
+    strip_files[_, _, _].
+    strip_release[_, _].
+    strip_release[_, _, _].
+    terminate[_, _, _].
+    version[_, _].
+  }.
+
+  all_chunks[Arg0, Out] :- beam_lib:all_chunks[Arg0, Out].
+
+  build_module[Arg0, Out] :- beam_lib:build_module[Arg0, Out].
+
+  chunks[Arg0, Arg1, Out] :- beam_lib:chunks[Arg0, Arg1, Out].
+
+  chunks[Arg0, Arg1, Arg2, Out] :- beam_lib:chunks[Arg0, Arg1, Arg2, Out].
+
+  clear_crypto_key_fun[Out] :- beam_lib:clear_crypto_key_fun[Out].
+
+  cmp[Arg0, Arg1, Out] :- beam_lib:cmp[Arg0, Arg1, Out].
+
+  cmp_dirs[Arg0, Arg1, Out] :- beam_lib:cmp_dirs[Arg0, Arg1, Out].
+
+  code_change[Arg0, Arg1, Arg2, Out] :- beam_lib:code_change[Arg0, Arg1, Arg2, Out].
+
+  crypto_key_fun[Arg0, Out] :- beam_lib:crypto_key_fun[Arg0, Out].
+
+  diff_dirs[Arg0, Arg1, Out] :- beam_lib:diff_dirs[Arg0, Arg1, Out].
+
+  format_error[Arg0, Out] :- beam_lib:format_error[Arg0, Out].
+
+  get_crypto_key[Arg0, Out] :- beam_lib:get_crypto_key[Arg0, Out].
+
+  handle_call[Arg0, Arg1, Arg2, Out] :- beam_lib:handle_call[Arg0, Arg1, Arg2, Out].
+
+  handle_cast[Arg0, Arg1, Out] :- beam_lib:handle_cast[Arg0, Arg1, Out].
+
+  handle_info[Arg0, Arg1, Out] :- beam_lib:handle_info[Arg0, Arg1, Out].
+
+  info[Arg0, Out] :- beam_lib:info[Arg0, Out].
+
+  init[Arg0, Out] :- beam_lib:init[Arg0, Out].
+
+  make_crypto_key[Arg0, Arg1, Out] :- beam_lib:make_crypto_key[Arg0, Arg1, Out].
+
+  md5[Arg0, Out] :- beam_lib:md5[Arg0, Out].
+
+  significant_chunks[Out] :- beam_lib:significant_chunks[Out].
+
+  strip[Arg0, Out] :- beam_lib:strip[Arg0, Out].
+
+  strip[Arg0, Arg1, Out] :- beam_lib:strip[Arg0, Arg1, Out].
+
+  strip_files[Arg0, Out] :- beam_lib:strip_files[Arg0, Out].
+
+  strip_files[Arg0, Arg1, Out] :- beam_lib:strip_files[Arg0, Arg1, Out].
+
+  strip_release[Arg0, Out] :- beam_lib:strip_release[Arg0, Out].
+
+  strip_release[Arg0, Arg1, Out] :- beam_lib:strip_release[Arg0, Arg1, Out].
+
+  terminate[Arg0, Arg1, Out] :- beam_lib:terminate[Arg0, Arg1, Out].
+
+  version[Arg0, Out] :- beam_lib:version[Arg0, Out].
+
+}.

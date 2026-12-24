@@ -1,0 +1,21 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[sasl] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[sasl, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/sasl-4.2.2.1/ebin"]] {
+    init[_, _].
+    pred[_, _].
+    start[_, _, _].
+    stop[_, _].
+  }.
+
+  init[Arg0, Out] :- sasl:init[Arg0, Out].
+
+  pred[Arg0, Out] :- sasl:pred[Arg0, Out].
+
+  start[Arg0, Arg1, Out] :- sasl:start[Arg0, Arg1, Out].
+
+  stop[Arg0, Out] :- sasl:stop[Arg0, Out].
+
+}.

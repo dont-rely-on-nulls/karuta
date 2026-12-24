@@ -1,0 +1,15 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[edlin_key] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[edlin_key, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/stdlib-6.2.2.3/ebin"]] {
+    get_key_map[_].
+    get_valid_escape_key[_, _, _].
+  }.
+
+  get_key_map[Out] :- edlin_key:get_key_map[Out].
+
+  get_valid_escape_key[Arg0, Arg1, Out] :- edlin_key:get_valid_escape_key[Arg0, Arg1, Out].
+
+}.

@@ -1,0 +1,51 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[dist_util] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[dist_util, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/kernel-10.2.7.4/ebin"]] {
+    cancel_timer[_, _].
+    handshake_other_started[_, _].
+    handshake_we_started[_, _].
+    is_allowed[_, _, _].
+    is_node_name[_, _].
+    net_ticker_spawn_options[_].
+    rejectable_flags[_].
+    reset_timer[_, _].
+    setup_timer[_, _, _].
+    shutdown[_, _, _, _].
+    shutdown[_, _, _, _, _].
+    split_node[_, _].
+    start_timer[_, _].
+    strict_order_flags[_].
+  }.
+
+  cancel_timer[Arg0, Out] :- dist_util:cancel_timer[Arg0, Out].
+
+  handshake_other_started[Arg0, Out] :- dist_util:handshake_other_started[Arg0, Out].
+
+  handshake_we_started[Arg0, Out] :- dist_util:handshake_we_started[Arg0, Out].
+
+  is_allowed[Arg0, Arg1, Out] :- dist_util:is_allowed[Arg0, Arg1, Out].
+
+  is_node_name[Arg0, Out] :- dist_util:is_node_name[Arg0, Out].
+
+  net_ticker_spawn_options[Out] :- dist_util:net_ticker_spawn_options[Out].
+
+  rejectable_flags[Out] :- dist_util:rejectable_flags[Out].
+
+  reset_timer[Arg0, Out] :- dist_util:reset_timer[Arg0, Out].
+
+  setup_timer[Arg0, Arg1, Out] :- dist_util:setup_timer[Arg0, Arg1, Out].
+
+  shutdown[Arg0, Arg1, Arg2, Out] :- dist_util:shutdown[Arg0, Arg1, Arg2, Out].
+
+  shutdown[Arg0, Arg1, Arg2, Arg3, Out] :- dist_util:shutdown[Arg0, Arg1, Arg2, Arg3, Out].
+
+  split_node[Arg0, Out] :- dist_util:split_node[Arg0, Out].
+
+  start_timer[Arg0, Out] :- dist_util:start_timer[Arg0, Out].
+
+  strict_order_flags[Out] :- dist_util:strict_order_flags[Out].
+
+}.

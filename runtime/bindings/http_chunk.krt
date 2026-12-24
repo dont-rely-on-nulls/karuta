@@ -1,0 +1,36 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[http_chunk] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[http_chunk, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/inets-9.3.2.4/ebin"]] {
+    decode[_, _, _, _].
+    decode_data[_, _].
+    decode_size[_, _].
+    decode_trailer[_, _].
+    encode[_, _].
+    encode_last[_].
+    encode_last[_, _].
+    handle_headers[_, _, _].
+    ignore_extensions[_, _].
+  }.
+
+  decode[Arg0, Arg1, Arg2, Out] :- http_chunk:decode[Arg0, Arg1, Arg2, Out].
+
+  decode_data[Arg0, Out] :- http_chunk:decode_data[Arg0, Out].
+
+  decode_size[Arg0, Out] :- http_chunk:decode_size[Arg0, Out].
+
+  decode_trailer[Arg0, Out] :- http_chunk:decode_trailer[Arg0, Out].
+
+  encode[Arg0, Out] :- http_chunk:encode[Arg0, Out].
+
+  encode_last[Out] :- http_chunk:encode_last[Out].
+
+  encode_last[Arg0, Out] :- http_chunk:encode_last[Arg0, Out].
+
+  handle_headers[Arg0, Arg1, Out] :- http_chunk:handle_headers[Arg0, Arg1, Out].
+
+  ignore_extensions[Arg0, Out] :- http_chunk:ignore_extensions[Arg0, Out].
+
+}.

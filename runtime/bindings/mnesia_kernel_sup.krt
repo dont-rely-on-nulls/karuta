@@ -1,0 +1,18 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[mnesia_kernel_sup] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[mnesia_kernel_sup, ["/nix/store/1z24ivl4rph8i6hbzc807b8w2fl3zsm2-erlang-27.3.4.10/lib/erlang/lib/mnesia-4.23.5.1/ebin"]] {
+    init[_, _].
+    start[_].
+    supervisor_timeout[_, _].
+  }.
+
+  init[Arg0, Out] :- mnesia_kernel_sup:init[Arg0, Out].
+
+  start[Out] :- mnesia_kernel_sup:start[Out].
+
+  supervisor_timeout[Arg0, Out] :- mnesia_kernel_sup:supervisor_timeout[Arg0, Out].
+
+}.
