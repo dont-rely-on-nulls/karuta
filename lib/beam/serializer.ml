@@ -5,8 +5,18 @@ module Clause = Clause
 module Pattern = Pattern
 module Guard = Guard
 
-let escape_atom (atom : string) =
-  "'" ^ atom ^ "'" (* TODO: properly escape the atom *)
+let escape_atom (name : string) : string =
+  (* TODO: support escape sequences *)
+  let is_plain_character = function
+    | 'a' .. 'z' | 'A' .. 'Z' | '0' .. '9' | '_' -> true
+    | _ -> false
+  in
+  let is_plain =
+    name <> ""
+    && BatChar.is_lowercase name.[0]
+    && String.for_all is_plain_character name
+  in
+  if is_plain then name else "'" ^ name ^ "'"
 
 let escape_string (string : string) =
   "\"" ^ string ^ "\"" (* TODO: properly escape the string *)

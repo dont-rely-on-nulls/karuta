@@ -1,26 +1,14 @@
 let write_indented write n str = write @@ String.make n ' ' ^ str
 
-let quote_atom (name : string) : string =
-  let is_plain_character = function
-    | 'a' .. 'z' | 'A' .. 'Z' | '0' .. '9' | '_' -> true
-    | _ -> false
-  in
-  let is_plain =
-    name <> ""
-    && BatChar.is_lowercase name.[0]
-    && String.for_all is_plain_character name
-  in
-  if is_plain then name else "'" ^ name ^ "'"
-
 let write_header write module_name directory =
   write "\n:- module[";
-  write @@ quote_atom module_name;
+  write @@ Serializer.escape_atom module_name;
   write "] {\n";
   write_indented write 2
     "% BEAM functions are imported as predicates with an extra argument for \
      the output\n";
   write_indented write 2 ":- beam[";
-  write @@ quote_atom module_name;
+  write @@ Serializer.escape_atom module_name;
   write ", [";
   write @@ Serializer.escape_string directory;
   write "]] {\n"
@@ -66,13 +54,13 @@ let write_args mode write n =
 let write_predicate mode write module_name name n =
   let pure_name = Location.strip_loc name in
   if not (BatSet.mem (pure_name, n) exceptions) then (
-    let quoted_name = quote_atom pure_name in
+    let quoted_name = Serializer.escape_atom pure_name in
     write_indented write
       (match mode with Named -> 2 | Ignored -> 4)
       quoted_name;
     write_args mode write n;
     if mode = Named then (
-      write @@ " :- " ^ quote_atom module_name ^ ":" ^ quoted_name;
+      write @@ " :- " ^ Serializer.escape_atom module_name ^ ":" ^ quoted_name;
       write_args mode write n);
     write ".\n";
     if mode = Named then write "\n")
