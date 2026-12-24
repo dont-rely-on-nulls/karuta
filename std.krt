@@ -1,0 +1,1337 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+:- module[erlang] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[erlang, []] {
+    '!'[_, _, _].
+    '*'[_, _, _].
+    '+'[_, _].
+    '+'[_, _, _].
+    '++'[_, _, _].
+    '-'[_, _].
+    '-'[_, _, _].
+    '--'[_, _, _].
+    '/'[_, _, _].
+    '/='[_, _, _].
+    '<'[_, _, _].
+    '=/='[_, _, _].
+    '=:='[_, _, _].
+    '=<'[_, _, _].
+    '=='[_, _, _].
+    '>'[_, _, _].
+    '>='[_, _, _].
+    abs[_, _].
+    adler32[_, _].
+    adler32[_, _, _].
+    adler32_combine[_, _, _, _].
+    alias[_].
+    alias[_, _].
+    alloc_info[_, _].
+    alloc_sizes[_, _].
+    'and'[_, _, _].
+    append[_, _, _].
+    append_element[_, _, _].
+    apply[_, _, _].
+    apply[_, _, _, _].
+    atom_to_binary[_, _].
+    atom_to_binary[_, _, _].
+    atom_to_list[_, _].
+    'band'[_, _, _].
+    binary_part[_, _, _].
+    binary_part[_, _, _, _].
+    binary_to_atom[_, _].
+    binary_to_atom[_, _, _].
+    binary_to_existing_atom[_, _].
+    binary_to_existing_atom[_, _, _].
+    binary_to_float[_, _].
+    binary_to_integer[_, _].
+    binary_to_integer[_, _, _].
+    binary_to_list[_, _].
+    binary_to_list[_, _, _, _].
+    binary_to_term[_, _].
+    binary_to_term[_, _, _].
+    bit_size[_, _].
+    bitstring_to_list[_, _].
+    'bnot'[_, _].
+    'bor'[_, _, _].
+    'bsl'[_, _, _].
+    'bsr'[_, _, _].
+    bump_reductions[_, _].
+    'bxor'[_, _, _].
+    byte_size[_, _].
+    call_on_load_function[_, _].
+    cancel_timer[_, _].
+    cancel_timer[_, _, _].
+    ceil[_, _].
+    check_old_code[_, _].
+    check_process_code[_, _, _].
+    check_process_code[_, _, _, _].
+    convert_time_unit[_, _, _, _].
+    crc32[_, _].
+    crc32[_, _, _].
+    crc32_combine[_, _, _, _].
+    date[_].
+    decode_packet[_, _, _, _].
+    delay_trap[_, _, _].
+    delete_element[_, _, _].
+    delete_module[_, _].
+    demonitor[_, _].
+    demonitor[_, _, _].
+    disconnect_node[_, _].
+    display[_, _].
+    display_string[_, _].
+    display_string[_, _, _].
+    dist_ctrl_get_data[_, _].
+    dist_ctrl_get_data_notification[_, _].
+    dist_ctrl_get_opt[_, _, _].
+    dist_ctrl_input_handler[_, _, _].
+    dist_ctrl_put_data[_, _, _].
+    dist_ctrl_set_opt[_, _, _, _].
+    dist_get_stat[_, _].
+    'div'[_, _, _].
+    dmonitor_node[_, _, _, _].
+    dt_append_vm_tag_data[_, _].
+    dt_get_tag[_].
+    dt_get_tag_data[_].
+    dt_prepend_vm_tag_data[_, _].
+    dt_put_tag[_, _].
+    dt_restore_tag[_, _].
+    dt_spread_tag[_, _].
+    element[_, _, _].
+    erase[_].
+    erase[_, _].
+    error[_, _].
+    error[_, _, _].
+    error[_, _, _, _].
+    exit[_, _].
+    exit[_, _, _].
+    exit_signal[_, _, _].
+    external_size[_, _].
+    external_size[_, _, _].
+    finish_after_on_load[_, _, _].
+    finish_loading[_, _].
+    float[_, _].
+    float_to_binary[_, _].
+    float_to_binary[_, _, _].
+    float_to_list[_, _].
+    float_to_list[_, _, _].
+    floor[_, _].
+    format_cpu_topology[_, _].
+    fun_info[_, _].
+    fun_info[_, _, _].
+    fun_info_mfa[_, _].
+    fun_to_list[_, _].
+    function_exported[_, _, _, _].
+    garbage_collect[_].
+    garbage_collect[_, _].
+    garbage_collect[_, _, _].
+    garbage_collect_message_area[_].
+    gather_gc_info_result[_, _].
+    get[_].
+    get[_, _].
+    get_cookie[_].
+    get_cookie[_, _].
+    get_keys[_].
+    get_keys[_, _].
+    get_module_info[_, _].
+    get_module_info[_, _, _].
+    group_leader[_].
+    group_leader[_, _, _].
+    halt[_].
+    halt[_, _].
+    halt[_, _, _].
+    has_prepared_code_on_load[_, _].
+    hd[_, _].
+    hibernate[_, _, _, _].
+    insert_element[_, _, _, _].
+    integer_to_binary[_, _].
+    integer_to_binary[_, _, _].
+    integer_to_list[_, _].
+    integer_to_list[_, _, _].
+    iolist_size[_, _].
+    iolist_to_binary[_, _].
+    iolist_to_iovec[_, _].
+    is_alive[_].
+    is_atom[_, _].
+    is_binary[_, _].
+    is_bitstring[_, _].
+    is_boolean[_, _].
+    is_builtin[_, _, _, _].
+    is_float[_, _].
+    is_function[_, _].
+    is_function[_, _, _].
+    is_integer[_, _].
+    is_list[_, _].
+    is_map[_, _].
+    is_map_key[_, _, _].
+    is_number[_, _].
+    is_pid[_, _].
+    is_port[_, _].
+    is_process_alive[_, _].
+    is_record[_, _, _].
+    is_record[_, _, _, _].
+    is_reference[_, _].
+    is_tuple[_, _].
+    length[_, _].
+    link[_, _].
+    list_to_atom[_, _].
+    list_to_binary[_, _].
+    list_to_bitstring[_, _].
+    list_to_existing_atom[_, _].
+    list_to_float[_, _].
+    list_to_integer[_, _].
+    list_to_integer[_, _, _].
+    list_to_pid[_, _].
+    list_to_port[_, _].
+    list_to_ref[_, _].
+    list_to_tuple[_, _].
+    load_module[_, _, _].
+    load_nif[_, _, _].
+    loaded[_].
+    localtime[_].
+    localtime_to_universaltime[_, _].
+    localtime_to_universaltime[_, _, _].
+    make_fun[_, _, _, _].
+    make_ref[_].
+    make_tuple[_, _, _].
+    make_tuple[_, _, _, _].
+    map_get[_, _, _].
+    map_size[_, _].
+    match_spec_test[_, _, _, _].
+    max[_, _, _].
+    md5[_, _].
+    md5_final[_, _].
+    md5_init[_].
+    md5_update[_, _, _].
+    memory[_].
+    memory[_, _].
+    min[_, _, _].
+    module_loaded[_, _].
+    monitor[_, _, _].
+    monitor[_, _, _, _].
+    monitor_node[_, _, _].
+    monitor_node[_, _, _, _].
+    monotonic_time[_].
+    monotonic_time[_, _].
+    nif_error[_, _].
+    nif_error[_, _, _].
+    node[_].
+    node[_, _].
+    nodes[_].
+    nodes[_, _].
+    nodes[_, _, _].
+    'not'[_, _].
+    now[_].
+    open_port[_, _, _].
+    'or'[_, _, _].
+    phash[_, _, _].
+    phash2[_, _].
+    phash2[_, _, _].
+    pid_to_list[_, _].
+    port_call[_, _, _].
+    port_call[_, _, _, _].
+    port_close[_, _].
+    port_command[_, _, _].
+    port_command[_, _, _, _].
+    port_connect[_, _, _].
+    port_control[_, _, _, _].
+    port_get_data[_, _].
+    port_info[_, _].
+    port_info[_, _, _].
+    port_set_data[_, _, _].
+    port_to_list[_, _].
+    ports[_].
+    posixtime_to_universaltime[_, _].
+    pre_loaded[_].
+    prepare_loading[_, _, _].
+    process_display[_, _, _].
+    process_flag[_, _, _].
+    process_flag[_, _, _, _].
+    process_info[_, _].
+    process_info[_, _, _].
+    processes[_].
+    purge_module[_, _].
+    put[_, _, _].
+    raise[_, _, _, _].
+    read_timer[_, _].
+    read_timer[_, _, _].
+    ref_to_list[_, _].
+    register[_, _, _].
+    registered[_].
+    'rem'[_, _, _].
+    resume_process[_, _].
+    round[_, _].
+    self[_].
+    send[_, _, _].
+    send[_, _, _, _].
+    send_after[_, _, _, _].
+    send_after[_, _, _, _, _].
+    send_nosuspend[_, _, _].
+    send_nosuspend[_, _, _, _].
+    seq_trace[_, _, _].
+    seq_trace_info[_, _].
+    seq_trace_print[_, _].
+    seq_trace_print[_, _, _].
+    set_cookie[_, _].
+    set_cookie[_, _, _].
+    set_cpu_topology[_, _].
+    setelement[_, _, _, _].
+    setnode[_, _, _].
+    setnode[_, _, _, _].
+    size[_, _].
+    spawn[_, _].
+    spawn[_, _, _].
+    spawn[_, _, _, _].
+    spawn[_, _, _, _, _].
+    spawn_link[_, _].
+    spawn_link[_, _, _].
+    spawn_link[_, _, _, _].
+    spawn_link[_, _, _, _, _].
+    spawn_monitor[_, _].
+    spawn_monitor[_, _, _].
+    spawn_monitor[_, _, _, _].
+    spawn_monitor[_, _, _, _, _].
+    spawn_opt[_, _, _].
+    spawn_opt[_, _, _, _].
+    spawn_opt[_, _, _, _, _].
+    spawn_opt[_, _, _, _, _, _].
+    spawn_request[_, _].
+    spawn_request[_, _, _].
+    spawn_request[_, _, _, _].
+    spawn_request[_, _, _, _, _].
+    spawn_request[_, _, _, _, _, _].
+    spawn_request_abandon[_, _].
+    split_binary[_, _, _].
+    start_timer[_, _, _, _].
+    start_timer[_, _, _, _, _].
+    statistics[_, _].
+    subtract[_, _, _].
+    suspend_process[_, _].
+    suspend_process[_, _, _].
+    system_flag[_, _, _].
+    system_info[_, _].
+    system_monitor[_].
+    system_monitor[_, _].
+    system_monitor[_, _, _].
+    system_profile[_].
+    system_profile[_, _, _].
+    system_time[_].
+    system_time[_, _].
+    term_to_binary[_, _].
+    term_to_binary[_, _, _].
+    term_to_iovec[_, _].
+    term_to_iovec[_, _, _].
+    throw[_, _].
+    time[_].
+    time_offset[_].
+    time_offset[_, _].
+    timestamp[_].
+    tl[_, _].
+    trace[_, _, _, _].
+    trace_delivered[_, _].
+    trace_info[_, _, _].
+    trace_pattern[_, _, _].
+    trace_pattern[_, _, _, _].
+    trunc[_, _].
+    tuple_size[_, _].
+    tuple_to_list[_, _].
+    unalias[_, _].
+    unique_integer[_].
+    unique_integer[_, _].
+    universaltime[_].
+    universaltime_to_localtime[_, _].
+    universaltime_to_posixtime[_, _].
+    unlink[_, _].
+    unregister[_, _].
+    whereis[_, _].
+    'xor'[_, _, _].
+    yield[_].
+  }.
+
+  '!'[Arg0, Arg1, Out] :- erlang:'!'[Arg0, Arg1, Out].
+
+  '*'[Arg0, Arg1, Out] :- erlang:'*'[Arg0, Arg1, Out].
+
+  '+'[Arg0, Out] :- erlang:'+'[Arg0, Out].
+
+  '+'[Arg0, Arg1, Out] :- erlang:'+'[Arg0, Arg1, Out].
+
+  '++'[Arg0, Arg1, Out] :- erlang:'++'[Arg0, Arg1, Out].
+
+  '-'[Arg0, Out] :- erlang:'-'[Arg0, Out].
+
+  '-'[Arg0, Arg1, Out] :- erlang:'-'[Arg0, Arg1, Out].
+
+  '--'[Arg0, Arg1, Out] :- erlang:'--'[Arg0, Arg1, Out].
+
+  '/'[Arg0, Arg1, Out] :- erlang:'/'[Arg0, Arg1, Out].
+
+  '/='[Arg0, Arg1, Out] :- erlang:'/='[Arg0, Arg1, Out].
+
+  '<'[Arg0, Arg1, Out] :- erlang:'<'[Arg0, Arg1, Out].
+
+  '=/='[Arg0, Arg1, Out] :- erlang:'=/='[Arg0, Arg1, Out].
+
+  '=:='[Arg0, Arg1, Out] :- erlang:'=:='[Arg0, Arg1, Out].
+
+  '=<'[Arg0, Arg1, Out] :- erlang:'=<'[Arg0, Arg1, Out].
+
+  '=='[Arg0, Arg1, Out] :- erlang:'=='[Arg0, Arg1, Out].
+
+  '>'[Arg0, Arg1, Out] :- erlang:'>'[Arg0, Arg1, Out].
+
+  '>='[Arg0, Arg1, Out] :- erlang:'>='[Arg0, Arg1, Out].
+
+  abs[Arg0, Out] :- erlang:abs[Arg0, Out].
+
+  adler32[Arg0, Out] :- erlang:adler32[Arg0, Out].
+
+  adler32[Arg0, Arg1, Out] :- erlang:adler32[Arg0, Arg1, Out].
+
+  adler32_combine[Arg0, Arg1, Arg2, Out] :- erlang:adler32_combine[Arg0, Arg1, Arg2, Out].
+
+  alias[Out] :- erlang:alias[Out].
+
+  alias[Arg0, Out] :- erlang:alias[Arg0, Out].
+
+  alloc_info[Arg0, Out] :- erlang:alloc_info[Arg0, Out].
+
+  alloc_sizes[Arg0, Out] :- erlang:alloc_sizes[Arg0, Out].
+
+  'and'[Arg0, Arg1, Out] :- erlang:'and'[Arg0, Arg1, Out].
+
+  append[Arg0, Arg1, Out] :- erlang:append[Arg0, Arg1, Out].
+
+  append_element[Arg0, Arg1, Out] :- erlang:append_element[Arg0, Arg1, Out].
+
+  apply[Arg0, Arg1, Out] :- erlang:apply[Arg0, Arg1, Out].
+
+  apply[Arg0, Arg1, Arg2, Out] :- erlang:apply[Arg0, Arg1, Arg2, Out].
+
+  atom_to_binary[Arg0, Out] :- erlang:atom_to_binary[Arg0, Out].
+
+  atom_to_binary[Arg0, Arg1, Out] :- erlang:atom_to_binary[Arg0, Arg1, Out].
+
+  atom_to_list[Arg0, Out] :- erlang:atom_to_list[Arg0, Out].
+
+  'band'[Arg0, Arg1, Out] :- erlang:'band'[Arg0, Arg1, Out].
+
+  binary_part[Arg0, Arg1, Out] :- erlang:binary_part[Arg0, Arg1, Out].
+
+  binary_part[Arg0, Arg1, Arg2, Out] :- erlang:binary_part[Arg0, Arg1, Arg2, Out].
+
+  binary_to_atom[Arg0, Out] :- erlang:binary_to_atom[Arg0, Out].
+
+  binary_to_atom[Arg0, Arg1, Out] :- erlang:binary_to_atom[Arg0, Arg1, Out].
+
+  binary_to_existing_atom[Arg0, Out] :- erlang:binary_to_existing_atom[Arg0, Out].
+
+  binary_to_existing_atom[Arg0, Arg1, Out] :- erlang:binary_to_existing_atom[Arg0, Arg1, Out].
+
+  binary_to_float[Arg0, Out] :- erlang:binary_to_float[Arg0, Out].
+
+  binary_to_integer[Arg0, Out] :- erlang:binary_to_integer[Arg0, Out].
+
+  binary_to_integer[Arg0, Arg1, Out] :- erlang:binary_to_integer[Arg0, Arg1, Out].
+
+  binary_to_list[Arg0, Out] :- erlang:binary_to_list[Arg0, Out].
+
+  binary_to_list[Arg0, Arg1, Arg2, Out] :- erlang:binary_to_list[Arg0, Arg1, Arg2, Out].
+
+  binary_to_term[Arg0, Out] :- erlang:binary_to_term[Arg0, Out].
+
+  binary_to_term[Arg0, Arg1, Out] :- erlang:binary_to_term[Arg0, Arg1, Out].
+
+  bit_size[Arg0, Out] :- erlang:bit_size[Arg0, Out].
+
+  bitstring_to_list[Arg0, Out] :- erlang:bitstring_to_list[Arg0, Out].
+
+  'bnot'[Arg0, Out] :- erlang:'bnot'[Arg0, Out].
+
+  'bor'[Arg0, Arg1, Out] :- erlang:'bor'[Arg0, Arg1, Out].
+
+  'bsl'[Arg0, Arg1, Out] :- erlang:'bsl'[Arg0, Arg1, Out].
+
+  'bsr'[Arg0, Arg1, Out] :- erlang:'bsr'[Arg0, Arg1, Out].
+
+  bump_reductions[Arg0, Out] :- erlang:bump_reductions[Arg0, Out].
+
+  'bxor'[Arg0, Arg1, Out] :- erlang:'bxor'[Arg0, Arg1, Out].
+
+  byte_size[Arg0, Out] :- erlang:byte_size[Arg0, Out].
+
+  call_on_load_function[Arg0, Out] :- erlang:call_on_load_function[Arg0, Out].
+
+  cancel_timer[Arg0, Out] :- erlang:cancel_timer[Arg0, Out].
+
+  cancel_timer[Arg0, Arg1, Out] :- erlang:cancel_timer[Arg0, Arg1, Out].
+
+  ceil[Arg0, Out] :- erlang:ceil[Arg0, Out].
+
+  check_old_code[Arg0, Out] :- erlang:check_old_code[Arg0, Out].
+
+  check_process_code[Arg0, Arg1, Out] :- erlang:check_process_code[Arg0, Arg1, Out].
+
+  check_process_code[Arg0, Arg1, Arg2, Out] :- erlang:check_process_code[Arg0, Arg1, Arg2, Out].
+
+  convert_time_unit[Arg0, Arg1, Arg2, Out] :- erlang:convert_time_unit[Arg0, Arg1, Arg2, Out].
+
+  crc32[Arg0, Out] :- erlang:crc32[Arg0, Out].
+
+  crc32[Arg0, Arg1, Out] :- erlang:crc32[Arg0, Arg1, Out].
+
+  crc32_combine[Arg0, Arg1, Arg2, Out] :- erlang:crc32_combine[Arg0, Arg1, Arg2, Out].
+
+  date[Out] :- erlang:date[Out].
+
+  decode_packet[Arg0, Arg1, Arg2, Out] :- erlang:decode_packet[Arg0, Arg1, Arg2, Out].
+
+  delay_trap[Arg0, Arg1, Out] :- erlang:delay_trap[Arg0, Arg1, Out].
+
+  delete_element[Arg0, Arg1, Out] :- erlang:delete_element[Arg0, Arg1, Out].
+
+  delete_module[Arg0, Out] :- erlang:delete_module[Arg0, Out].
+
+  demonitor[Arg0, Out] :- erlang:demonitor[Arg0, Out].
+
+  demonitor[Arg0, Arg1, Out] :- erlang:demonitor[Arg0, Arg1, Out].
+
+  disconnect_node[Arg0, Out] :- erlang:disconnect_node[Arg0, Out].
+
+  display[Arg0, Out] :- erlang:display[Arg0, Out].
+
+  display_string[Arg0, Out] :- erlang:display_string[Arg0, Out].
+
+  display_string[Arg0, Arg1, Out] :- erlang:display_string[Arg0, Arg1, Out].
+
+  dist_ctrl_get_data[Arg0, Out] :- erlang:dist_ctrl_get_data[Arg0, Out].
+
+  dist_ctrl_get_data_notification[Arg0, Out] :- erlang:dist_ctrl_get_data_notification[Arg0, Out].
+
+  dist_ctrl_get_opt[Arg0, Arg1, Out] :- erlang:dist_ctrl_get_opt[Arg0, Arg1, Out].
+
+  dist_ctrl_input_handler[Arg0, Arg1, Out] :- erlang:dist_ctrl_input_handler[Arg0, Arg1, Out].
+
+  dist_ctrl_put_data[Arg0, Arg1, Out] :- erlang:dist_ctrl_put_data[Arg0, Arg1, Out].
+
+  dist_ctrl_set_opt[Arg0, Arg1, Arg2, Out] :- erlang:dist_ctrl_set_opt[Arg0, Arg1, Arg2, Out].
+
+  dist_get_stat[Arg0, Out] :- erlang:dist_get_stat[Arg0, Out].
+
+  'div'[Arg0, Arg1, Out] :- erlang:'div'[Arg0, Arg1, Out].
+
+  dmonitor_node[Arg0, Arg1, Arg2, Out] :- erlang:dmonitor_node[Arg0, Arg1, Arg2, Out].
+
+  dt_append_vm_tag_data[Arg0, Out] :- erlang:dt_append_vm_tag_data[Arg0, Out].
+
+  dt_get_tag[Out] :- erlang:dt_get_tag[Out].
+
+  dt_get_tag_data[Out] :- erlang:dt_get_tag_data[Out].
+
+  dt_prepend_vm_tag_data[Arg0, Out] :- erlang:dt_prepend_vm_tag_data[Arg0, Out].
+
+  dt_put_tag[Arg0, Out] :- erlang:dt_put_tag[Arg0, Out].
+
+  dt_restore_tag[Arg0, Out] :- erlang:dt_restore_tag[Arg0, Out].
+
+  dt_spread_tag[Arg0, Out] :- erlang:dt_spread_tag[Arg0, Out].
+
+  element[Arg0, Arg1, Out] :- erlang:element[Arg0, Arg1, Out].
+
+  erase[Out] :- erlang:erase[Out].
+
+  erase[Arg0, Out] :- erlang:erase[Arg0, Out].
+
+  error[Arg0, Out] :- erlang:error[Arg0, Out].
+
+  error[Arg0, Arg1, Out] :- erlang:error[Arg0, Arg1, Out].
+
+  error[Arg0, Arg1, Arg2, Out] :- erlang:error[Arg0, Arg1, Arg2, Out].
+
+  exit[Arg0, Out] :- erlang:exit[Arg0, Out].
+
+  exit[Arg0, Arg1, Out] :- erlang:exit[Arg0, Arg1, Out].
+
+  exit_signal[Arg0, Arg1, Out] :- erlang:exit_signal[Arg0, Arg1, Out].
+
+  external_size[Arg0, Out] :- erlang:external_size[Arg0, Out].
+
+  external_size[Arg0, Arg1, Out] :- erlang:external_size[Arg0, Arg1, Out].
+
+  finish_after_on_load[Arg0, Arg1, Out] :- erlang:finish_after_on_load[Arg0, Arg1, Out].
+
+  finish_loading[Arg0, Out] :- erlang:finish_loading[Arg0, Out].
+
+  float[Arg0, Out] :- erlang:float[Arg0, Out].
+
+  float_to_binary[Arg0, Out] :- erlang:float_to_binary[Arg0, Out].
+
+  float_to_binary[Arg0, Arg1, Out] :- erlang:float_to_binary[Arg0, Arg1, Out].
+
+  float_to_list[Arg0, Out] :- erlang:float_to_list[Arg0, Out].
+
+  float_to_list[Arg0, Arg1, Out] :- erlang:float_to_list[Arg0, Arg1, Out].
+
+  floor[Arg0, Out] :- erlang:floor[Arg0, Out].
+
+  format_cpu_topology[Arg0, Out] :- erlang:format_cpu_topology[Arg0, Out].
+
+  fun_info[Arg0, Out] :- erlang:fun_info[Arg0, Out].
+
+  fun_info[Arg0, Arg1, Out] :- erlang:fun_info[Arg0, Arg1, Out].
+
+  fun_info_mfa[Arg0, Out] :- erlang:fun_info_mfa[Arg0, Out].
+
+  fun_to_list[Arg0, Out] :- erlang:fun_to_list[Arg0, Out].
+
+  function_exported[Arg0, Arg1, Arg2, Out] :- erlang:function_exported[Arg0, Arg1, Arg2, Out].
+
+  garbage_collect[Out] :- erlang:garbage_collect[Out].
+
+  garbage_collect[Arg0, Out] :- erlang:garbage_collect[Arg0, Out].
+
+  garbage_collect[Arg0, Arg1, Out] :- erlang:garbage_collect[Arg0, Arg1, Out].
+
+  garbage_collect_message_area[Out] :- erlang:garbage_collect_message_area[Out].
+
+  gather_gc_info_result[Arg0, Out] :- erlang:gather_gc_info_result[Arg0, Out].
+
+  get[Out] :- erlang:get[Out].
+
+  get[Arg0, Out] :- erlang:get[Arg0, Out].
+
+  get_cookie[Out] :- erlang:get_cookie[Out].
+
+  get_cookie[Arg0, Out] :- erlang:get_cookie[Arg0, Out].
+
+  get_keys[Out] :- erlang:get_keys[Out].
+
+  get_keys[Arg0, Out] :- erlang:get_keys[Arg0, Out].
+
+  get_module_info[Arg0, Out] :- erlang:get_module_info[Arg0, Out].
+
+  get_module_info[Arg0, Arg1, Out] :- erlang:get_module_info[Arg0, Arg1, Out].
+
+  group_leader[Out] :- erlang:group_leader[Out].
+
+  group_leader[Arg0, Arg1, Out] :- erlang:group_leader[Arg0, Arg1, Out].
+
+  halt[Out] :- erlang:halt[Out].
+
+  halt[Arg0, Out] :- erlang:halt[Arg0, Out].
+
+  halt[Arg0, Arg1, Out] :- erlang:halt[Arg0, Arg1, Out].
+
+  has_prepared_code_on_load[Arg0, Out] :- erlang:has_prepared_code_on_load[Arg0, Out].
+
+  hd[Arg0, Out] :- erlang:hd[Arg0, Out].
+
+  hibernate[Arg0, Arg1, Arg2, Out] :- erlang:hibernate[Arg0, Arg1, Arg2, Out].
+
+  insert_element[Arg0, Arg1, Arg2, Out] :- erlang:insert_element[Arg0, Arg1, Arg2, Out].
+
+  integer_to_binary[Arg0, Out] :- erlang:integer_to_binary[Arg0, Out].
+
+  integer_to_binary[Arg0, Arg1, Out] :- erlang:integer_to_binary[Arg0, Arg1, Out].
+
+  integer_to_list[Arg0, Out] :- erlang:integer_to_list[Arg0, Out].
+
+  integer_to_list[Arg0, Arg1, Out] :- erlang:integer_to_list[Arg0, Arg1, Out].
+
+  iolist_size[Arg0, Out] :- erlang:iolist_size[Arg0, Out].
+
+  iolist_to_binary[Arg0, Out] :- erlang:iolist_to_binary[Arg0, Out].
+
+  iolist_to_iovec[Arg0, Out] :- erlang:iolist_to_iovec[Arg0, Out].
+
+  is_alive[Out] :- erlang:is_alive[Out].
+
+  is_atom[Arg0, Out] :- erlang:is_atom[Arg0, Out].
+
+  is_binary[Arg0, Out] :- erlang:is_binary[Arg0, Out].
+
+  is_bitstring[Arg0, Out] :- erlang:is_bitstring[Arg0, Out].
+
+  is_boolean[Arg0, Out] :- erlang:is_boolean[Arg0, Out].
+
+  is_builtin[Arg0, Arg1, Arg2, Out] :- erlang:is_builtin[Arg0, Arg1, Arg2, Out].
+
+  is_float[Arg0, Out] :- erlang:is_float[Arg0, Out].
+
+  is_function[Arg0, Out] :- erlang:is_function[Arg0, Out].
+
+  is_function[Arg0, Arg1, Out] :- erlang:is_function[Arg0, Arg1, Out].
+
+  is_integer[Arg0, Out] :- erlang:is_integer[Arg0, Out].
+
+  is_list[Arg0, Out] :- erlang:is_list[Arg0, Out].
+
+  is_map[Arg0, Out] :- erlang:is_map[Arg0, Out].
+
+  is_map_key[Arg0, Arg1, Out] :- erlang:is_map_key[Arg0, Arg1, Out].
+
+  is_number[Arg0, Out] :- erlang:is_number[Arg0, Out].
+
+  is_pid[Arg0, Out] :- erlang:is_pid[Arg0, Out].
+
+  is_port[Arg0, Out] :- erlang:is_port[Arg0, Out].
+
+  is_process_alive[Arg0, Out] :- erlang:is_process_alive[Arg0, Out].
+
+  is_record[Arg0, Arg1, Out] :- erlang:is_record[Arg0, Arg1, Out].
+
+  is_record[Arg0, Arg1, Arg2, Out] :- erlang:is_record[Arg0, Arg1, Arg2, Out].
+
+  is_reference[Arg0, Out] :- erlang:is_reference[Arg0, Out].
+
+  is_tuple[Arg0, Out] :- erlang:is_tuple[Arg0, Out].
+
+  length[Arg0, Out] :- erlang:length[Arg0, Out].
+
+  link[Arg0, Out] :- erlang:link[Arg0, Out].
+
+  list_to_atom[Arg0, Out] :- erlang:list_to_atom[Arg0, Out].
+
+  list_to_binary[Arg0, Out] :- erlang:list_to_binary[Arg0, Out].
+
+  list_to_bitstring[Arg0, Out] :- erlang:list_to_bitstring[Arg0, Out].
+
+  list_to_existing_atom[Arg0, Out] :- erlang:list_to_existing_atom[Arg0, Out].
+
+  list_to_float[Arg0, Out] :- erlang:list_to_float[Arg0, Out].
+
+  list_to_integer[Arg0, Out] :- erlang:list_to_integer[Arg0, Out].
+
+  list_to_integer[Arg0, Arg1, Out] :- erlang:list_to_integer[Arg0, Arg1, Out].
+
+  list_to_pid[Arg0, Out] :- erlang:list_to_pid[Arg0, Out].
+
+  list_to_port[Arg0, Out] :- erlang:list_to_port[Arg0, Out].
+
+  list_to_ref[Arg0, Out] :- erlang:list_to_ref[Arg0, Out].
+
+  list_to_tuple[Arg0, Out] :- erlang:list_to_tuple[Arg0, Out].
+
+  load_module[Arg0, Arg1, Out] :- erlang:load_module[Arg0, Arg1, Out].
+
+  load_nif[Arg0, Arg1, Out] :- erlang:load_nif[Arg0, Arg1, Out].
+
+  loaded[Out] :- erlang:loaded[Out].
+
+  localtime[Out] :- erlang:localtime[Out].
+
+  localtime_to_universaltime[Arg0, Out] :- erlang:localtime_to_universaltime[Arg0, Out].
+
+  localtime_to_universaltime[Arg0, Arg1, Out] :- erlang:localtime_to_universaltime[Arg0, Arg1, Out].
+
+  make_fun[Arg0, Arg1, Arg2, Out] :- erlang:make_fun[Arg0, Arg1, Arg2, Out].
+
+  make_ref[Out] :- erlang:make_ref[Out].
+
+  make_tuple[Arg0, Arg1, Out] :- erlang:make_tuple[Arg0, Arg1, Out].
+
+  make_tuple[Arg0, Arg1, Arg2, Out] :- erlang:make_tuple[Arg0, Arg1, Arg2, Out].
+
+  map_get[Arg0, Arg1, Out] :- erlang:map_get[Arg0, Arg1, Out].
+
+  map_size[Arg0, Out] :- erlang:map_size[Arg0, Out].
+
+  match_spec_test[Arg0, Arg1, Arg2, Out] :- erlang:match_spec_test[Arg0, Arg1, Arg2, Out].
+
+  max[Arg0, Arg1, Out] :- erlang:max[Arg0, Arg1, Out].
+
+  md5[Arg0, Out] :- erlang:md5[Arg0, Out].
+
+  md5_final[Arg0, Out] :- erlang:md5_final[Arg0, Out].
+
+  md5_init[Out] :- erlang:md5_init[Out].
+
+  md5_update[Arg0, Arg1, Out] :- erlang:md5_update[Arg0, Arg1, Out].
+
+  memory[Out] :- erlang:memory[Out].
+
+  memory[Arg0, Out] :- erlang:memory[Arg0, Out].
+
+  min[Arg0, Arg1, Out] :- erlang:min[Arg0, Arg1, Out].
+
+  module_loaded[Arg0, Out] :- erlang:module_loaded[Arg0, Out].
+
+  monitor[Arg0, Arg1, Out] :- erlang:monitor[Arg0, Arg1, Out].
+
+  monitor[Arg0, Arg1, Arg2, Out] :- erlang:monitor[Arg0, Arg1, Arg2, Out].
+
+  monitor_node[Arg0, Arg1, Out] :- erlang:monitor_node[Arg0, Arg1, Out].
+
+  monitor_node[Arg0, Arg1, Arg2, Out] :- erlang:monitor_node[Arg0, Arg1, Arg2, Out].
+
+  monotonic_time[Out] :- erlang:monotonic_time[Out].
+
+  monotonic_time[Arg0, Out] :- erlang:monotonic_time[Arg0, Out].
+
+  nif_error[Arg0, Out] :- erlang:nif_error[Arg0, Out].
+
+  nif_error[Arg0, Arg1, Out] :- erlang:nif_error[Arg0, Arg1, Out].
+
+  node[Out] :- erlang:node[Out].
+
+  node[Arg0, Out] :- erlang:node[Arg0, Out].
+
+  nodes[Out] :- erlang:nodes[Out].
+
+  nodes[Arg0, Out] :- erlang:nodes[Arg0, Out].
+
+  nodes[Arg0, Arg1, Out] :- erlang:nodes[Arg0, Arg1, Out].
+
+  'not'[Arg0, Out] :- erlang:'not'[Arg0, Out].
+
+  now[Out] :- erlang:now[Out].
+
+  open_port[Arg0, Arg1, Out] :- erlang:open_port[Arg0, Arg1, Out].
+
+  'or'[Arg0, Arg1, Out] :- erlang:'or'[Arg0, Arg1, Out].
+
+  phash[Arg0, Arg1, Out] :- erlang:phash[Arg0, Arg1, Out].
+
+  phash2[Arg0, Out] :- erlang:phash2[Arg0, Out].
+
+  phash2[Arg0, Arg1, Out] :- erlang:phash2[Arg0, Arg1, Out].
+
+  pid_to_list[Arg0, Out] :- erlang:pid_to_list[Arg0, Out].
+
+  port_call[Arg0, Arg1, Out] :- erlang:port_call[Arg0, Arg1, Out].
+
+  port_call[Arg0, Arg1, Arg2, Out] :- erlang:port_call[Arg0, Arg1, Arg2, Out].
+
+  port_close[Arg0, Out] :- erlang:port_close[Arg0, Out].
+
+  port_command[Arg0, Arg1, Out] :- erlang:port_command[Arg0, Arg1, Out].
+
+  port_command[Arg0, Arg1, Arg2, Out] :- erlang:port_command[Arg0, Arg1, Arg2, Out].
+
+  port_connect[Arg0, Arg1, Out] :- erlang:port_connect[Arg0, Arg1, Out].
+
+  port_control[Arg0, Arg1, Arg2, Out] :- erlang:port_control[Arg0, Arg1, Arg2, Out].
+
+  port_get_data[Arg0, Out] :- erlang:port_get_data[Arg0, Out].
+
+  port_info[Arg0, Out] :- erlang:port_info[Arg0, Out].
+
+  port_info[Arg0, Arg1, Out] :- erlang:port_info[Arg0, Arg1, Out].
+
+  port_set_data[Arg0, Arg1, Out] :- erlang:port_set_data[Arg0, Arg1, Out].
+
+  port_to_list[Arg0, Out] :- erlang:port_to_list[Arg0, Out].
+
+  ports[Out] :- erlang:ports[Out].
+
+  posixtime_to_universaltime[Arg0, Out] :- erlang:posixtime_to_universaltime[Arg0, Out].
+
+  pre_loaded[Out] :- erlang:pre_loaded[Out].
+
+  prepare_loading[Arg0, Arg1, Out] :- erlang:prepare_loading[Arg0, Arg1, Out].
+
+  process_display[Arg0, Arg1, Out] :- erlang:process_display[Arg0, Arg1, Out].
+
+  process_flag[Arg0, Arg1, Out] :- erlang:process_flag[Arg0, Arg1, Out].
+
+  process_flag[Arg0, Arg1, Arg2, Out] :- erlang:process_flag[Arg0, Arg1, Arg2, Out].
+
+  process_info[Arg0, Out] :- erlang:process_info[Arg0, Out].
+
+  process_info[Arg0, Arg1, Out] :- erlang:process_info[Arg0, Arg1, Out].
+
+  processes[Out] :- erlang:processes[Out].
+
+  purge_module[Arg0, Out] :- erlang:purge_module[Arg0, Out].
+
+  put[Arg0, Arg1, Out] :- erlang:put[Arg0, Arg1, Out].
+
+  raise[Arg0, Arg1, Arg2, Out] :- erlang:raise[Arg0, Arg1, Arg2, Out].
+
+  read_timer[Arg0, Out] :- erlang:read_timer[Arg0, Out].
+
+  read_timer[Arg0, Arg1, Out] :- erlang:read_timer[Arg0, Arg1, Out].
+
+  ref_to_list[Arg0, Out] :- erlang:ref_to_list[Arg0, Out].
+
+  register[Arg0, Arg1, Out] :- erlang:register[Arg0, Arg1, Out].
+
+  registered[Out] :- erlang:registered[Out].
+
+  'rem'[Arg0, Arg1, Out] :- erlang:'rem'[Arg0, Arg1, Out].
+
+  resume_process[Arg0, Out] :- erlang:resume_process[Arg0, Out].
+
+  round[Arg0, Out] :- erlang:round[Arg0, Out].
+
+  self[Out] :- erlang:self[Out].
+
+  send[Arg0, Arg1, Out] :- erlang:send[Arg0, Arg1, Out].
+
+  send[Arg0, Arg1, Arg2, Out] :- erlang:send[Arg0, Arg1, Arg2, Out].
+
+  send_after[Arg0, Arg1, Arg2, Out] :- erlang:send_after[Arg0, Arg1, Arg2, Out].
+
+  send_after[Arg0, Arg1, Arg2, Arg3, Out] :- erlang:send_after[Arg0, Arg1, Arg2, Arg3, Out].
+
+  send_nosuspend[Arg0, Arg1, Out] :- erlang:send_nosuspend[Arg0, Arg1, Out].
+
+  send_nosuspend[Arg0, Arg1, Arg2, Out] :- erlang:send_nosuspend[Arg0, Arg1, Arg2, Out].
+
+  seq_trace[Arg0, Arg1, Out] :- erlang:seq_trace[Arg0, Arg1, Out].
+
+  seq_trace_info[Arg0, Out] :- erlang:seq_trace_info[Arg0, Out].
+
+  seq_trace_print[Arg0, Out] :- erlang:seq_trace_print[Arg0, Out].
+
+  seq_trace_print[Arg0, Arg1, Out] :- erlang:seq_trace_print[Arg0, Arg1, Out].
+
+  set_cookie[Arg0, Out] :- erlang:set_cookie[Arg0, Out].
+
+  set_cookie[Arg0, Arg1, Out] :- erlang:set_cookie[Arg0, Arg1, Out].
+
+  set_cpu_topology[Arg0, Out] :- erlang:set_cpu_topology[Arg0, Out].
+
+  setelement[Arg0, Arg1, Arg2, Out] :- erlang:setelement[Arg0, Arg1, Arg2, Out].
+
+  setnode[Arg0, Arg1, Out] :- erlang:setnode[Arg0, Arg1, Out].
+
+  setnode[Arg0, Arg1, Arg2, Out] :- erlang:setnode[Arg0, Arg1, Arg2, Out].
+
+  size[Arg0, Out] :- erlang:size[Arg0, Out].
+
+  spawn[Arg0, Out] :- erlang:spawn[Arg0, Out].
+
+  spawn[Arg0, Arg1, Out] :- erlang:spawn[Arg0, Arg1, Out].
+
+  spawn[Arg0, Arg1, Arg2, Out] :- erlang:spawn[Arg0, Arg1, Arg2, Out].
+
+  spawn[Arg0, Arg1, Arg2, Arg3, Out] :- erlang:spawn[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_link[Arg0, Out] :- erlang:spawn_link[Arg0, Out].
+
+  spawn_link[Arg0, Arg1, Out] :- erlang:spawn_link[Arg0, Arg1, Out].
+
+  spawn_link[Arg0, Arg1, Arg2, Out] :- erlang:spawn_link[Arg0, Arg1, Arg2, Out].
+
+  spawn_link[Arg0, Arg1, Arg2, Arg3, Out] :- erlang:spawn_link[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_monitor[Arg0, Out] :- erlang:spawn_monitor[Arg0, Out].
+
+  spawn_monitor[Arg0, Arg1, Out] :- erlang:spawn_monitor[Arg0, Arg1, Out].
+
+  spawn_monitor[Arg0, Arg1, Arg2, Out] :- erlang:spawn_monitor[Arg0, Arg1, Arg2, Out].
+
+  spawn_monitor[Arg0, Arg1, Arg2, Arg3, Out] :- erlang:spawn_monitor[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_opt[Arg0, Arg1, Out] :- erlang:spawn_opt[Arg0, Arg1, Out].
+
+  spawn_opt[Arg0, Arg1, Arg2, Out] :- erlang:spawn_opt[Arg0, Arg1, Arg2, Out].
+
+  spawn_opt[Arg0, Arg1, Arg2, Arg3, Out] :- erlang:spawn_opt[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_opt[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- erlang:spawn_opt[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  spawn_request[Arg0, Out] :- erlang:spawn_request[Arg0, Out].
+
+  spawn_request[Arg0, Arg1, Out] :- erlang:spawn_request[Arg0, Arg1, Out].
+
+  spawn_request[Arg0, Arg1, Arg2, Out] :- erlang:spawn_request[Arg0, Arg1, Arg2, Out].
+
+  spawn_request[Arg0, Arg1, Arg2, Arg3, Out] :- erlang:spawn_request[Arg0, Arg1, Arg2, Arg3, Out].
+
+  spawn_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out] :- erlang:spawn_request[Arg0, Arg1, Arg2, Arg3, Arg4, Out].
+
+  spawn_request_abandon[Arg0, Out] :- erlang:spawn_request_abandon[Arg0, Out].
+
+  split_binary[Arg0, Arg1, Out] :- erlang:split_binary[Arg0, Arg1, Out].
+
+  start_timer[Arg0, Arg1, Arg2, Out] :- erlang:start_timer[Arg0, Arg1, Arg2, Out].
+
+  start_timer[Arg0, Arg1, Arg2, Arg3, Out] :- erlang:start_timer[Arg0, Arg1, Arg2, Arg3, Out].
+
+  statistics[Arg0, Out] :- erlang:statistics[Arg0, Out].
+
+  subtract[Arg0, Arg1, Out] :- erlang:subtract[Arg0, Arg1, Out].
+
+  suspend_process[Arg0, Out] :- erlang:suspend_process[Arg0, Out].
+
+  suspend_process[Arg0, Arg1, Out] :- erlang:suspend_process[Arg0, Arg1, Out].
+
+  system_flag[Arg0, Arg1, Out] :- erlang:system_flag[Arg0, Arg1, Out].
+
+  system_info[Arg0, Out] :- erlang:system_info[Arg0, Out].
+
+  system_monitor[Out] :- erlang:system_monitor[Out].
+
+  system_monitor[Arg0, Out] :- erlang:system_monitor[Arg0, Out].
+
+  system_monitor[Arg0, Arg1, Out] :- erlang:system_monitor[Arg0, Arg1, Out].
+
+  system_profile[Out] :- erlang:system_profile[Out].
+
+  system_profile[Arg0, Arg1, Out] :- erlang:system_profile[Arg0, Arg1, Out].
+
+  system_time[Out] :- erlang:system_time[Out].
+
+  system_time[Arg0, Out] :- erlang:system_time[Arg0, Out].
+
+  term_to_binary[Arg0, Out] :- erlang:term_to_binary[Arg0, Out].
+
+  term_to_binary[Arg0, Arg1, Out] :- erlang:term_to_binary[Arg0, Arg1, Out].
+
+  term_to_iovec[Arg0, Out] :- erlang:term_to_iovec[Arg0, Out].
+
+  term_to_iovec[Arg0, Arg1, Out] :- erlang:term_to_iovec[Arg0, Arg1, Out].
+
+  throw[Arg0, Out] :- erlang:throw[Arg0, Out].
+
+  time[Out] :- erlang:time[Out].
+
+  time_offset[Out] :- erlang:time_offset[Out].
+
+  time_offset[Arg0, Out] :- erlang:time_offset[Arg0, Out].
+
+  timestamp[Out] :- erlang:timestamp[Out].
+
+  tl[Arg0, Out] :- erlang:tl[Arg0, Out].
+
+  trace[Arg0, Arg1, Arg2, Out] :- erlang:trace[Arg0, Arg1, Arg2, Out].
+
+  trace_delivered[Arg0, Out] :- erlang:trace_delivered[Arg0, Out].
+
+  trace_info[Arg0, Arg1, Out] :- erlang:trace_info[Arg0, Arg1, Out].
+
+  trace_pattern[Arg0, Arg1, Out] :- erlang:trace_pattern[Arg0, Arg1, Out].
+
+  trace_pattern[Arg0, Arg1, Arg2, Out] :- erlang:trace_pattern[Arg0, Arg1, Arg2, Out].
+
+  trunc[Arg0, Out] :- erlang:trunc[Arg0, Out].
+
+  tuple_size[Arg0, Out] :- erlang:tuple_size[Arg0, Out].
+
+  tuple_to_list[Arg0, Out] :- erlang:tuple_to_list[Arg0, Out].
+
+  unalias[Arg0, Out] :- erlang:unalias[Arg0, Out].
+
+  unique_integer[Out] :- erlang:unique_integer[Out].
+
+  unique_integer[Arg0, Out] :- erlang:unique_integer[Arg0, Out].
+
+  universaltime[Out] :- erlang:universaltime[Out].
+
+  universaltime_to_localtime[Arg0, Out] :- erlang:universaltime_to_localtime[Arg0, Out].
+
+  universaltime_to_posixtime[Arg0, Out] :- erlang:universaltime_to_posixtime[Arg0, Out].
+
+  unlink[Arg0, Out] :- erlang:unlink[Arg0, Out].
+
+  unregister[Arg0, Out] :- erlang:unregister[Arg0, Out].
+
+  whereis[Arg0, Out] :- erlang:whereis[Arg0, Out].
+
+  'xor'[Arg0, Arg1, Out] :- erlang:'xor'[Arg0, Arg1, Out].
+
+  yield[Out] :- erlang:yield[Out].
+
+}.
+
+:- module[binary] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[binary, []] {
+    at[_, _, _].
+    bin_to_list[_, _].
+    bin_to_list[_, _, _].
+    bin_to_list[_, _, _, _].
+    compile_pattern[_, _].
+    copy[_, _].
+    copy[_, _, _].
+    decode_hex[_, _].
+    decode_unsigned[_, _].
+    decode_unsigned[_, _, _].
+    encode_hex[_, _].
+    encode_hex[_, _, _].
+    encode_unsigned[_, _].
+    encode_unsigned[_, _, _].
+    first[_, _].
+    last[_, _].
+    list_to_bin[_, _].
+    longest_common_prefix[_, _].
+    longest_common_suffix[_, _].
+    match[_, _, _].
+    match[_, _, _, _].
+    matches[_, _, _].
+    matches[_, _, _, _].
+    part[_, _, _].
+    part[_, _, _, _].
+    referenced_byte_size[_, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    split[_, _, _].
+    split[_, _, _, _].
+  }.
+
+  at[Arg0, Arg1, Out] :- binary:at[Arg0, Arg1, Out].
+
+  bin_to_list[Arg0, Out] :- binary:bin_to_list[Arg0, Out].
+
+  bin_to_list[Arg0, Arg1, Out] :- binary:bin_to_list[Arg0, Arg1, Out].
+
+  bin_to_list[Arg0, Arg1, Arg2, Out] :- binary:bin_to_list[Arg0, Arg1, Arg2, Out].
+
+  compile_pattern[Arg0, Out] :- binary:compile_pattern[Arg0, Out].
+
+  copy[Arg0, Out] :- binary:copy[Arg0, Out].
+
+  copy[Arg0, Arg1, Out] :- binary:copy[Arg0, Arg1, Out].
+
+  decode_hex[Arg0, Out] :- binary:decode_hex[Arg0, Out].
+
+  decode_unsigned[Arg0, Out] :- binary:decode_unsigned[Arg0, Out].
+
+  decode_unsigned[Arg0, Arg1, Out] :- binary:decode_unsigned[Arg0, Arg1, Out].
+
+  encode_hex[Arg0, Out] :- binary:encode_hex[Arg0, Out].
+
+  encode_hex[Arg0, Arg1, Out] :- binary:encode_hex[Arg0, Arg1, Out].
+
+  encode_unsigned[Arg0, Out] :- binary:encode_unsigned[Arg0, Out].
+
+  encode_unsigned[Arg0, Arg1, Out] :- binary:encode_unsigned[Arg0, Arg1, Out].
+
+  first[Arg0, Out] :- binary:first[Arg0, Out].
+
+  last[Arg0, Out] :- binary:last[Arg0, Out].
+
+  list_to_bin[Arg0, Out] :- binary:list_to_bin[Arg0, Out].
+
+  longest_common_prefix[Arg0, Out] :- binary:longest_common_prefix[Arg0, Out].
+
+  longest_common_suffix[Arg0, Out] :- binary:longest_common_suffix[Arg0, Out].
+
+  match[Arg0, Arg1, Out] :- binary:match[Arg0, Arg1, Out].
+
+  match[Arg0, Arg1, Arg2, Out] :- binary:match[Arg0, Arg1, Arg2, Out].
+
+  matches[Arg0, Arg1, Out] :- binary:matches[Arg0, Arg1, Out].
+
+  matches[Arg0, Arg1, Arg2, Out] :- binary:matches[Arg0, Arg1, Arg2, Out].
+
+  part[Arg0, Arg1, Out] :- binary:part[Arg0, Arg1, Out].
+
+  part[Arg0, Arg1, Arg2, Out] :- binary:part[Arg0, Arg1, Arg2, Out].
+
+  referenced_byte_size[Arg0, Out] :- binary:referenced_byte_size[Arg0, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- binary:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- binary:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  split[Arg0, Arg1, Out] :- binary:split[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Arg2, Out] :- binary:split[Arg0, Arg1, Arg2, Out].
+
+}.
+
+:- module[string] {
+  % BEAM functions are imported as predicates with an extra argument for the output
+  :- beam[kstring, []] {
+    at[_, _, _].
+    'bag-distance'[_, _, _].
+    'byte-slice'[_, _, _, _].
+    capitalize[_, _].
+    capitalize[_, _, _].
+    chunk[_, _, _].
+    codepoints[_, _].
+    'contains?'[_, _, _].
+    count[_, _, _].
+    downcase[_, _].
+    downcase[_, _, _].
+    duplicate[_, _, _].
+    'ends-with?'[_, _, _].
+    'equivalent?'[_, _, _].
+    first[_, _].
+    graphemes[_, _].
+    'jaro-distance'[_, _, _].
+    last[_, _].
+    length[_, _].
+    'match?'[_, _, _].
+    'myers-difference'[_, _, _].
+    'next-codepoint'[_, _].
+    'next-grapheme'[_, _].
+    'next-grapheme-size'[_, _].
+    normalize[_, _, _].
+    'pad-leading'[_, _, _].
+    'pad-leading'[_, _, _, _].
+    'pad-trailing'[_, _, _].
+    'pad-trailing'[_, _, _, _].
+    'printable?'[_, _].
+    'printable?'[_, _, _].
+    replace[_, _, _, _].
+    replace[_, _, _, _, _].
+    'replace-invalid'[_, _].
+    'replace-invalid'[_, _, _].
+    'replace-leading'[_, _, _, _].
+    'replace-prefix'[_, _, _, _].
+    'replace-suffix'[_, _, _, _].
+    'replace-trailing'[_, _, _, _].
+    reverse[_, _].
+    slice[_, _, _].
+    slice[_, _, _, _].
+    split[_, _].
+    split[_, _, _].
+    split[_, _, _, _].
+    'split-at'[_, _, _].
+    splitter[_, _, _].
+    splitter[_, _, _, _].
+    'starts-with?'[_, _, _].
+    'to-atom'[_, _].
+    'to-charlist'[_, _].
+    'to-existing-atom'[_, _].
+    'to-float'[_, _].
+    'to-integer'[_, _].
+    'to-integer'[_, _, _].
+    trim[_, _].
+    trim[_, _, _].
+    'trim-leading'[_, _].
+    'trim-leading'[_, _, _].
+    'trim-trailing'[_, _].
+    'trim-trailing'[_, _, _].
+    upcase[_, _].
+    upcase[_, _, _].
+    'valid?'[_, _].
+    'valid?'[_, _, _].
+  }.
+
+  at[Arg0, Arg1, Out] :- kstring:at[Arg0, Arg1, Out].
+
+  'bag-distance'[Arg0, Arg1, Out] :- kstring:'bag-distance'[Arg0, Arg1, Out].
+
+  'byte-slice'[Arg0, Arg1, Arg2, Out] :- kstring:'byte-slice'[Arg0, Arg1, Arg2, Out].
+
+  capitalize[Arg0, Out] :- kstring:capitalize[Arg0, Out].
+
+  capitalize[Arg0, Arg1, Out] :- kstring:capitalize[Arg0, Arg1, Out].
+
+  chunk[Arg0, Arg1, Out] :- kstring:chunk[Arg0, Arg1, Out].
+
+  codepoints[Arg0, Out] :- kstring:codepoints[Arg0, Out].
+
+  'contains?'[Arg0, Arg1, Out] :- kstring:'contains?'[Arg0, Arg1, Out].
+
+  count[Arg0, Arg1, Out] :- kstring:count[Arg0, Arg1, Out].
+
+  downcase[Arg0, Out] :- kstring:downcase[Arg0, Out].
+
+  downcase[Arg0, Arg1, Out] :- kstring:downcase[Arg0, Arg1, Out].
+
+  duplicate[Arg0, Arg1, Out] :- kstring:duplicate[Arg0, Arg1, Out].
+
+  'ends-with?'[Arg0, Arg1, Out] :- kstring:'ends-with?'[Arg0, Arg1, Out].
+
+  'equivalent?'[Arg0, Arg1, Out] :- kstring:'equivalent?'[Arg0, Arg1, Out].
+
+  first[Arg0, Out] :- kstring:first[Arg0, Out].
+
+  graphemes[Arg0, Out] :- kstring:graphemes[Arg0, Out].
+
+  'jaro-distance'[Arg0, Arg1, Out] :- kstring:'jaro-distance'[Arg0, Arg1, Out].
+
+  last[Arg0, Out] :- kstring:last[Arg0, Out].
+
+  length[Arg0, Out] :- kstring:length[Arg0, Out].
+
+  'match?'[Arg0, Arg1, Out] :- kstring:'match?'[Arg0, Arg1, Out].
+
+  'myers-difference'[Arg0, Arg1, Out] :- kstring:'myers-difference'[Arg0, Arg1, Out].
+
+  'next-codepoint'[Arg0, Out] :- kstring:'next-codepoint'[Arg0, Out].
+
+  'next-grapheme'[Arg0, Out] :- kstring:'next-grapheme'[Arg0, Out].
+
+  'next-grapheme-size'[Arg0, Out] :- kstring:'next-grapheme-size'[Arg0, Out].
+
+  normalize[Arg0, Arg1, Out] :- kstring:normalize[Arg0, Arg1, Out].
+
+  'pad-leading'[Arg0, Arg1, Out] :- kstring:'pad-leading'[Arg0, Arg1, Out].
+
+  'pad-leading'[Arg0, Arg1, Arg2, Out] :- kstring:'pad-leading'[Arg0, Arg1, Arg2, Out].
+
+  'pad-trailing'[Arg0, Arg1, Out] :- kstring:'pad-trailing'[Arg0, Arg1, Out].
+
+  'pad-trailing'[Arg0, Arg1, Arg2, Out] :- kstring:'pad-trailing'[Arg0, Arg1, Arg2, Out].
+
+  'printable?'[Arg0, Out] :- kstring:'printable?'[Arg0, Out].
+
+  'printable?'[Arg0, Arg1, Out] :- kstring:'printable?'[Arg0, Arg1, Out].
+
+  replace[Arg0, Arg1, Arg2, Out] :- kstring:replace[Arg0, Arg1, Arg2, Out].
+
+  replace[Arg0, Arg1, Arg2, Arg3, Out] :- kstring:replace[Arg0, Arg1, Arg2, Arg3, Out].
+
+  'replace-invalid'[Arg0, Out] :- kstring:'replace-invalid'[Arg0, Out].
+
+  'replace-invalid'[Arg0, Arg1, Out] :- kstring:'replace-invalid'[Arg0, Arg1, Out].
+
+  'replace-leading'[Arg0, Arg1, Arg2, Out] :- kstring:'replace-leading'[Arg0, Arg1, Arg2, Out].
+
+  'replace-prefix'[Arg0, Arg1, Arg2, Out] :- kstring:'replace-prefix'[Arg0, Arg1, Arg2, Out].
+
+  'replace-suffix'[Arg0, Arg1, Arg2, Out] :- kstring:'replace-suffix'[Arg0, Arg1, Arg2, Out].
+
+  'replace-trailing'[Arg0, Arg1, Arg2, Out] :- kstring:'replace-trailing'[Arg0, Arg1, Arg2, Out].
+
+  reverse[Arg0, Out] :- kstring:reverse[Arg0, Out].
+
+  slice[Arg0, Arg1, Out] :- kstring:slice[Arg0, Arg1, Out].
+
+  slice[Arg0, Arg1, Arg2, Out] :- kstring:slice[Arg0, Arg1, Arg2, Out].
+
+  split[Arg0, Out] :- kstring:split[Arg0, Out].
+
+  split[Arg0, Arg1, Out] :- kstring:split[Arg0, Arg1, Out].
+
+  split[Arg0, Arg1, Arg2, Out] :- kstring:split[Arg0, Arg1, Arg2, Out].
+
+  'split-at'[Arg0, Arg1, Out] :- kstring:'split-at'[Arg0, Arg1, Out].
+
+  splitter[Arg0, Arg1, Out] :- kstring:splitter[Arg0, Arg1, Out].
+
+  splitter[Arg0, Arg1, Arg2, Out] :- kstring:splitter[Arg0, Arg1, Arg2, Out].
+
+  'starts-with?'[Arg0, Arg1, Out] :- kstring:'starts-with?'[Arg0, Arg1, Out].
+
+  'to-atom'[Arg0, Out] :- kstring:'to-atom'[Arg0, Out].
+
+  'to-charlist'[Arg0, Out] :- kstring:'to-charlist'[Arg0, Out].
+
+  'to-existing-atom'[Arg0, Out] :- kstring:'to-existing-atom'[Arg0, Out].
+
+  'to-float'[Arg0, Out] :- kstring:'to-float'[Arg0, Out].
+
+  'to-integer'[Arg0, Out] :- kstring:'to-integer'[Arg0, Out].
+
+  'to-integer'[Arg0, Arg1, Out] :- kstring:'to-integer'[Arg0, Arg1, Out].
+
+  trim[Arg0, Out] :- kstring:trim[Arg0, Out].
+
+  trim[Arg0, Arg1, Out] :- kstring:trim[Arg0, Arg1, Out].
+
+  'trim-leading'[Arg0, Out] :- kstring:'trim-leading'[Arg0, Out].
+
+  'trim-leading'[Arg0, Arg1, Out] :- kstring:'trim-leading'[Arg0, Arg1, Out].
+
+  'trim-trailing'[Arg0, Out] :- kstring:'trim-trailing'[Arg0, Out].
+
+  'trim-trailing'[Arg0, Arg1, Out] :- kstring:'trim-trailing'[Arg0, Arg1, Out].
+
+  upcase[Arg0, Out] :- kstring:upcase[Arg0, Out].
+
+  upcase[Arg0, Arg1, Out] :- kstring:upcase[Arg0, Arg1, Out].
+
+  'valid?'[Arg0, Out] :- kstring:'valid?'[Arg0, Out].
+
+  'valid?'[Arg0, Arg1, Out] :- kstring:'valid?'[Arg0, Arg1, Out].
+
+}.

@@ -1,3 +1,6 @@
-:- import[strings].
+:- import[std].
 
-strings:length["Hello from Karuta!", Out]?
+karuta:eq["ü ⛱️", Subject],
+std:string:length[Subject, GraphemeCount],
+std:binary:first[Subject, First],
+std:erlang:byte_size[Subject, ByteCount]?
