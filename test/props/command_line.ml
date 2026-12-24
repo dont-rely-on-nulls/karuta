@@ -1,6 +1,9 @@
 (* Runs the real executable: a mistake by the user must end in an error message
    and a normal exit code, never in an internal error. *)
 
+module Gen = QCheck2.Gen
+module Test = QCheck2.Test
+
 type source =
   | Valid
   | Syntax_error
@@ -106,6 +109,76 @@ let contains text part =
   | _ -> true
   | exception Not_found -> false
 
+type case = { files : (string * source) list; root : string; erlc : int }
+type expectation = Succeeds | Fails | Unspecified
+
+(* A broken file that the root doesn't import is unspecified: today it is
+   ignored without an error. *)
+let expectation { files; root; erlc } =
+  let has source = List.exists (fun (_, s) -> s = source) files in
+  if has Missing || has Wrong_extension then Fails
+  else
+    match List.assoc_opt root files with
+    | Some Valid when erlc <> 0 -> Fails
+    | Some Valid when List.for_all (fun (_, s) -> s = Valid) files -> Succeeds
+    | Some Valid -> Unspecified
+    | _ -> Fails
+
+let case_gen =
+  let open Gen in
+  let source =
+    oneof_weighted
+      [
+        (8, return Valid);
+        (2, return Syntax_error);
+        (2, return No_query);
+        (2, return Empty);
+        (1, return Wrong_extension);
+        (1, return Missing);
+      ]
+  in
+  let files =
+    map
+      (List.mapi (fun i source -> (Printf.sprintf "m%d" i, source)))
+      (list_size (int_range 1 3) source)
+  in
+  let root = oneof_weighted [ (6, return "m0"); (1, return "main") ] in
+  let erlc = oneof_weighted [ (3, return 0); (1, int_range 1 3) ] in
+  map3 (fun files root erlc -> { files; root; erlc }) files root erlc
+
+let show_case { files; root; erlc } =
+  let file ((_, source) as f) = file_name f ^ " (" ^ show_source source ^ ")" in
+  Printf.sprintf "%s, root %s, erlc exits with %d"
+    (String.concat ", " (List.map file files))
+    root erlc
+
+let reports_mistakes =
+  Test.make ~name:"mistakes are reported, never internal errors" ~count:150
+    ~print:show_case
+    ~collect:(fun case ->
+      match expectation case with
+      | Succeeds -> "succeeds"
+      | Fails -> "fails"
+      | Unspecified -> "unspecified")
+    case_gen
+    (fun ({ files; root; erlc } as case) ->
+      let { code; output; _ } = compile ~erlc:(Fake erlc) ~root files in
+      let reported =
+        match code with
+        | 0 -> true
+        | 1 -> contains output "[ERROR]"
+        | 124 -> contains output "Usage: karuta"
+        | _ -> false
+      in
+      let expected =
+        match expectation case with
+        | Succeeds -> code = 0
+        | Fails -> code <> 0
+        | Unspecified -> true
+      in
+      (reported && expected && not (contains output "internal error"))
+      || Test.fail_reportf "exit %d, output:\n%s" code output)
+
 let check_run ~code ~messages run =
   List.iter
     (fun message ->
@@ -125,7 +198,7 @@ let compiles_with_erlc () =
 
 let debug_without_position () = Lib.Logger.debug "no position"
 
-let suite =
+let suite to_test_case =
   ( "Command line",
     [
       Alcotest.test_case "valid program" `Quick compiles_with_erlc;
@@ -142,6 +215,12 @@ let suite =
         ~erlc:(Fake 3) ~options:[ "--log-level"; "debug" ] ~code:1
         ~messages:[ "Exited with status code: 3"; "Persisting m0" ]
         [ ("m0", Valid) ];
+      fails "missing file" ~root:"m0" ~code:124 ~messages:[ "m0.krt" ]
+        [ ("m0", Missing) ];
+      fails "missing output folder" ~root:"m0" ~path:"nowhere" ~code:124
+        ~messages:[ "nowhere" ]
+        [ ("m0", Valid) ];
       Alcotest.test_case "debug without a position" `Quick
         debug_without_position;
+      to_test_case reports_mistakes;
     ] )

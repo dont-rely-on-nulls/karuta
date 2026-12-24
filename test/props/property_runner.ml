@@ -73,7 +73,7 @@ let to_test_case = QCheck_alcotest.to_alcotest ~speed_level:`Quick
 let suite : (string * unit Alcotest.test_case list) list =
   [
     ("Parser - whole file", [ to_test_case parse_returns_or_rejects ]);
-    Command_line.suite;
+    Command_line.suite to_test_case;
   ]
 
 let () =
