@@ -4,7 +4,7 @@ module FFI = Beam.Ffi
 let bind (beam_files : BatSet.String.t) (output_path : string)
     (output_file : string) (should_force : bool) =
   try
-    Logger.in_file output_file @@ fun () ->
+    Logger.in_file "" @@ fun () ->
     (match (Sys.file_exists output_file, should_force) with
     | true, true ->
         Logger.simply_warning @@ "File " ^ output_file
