@@ -11,7 +11,7 @@ let file_terms =
   let info =
     Arg.info [] ~doc:"Mandatory source files." ~docv:"FILE(.krt|.skr)"
   in
-  Arg.non_empty (Arg.pos_all Arg.string [] info)
+  Arg.non_empty (Arg.pos_all Arg.file [] info)
 
 let output_path_term =
   let default_value = "runtime" in
@@ -23,7 +23,7 @@ let output_path_term =
   in
   let info = Arg.info [ "p"; "path" ] ~doc:message in
   (* TODO: Change the default value to be a hidden directory *)
-  Arg.value @@ Arg.opt Arg.string default_value info
+  Arg.value @@ Arg.opt Arg.dir default_value info
 
 let artifact_term =
   let library_term =
