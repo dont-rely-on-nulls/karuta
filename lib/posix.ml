@@ -1,7 +1,11 @@
 open Unix
 
+(* A signal handler (such as Eio's for SIGCHLD) can interrupt the wait. *)
+let rec waitpid_retry pid =
+  try waitpid [] pid with Unix_error (EINTR, _, _) -> waitpid_retry pid
+
 let treat_pid pid =
-  waitpid [] pid |> function
+  waitpid_retry pid |> function
   | _pid, WEXITED 0 -> ()
   | _pid, WEXITED status ->
       Logger.simply_error

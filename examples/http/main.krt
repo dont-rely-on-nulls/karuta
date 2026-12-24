@@ -1,0 +1,25 @@
+% A tiny HTTP server, using the generated bindings for Erlang's gen_tcp.
+% 13, 10 are the bytes for CRLF, as strings have no escape sequences.
+
+:- import[erlang].
+:- import[gen_tcp].
+:- import[io].
+
+response[Html, [Head, Length, <<13, 10, 13, 10>>, Html]] :-
+  karuta:eq[Head, <<"HTTP/1.1 200 OK", 13, 10,
+                    "Content-Type: text/html", 13, 10,
+                    "Content-Length: ">>],
+  erlang:erlang:byte_size[Html, Size],
+  erlang:erlang:integer_to_binary[Size, Length].
+
+accept_loop[ListenSock] :-
+  gen_tcp:gen_tcp:accept[ListenSock, ok[Sock]],
+  gen_tcp:gen_tcp:recv[Sock, 0, _],
+  response["<h1>Hello from Karuta!</h1>", Response],
+  gen_tcp:gen_tcp:send[Sock, Response, _],
+  gen_tcp:gen_tcp:close[Sock, _],
+  accept_loop[ListenSock].
+
+gen_tcp:gen_tcp:listen[8080, [binary, active[false], reuseaddr[true]], ok[ListenSock]],
+  io:io:format["Listening on http://localhost:8080~n", ok],
+  accept_loop[ListenSock]?
