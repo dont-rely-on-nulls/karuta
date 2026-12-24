@@ -1,4 +1,28 @@
 module Form = Beam.Core.Form (Beam.Core.Erlang)
+module FFI = Beam.Ffi
+
+let bind (beam_files : BatSet.String.t) (output_path : string)
+    (output_file : string) (should_force : bool) =
+  try
+    Logger.in_file "" @@ fun () ->
+    (match (Sys.file_exists output_file, should_force) with
+    | true, true ->
+        Logger.simply_warning @@ "File " ^ output_file
+        ^ " exists! It will be overwritten!"
+    | false, _ -> ()
+    | true, false ->
+        Logger.simply_warning @@ "File " ^ output_file
+        ^ " exists! Use the force (flag), Luke!";
+        raise Exit);
+    Logger.simply_info "Generating bindings for your BEAM files...";
+    Out_channel.with_open_text output_file @@ fun raw_out ->
+    let out = BatIO.output_channel raw_out in
+    BatIO.nwrite out "% This file was auto-generated.\n";
+    BatIO.nwrite out
+      "% For now, manual modifications are *always* overwritten. Be aware of \
+       the force (flag)!\n";
+    BatSet.String.iter (FFI.bind_one output_path out) beam_files
+  with Exit -> exit 1
 
 (* let eval ((compiler, computer) : Compiler.t * Machine.t) : *)
 (*     (Compiler.t * Machine.t) option = *)
@@ -58,6 +82,7 @@ let compile ({ sakura; artifact } : Shared.Compiler.Options.t)
   match artifact with
   | Library -> ()
   | Executable { root_module; filename } -> (
+      Logger.in_file filename @@ fun () ->
       let module Map = BatMap.String in
       match Map.find_opt root_module compiled_modules with
       | None ->

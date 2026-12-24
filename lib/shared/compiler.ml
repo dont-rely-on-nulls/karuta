@@ -23,11 +23,13 @@ module Persist = struct
 end
 
 type functor_map = int PredicateMap.t
+type predicate_kind = Predicate | BEAM_Function
 
 type predicate = {
   (* TODO: add type information *)
   original_module : string FT.t * string;
   loc : Location.region;
+  kind : predicate_kind;
 }
 
 let ft_of_original_module : string FT.t * string -> string FT.t =
@@ -77,7 +79,12 @@ let builtin_module ~predicates ~name ~modules =
         PredicateMap.of_list
         @@ List.map
              (fun name ->
-               (name, { original_module = qualifier; loc = Location.dummy }))
+               ( name,
+                 {
+                   original_module = qualifier;
+                   loc = Location.dummy;
+                   kind = Predicate;
+                 } ))
              predicates;
     }
     Location.dummy
@@ -367,7 +374,12 @@ module Make (Config : COMPILER_CONFIG) :
       declarations |> BatMap.enum
       |> BatEnum.map
            (fun (k, (({ loc; _ }, _) : 'b Location.with_location * 'a)) ->
-             (k, { original_module = compiler.env.qualifier; loc }))
+             ( k,
+               {
+                 original_module = compiler.env.qualifier;
+                 loc;
+                 kind = Predicate;
+               } ))
       |> PredicateMap.of_enum
     in
     let compiler =

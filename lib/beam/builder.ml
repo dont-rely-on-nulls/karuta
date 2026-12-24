@@ -40,6 +40,7 @@ let pattern_atom a = Primitives.Atom a
 let pattern_tuple ts = Pattern.Tuple ts
 let pattern_cons h t = Pattern.Cons (h, t)
 let pattern_nil = pattern_literal Primitives.Nil
+let funn lambda = Expr.Fun lambda
 let call f args = Expr.Fun (Expr.Call (f, args))
 let call_with_module m f args = Expr.Fun (Expr.CallWithModule (m, f, args))
 let function_declaration name arity clauses = Function { name; arity; clauses }

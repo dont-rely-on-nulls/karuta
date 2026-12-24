@@ -8,7 +8,7 @@ type payload = {
 }
 
 let emit { persist; sakura; filename; root_module } =
-  let shebang = "#!/usr/bin/env lfescript\n" in
+  let shebang = "#!/usr/bin/env lfescript\n\n" in
   let config_map =
     match sakura with
     | None -> "(map)"

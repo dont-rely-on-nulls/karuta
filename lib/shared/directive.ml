@@ -18,6 +18,42 @@ let initialize_from_parent (type state) (type directives)
     }
     (Some parent) name
 
+let check_module_not_defined =
+ fun ({ Location.content = module_name; loc = module_loc } as name) compiler ->
+  let module_name' = (FT.empty, name) in
+  match
+    Logger.with_min_level Logger.Level.Unreachable @@ fun () ->
+    Lookup.m0dule compiler.env module_name'
+  with
+  | `Ok { loc; _ } | `UnexpectedSignature loc ->
+      Logger.error module_loc "Failed to define module";
+      Logger.error loc
+        "There's already a module or signature with the same name. Modules and \
+         signatures share their scope.";
+      raise Exit
+  | `Undefined _ -> ()
+
+let module_with_named_signature =
+ fun ({ Location.content = module_name; loc = module_loc } as name)
+     signature_name compiler on_success ->
+  check_module_not_defined name compiler;
+  match
+    Logger.with_min_level Logger.Level.Unreachable @@ fun () ->
+    Lookup.signature compiler.env signature_name
+  with
+  | `Ok signature -> on_success signature
+  | `UnexpectedModule { loc; _ } ->
+      Logger.error loc "Modules are not signatures";
+      raise Exit
+  | `Undefined { loc; _ } ->
+      Logger.error loc "This name is undefined when looking up for signatures";
+      raise Exit
+  | `UnexpectedSignature loc ->
+      Logger.error loc
+        "You cannot inspect other signatures when qualifying signatures. Only \
+         modules can be inspected.";
+      raise Exit
+
 let rec compile : type state.
     Location.region ->
     'directives Ast.Module.directive ->
@@ -103,50 +139,26 @@ let rec compile : type state.
          name = { content = module_name; loc = module_loc } as name;
          signature = Some { content = Named signature_name; _ };
          _;
-       } as module_) -> (
-      let module_name' = (FT.empty, name) in
-      match
-        Logger.with_min_level Logger.Level.Unreachable @@ fun () ->
-        ( Lookup.m0dule compiler.env module_name',
-          Lookup.signature compiler.env signature_name )
-      with
-      | `Ok { loc; _ }, _ | `UnexpectedSignature loc, _ ->
-          Logger.error module_loc "Failed to define module";
-          Logger.error loc
-            "There's already a module or signatures with the same name. \
-             Modules and signatures share their scope.";
-          raise Exit
-      | `Undefined _, `Ok signature ->
-          let comptime =
-            compiler |> initialize_from_parent module_ initialize_nested
-            |> fun c ->
-            step (module_, c) |> fun c -> Location.add_loc c directive_loc
-          in
-          let compiled_module =
-            signature
-            |> Signature.ascribe_to_module comptime
-            |> Location.fmap (fun v -> Module v)
-          in
+       } as module_) ->
+      module_with_named_signature name signature_name compiler
+      @@ fun signature ->
+      let comptime =
+        compiler |> initialize_from_parent module_ initialize_nested |> fun c ->
+        step (module_, c) |> fun c -> Location.add_loc c directive_loc
+      in
+      let compiled_module =
+        signature
+        |> Signature.ascribe_to_module comptime
+        |> Location.fmap (fun v -> Module v)
+      in
+      {
+        compiler with
+        env =
           {
-            compiler with
-            env =
-              {
-                env with
-                modules = BatMap.String.add module_name compiled_module modules;
-              };
-          }
-      | `Undefined _, `UnexpectedModule { loc; _ } ->
-          Logger.error loc "Modules are not signatures";
-          raise Exit
-      | `Undefined _, `Undefined { loc; _ } ->
-          Logger.error loc
-            "This name is undefined when looking up for signatures";
-          raise Exit
-      | `Undefined _, `UnexpectedSignature loc ->
-          Logger.error loc
-            "You cannot inspect other signatures when qualifying signatures. \
-             Only modules can be inspected.";
-          raise Exit)
+            env with
+            modules = BatMap.String.add module_name compiled_module modules;
+          };
+      }
   | Signature
       { name = { content = name; loc }; body = { declarations; directives } }
     -> (
@@ -167,7 +179,7 @@ let rec compile : type state.
             env =
               { env with modules = BatMap.String.add name compiled_sig modules };
           })
-  | TargetSpecific _ ->
+  | DialectSpecific _ ->
       Logger.simply_unreachable
         "Shared directive compilation should not handle target specific \
          directives";
