@@ -155,9 +155,10 @@ module Options = struct
 
   type executable = { root_module : string; filename : string }
   type artifact = Library | Executable of executable
-  type t = { sakura : sakura option; artifact : artifact }
+  type t = { sakura : sakura option; artifact : artifact; output_path : string }
 
-  let initialize ?(sakura = None) ~artifact () : t = { sakura; artifact }
+  let initialize ?(sakura = None) ~artifact output_path : t =
+    { sakura; artifact; output_path }
 end
 
 type externals = compiled_module option Lazy.t env
@@ -186,15 +187,16 @@ type 'state t = {
   persist : Persist.t;
 }
 
-type initialization = {
+type 'state initialization = {
   persist : Persist.t;
   filename : string;
   externals : externals;
   imports : Ast.imports;
+  state : 'state;
 }
 
 type 'state initialize_nested =
-  initialization -> 'state t option -> string -> 'state t
+  'state initialization -> 'state t option -> string -> 'state t
 
 type ('state, 'directives) step =
   'directives Ast.Module.module_body * 'state t -> compiled_module
@@ -236,8 +238,10 @@ module type COMPILER = sig
   val preprocess_clauses :
     Preprocessor.t -> Ast.ParserClause.t FT.t -> directives Preprocessor.output
 
-  val compile_files : Persist.both -> BatSet.String.t -> externals -> externals
-  val initialize : initialization -> state t
+  val compile_files :
+    Persist.both -> BatSet.String.t -> externals -> state * externals
+
+  val initialize : state initialization -> state t
 end
 
 module Make (Config : COMPILER_CONFIG) :
@@ -307,12 +311,12 @@ module Make (Config : COMPILER_CONFIG) :
     }
 
   let initialize_nested
-      ({ persist; filename; externals; imports } : initialization) parent
-      module_name : Config.state t =
+      ({ persist; filename; externals; imports; state } : state initialization)
+      parent module_name : Config.state t =
     let state, env =
       Option.fold
         ~none:
-          ( Config.init_state (),
+          ( state,
             {
               qualifier = (FT.empty, module_name);
               modules = BatMap.String.empty;
@@ -354,7 +358,8 @@ module Make (Config : COMPILER_CONFIG) :
     in
     { nested_compiler with env = nested_env nested_compiler imports }
 
-  let initialize ({ filename; _ } as init : initialization) : Config.state t =
+  let initialize ({ filename; _ } as init : state initialization) :
+      Config.state t =
     let module_name = Module_name.of_filepath filename in
     initialize_nested init None module_name
 
@@ -415,12 +420,13 @@ module Make (Config : COMPILER_CONFIG) :
           raise Exit)
         else Parser.parse str (In_channel.input_all inc)
 
-  let compile_files : Persist.both -> BatSet.String.t -> externals -> externals
-      =
+  let compile_files :
+      Persist.both -> BatSet.String.t -> externals -> state * externals =
    fun persist filenames precompiled ->
     let (env, bind_env) : externals Eio.Promise.t * externals Eio.Promise.u =
       Eio.Promise.create ()
     in
+    let state = Config.init_state () in
     let compile_one filepath acc =
       let module_name = Module_name.of_filepath filepath in
       let step () =
@@ -439,6 +445,7 @@ module Make (Config : COMPILER_CONFIG) :
                      filename = filepath;
                      externals = Eio.Promise.await env;
                      imports = body.imports;
+                     state;
                    } )
         with Exit -> None
       in
@@ -453,5 +460,5 @@ module Make (Config : COMPILER_CONFIG) :
     precompiled
     |> BatSet.String.fold compile_one filenames
     |> Eio.Promise.resolve bind_env;
-    Eio.Promise.await env
+    (state, Eio.Promise.await env)
 end

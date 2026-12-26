@@ -36,7 +36,7 @@ let bind (beam_files : BatSet.String.t) (output_path : string)
 (*       Some (compiler, computer) *)
 
 (* TODO: compilation cache *)
-let compile ({ sakura; artifact } : Shared.Compiler.Options.t)
+let compile ({ sakura; artifact; output_path } : Shared.Compiler.Options.t)
     (persist : Shared.Compiler.Persist.both) (filepaths : string list) : unit =
   let sakura_files, karuta_files =
     BatSet.String.partition Sakura.Preprocessor.is_sakura_file
@@ -45,7 +45,8 @@ let compile ({ sakura; artifact } : Shared.Compiler.Options.t)
   let module Sakura : Shared.Compiler.COMPILER =
     Shared.Compiler.Make (Sakura.Module)
   in
-  let module Karuta : Shared.Compiler.COMPILER =
+  let module Karuta :
+    Shared.Compiler.COMPILER with type state = Karuta.Types.state =
     Shared.Compiler.Make (Karuta.Module)
   in
   let sakura_modules : Shared.Compiler.externals =
@@ -70,12 +71,13 @@ let compile ({ sakura; artifact } : Shared.Compiler.Options.t)
           in
           (try Sakura.compile_files persist sakura_files BatMap.String.empty
            with Exit -> exit 1)
+          |> snd
           |> BatMap.String.map eager_create_module
           |> create_builtin
           |> Location.fmap (Fun.compose Lazy.from_val Option.some)
           |> BatMap.String.singleton root_module
   in
-  let compiled_modules =
+  let karuta_state, compiled_modules =
     try Karuta.compile_files persist karuta_files sakura_modules
     with Exit -> exit 1
   in
@@ -107,16 +109,20 @@ let compile ({ sakura; artifact } : Shared.Compiler.Options.t)
                      else sakura);
                   filename;
                   root_module;
+                  imports =
+                    (Atomic.get karuta_state).beam_paths |> BatMap.String.keys
+                    |> FT.of_enum
+                    |> Fun.flip FT.cons output_path;
                 }
           | None -> exit 1))
 
 let run ?(limit : int option = None)
     (executable : Shared.Compiler.Options.executable)
-    (persist : Shared.Compiler.Persist.both) (filepaths : string list) : string
-    =
+    (persist : Shared.Compiler.Persist.both) output_path
+    (filepaths : string list) : string =
   let open Shared.Compiler.Options in
   compile
-    (initialize ?sakura:None ~artifact:(Executable executable) ())
+    (initialize ?sakura:None ~artifact:(Executable executable) output_path)
     persist filepaths
   |> fun () ->
   Posix.run_process

@@ -34,6 +34,7 @@ let make_test current_directory
         artifact =
           Lib.Shared.Compiler.Options.Executable { filename; root_module };
         sakura = None;
+        output_path = test_directory;
       }
       {
         beam =

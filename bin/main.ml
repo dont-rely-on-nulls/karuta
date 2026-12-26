@@ -38,7 +38,7 @@ let run : cmd -> unit = function
         Options.initialize
           ~sakura:
             (Some (Options.initialize_sakura ~address:"localhost" ~port:7777 ()))
-          ~artifact ()
+          ~artifact output_path
       in
       Executor.compile options
         {
@@ -48,8 +48,7 @@ let run : cmd -> unit = function
                 Erlc.create_file output_path name @@ BatFingerTree.to_list forms
               in
               Erlc.Persist.in_file file @@ fun () -> Erlc.Persist.add ());
-          executable =
-            (fun name -> Executable.create_file (output_path ^ "/" ^ name));
+          executable = Executable.create_file;
         }
         files;
       Erlc.Persist.compile output_path

@@ -6,13 +6,20 @@ let compile :
     Types.state t ->
     Types.directives Ast.Module.directive Location.with_location ->
     Types.state t =
- fun runner ({ env } as compiler)
+ fun runner ({ env; state; _ } as compiler)
      { content = directive; loc = directive_loc } ->
   match directive with
   | DialectSpecific
       (Beam { name; sources; signature = { content = sig_ref; loc = sig_loc } })
     ->
-      (* TODO: do something with sources so we can fix the executable *)
+      Atom.swap state (fun { beam_paths; _ } ->
+          {
+            beam_paths =
+              FT.fold_left
+                (fun acc { Location.content; loc } ->
+                  BatMap.String.add content loc acc)
+                beam_paths sources.content;
+          });
       let signature =
         match sig_ref with
         | Ast.Module.Inlined sig_body ->
