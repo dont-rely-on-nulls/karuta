@@ -53,8 +53,8 @@ let escape_atom (name : string) : string =
   in
   if is_plain then name else "'" ^ name ^ "'"
 
-let escape_string =
-  BatString.quote (* TODO: double-check OCaml vs BEAM escapes *)
+let escape_string s =
+  "\"" ^ s ^ "\"" (* TODO: double-check OCaml vs BEAM escapes *)
 
 let comma_separated_list f l = "[" ^ String.concat "," (List.map f l) ^ "]"
 

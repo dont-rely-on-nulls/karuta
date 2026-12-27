@@ -25,6 +25,8 @@ let make_test current_directory
    with Unix.Unix_error (Unix.EEXIST, _, _) -> ());
   (try Unix.link "../runtime/kanren.beam" (name ^ "/kanren.beam")
    with Unix.Unix_error (Unix.EEXIST, _, _) -> ());
+  (try Unix.link "../runtime/kstring.beam" (name ^ "/kstring.beam")
+   with Unix.Unix_error (Unix.EEXIST, _, _) -> ());
   let test_directory = current_directory ^ "/" ^ name in
   let prefix file = current_directory ^ "/../examples/" ^ file in
   let filename = test_directory ^ "/play" in
@@ -46,6 +48,7 @@ let make_test current_directory
       (List.map prefix filepaths);
     Alcotest.test_case name `Quick @@ fun () ->
     Unix.chdir test_directory;
+    Lib.Logger.in_file filename @@ fun () ->
     Lib.Posix.run_process
       (match limit with
       | None -> [| filename |]

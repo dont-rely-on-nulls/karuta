@@ -1,13 +1,11 @@
 let write_indented write n str = write @@ String.make n ' ' ^ str
 
 let write_header write module_name directory =
-  write "\n:- module[";
-  write @@ Serializer.escape_atom module_name;
-  write "] {\n";
-  write_indented write 2
-    "% BEAM functions are imported as predicates with an extra argument for \
+  write
+    "\n\
+     % BEAM functions are imported as predicates with an extra argument for \
      the output\n";
-  write_indented write 2 ":- beam[";
+  write ":- beam[";
   write @@ Serializer.escape_atom module_name;
   write ", [";
   write @@ Serializer.escape_string directory;
@@ -34,38 +32,26 @@ let exceptions =
   |> List.concat
   |> List.fold_left folder BatSet.empty
 
-type args_mode = Named | Ignored
-
-let write_args mode write n =
+let write_args write n =
   write "[";
   let rec loop i =
-    if i = 0 then write @@ match mode with Named -> "Out" | Ignored -> "_"
+    if i = 0 then write "_"
     else (
-      write
-      @@ (match mode with
-        | Named -> "Arg" ^ string_of_int (n - i)
-        | Ignored -> "_")
-      ^ ", ";
+      write @@ "_" ^ ", ";
       loop (i - 1))
   in
   loop n;
   write "]"
 
-let write_predicate mode write module_name name n =
+let write_predicate write module_name name n =
   let pure_name = Location.strip_loc name in
   if not (BatSet.mem (pure_name, n) exceptions) then (
     let quoted_name = Serializer.escape_atom pure_name in
-    write_indented write
-      (match mode with Named -> 2 | Ignored -> 4)
-      quoted_name;
-    write_args mode write n;
-    if mode = Named then (
-      write @@ " :- " ^ module_name ^ ":" ^ quoted_name;
-      write_args mode write n);
-    write ".\n";
-    if mode = Named then write "\n")
+    write_indented write 2 quoted_name;
+    write_args write n;
+    write ".\n")
 
-let bind_one_function mode write module_name current : unit =
+let bind_one_function write module_name current : unit =
   match current with
   | {
    Location.content = Ast.Expr.Functor { name = qualifiers, name; elements };
@@ -74,7 +60,7 @@ let bind_one_function mode write module_name current : unit =
       if FT.is_empty qualifiers && FT.size elements = 1 then (
         match FT.head_exn elements with
         | { content = Ast.Expr.Integer n; _ } ->
-            write_predicate mode write module_name name n
+            write_predicate write module_name name n
         | _ ->
             Logger.simply_error "Expecting arity integer and got something else";
             raise Exit)
@@ -96,10 +82,10 @@ let bind_one output_path out file =
   Logger.simply_info @@ "Generating bindings for " ^ module_name ^ "...";
   let write = BatIO.nwrite out in
   write_header write module_name directory;
-  let rec fold_cons mode final = function
+  let rec fold_cons final = function
     | { Location.content = Ast.Expr.Cons (current, next); _ } ->
-        bind_one_function mode write module_name current;
-        fold_cons mode final next
+        bind_one_function write module_name current;
+        fold_cons final next
     | { content = Ast.Expr.Nil; _ } -> final ()
     | _ ->
         (* TODO: check for functor with error label. I *)
@@ -107,10 +93,7 @@ let bind_one output_path out file =
         Logger.simply_unreachable "Generating bindings failed unexpectedly!";
         raise Exit
   in
-  let write_exports = fold_cons Named (fun () -> write "}.\n") in
-  let write_signature =
-    fold_cons Ignored (fun () -> write_indented write 2 "}.\n\n")
-  in
+  let write_signature = fold_cons (fun () -> write "}.\n") in
   Posix.run_process
     [|
       "erl";
@@ -125,7 +108,4 @@ let bind_one output_path out file =
       "erlang";
       "halt";
     |]
-  |> Parser.one_expr file
-  |> fun expr ->
-  write_signature expr;
-  write_exports expr
+  |> Parser.one_expr file |> write_signature

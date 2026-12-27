@@ -22,7 +22,9 @@ let emit { persist; sakura; filename; root_module; imports } =
   in
   let add_paths =
     "  (code:add_paths (list"
-    ^ FT.fold_left (fun acc path -> acc ^ " " ^ BatString.quote path) "" imports
+    ^ FT.fold_left
+        (fun acc path -> acc ^ " " ^ Beam.Serializer.escape_string path)
+        "" imports
     ^ "))\n"
   in
   let body =
