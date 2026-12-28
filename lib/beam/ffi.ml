@@ -72,7 +72,7 @@ let bind_one_function write module_name current : unit =
       ^ module_name;
       raise Exit
 
-let bind_one output_path out file =
+let bind_one runtime_library_path out file =
   if not @@ Sys.file_exists file then (
     Logger.simply_error @@ "BEAM file does not exist: " ^ file;
     raise Exit);
@@ -98,7 +98,7 @@ let bind_one output_path out file =
     [|
       "erl";
       "-pa";
-      "./" ^ output_path;
+      runtime_library_path;
       "-noinput";
       "-eval";
       "io:format(\"~ts~n\", [kanren:'pretty-print-term'(maybe {ok, {_, \

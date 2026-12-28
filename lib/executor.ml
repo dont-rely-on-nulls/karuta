@@ -1,7 +1,7 @@
 module Form = Beam.Core.Form (Beam.Core.Erlang)
 module FFI = Beam.Ffi
 
-let bind (beam_files : BatSet.String.t) (output_path : string)
+let bind (beam_files : BatSet.String.t) (runtime_library_path : string)
     (output_file : string) (should_force : bool) =
   try
     Logger.in_file "" @@ fun () ->
@@ -21,7 +21,7 @@ let bind (beam_files : BatSet.String.t) (output_path : string)
     BatIO.nwrite out
       "% For now, manual modifications are *always* overwritten. Be aware of \
        the force (flag)!\n";
-    BatSet.String.iter (FFI.bind_one output_path out) beam_files
+    BatSet.String.iter (FFI.bind_one runtime_library_path out) beam_files
   with Exit -> exit 1
 
 (* let eval ((compiler, computer) : Compiler.t * Machine.t) : *)

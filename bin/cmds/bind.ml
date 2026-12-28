@@ -5,6 +5,7 @@ type t = {
   output_file : string;
   log_level : Lib.Logger.Level.t;
   should_force : bool;
+  library_path : string;
 }
 
 let should_force_term =
@@ -24,12 +25,19 @@ let output_file_term =
   let info = Arg.info [ "o"; "output" ] ~doc:message in
   Arg.value @@ Arg.opt Arg.string default_value info
 
+let libraby_path_term =
+  let message = "Location of the compiled runtime library." in
+  let default_value = "runtime" in
+  let info = Arg.info [ "l"; "library-path" ] ~doc:message in
+  Arg.value @@ Arg.opt Arg.string default_value info
+
 let doc = "Generate FFI bindings for Karuta from compiled BEAM modules"
 let man = [ `S Manpage.s_description; `P doc ]
 
 let term combine =
   Term.(
-    const combine $ file_terms $ output_file_term $ should_force_term $ Log.term)
+    const combine $ libraby_path_term $ file_terms $ output_file_term
+    $ should_force_term $ Log.term)
 
 let cmd combine =
   let info = Cmdliner.Cmd.info "bind" ~doc ~man in
