@@ -1,0 +1,452 @@
+% This file was auto-generated.
+% For now, manual modifications are *always* overwritten. Be aware of the force (flag)!
+
+% BEAM functions are imported as predicates with an extra argument for the output
+:- beam[erlang, []] {
+  '!'[_, _, _].
+  '*'[_, _, _].
+  '+'[_, _].
+  '+'[_, _, _].
+  '++'[_, _, _].
+  '-'[_, _].
+  '-'[_, _, _].
+  '--'[_, _, _].
+  '/'[_, _, _].
+  '/='[_, _, _].
+  '<'[_, _, _].
+  '=/='[_, _, _].
+  '=:='[_, _, _].
+  '=<'[_, _, _].
+  '=='[_, _, _].
+  '>'[_, _, _].
+  '>='[_, _, _].
+  abs[_, _].
+  adler32[_, _].
+  adler32[_, _, _].
+  adler32_combine[_, _, _, _].
+  alias[_].
+  alias[_, _].
+  alloc_info[_, _].
+  alloc_sizes[_, _].
+  'and'[_, _, _].
+  append[_, _, _].
+  append_element[_, _, _].
+  apply[_, _, _].
+  apply[_, _, _, _].
+  atom_to_binary[_, _].
+  atom_to_binary[_, _, _].
+  atom_to_list[_, _].
+  'band'[_, _, _].
+  binary_part[_, _, _].
+  binary_part[_, _, _, _].
+  binary_to_atom[_, _].
+  binary_to_atom[_, _, _].
+  binary_to_existing_atom[_, _].
+  binary_to_existing_atom[_, _, _].
+  binary_to_float[_, _].
+  binary_to_integer[_, _].
+  binary_to_integer[_, _, _].
+  binary_to_list[_, _].
+  binary_to_list[_, _, _, _].
+  binary_to_term[_, _].
+  binary_to_term[_, _, _].
+  bit_size[_, _].
+  bitstring_to_list[_, _].
+  'bnot'[_, _].
+  'bor'[_, _, _].
+  'bsl'[_, _, _].
+  'bsr'[_, _, _].
+  bump_reductions[_, _].
+  'bxor'[_, _, _].
+  byte_size[_, _].
+  call_on_load_function[_, _].
+  cancel_timer[_, _].
+  cancel_timer[_, _, _].
+  ceil[_, _].
+  check_old_code[_, _].
+  check_process_code[_, _, _].
+  check_process_code[_, _, _, _].
+  convert_time_unit[_, _, _, _].
+  crc32[_, _].
+  crc32[_, _, _].
+  crc32_combine[_, _, _, _].
+  date[_].
+  decode_packet[_, _, _, _].
+  delay_trap[_, _, _].
+  delete_element[_, _, _].
+  delete_module[_, _].
+  demonitor[_, _].
+  demonitor[_, _, _].
+  disconnect_node[_, _].
+  display[_, _].
+  display_string[_, _].
+  display_string[_, _, _].
+  dist_ctrl_get_data[_, _].
+  dist_ctrl_get_data_notification[_, _].
+  dist_ctrl_get_opt[_, _, _].
+  dist_ctrl_input_handler[_, _, _].
+  dist_ctrl_put_data[_, _, _].
+  dist_ctrl_set_opt[_, _, _, _].
+  dist_get_stat[_, _].
+  'div'[_, _, _].
+  dmonitor_node[_, _, _, _].
+  dt_append_vm_tag_data[_, _].
+  dt_get_tag[_].
+  dt_get_tag_data[_].
+  dt_prepend_vm_tag_data[_, _].
+  dt_put_tag[_, _].
+  dt_restore_tag[_, _].
+  dt_spread_tag[_, _].
+  element[_, _, _].
+  erase[_].
+  erase[_, _].
+  error[_, _].
+  error[_, _, _].
+  error[_, _, _, _].
+  exit[_, _].
+  exit[_, _, _].
+  exit_signal[_, _, _].
+  external_size[_, _].
+  external_size[_, _, _].
+  finish_after_on_load[_, _, _].
+  finish_loading[_, _].
+  float[_, _].
+  float_to_binary[_, _].
+  float_to_binary[_, _, _].
+  float_to_list[_, _].
+  float_to_list[_, _, _].
+  floor[_, _].
+  format_cpu_topology[_, _].
+  fun_info[_, _].
+  fun_info[_, _, _].
+  fun_info_mfa[_, _].
+  fun_to_list[_, _].
+  function_exported[_, _, _, _].
+  garbage_collect[_].
+  garbage_collect[_, _].
+  garbage_collect[_, _, _].
+  garbage_collect_message_area[_].
+  gather_gc_info_result[_, _].
+  get[_].
+  get[_, _].
+  get_cookie[_].
+  get_cookie[_, _].
+  get_keys[_].
+  get_keys[_, _].
+  get_module_info[_, _].
+  get_module_info[_, _, _].
+  group_leader[_].
+  group_leader[_, _, _].
+  halt[_].
+  halt[_, _].
+  halt[_, _, _].
+  has_prepared_code_on_load[_, _].
+  hd[_, _].
+  hibernate[_, _, _, _].
+  insert_element[_, _, _, _].
+  integer_to_binary[_, _].
+  integer_to_binary[_, _, _].
+  integer_to_list[_, _].
+  integer_to_list[_, _, _].
+  iolist_size[_, _].
+  iolist_to_binary[_, _].
+  iolist_to_iovec[_, _].
+  is_alive[_].
+  is_atom[_, _].
+  is_binary[_, _].
+  is_bitstring[_, _].
+  is_boolean[_, _].
+  is_builtin[_, _, _, _].
+  is_float[_, _].
+  is_function[_, _].
+  is_function[_, _, _].
+  is_integer[_, _].
+  is_list[_, _].
+  is_map[_, _].
+  is_map_key[_, _, _].
+  is_number[_, _].
+  is_pid[_, _].
+  is_port[_, _].
+  is_process_alive[_, _].
+  is_record[_, _, _].
+  is_record[_, _, _, _].
+  is_reference[_, _].
+  is_tuple[_, _].
+  length[_, _].
+  link[_, _].
+  list_to_atom[_, _].
+  list_to_binary[_, _].
+  list_to_bitstring[_, _].
+  list_to_existing_atom[_, _].
+  list_to_float[_, _].
+  list_to_integer[_, _].
+  list_to_integer[_, _, _].
+  list_to_pid[_, _].
+  list_to_port[_, _].
+  list_to_ref[_, _].
+  list_to_tuple[_, _].
+  load_module[_, _, _].
+  load_nif[_, _, _].
+  loaded[_].
+  localtime[_].
+  localtime_to_universaltime[_, _].
+  localtime_to_universaltime[_, _, _].
+  make_fun[_, _, _, _].
+  make_ref[_].
+  make_tuple[_, _, _].
+  make_tuple[_, _, _, _].
+  map_get[_, _, _].
+  map_size[_, _].
+  match_spec_test[_, _, _, _].
+  max[_, _, _].
+  md5[_, _].
+  md5_final[_, _].
+  md5_init[_].
+  md5_update[_, _, _].
+  memory[_].
+  memory[_, _].
+  min[_, _, _].
+  module_loaded[_, _].
+  monitor[_, _, _].
+  monitor[_, _, _, _].
+  monitor_node[_, _, _].
+  monitor_node[_, _, _, _].
+  monotonic_time[_].
+  monotonic_time[_, _].
+  nif_error[_, _].
+  nif_error[_, _, _].
+  node[_].
+  node[_, _].
+  nodes[_].
+  nodes[_, _].
+  nodes[_, _, _].
+  'not'[_, _].
+  now[_].
+  open_port[_, _, _].
+  'or'[_, _, _].
+  phash[_, _, _].
+  phash2[_, _].
+  phash2[_, _, _].
+  pid_to_list[_, _].
+  port_call[_, _, _].
+  port_call[_, _, _, _].
+  port_close[_, _].
+  port_command[_, _, _].
+  port_command[_, _, _, _].
+  port_connect[_, _, _].
+  port_control[_, _, _, _].
+  port_get_data[_, _].
+  port_info[_, _].
+  port_info[_, _, _].
+  port_set_data[_, _, _].
+  port_to_list[_, _].
+  ports[_].
+  posixtime_to_universaltime[_, _].
+  pre_loaded[_].
+  prepare_loading[_, _, _].
+  process_display[_, _, _].
+  process_flag[_, _, _].
+  process_flag[_, _, _, _].
+  process_info[_, _].
+  process_info[_, _, _].
+  processes[_].
+  purge_module[_, _].
+  put[_, _, _].
+  raise[_, _, _, _].
+  read_timer[_, _].
+  read_timer[_, _, _].
+  ref_to_list[_, _].
+  register[_, _, _].
+  registered[_].
+  'rem'[_, _, _].
+  resume_process[_, _].
+  round[_, _].
+  self[_].
+  send[_, _, _].
+  send[_, _, _, _].
+  send_after[_, _, _, _].
+  send_after[_, _, _, _, _].
+  send_nosuspend[_, _, _].
+  send_nosuspend[_, _, _, _].
+  seq_trace[_, _, _].
+  seq_trace_info[_, _].
+  seq_trace_print[_, _].
+  seq_trace_print[_, _, _].
+  set_cookie[_, _].
+  set_cookie[_, _, _].
+  set_cpu_topology[_, _].
+  setelement[_, _, _, _].
+  setnode[_, _, _].
+  setnode[_, _, _, _].
+  size[_, _].
+  spawn[_, _].
+  spawn[_, _, _].
+  spawn[_, _, _, _].
+  spawn[_, _, _, _, _].
+  spawn_link[_, _].
+  spawn_link[_, _, _].
+  spawn_link[_, _, _, _].
+  spawn_link[_, _, _, _, _].
+  spawn_monitor[_, _].
+  spawn_monitor[_, _, _].
+  spawn_monitor[_, _, _, _].
+  spawn_monitor[_, _, _, _, _].
+  spawn_opt[_, _, _].
+  spawn_opt[_, _, _, _].
+  spawn_opt[_, _, _, _, _].
+  spawn_opt[_, _, _, _, _, _].
+  spawn_request[_, _].
+  spawn_request[_, _, _].
+  spawn_request[_, _, _, _].
+  spawn_request[_, _, _, _, _].
+  spawn_request[_, _, _, _, _, _].
+  spawn_request_abandon[_, _].
+  split_binary[_, _, _].
+  start_timer[_, _, _, _].
+  start_timer[_, _, _, _, _].
+  statistics[_, _].
+  subtract[_, _, _].
+  suspend_process[_, _].
+  suspend_process[_, _, _].
+  system_flag[_, _, _].
+  system_info[_, _].
+  system_monitor[_].
+  system_monitor[_, _].
+  system_monitor[_, _, _].
+  system_profile[_].
+  system_profile[_, _, _].
+  system_time[_].
+  system_time[_, _].
+  term_to_binary[_, _].
+  term_to_binary[_, _, _].
+  term_to_iovec[_, _].
+  term_to_iovec[_, _, _].
+  throw[_, _].
+  time[_].
+  time_offset[_].
+  time_offset[_, _].
+  timestamp[_].
+  tl[_, _].
+  trace[_, _, _, _].
+  trace_delivered[_, _].
+  trace_info[_, _, _].
+  trace_pattern[_, _, _].
+  trace_pattern[_, _, _, _].
+  trunc[_, _].
+  tuple_size[_, _].
+  tuple_to_list[_, _].
+  unalias[_, _].
+  unique_integer[_].
+  unique_integer[_, _].
+  universaltime[_].
+  universaltime_to_localtime[_, _].
+  universaltime_to_posixtime[_, _].
+  unlink[_, _].
+  unregister[_, _].
+  whereis[_, _].
+  'xor'[_, _, _].
+  yield[_].
+}.
+
+% BEAM functions are imported as predicates with an extra argument for the output
+:- beam[binary, []] {
+  at[_, _, _].
+  bin_to_list[_, _].
+  bin_to_list[_, _, _].
+  bin_to_list[_, _, _, _].
+  compile_pattern[_, _].
+  copy[_, _].
+  copy[_, _, _].
+  decode_hex[_, _].
+  decode_unsigned[_, _].
+  decode_unsigned[_, _, _].
+  encode_hex[_, _].
+  encode_hex[_, _, _].
+  encode_unsigned[_, _].
+  encode_unsigned[_, _, _].
+  first[_, _].
+  last[_, _].
+  list_to_bin[_, _].
+  longest_common_prefix[_, _].
+  longest_common_suffix[_, _].
+  match[_, _, _].
+  match[_, _, _, _].
+  matches[_, _, _].
+  matches[_, _, _, _].
+  part[_, _, _].
+  part[_, _, _, _].
+  referenced_byte_size[_, _].
+  replace[_, _, _, _].
+  replace[_, _, _, _, _].
+  split[_, _, _].
+  split[_, _, _, _].
+}.
+
+% BEAM functions are imported as predicates with an extra argument for the output
+:- beam[kstring, []] {
+  at[_, _, _].
+  'bag-distance'[_, _, _].
+  'byte-slice'[_, _, _, _].
+  capitalize[_, _].
+  capitalize[_, _, _].
+  chunk[_, _, _].
+  codepoints[_, _].
+  'contains?'[_, _, _].
+  count[_, _, _].
+  downcase[_, _].
+  downcase[_, _, _].
+  duplicate[_, _, _].
+  'ends-with?'[_, _, _].
+  'equivalent?'[_, _, _].
+  first[_, _].
+  graphemes[_, _].
+  'jaro-distance'[_, _, _].
+  last[_, _].
+  length[_, _].
+  'match?'[_, _, _].
+  'myers-difference'[_, _, _].
+  'next-codepoint'[_, _].
+  'next-grapheme'[_, _].
+  'next-grapheme-size'[_, _].
+  normalize[_, _, _].
+  'pad-leading'[_, _, _].
+  'pad-leading'[_, _, _, _].
+  'pad-trailing'[_, _, _].
+  'pad-trailing'[_, _, _, _].
+  'printable?'[_, _].
+  'printable?'[_, _, _].
+  replace[_, _, _, _].
+  replace[_, _, _, _, _].
+  'replace-invalid'[_, _].
+  'replace-invalid'[_, _, _].
+  'replace-leading'[_, _, _, _].
+  'replace-prefix'[_, _, _, _].
+  'replace-suffix'[_, _, _, _].
+  'replace-trailing'[_, _, _, _].
+  reverse[_, _].
+  slice[_, _, _].
+  slice[_, _, _, _].
+  split[_, _].
+  split[_, _, _].
+  split[_, _, _, _].
+  'split-at'[_, _, _].
+  splitter[_, _, _].
+  splitter[_, _, _, _].
+  'starts-with?'[_, _, _].
+  'to-atom'[_, _].
+  'to-charlist'[_, _].
+  'to-existing-atom'[_, _].
+  'to-float'[_, _].
+  'to-integer'[_, _].
+  'to-integer'[_, _, _].
+  trim[_, _].
+  trim[_, _, _].
+  'trim-leading'[_, _].
+  'trim-leading'[_, _, _].
+  'trim-trailing'[_, _].
+  'trim-trailing'[_, _, _].
+  upcase[_, _].
+  upcase[_, _, _].
+  'valid?'[_, _].
+  'valid?'[_, _, _].
+}.

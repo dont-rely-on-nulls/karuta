@@ -1,0 +1,11 @@
+:- beam[erlang, []] {
+  byte_size[_, _].
+}.
+
+:- beam[binary, []] {
+  first[_, _].
+}.
+
+:- beam[kstring, []] {
+  length[_, _].
+}.

@@ -10,13 +10,6 @@ let lit l = Expr.Literal l
 let var v = Expr.Variable v
 let atom a = Expr.Literal (Primitives.Atom a)
 
-let string a =
-  {
-    Expr.value = Expr.Literal (Primitives.String a);
-    size = None;
-    type_specifier = [ Expr.Utf8 ];
-  }
-
 let byte n =
   {
     Expr.value = Expr.Literal (Primitives.Integer n);
@@ -25,6 +18,16 @@ let byte n =
   }
 
 let binary vs = Expr.Bitstring vs
+
+let string str =
+  str |> BatString.to_seq
+  |> BatSeq.map (Fun.compose byte int_of_char)
+  |> BatSeq.fold_left FT.snoc FT.empty
+  |> binary
+
+let subbinary str =
+  { Expr.value = string str; size = None; type_specifier = [ Expr.Binary ] }
+
 let int i = Expr.Literal (Primitives.Integer i)
 let float n = Expr.Literal (Primitives.Float n)
 let tuple ts = Expr.Tuple ts
@@ -40,6 +43,7 @@ let pattern_atom a = Primitives.Atom a
 let pattern_tuple ts = Pattern.Tuple ts
 let pattern_cons h t = Pattern.Cons (h, t)
 let pattern_nil = pattern_literal Primitives.Nil
+let funn lambda = Expr.Fun lambda
 let call f args = Expr.Fun (Expr.Call (f, args))
 let call_with_module m f args = Expr.Fun (Expr.CallWithModule (m, f, args))
 let function_declaration name arity clauses = Function { name; arity; clauses }
