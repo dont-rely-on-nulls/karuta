@@ -17,19 +17,19 @@ let should_force_term =
 
 let file_terms =
   let info = Arg.info [] ~doc:"Mandatory BEAM files." ~docv:"FILE(.beam)" in
-  Arg.non_empty (Arg.pos_all Arg.string [] info)
+  Arg.non_empty (Arg.pos_all Arg.file [] info)
 
 let output_file_term =
   let message = "Output path for the generated FFI bindings." in
   let default_value = "beam.krt" in
   let info = Arg.info [ "o"; "output" ] ~doc:message in
-  Arg.value @@ Arg.opt Arg.string default_value info
+  Arg.value @@ Arg.opt Arg.filepath default_value info
 
 let library_path_term =
   let message = "Location of the compiled runtime library." in
   let default_value = "runtime" in
   let info = Arg.info [ "l"; "library-path" ] ~doc:message in
-  Arg.value @@ Arg.opt Arg.string default_value info
+  Arg.value @@ Arg.opt Arg.dir default_value info
 
 let doc = "Generate FFI bindings for Karuta from compiled BEAM modules"
 let man = [ `S Manpage.s_description; `P doc ]
