@@ -10,13 +10,6 @@ let lit l = Expr.Literal l
 let var v = Expr.Variable v
 let atom a = Expr.Literal (Primitives.Atom a)
 
-let string a =
-  {
-    Expr.value = Expr.Literal (Primitives.String a);
-    size = None;
-    type_specifier = [ Expr.Utf8 ];
-  }
-
 let byte n =
   {
     Expr.value = Expr.Literal (Primitives.Integer n);
@@ -25,6 +18,16 @@ let byte n =
   }
 
 let binary vs = Expr.Bitstring vs
+
+let string str =
+  str |> BatString.to_seq
+  |> BatSeq.map (Fun.compose byte int_of_char)
+  |> BatSeq.fold_left FT.snoc FT.empty
+  |> binary
+
+let subbinary str =
+  { Expr.value = string str; size = None; type_specifier = [ Expr.Binary ] }
+
 let int i = Expr.Literal (Primitives.Integer i)
 let float n = Expr.Literal (Primitives.Float n)
 let tuple ts = Expr.Tuple ts

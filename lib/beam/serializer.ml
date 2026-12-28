@@ -40,7 +40,7 @@ let erlang_keywords =
     ]
 
 let escape_atom (name : string) : string =
-  (* TODO: support escape sequences *)
+  (* TODO: actually escape the atom *)
   let is_plain_character = function
     | 'a' .. 'z' | 'A' .. 'Z' | '0' .. '9' | '_' -> true
     | _ -> false
@@ -53,9 +53,9 @@ let escape_atom (name : string) : string =
   in
   if is_plain then name else "'" ^ name ^ "'"
 
-let escape_string s =
-  "\"" ^ s ^ "\"" (* TODO: double-check OCaml vs BEAM escapes *)
-
+(* TODO: double-check OCaml vs BEAM escapes,
+   or maybe try to get rid of escape_string altogether. *)
+let escape_string s = "\"" ^ BatString.escaped s ^ "\""
 let comma_separated_list f l = "[" ^ String.concat "," (List.map f l) ^ "]"
 
 module Expression = struct

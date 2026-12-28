@@ -14,7 +14,8 @@ let rec compile_expr (expr : Ast.Expr.t) : Beam.Builder.Expr.t =
       |> FT.map
            (Fun.compose
               (function
-                | Ast.Expr.Byte n -> Builder.byte n | Text t -> Builder.string t)
+                | Ast.Expr.Byte n -> Builder.byte n
+                | Text t -> Builder.subbinary t)
               Location.strip_loc)
       |> Builder.binary
   | Variable var -> Builder.var var
@@ -26,7 +27,7 @@ let rec compile_expr (expr : Ast.Expr.t) : Beam.Builder.Expr.t =
       let name = Builder.atom @@ Ast.Expr.extract_func_label f in
       (* TODO: use finger trees in Builder *)
       Builder.tuple @@ FT.to_list (FT.cons (FT.map compile_expr elements) name)
-  | String str -> str |> Builder.string |> FT.singleton |> Builder.binary
+  | String str -> Builder.string str
   | Integer number -> Builder.int number
   | Float number -> Builder.float number
 
