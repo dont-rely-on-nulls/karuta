@@ -969,6 +969,8 @@ let one_expr (filename : string) (source : string) =
           Logger.error
             (Location.double filename coordinate)
             "Expected a lower case letter, but got something else"
+      | `FloatOutOfRange region ->
+          Logger.error region "This number is too large for a float"
       | `NotADigit { filename; coordinate } ->
           Logger.error
             (Location.double filename coordinate)
