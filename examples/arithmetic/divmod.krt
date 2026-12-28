@@ -1,0 +1,6 @@
+% A remainder is at least 0 and smaller than the divisor, so no number divided
+% by 2 leaves 5: only the first clause has an answer.
+main[valid, X] :- karuta:divmod[X, 2, 3, 1].
+main[impossible, X] :- karuta:divmod[X, 2, 3, 5].
+
+main[Case, X]?
