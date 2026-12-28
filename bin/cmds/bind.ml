@@ -25,7 +25,7 @@ let output_file_term =
   let info = Arg.info [ "o"; "output" ] ~doc:message in
   Arg.value @@ Arg.opt Arg.string default_value info
 
-let libraby_path_term =
+let library_path_term =
   let message = "Location of the compiled runtime library." in
   let default_value = "runtime" in
   let info = Arg.info [ "l"; "library-path" ] ~doc:message in
@@ -36,7 +36,7 @@ let man = [ `S Manpage.s_description; `P doc ]
 
 let term combine =
   Term.(
-    const combine $ libraby_path_term $ file_terms $ output_file_term
+    const combine $ library_path_term $ file_terms $ output_file_term
     $ should_force_term $ Log.term)
 
 let cmd combine =
