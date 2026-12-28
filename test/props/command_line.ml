@@ -76,7 +76,7 @@ let compile ?(erlc = Fake 0) ?(path = ".") ?(options = []) ?root files =
       Option.iter (write (in_directory (file_name file))) (contents source))
     files;
   let arguments =
-    [ karuta; "compile"; "-p"; in_directory path ]
+    [ karuta; "compile"; "-p"; in_directory path; "-o"; in_directory "play" ]
     @ options
     @ Option.fold ~none:[] ~some:(fun name -> [ "-r"; name ]) root
     @ List.map (fun file -> in_directory (file_name file)) files
