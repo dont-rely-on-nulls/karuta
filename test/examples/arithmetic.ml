@@ -47,6 +47,6 @@ let tests : Outcome.t BatMap.String.t =
           Outcome.filepaths = [ "arithmetic/divmod.krt" ];
           root_module = "divmod";
           limit = None;
-          expected = [ [ ("Case", "valid"); ("X", "7") ] ];
+          expected = [ [ ("Case", "'valid'"); ("X", "7") ] ];
         } );
     ]
