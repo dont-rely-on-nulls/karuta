@@ -73,6 +73,7 @@ let bind_one_function write module_name current : unit =
       raise Exit
 
 let bind_one runtime_library_path out file =
+  (* TODO: write the file atomically *)
   if not @@ Sys.file_exists file then (
     Logger.simply_error @@ "BEAM file does not exist: " ^ file;
     raise Exit);
