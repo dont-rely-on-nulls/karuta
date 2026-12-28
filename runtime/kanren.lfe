@@ -4,6 +4,7 @@
     (bind 2)
     (unify 3)
     (deref 2)
+    (deref-all 2)
     (is-variable 2)
     (boundedness 2)
     (ifte 3)
@@ -24,7 +25,8 @@
     (query-variable 3)
     (bind-results 2)
     (run-lazy 2)
-    (pretty-print 1)))
+    (pretty-print 1)
+    (pretty-print-term 1)))
 
 (defun is-variable (var bindings)
   (and (is_reference var) (is_map_key var bindings)))
@@ -253,12 +255,12 @@
      ((=:= tuple-size 0) (erlang:error (tuple 'compiler_error "Unreachable: Nullary tuples are not supported as values in Karuta")))
      ('true
       (let (((cons head tail) (erlang:tuple_to_list t)))
-        (list (erlang:atom_to_list head) (pretty-print-term tail)))))))
+        (list "'" (erlang:atom_to_list head) "'" (pretty-print-term tail)))))))
 
 (defun pretty-print-term (term)
   (cond
    ((erlang:is_map term) (erlang:error (tuple 'compiler_error "Unreachable: Maps are not supported as values in Karuta yet")))
-   ((erlang:is_atom term) (erlang:atom_to_list term))
+   ((erlang:is_atom term) (list "'" (erlang:atom_to_list term) "'"))
    ((erlang:is_bitstring term) (list "\"" term "\""))
    ((erlang:is_list term)
     (list "["

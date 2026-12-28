@@ -8,4 +8,5 @@ let tests : (string * Outcome.t BatMap.String.t) list =
       ("Lists", Lists.tests);
       ("Module System", Module_system.tests);
       ("Dependencies", Dependencies.tests);
+      ("FFI", FFI.tests);
     ]

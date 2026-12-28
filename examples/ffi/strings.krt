@@ -1,0 +1,6 @@
+:- import[beam].
+
+karuta:eq["ü ⛱️", Subject],
+beam:kstring:length[Subject, GraphemeCount],
+beam:binary:first[Subject, First],
+beam:erlang:byte_size[Subject, ByteCount]?

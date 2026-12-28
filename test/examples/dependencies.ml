@@ -14,6 +14,6 @@ let tests : Outcome.t BatMap.String.t =
             ];
           root_module = "main";
           limit = None;
-          expected = [ [ ("Color", "green"); ("N", "2") ] ];
+          expected = [ [ ("Color", "'green'"); ("N", "2") ] ];
         } );
     ]

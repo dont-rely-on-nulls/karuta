@@ -4,6 +4,7 @@
  (deps
   (source_tree "../examples/")
   "../runtime/karuta.beam"
-  "../runtime/kanren.beam")
+  "../runtime/kanren.beam"
+  "../runtime/kstring.beam")
  (name runner)
  (libraries lib alcotest bin))

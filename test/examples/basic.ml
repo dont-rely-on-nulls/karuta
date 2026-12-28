@@ -13,7 +13,7 @@ let tests : Outcome.t BatMap.String.t =
           Outcome.filepaths = [ "basic/functor.krt" ];
           root_module = "functor";
           limit = None;
-          expected = [ [ ("What", "abc[def]") ] ];
+          expected = [ [ ("What", "'abc'['def']") ] ];
         } );
       ( "binaries",
         {

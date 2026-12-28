@@ -5,10 +5,11 @@ type payload = {
   sakura : Options.sakura option;
   filename : string;
   root_module : string;
+  imports : string FT.t;
 }
 
-let emit { persist; sakura; filename; root_module } =
-  let shebang = "#!/usr/bin/env lfescript\n" in
+let emit { persist; sakura; filename; root_module; imports } =
+  let shebang = "#!/usr/bin/env lfescript\n\n" in
   let config_map =
     match sakura with
     | None -> "(map)"
@@ -18,6 +19,13 @@ let emit { persist; sakura; filename; root_module } =
   in
   let query =
     Printf.sprintf "(funcall (mref (call '%s '||) 'query))" root_module
+  in
+  let add_paths =
+    "  (code:add_paths (list"
+    ^ FT.fold_left
+        (fun acc path -> acc ^ " " ^ Beam.Serializer.escape_string path)
+        "" imports
+    ^ "))\n"
   in
   let body =
     Printf.sprintf
@@ -30,7 +38,7 @@ let emit { persist; sakura; filename; root_module } =
       \    (kanren:pretty-print (funcall take-fn (kanren:run-lazy %s %s))))"
       config_map query
   in
-  let main = "(defun main (args)\n" ^ body ^ ")\n" in
+  let main = "(defun main (args)\n" ^ add_paths ^ body ^ ")\n" in
   persist filename @@ shebang ^ main
 
 let create_file full_name body =

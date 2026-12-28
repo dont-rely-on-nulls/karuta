@@ -33,15 +33,6 @@ module Make (Config : CONFIG) = struct
   let with_key : 'a. Config.key -> (unit -> 'a) -> 'a =
    fun key -> Eio.Fiber.with_binding current_key key
 
-  (** [swap a f] updates [a] using [f] atomically.
-
-      @param a Atomic value to be updated.
-      @param f Update function.
-      @return atom has been updated atomically. *)
-  let rec swap a f =
-    let v = Atomic.get a in
-    if Atomic.compare_and_set a v (f v) then () else swap a f
-
   (** [key_by_value] atomic (mutable) dictionary. This is modeled internally by
       a BatMap.t. *)
   let key_by_value : (Config.key, Config.value) BatMap.t Atomic.t =
@@ -57,7 +48,8 @@ module Make (Config : CONFIG) = struct
         function. *)
   let update update_value =
     Eio.Fiber.get current_key |> Option.get |> fun key ->
-    swap key_by_value (BatMap.modify_def Config.empty_value key update_value)
+    Atom.swap key_by_value
+      (BatMap.modify_def Config.empty_value key update_value)
 
   (** [flush_iter ()] calls the key_value_flush (provided in Config) in all
       entries of the internal BatMap.t.

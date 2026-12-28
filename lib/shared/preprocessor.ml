@@ -126,7 +126,7 @@ type t = { filename : string }
 
 let initialize filename : t = { filename }
 
-type 'directives one_output = TargetSpecificDirective of 'directives
+type 'directives one_output = DialectSpecificDirective of 'directives
 type 'directives output = { module_ : 'directives Ast.Module.module_body }
 type 'directives recur = t -> Ast.ParserClause.t FT.t -> 'directives output
 
@@ -169,6 +169,47 @@ module type PREPROCESSOR = sig
   val preprocess_clauses : t -> Ast.ParserClause.t FT.t -> directives output
 end
 
+let preprocess_named_signature
+    ({ Location.loc = signature_name_loc; _ } as signature_name) =
+  let signature_name = Ast.Expr.get_functor_label signature_name in
+  Location.add_loc (Ast.Module.Named signature_name) signature_name_loc
+
+let check_for_type_annotations : Ast.ParserClause.t FT.t -> unit =
+ fun clauses ->
+  let all_underscores : Ast.Expr.t FT.t -> bool =
+    FT.for_all Ast.Expr.is_underscore
+  in
+  let open Ast.ParserClause in
+  FT.iter
+    (function
+      | {
+          Location.content =
+            Ast.ParserClause.Declaration { head = { elements; _ }; _ };
+          loc;
+        } ->
+          if not @@ all_underscores elements then
+            Logger.warning loc
+              "Types are not supported yet. Ignoring argument types."
+      | _ -> ())
+    clauses
+
+let preprocess_inline_signature filename
+    (preprocess_clauses : 'directives recur)
+    { Location.content = signature_body; loc } =
+  check_for_type_annotations signature_body;
+  let { module_ = signature_module; _ } =
+    preprocess_clauses { filename } signature_body
+  in
+  Location.add_loc
+    (Ast.Module.Inlined
+       {
+         declarations =
+           Ast.Module.multi_declaration_env_to_declaration_env
+             signature_module.declarations;
+         directives = signature_module.directives;
+       })
+    loc
+
 module Make (Config : PREPROCESSOR_CONFIG) :
   PREPROCESSOR with type directives = Config.directives = struct
   include Config
@@ -198,28 +239,9 @@ module Make (Config : PREPROCESSOR_CONFIG) :
               };
           }
       | Directive (({ loc; content = header }, bodies) as directive) -> (
-          all_atoms header.elements;
           let arity = FT.size header.elements in
-          let check_for_type_annotations : Ast.ParserClause.t FT.t -> unit =
-           fun clauses ->
-            let all_underscores : Ast.Expr.t FT.t -> bool =
-              FT.for_all Ast.Expr.is_underscore
-            in
-            let open Ast.ParserClause in
-            FT.iter
-              (function
-                | {
-                    content =
-                      Ast.ParserClause.Declaration { head = { elements; _ }; _ };
-                    loc;
-                  } ->
-                    if not @@ all_underscores elements then
-                      Logger.warning loc
-                        "Types are not supported yet. Ignoring argument types."
-                | _ -> ())
-              clauses
-          in
           if Ast.Expr.match_func header [ "module" ] then (
+            all_atoms header.elements;
             let module_name =
               match FT.front header.elements with
               | None ->
@@ -254,9 +276,10 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                 }
             | 1, Some (remaining, signature_body) when FT.size remaining = 1 ->
                 let body = FT.head_exn remaining in
-                check_for_type_annotations signature_body.content;
-                let { module_ = signature_module; _ } =
-                  preprocess_clauses { filename } signature_body.content
+                let signature =
+                  Some
+                    (preprocess_inline_signature filename preprocess_clauses
+                       signature_body)
                 in
                 let { module_ = body_module } =
                   preprocess_clauses { filename } body.content
@@ -272,19 +295,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                                 {
                                   body_module with
                                   name = module_name;
-                                  signature =
-                                    Some
-                                      (Location.add_loc
-                                         (Ast.Module.Inlined
-                                            {
-                                              declarations =
-                                                Ast.Module
-                                                .multi_declaration_env_to_declaration_env
-                                                  signature_module.declarations;
-                                              directives =
-                                                signature_module.directives;
-                                            })
-                                         signature_body.loc);
+                                  signature;
                                 })
                              loc;
                     };
@@ -293,8 +304,8 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                 let ({ loc = signature_name_loc; _ } as signature_name) =
                   FT.get header.elements 1
                 in
-                let signature_name =
-                  Ast.Expr.get_functor_label signature_name
+                let signature =
+                  Some (preprocess_named_signature signature_name)
                 in
                 let { module_ = body_module } =
                   preprocess_clauses { filename } body.content
@@ -310,11 +321,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                                 {
                                   body_module with
                                   name = module_name;
-                                  signature =
-                                    Some
-                                      (Location.add_loc
-                                         (Ast.Module.Named signature_name)
-                                         signature_name_loc);
+                                  signature;
                                 })
                              loc;
                     };
@@ -337,6 +344,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                 error_all_after 2 header.elements "Extra module argument here";
                 raise Exit)
           else if Ast.Expr.match_func header [ "signature" ] then (
+            all_atoms header.elements;
             let signature_name =
               match FT.front header.elements with
               | None ->
@@ -394,6 +402,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                 raise Exit)
           else if Ast.Expr.match_func header [ "import" ] then
             if FT.is_empty bodies then (
+              all_atoms header.elements;
               match FT.front header.elements with
               | Some (rest, singleton) when FT.is_empty rest ->
                   let external_dep =
@@ -435,7 +444,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
               raise Exit)
           else
             match Config.preprocess_directive preprocess_clauses directive with
-            | TargetSpecificDirective directive ->
+            | DialectSpecificDirective directive ->
                 {
                   module_ =
                     {
@@ -443,7 +452,7 @@ module Make (Config : PREPROCESSOR_CONFIG) :
                       directives =
                         FT.snoc module_.directives
                         @@ Location.add_loc
-                             (Ast.Module.TargetSpecific directive) loc;
+                             (Ast.Module.DialectSpecific directive) loc;
                     };
                 })
     in
