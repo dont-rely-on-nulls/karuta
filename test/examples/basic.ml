@@ -24,8 +24,8 @@ let tests : Outcome.t BatMap.String.t =
             [
               [ ("What", "\"My String\"") ];
               [ ("What", "\"Hello, World!\"") ];
-              [ ("What", "\"\\x{1F370}\"") ];
-              [ ("What", "\"\\x{262F}\\x{FE0F}\"") ];
+              [ ("What", "\"☯️\"") ];
+              [ ("What", "\"🍰\"") ];
             ];
         } );
       ( "numbers",

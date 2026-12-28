@@ -9,10 +9,10 @@ let tests : Outcome.t BatMap.String.t =
           expected =
             [
               [
-                ("ByteCount", "7");
-                ("First", "32");
-                ("GraphemeCount", "2");
-                ("Subject", "\" \\x{26F1}\\x{FE0F}\"");
+                ("ByteCount", "9");
+                ("First", "195");
+                ("GraphemeCount", "3");
+                ("Subject", "\"ü ⛱️\"");
               ];
             ];
         } );
