@@ -232,6 +232,10 @@
                  (is_integer remainder))
   ((tuple 'bound 'bound _ _)
    (eq (tuple quotient remainder) (divmod dividend divisor)))
+  ; Must fail before searching for a quotient, or the search never ends.
+  ((tuple 'unbound 'bound _ 'bound)
+   (when (not (andalso (=< 0 remainder) (< remainder (abs divisor)))))
+   (fun kanren:false 1))
   ((tuple 'unbound 'bound 'bound 'bound)
    (eq dividend (+ remainder (* divisor quotient))))
   ((tuple 'unbound 'bound _ 'unbound)

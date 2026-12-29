@@ -75,6 +75,9 @@ let suite : (string * unit Alcotest.test_case list) list =
     ("Parser - whole file", [ to_test_case parse_returns_or_rejects ]);
     ("Parser - numbers", List.map to_test_case Number_literals.properties);
   ]
+  @ List.map
+      (fun (name, properties) -> (name, List.map to_test_case properties))
+      Arithmetic.suites
 
 let () =
   Eio_main.run @@ fun _ ->
