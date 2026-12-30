@@ -6,31 +6,6 @@ let flat_module_name (path : string list) =
   | [] -> ""
   | head :: tail -> List.fold_left concat_segments head tail
 
-let rec compile_expr (expr : Ast.Expr.t) : Beam.Builder.Expr.t =
-  let open Beam in
-  match Location.strip_loc expr with
-  | Binary bins ->
-      bins
-      |> FT.map
-           (Fun.compose
-              (function
-                | Ast.Expr.Byte n -> Builder.byte n
-                | Text t -> Builder.subbinary t)
-              Location.strip_loc)
-      |> Builder.binary
-  | Variable var -> Builder.var var
-  | Nil -> Builder.nil
-  | Cons (h, t) -> Builder.cons (compile_expr h) (compile_expr t)
-  | Functor ({ elements; _ } as f) when FT.size elements = 0 ->
-      Builder.atom @@ Ast.Expr.extract_func_label f
-  | Functor ({ elements; _ } as f) ->
-      let name = Builder.atom @@ Ast.Expr.extract_func_label f in
-      (* TODO: use finger trees in Builder *)
-      Builder.tuple @@ FT.to_list (FT.cons (FT.map compile_expr elements) name)
-  | String str -> Builder.string str
-  | Integer number -> Builder.int number
-  | Float number -> Builder.float number
-
 let call_with_fresh (name : string) expr =
   let open Beam in
   Ukanren.call_with_fresh @@ Builder.lambda [ name ] expr
@@ -49,7 +24,7 @@ let compile_single_body ({ env; _ } as compiler : state Shared.Compiler.t)
         Logger.error loc "Expected module name but found a signature instead";
         raise Exit
     | `Ok { original_module; kind; _ } -> (
-        let args = FT.map compile_expr elements in
+        let args = FT.map Shared.Term.compile elements in
         let _, { content = fun_name; _ } = name in
         let predicate_module () =
           original_module |> Shared.Compiler.ft_of_original_module |> FT.to_list
