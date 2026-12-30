@@ -1,5 +1,5 @@
 type directives =
-  | Persisted of Ast.Module.declaration_env
+  | Substantial of Ast.Module.declaration_env
   | Ephemeral of Ast.Module.multi_declaration_env
   | Constraint of Ast.Module.multi_declaration_env
 [@@deriving strip_payload]
@@ -15,16 +15,19 @@ let formatted_supported_directives =
   @@ List.map (fun directive_str -> "'" ^ directive_str ^ "'")
   @@ BatSet.String.to_list supported_directives
 
-(* TODO: replace string with a proper type type (sic) *)
-type argument_type = String
-type relation_signature = argument_type BatMap.String.t
-type relations = relation_signature BatMap.String.t
+(* Source columns are untyped for now. Keep the order of the signature for
+   positional calls, and the names on each fact for named-tuple backends. *)
+type argument_type = Any | String
+type relation_signature = (string * argument_type) list
+type fact = Ast.Expr.t BatMap.String.t
+type relation = { signature : relation_signature; facts : fact list }
+type relations = relation Shared.Compiler.PredicateMap.t
 
-module Schema = BatMap.Make (struct
-  type t = directive [@@deriving show, ord]
-end)
+module Schema = struct
+  type t = { path : string list; relations : relations }
+end
 
-type inner_state = { schemas : relations Schema.t BatMap.String.t }
-type state = inner_state Atomic.t
+type state = { relations : relations; schemas : Schema.t list Atomic.t }
 
-let init_state () = Atomic.make { schemas = BatMap.String.empty }
+let init_state () =
+  { relations = Shared.Compiler.PredicateMap.empty; schemas = Atomic.make [] }
