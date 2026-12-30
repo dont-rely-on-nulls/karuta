@@ -22,11 +22,11 @@ let rename_arg ({ loc; _ } as expr : Ast.Expr.t) (counter : int) :
 let freshen_discards calls =
   let next = ref 0 in
   let rename = function
-  | "_" ->
-      let name = "Discard#" ^ string_of_int !next in
-      incr next;
-      name
-  | name -> name
+    | "_" ->
+        let name = "Discard#" ^ string_of_int !next in
+        incr next;
+        name
+    | name -> name
   in
   let rename_call (call : Ast.Expr.func) =
     { call with elements = FT.map (Ast.Expr.rename_vars rename) call.elements }
@@ -43,8 +43,7 @@ let renamer ({ head = { elements; _ }; body } : Ast.ParserClause.decl) :
         (counter - 1, FT.cons body' to_append))
       (arity - 1, body)
       elements
-    |> snd
-    |> freshen_discards
+    |> snd |> freshen_discards
   in
   { body = new_body; original_arg_list = elements }
 
