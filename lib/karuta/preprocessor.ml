@@ -19,6 +19,20 @@ let rename_arg ({ loc; _ } as expr : Ast.Expr.t) (counter : int) :
     loc;
   }
 
+let freshen_discards calls =
+  let next = ref 0 in
+  let rename = function
+  | "_" ->
+      let name = "Discard#" ^ string_of_int !next in
+      incr next;
+      name
+  | name -> name
+  in
+  let rename_call (call : Ast.Expr.func) =
+    { call with elements = FT.map (Ast.Expr.rename_vars rename) call.elements }
+  in
+  FT.map (Location.fmap rename_call) calls
+
 let renamer ({ head = { elements; _ }; body } : Ast.ParserClause.decl) :
     Ast.Module.decl =
   let arity = FT.size elements in
@@ -30,30 +44,7 @@ let renamer ({ head = { elements; _ }; body } : Ast.ParserClause.decl) :
       (arity - 1, body)
       elements
     |> snd
-    |> FT.map
-       @@ Fun.compose
-            (Fun.compose
-               ( Location.fmap @@ function
-                 | Ast.Expr.Functor f -> f
-                 | _ ->
-                     Logger.simply_unreachable
-                       "This cannot be anything other than a functor";
-                     raise Exit )
-               (Ast.Expr.rename_vars
-               @@
-               let discards = ref 0 in
-               function
-               | "_" ->
-                   let current_count = !discards in
-                   (* The # character is forbidden by the grammar in variable
-                      names, so we cannot collide with a name from the source
-                      program.
-                    *)
-                   let new_name = "Discard#" ^ string_of_int current_count in
-                   discards := current_count + 1;
-                   new_name
-               | name -> name))
-            (Location.fmap (fun f -> Ast.Expr.Functor f))
+    |> freshen_discards
   in
   { body = new_body; original_arg_list = elements }
 
@@ -129,4 +120,4 @@ let preprocess_query (loc : Location.region)
     Types.directives Ast.Module.module_body =
   let open Ast in
   let open Location in
-  { module_ with query = Some { content = calls; loc } }
+  { module_ with query = Some { content = freshen_discards calls; loc } }

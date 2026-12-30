@@ -11,7 +11,12 @@ let compile (query : Ast.Module.query option)
       let folder set call =
         S.union set (find_variables @@ Expr.Functor (strip_loc call))
       in
-      let variables = FT.fold_left folder S.empty calls |> S.remove "_" in
+      let bindings = FT.fold_left folder S.empty calls in
+      let variables =
+        S.filter
+          (fun name -> not (String.starts_with ~prefix:"Discard#" name))
+          bindings
+      in
       let open Beam in
       let query_fn =
         body
@@ -21,7 +26,7 @@ let compile (query : Ast.Module.query option)
         |> S.fold Ukanren.query_variable variables
         |> S.fold
              (fun var body -> Declaration.call_with_fresh var [ body ])
-             variables
+             bindings
         |> List.singleton |> Builder.lambda []
         |> fun v -> Builder.Expr.Fun v
       in
