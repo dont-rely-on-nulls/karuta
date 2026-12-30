@@ -70,16 +70,22 @@ let preprocess_directive :
              BatMap.empty body.content
   in
   DialectSpecificDirective
-    (if Ast.Expr.match_func head.content [ "sakura"; "substantial" ] then
+    (if Ast.Expr.match_func head.content [ "sakura"; "substantial" ] then begin
+       if not (FT.is_empty head.content.elements) then begin
+         Logger.error head.loc "The substantial directive takes no arguments";
+         raise Exit
+       end;
        preprocess_bodies (fun env ->
            Substantial (Ast.Module.multi_declaration_env_to_declaration_env env))
+     end
      else if Ast.Expr.match_func head.content [ "sakura"; "ephemeral" ] then
        preprocess_bodies (fun env -> Ephemeral env)
      else if Ast.Expr.match_func head.content [ "sakura"; "constraint" ] then
        preprocess_bodies (fun env -> Constraint env)
-     else (
+     else begin
        report_error_cases head.loc head.content.name;
-       raise Exit))
+       raise Exit
+     end)
 
 let preprocess_query (loc : Location.region)
     (_ : Ast.Expr.func Location.with_location FT.t)

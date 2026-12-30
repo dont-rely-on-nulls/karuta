@@ -6,10 +6,14 @@ let compile _ _ _ = failwith "TODO"
   the check on program initialization. *)
 
 let compile_substantial ({ name; arity } as head : Ast.head)
-    ({ content = { original_arg_list; _ }; loc } :
+    ({ content = { original_arg_list; body }; loc } :
       Ast.Module.decl Location.with_location)
     ({ env = { qualifier; _ } as env; state; _ } as compiler :
       state Shared.Compiler.t) : state Shared.Compiler.t =
+  if not (FT.is_empty body) then begin
+    Logger.error loc "Substantial declarations cannot have a body";
+    raise Exit
+  end;
   let find_invalid_argument =
     FT.find_opt @@ fun arg ->
     Ast.Expr.is_underscore arg || (not @@ Ast.Expr.is_variable arg)
