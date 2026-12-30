@@ -15,8 +15,8 @@ let formatted_supported_directives =
   @@ List.map (fun directive_str -> "'" ^ directive_str ^ "'")
   @@ BatSet.String.to_list supported_directives
 
-(* Source columns are untyped for now. Keep the order of the signature for
-   positional calls, and the names on each fact for named-tuple backends. *)
+(* Attributes are untyped for now. The signature preserves declaration order
+   for positional calls. Facts associate values with attribute names. *)
 type argument_type = Any | String
 type relation_signature = (string * argument_type) list
 type fact = Ast.Expr.t BatMap.String.t

@@ -5,11 +5,17 @@ let compile :
     Types.state t ->
     Types.directives Ast.Module.directive Location.with_location ->
     Types.state t =
- fun runner
-     ({ env = { modules = _; _ } as _env; state; _ } as compiler :
-       Types.state t) { content = directive; loc = directive_loc } ->
+ fun runner ({ state; _ } as compiler)
+     { content = directive; loc = directive_loc } ->
   match directive with
-  | Module _ -> Shared.Directive.compile directive_loc directive compiler runner
+  | Module _ ->
+      let nested = { state with relations = PredicateMap.empty } in
+      let result =
+        Shared.Directive.compile directive_loc directive
+          { compiler with state = nested }
+          runner
+      in
+      { result with state }
   | Signature _ ->
       Logger.error directive_loc
         "TODO: Sakura has special treatment for signatures";

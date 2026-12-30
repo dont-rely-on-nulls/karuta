@@ -24,6 +24,20 @@ let compile_substantial ({ name; arity } as head : Ast.head)
          substantial predicate"
       else "Every argument in a Sakura predicate definition must be a variable";
       raise Exit);
+  let attributes =
+    List.map Ast.Expr.extract_variable (FT.to_list original_arg_list)
+  in
+  if BatSet.String.cardinal (BatSet.String.of_list attributes) <> arity then (
+    Logger.error loc "Duplicate attribute name";
+    raise Exit);
+  if Shared.Compiler.PredicateMap.mem head state.relations then (
+    Logger.error loc "Duplicate substantial declaration";
+    raise Exit);
+  let signature = List.map (fun name -> (name, Any)) attributes in
+  let relations =
+    Shared.Compiler.PredicateMap.add head { signature; facts = [] }
+      state.relations
+  in
   let multigroup_and_schema, name_pieces =
     qualifier |> Shared.Compiler.ft_of_original_module |> Fun.flip FT.split_at 2
   in
@@ -44,10 +58,7 @@ let compile_substantial ({ name; arity } as head : Ast.head)
           (Beam.Builder.atom "ask")
           [
             Beam.Builder.map
-              (original_arg_list |> FT.enum
-              |> BatEnum.map
-                   (Fun.compose Beam.Builder.atom Ast.Expr.extract_variable)
-              |> BatList.of_enum)
+              (List.map Beam.Builder.atom attributes)
               (List.map Beam.Builder.var args);
             (* TODO: the branch is always master for now *)
             (* TODO: Multi group namespace needs to be treated at some point *)
@@ -72,6 +83,7 @@ let compile_substantial ({ name; arity } as head : Ast.head)
   let export = Beam.Builder.Attribute.export [ (name, arity) ] in
   {
     compiler with
+    state = { state with relations };
     output = FT.cons (FT.snoc compiler.output declaration) export;
     env =
       {
