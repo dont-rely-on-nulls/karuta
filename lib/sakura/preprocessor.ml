@@ -70,9 +70,9 @@ let preprocess_directive :
              BatMap.empty body.content
   in
   DialectSpecificDirective
-    (if Ast.Expr.match_func head.content [ "sakura"; "persisted" ] then
+    (if Ast.Expr.match_func head.content [ "sakura"; "substantial" ] then
        preprocess_bodies (fun env ->
-           Persisted (Ast.Module.multi_declaration_env_to_declaration_env env))
+           Substantial (Ast.Module.multi_declaration_env_to_declaration_env env))
      else if Ast.Expr.match_func head.content [ "sakura"; "ephemeral" ] then
        preprocess_bodies (fun env -> Ephemeral env)
      else if Ast.Expr.match_func head.content [ "sakura"; "constraint" ] then

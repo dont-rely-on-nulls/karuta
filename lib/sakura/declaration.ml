@@ -5,7 +5,7 @@ let compile _ _ _ = failwith "TODO"
 (* TODO: collect names of every declaration in every schema so we can do
   the check on program initialization. *)
 
-let compile_persisted ({ name; arity } as head : Ast.head)
+let compile_substantial ({ name; arity } as head : Ast.head)
     ({ content = { original_arg_list; _ }; loc } :
       Ast.Module.decl Location.with_location)
     ({ env = { qualifier; _ } as env; state; _ } as compiler :
@@ -21,7 +21,7 @@ let compile_persisted ({ name; arity } as head : Ast.head)
       @@
       if Ast.Expr.is_underscore invalid then
         "Cannot use an underscore when defining an argument for a Sakura \
-         persisted predicate"
+         substantial predicate"
       else "Every argument in a Sakura predicate definition must be a variable";
       raise Exit);
   let multigroup_and_schema, name_pieces =
