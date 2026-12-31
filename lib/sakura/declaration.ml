@@ -5,7 +5,7 @@ let compile _ _ _ = failwith "TODO"
 (* TODO: collect names of every declaration in every schema so we can do
   the check on program initialization. *)
 
-let compile_substantial ({ arity } as head : Ast.head)
+let compile_substantial ~compile_relation ({ arity } as head : Ast.head)
     ({ content = { original_arg_list; body }; loc } :
       Ast.Module.decl Location.with_location)
     ({ env = { qualifier; _ } as env; state; _ } as compiler :
@@ -42,7 +42,7 @@ let compile_substantial ({ arity } as head : Ast.head)
     Shared.Compiler.PredicateMap.add head { signature; facts = [] }
       state.relations
   in
-  let export, declaration = Rnt.compile_relation ~qualifier head signature in
+  let export, declaration = compile_relation ~qualifier head signature in
   {
     compiler with
     state = { state with relations };

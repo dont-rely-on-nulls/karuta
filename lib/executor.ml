@@ -43,7 +43,7 @@ let compile ({ sakura; artifact; output_path } : Shared.Compiler.Options.t)
     @@ BatSet.String.of_list filepaths
   in
   let module Sakura : Shared.Compiler.COMPILER =
-    Shared.Compiler.Make (Sakura.Module)
+    Sakura.Module.Make (Sakura.Rnt)
   in
   let module Karuta :
     Shared.Compiler.COMPILER with type state = Karuta.Types.state =

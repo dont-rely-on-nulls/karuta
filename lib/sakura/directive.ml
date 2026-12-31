@@ -1,6 +1,6 @@
 open Shared.Compiler
 
-let compile :
+let compile ~compile_relation :
     (Types.state, Types.directives) runner ->
     Types.state t ->
     Types.directives Ast.Module.directive Location.with_location ->
@@ -29,4 +29,4 @@ let compile :
         "TODO: constraint directive is not yet implemented";
       raise Exit
   | DialectSpecific (Substantial declarations) ->
-      BatMap.foldi Declaration.compile_substantial declarations compiler
+      BatMap.foldi (Declaration.compile_substantial ~compile_relation) declarations compiler
