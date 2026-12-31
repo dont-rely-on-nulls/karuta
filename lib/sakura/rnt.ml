@@ -1,4 +1,5 @@
 let compile_relation
+      ~branch
       ~qualifier
       ({name; arity} : Ast.head)
       (signature : Types.relation_signature) =
@@ -28,14 +29,13 @@ let compile_relation
             Beam.Builder.map
               (List.map Beam.Builder.atom attributes)
               (List.map Beam.Builder.var args);
-            (* TODO: the branch is always master for now *)
             (* TODO: Multi group namespace needs to be treated at some point *)
             Beam.Builder.list_expr
             @@ List.map Beam.Builder.string
                  [
                    "system";
                    "branch";
-                   "master";
+                   branch;
                    "multigroup";
                    FT.head_exn multigroup_and_schema;
                    "schema";

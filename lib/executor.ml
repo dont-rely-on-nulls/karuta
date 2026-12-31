@@ -43,7 +43,10 @@ let compile ({ sakura; artifact; output_path } : Shared.Compiler.Options.t)
     @@ BatSet.String.of_list filepaths
   in
   let module Sakura : Shared.Compiler.COMPILER =
-    Sakura.Module.Make (Sakura.Rnt)
+    Sakura.Module.Make (struct
+      (* TODO: the branch is always master for now *)
+      let compile_relation = Sakura.Rnt.compile_relation ~branch:"master"
+    end)
   in
   let module Karuta :
     Shared.Compiler.COMPILER with type state = Karuta.Types.state =
