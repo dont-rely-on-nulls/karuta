@@ -1,0 +1,20 @@
+:- import[db].
+
+read[[], []].
+read[[Glyph | Signs], [Sound | Sounds]] :-
+  db:linearb:linear_b:sign[Glyph, Sound],
+  read[Signs, Sounds].
+
+place[Signs, Town] :-
+  db:linearb:linear_b:place[Glyph, Sound],
+  read[Signs, Spelling].
+
+restore[Tag, Upper, Lower, Missing, Reading] :-
+  db:linearb:dig:notebook[t4, [A, B], Total],
+  db:linearb:dig:fragment[Tag, Top, X, Bottom, Y],
+  karuta:plus[X, Y, Total],
+  place[[A, B | Top], Upper],
+  place[[Missing | Bottom], Lower],
+  db:linearb:linear_b:sign[Missing, Reading].
+
+restore[Fragment, UpperTown, LowerTown, LostSign, Syllable]?
