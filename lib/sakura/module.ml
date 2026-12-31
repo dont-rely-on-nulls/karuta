@@ -4,8 +4,10 @@ module type BACKEND = sig
     Ast.head ->
     Types.relation_signature ->
     Shared.Compiler.Form.t * Shared.Compiler.Form.t
+
   val initialize_schema :
     Types.Schema.t -> Shared.Compiler.forms -> Shared.Compiler.forms
+
   val run : Types.Schema.t list -> Executable.runner
 end
 
@@ -13,9 +15,12 @@ module Make (Backend : BACKEND) = struct
   include Shared.Compiler.Make (struct
     include Types
     module Preprocessor = Preprocessor
+
     let compile_directive =
       Directive.compile ~compile_relation:Backend.compile_relation
+
     let compile_declaration = Declaration.compile
+
     let compile_query =
       Query.compile ~initialize_schema:Backend.initialize_schema
   end)

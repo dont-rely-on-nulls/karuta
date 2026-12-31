@@ -1,17 +1,11 @@
-let compile_relation
-      ~branch
-      ~qualifier
-      ({name; arity} : Ast.head)
-      (signature : Types.relation_signature) =
+let compile_relation ~branch ~qualifier ({ name; arity } : Ast.head)
+    (signature : Types.relation_signature) =
   let attributes = List.map fst signature in
   let multigroup_and_schema, name_pieces =
-    qualifier
-    |> Shared.Compiler.ft_of_original_module
-    |> Fun.flip FT.split_at 2
+    qualifier |> Shared.Compiler.ft_of_original_module |> Fun.flip FT.split_at 2
   in
   let name_without_multigroup_and_schema =
-    name_pieces
-    |> Fun.flip FT.snoc name
+    name_pieces |> Fun.flip FT.snoc name
     |> BatIO.to_string (FT.print ~first:"" ~last:"" ~sep:":" BatIO.nwrite)
   in
   let declaration =
@@ -74,8 +68,9 @@ end) : Module.BACKEND = struct
       Config.connection
     in
     let config =
-      Printf.sprintf "(map 'db_port %d 'db_address %s 'db_root (list_to_atom %s))"
-        port (Beam.Serializer.escape_string address)
+      Printf.sprintf
+        "(map 'db_port %d 'db_address %s 'db_root (list_to_atom %s))" port
+        (Beam.Serializer.escape_string address)
         (Beam.Serializer.escape_string root_module)
     in
     Executable.run_lazy ~config
