@@ -1,6 +1,33 @@
 open Types
 
-let compile _ _ _ = failwith "TODO"
+let compile head (first, rest)
+    ({ state; _ } as compiler : state Shared.Compiler.t) =
+  let module Relations = Shared.Compiler.PredicateMap in
+  let relation =
+    match Relations.find_opt head state.relations with
+    | Some relation -> relation
+    | None ->
+        Logger.error first.Location.loc
+          (Printf.sprintf "No substantial declaration for %s/%d" head.name
+             head.arity);
+        raise Exit
+  in
+  let attribute (name, _) (value : Ast.Expr.t) =
+    if not (BatSet.is_empty (Shared.Preprocessor.find_variables value.content))
+    then begin
+      Logger.error value.loc "Sakura facts cannot contain variables";
+      raise Exit
+    end;
+    (name, value)
+  in
+  let fact (decl : Ast.Module.decl Location.with_location) =
+    List.map2 attribute relation.signature
+      (FT.to_list decl.content.original_arg_list)
+    |> BatMap.String.of_list
+  in
+  let facts = List.map fact (first :: FT.to_list rest) in
+  let relations = Relations.add head { relation with facts } state.relations in
+  { compiler with state = { state with relations } }
 
 (* TODO: collect names of every declaration in every schema so we can do
   the check on program initialization. *)
@@ -18,7 +45,7 @@ let compile_substantial ~compile_relation ({ arity } as head : Ast.head)
     FT.find_opt @@ fun arg ->
     Ast.Expr.is_underscore arg || (not @@ Ast.Expr.is_variable arg)
   in
-  (match find_invalid_argument original_arg_list with
+  begin match find_invalid_argument original_arg_list with
   | None -> ()
   | Some invalid ->
       Logger.error invalid.loc
@@ -27,16 +54,19 @@ let compile_substantial ~compile_relation ({ arity } as head : Ast.head)
         "Cannot use an underscore when defining an argument for a Sakura \
          substantial predicate"
       else "Every argument in a Sakura predicate definition must be a variable";
-      raise Exit);
+      raise Exit
+  end;
   let attributes =
     List.map Ast.Expr.extract_variable (FT.to_list original_arg_list)
   in
-  if BatSet.String.cardinal (BatSet.String.of_list attributes) <> arity then (
+  if BatSet.String.cardinal (BatSet.String.of_list attributes) <> arity then begin
     Logger.error loc "Duplicate attribute name";
-    raise Exit);
-  if Shared.Compiler.PredicateMap.mem head state.relations then (
+    raise Exit
+  end;
+  if Shared.Compiler.PredicateMap.mem head state.relations then begin
     Logger.error loc "Duplicate substantial declaration";
-    raise Exit);
+    raise Exit
+  end;
   let signature = List.map (fun name -> (name, Any)) attributes in
   let relations =
     Shared.Compiler.PredicateMap.add head { signature; facts = [] }

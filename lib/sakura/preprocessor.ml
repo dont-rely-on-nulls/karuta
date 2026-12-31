@@ -4,16 +4,21 @@ open Shared.Preprocessor
 let is_sakura_file filepath = Filename.extension filepath = ".skr"
 let init_imports () = BatMap.String.empty
 
-let preprocess_declaration
-    ({ loc; _ } : Ast.ParserClause.decl Location.with_location) _ =
-  Logger.error loc "Declarations are only allowed inside Sakura directives";
-  raise Exit
-
 let parser_to_internal (declaration : Ast.ParserClause.decl) :
     string * Ast.Module.decl =
   ( Ast.Expr.extract_func_label declaration.head,
     { body = declaration.body; original_arg_list = declaration.head.elements }
   )
+
+let preprocess_declaration
+    ({ loc; content } : Ast.ParserClause.decl Location.with_location)
+    declarations =
+  let name, decl = parser_to_internal content in
+  if not (FT.is_empty decl.body) then begin
+    Logger.error loc "Sakura facts cannot have a body";
+    raise Exit
+  end;
+  group_declaration name (Location.add_loc decl loc) declarations
 
 let report_error_cases (directive_loc : Location.region)
     ((qualifiers, name) :
