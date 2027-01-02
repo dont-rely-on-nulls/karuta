@@ -45,7 +45,7 @@ module Make (Backend : BACKEND) = struct
       let run =
         match Atomic.get state.schemas with
         | [] -> Executable.default_runner
-        | schemas -> Backend.run (List.rev schemas)
+        | schemas -> Backend.run schemas
       in
       (BatMap.String.singleton root_module db, run)
 end
