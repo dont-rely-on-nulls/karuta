@@ -12,7 +12,7 @@ let compile head (first, rest)
              head.arity);
         raise Exit
   in
-  let attribute (name, _) (value : Ast.Expr.t) =
+  let attribute (name, (value : Ast.Expr.t)) =
     if not (BatSet.is_empty (Shared.Preprocessor.find_variables value.content))
     then begin
       Logger.error value.loc "Sakura facts cannot contain variables";
@@ -21,11 +21,14 @@ let compile head (first, rest)
     (name, value)
   in
   let fact (decl : Ast.Module.decl Location.with_location) =
-    List.map2 attribute relation.signature
-      (FT.to_list decl.content.original_arg_list)
-    |> BatMap.String.of_list
+    BatEnum.combine
+      (FT.enum relation.signature.order)
+      (FT.enum decl.content.original_arg_list)
+    |> BatEnum.map attribute |> BatMap.String.of_enum
   in
-  let facts = List.map fact (first :: FT.to_list rest) in
+  let facts =
+    first |> FT.cons rest |> FT.enum |> BatEnum.map fact |> BatSet.of_enum
+  in
   let relations = Relations.add head { relation with facts } state.relations in
   { compiler with state = { state with relations } }
 
@@ -67,9 +70,18 @@ let compile_persisted ~compile_relation ({ arity } as head : Ast.head)
     Logger.error loc "Duplicate persisted declaration";
     raise Exit
   end;
-  let signature = List.map (fun name -> (name, Any)) attributes in
+  let signature =
+    {
+      types =
+        attributes |> BatList.enum
+        |> BatEnum.map (fun name -> (name, Any))
+        |> BatMap.String.of_enum;
+      order = FT.of_list attributes;
+    }
+  in
   let relations =
-    Shared.Compiler.PredicateMap.add head { signature; facts = [] }
+    Shared.Compiler.PredicateMap.add head
+      { signature; facts = BatSet.empty }
       state.relations
   in
   let export, declaration = compile_relation ~qualifier head signature in

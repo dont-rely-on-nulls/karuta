@@ -17,17 +17,28 @@ let formatted_supported_directives =
 
 (* Attributes are untyped for now. The signature preserves declaration order
    for positional calls. Facts associate values with attribute names. *)
-type argument_type = Any | String
-type relation_signature = (string * argument_type) list
+type argument_type = Any
+
+type relation_signature = {
+  types : argument_type BatMap.String.t;
+  order : string FT.t;
+}
+
 type fact = Ast.Expr.t BatMap.String.t
-type relation = { signature : relation_signature; facts : fact list }
+type relation = { signature : relation_signature; facts : fact BatSet.t }
 type relations = relation Shared.Compiler.PredicateMap.t
 
 module Schema = struct
-  type t = { path : string list; relations : relations }
+  type t = { path : string FT.t; relations : relations }
 end
 
-type state = { relations : relations; schemas : Schema.t list Atomic.t }
+type state = {
+  relations : relations;
+  schemas : Schema.t FT.t Atomic.t (* Should this really be a sequence?  *);
+}
 
 let init_state () =
-  { relations = Shared.Compiler.PredicateMap.empty; schemas = Atomic.make [] }
+  {
+    relations = Shared.Compiler.PredicateMap.empty;
+    schemas = Atomic.make FT.empty;
+  }

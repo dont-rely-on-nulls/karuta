@@ -1,6 +1,6 @@
 let compile_relation ~branch ~qualifier ({ name; arity } : Ast.head)
     (signature : Types.relation_signature) =
-  let attributes = List.map fst signature in
+  let attributes = signature.order in
   let multigroup_and_schema, name_pieces =
     qualifier |> Shared.Compiler.ft_of_original_module |> Fun.flip FT.split_at 2
   in
@@ -21,7 +21,9 @@ let compile_relation ~branch ~qualifier ({ name; arity } : Ast.head)
           (Beam.Builder.atom "ask")
           [
             Beam.Builder.map
-              (List.map Beam.Builder.atom attributes)
+              (attributes |> FT.enum
+              |> BatEnum.map Beam.Builder.atom
+              |> BatList.of_enum)
               (List.map Beam.Builder.var args);
             (* TODO: Multi group namespace needs to be treated at some point *)
             Beam.Builder.list_expr
@@ -54,7 +56,7 @@ end) : Module.BACKEND = struct
   let initialize_schema (schema : Types.Schema.t) output =
     Shared.Compiler.PredicateMap.iter
       (fun (head : Ast.head) (relation : Types.relation) ->
-        if relation.facts <> [] then begin
+        if not (BatSet.is_empty relation.facts) then begin
           Logger.simply_error
             (Printf.sprintf "RNT cannot load local facts for %s/%d" head.name
                head.arity);

@@ -8,7 +8,7 @@ module type BACKEND = sig
   val initialize_schema :
     Types.Schema.t -> Shared.Compiler.forms -> Shared.Compiler.forms
 
-  val run : Types.Schema.t list -> Executable.runner
+  val run : Types.Schema.t FT.t -> Executable.runner
 end
 
 module Make (Backend : BACKEND) = struct
@@ -43,9 +43,9 @@ module Make (Backend : BACKEND) = struct
         |> Location.fmap (Fun.compose Lazy.from_val Option.some)
       in
       let run =
-        match Atomic.get state.schemas with
-        | [] -> Executable.default_runner
-        | schemas -> Backend.run schemas
+        let schemas = Atomic.get state.schemas in
+        if FT.is_empty schemas then Executable.default_runner
+        else Backend.run schemas
       in
       (BatMap.String.singleton root_module db, run)
 end

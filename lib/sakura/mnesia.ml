@@ -1,22 +1,23 @@
 open Types
 open Beam.Builder
 
-let module_name path = String.concat Module_name.separator path
+let module_name path = String.concat Module_name.separator (FT.to_list path)
 
 (* The key includes the attribute order used to encode each stored tuple. *)
 let relation_key path name attributes =
   tuple
-    [ atom (module_name path); atom name; list_expr (List.map atom attributes) ]
+    [
+      atom (module_name path);
+      atom name;
+      attributes |> FT.enum |> BatEnum.map atom |> BatList.of_enum |> list_expr;
+    ]
 
 let compile_relation ~qualifier ({ name; arity } : Ast.head) signature =
-  let path = FT.to_list (Shared.Compiler.ft_of_original_module qualifier) in
+  let path = Shared.Compiler.ft_of_original_module qualifier in
   let args = List.init arity string_of_int in
   let goal =
     call_with_module (atom "sakura_store") (atom "goal")
-      [
-        relation_key path name (List.map fst signature);
-        tuple (List.map var args);
-      ]
+      [ relation_key path name signature.order; tuple (List.map var args) ]
   in
   let declaration =
     single_function_declaration name (List.map pattern_var args) [ goal ]
@@ -25,16 +26,22 @@ let compile_relation ~qualifier ({ name; arity } : Ast.head) signature =
 
 let initialize_schema (schema : Schema.t) output =
   let encode ((head : Ast.head), relation) =
-    let attributes = List.map fst relation.signature in
+    let attributes = relation.signature.order in
     let row fact =
       let value name = Shared.Term.compile (BatMap.String.find name fact) in
-      tuple (List.map value attributes)
+      attributes |> FT.enum |> BatEnum.map value |> BatList.of_enum |> tuple
     in
-    match relation.facts with
-    | [] -> None
-    | facts ->
-        let key = relation_key schema.path head.name attributes in
-        Some (tuple [ key; list_expr (List.map row facts) ])
+    if BatSet.is_empty relation.facts then None
+    else
+      let key = relation_key schema.path head.name attributes in
+      Some
+        (tuple
+           [
+             key;
+             list_expr
+               (relation.facts |> BatSet.enum |> BatEnum.map row
+              |> BatList.of_enum);
+           ])
   in
   let facts =
     Shared.Compiler.PredicateMap.bindings schema.relations
@@ -52,5 +59,6 @@ let run schemas ~query ~consume =
   Printf.sprintf
     "(progn (logger:set_module_level 'application_controller 'warning) \
      (sakura_store:run (list %s) (map) %s %s))"
-    (String.concat " " (List.map load schemas))
+    (schemas |> FT.enum |> BatEnum.map load |> BatList.of_enum
+   |> String.concat " ")
     query consume
