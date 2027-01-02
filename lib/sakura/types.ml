@@ -1,5 +1,5 @@
 type directives =
-  | Substantial of Ast.Module.declaration_env
+  | Persisted of Ast.Module.declaration_env
   | Ephemeral of Ast.Module.multi_declaration_env
   | Constraint of Ast.Module.multi_declaration_env
 [@@deriving strip_payload]

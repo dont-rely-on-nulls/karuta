@@ -8,7 +8,7 @@ let compile head (first, rest)
     | Some relation -> relation
     | None ->
         Logger.error first.Location.loc
-          (Printf.sprintf "No substantial declaration for %s/%d" head.name
+          (Printf.sprintf "No persisted declaration for %s/%d" head.name
              head.arity);
         raise Exit
   in
@@ -32,13 +32,13 @@ let compile head (first, rest)
 (* TODO: collect names of every declaration in every schema so we can do
   the check on program initialization. *)
 
-let compile_substantial ~compile_relation ({ arity } as head : Ast.head)
+let compile_persisted ~compile_relation ({ arity } as head : Ast.head)
     ({ content = { original_arg_list; body }; loc } :
       Ast.Module.decl Location.with_location)
     ({ env = { qualifier; _ } as env; state; _ } as compiler :
       state Shared.Compiler.t) : state Shared.Compiler.t =
   if not (FT.is_empty body) then begin
-    Logger.error loc "Substantial declarations cannot have a body";
+    Logger.error loc "Persisted declarations cannot have a body";
     raise Exit
   end;
   let find_invalid_argument =
@@ -52,7 +52,7 @@ let compile_substantial ~compile_relation ({ arity } as head : Ast.head)
       @@
       if Ast.Expr.is_underscore invalid then
         "Cannot use an underscore when defining an argument for a Sakura \
-         substantial predicate"
+         persisted predicate"
       else "Every argument in a Sakura predicate definition must be a variable";
       raise Exit
   end;
@@ -64,7 +64,7 @@ let compile_substantial ~compile_relation ({ arity } as head : Ast.head)
     raise Exit
   end;
   if Shared.Compiler.PredicateMap.mem head state.relations then begin
-    Logger.error loc "Duplicate substantial declaration";
+    Logger.error loc "Duplicate persisted declaration";
     raise Exit
   end;
   let signature = List.map (fun name -> (name, Any)) attributes in

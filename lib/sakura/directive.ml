@@ -31,7 +31,7 @@ let compile ~compile_relation :
       Logger.error directive_loc
         "TODO: constraint directive is not yet implemented";
       raise Exit
-  | DialectSpecific (Substantial declarations) ->
+  | DialectSpecific (Persisted declarations) ->
       BatMap.foldi
-        (Declaration.compile_substantial ~compile_relation)
+        (Declaration.compile_persisted ~compile_relation)
         declarations compiler

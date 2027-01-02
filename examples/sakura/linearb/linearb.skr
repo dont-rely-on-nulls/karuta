@@ -1,5 +1,5 @@
 :- module[corpus] {
-   :- sakura:substantial {
+   :- sakura:persisted {
       sign[Glyph, Syllable].
       place[Name, Spelling].
    }.
@@ -19,7 +19,7 @@
 }.
 
 :- module[dig] {
-   :- sakura:substantial {
+   :- sakura:persisted {
       fragment[Tag, UpperSigns, UpperCount, LowerSigns, LowerCount].
       notebook[Tablet, UpperStart, Total].
    }.

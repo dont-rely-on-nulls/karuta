@@ -75,13 +75,13 @@ let preprocess_directive :
              BatMap.empty body.content
   in
   DialectSpecificDirective
-    (if Ast.Expr.match_func head.content [ "sakura"; "substantial" ] then begin
+    (if Ast.Expr.match_func head.content [ "sakura"; "persisted" ] then begin
        if not (FT.is_empty head.content.elements) then begin
-         Logger.error head.loc "The substantial directive takes no arguments";
+         Logger.error head.loc "The persisted directive takes no arguments";
          raise Exit
        end;
        preprocess_bodies (fun env ->
-           Substantial (Ast.Module.multi_declaration_env_to_declaration_env env))
+           Persisted (Ast.Module.multi_declaration_env_to_declaration_env env))
      end
      else if Ast.Expr.match_func head.content [ "sakura"; "ephemeral" ] then
        preprocess_bodies (fun env -> Ephemeral env)
