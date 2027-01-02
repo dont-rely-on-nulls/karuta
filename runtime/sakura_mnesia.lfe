@@ -43,6 +43,7 @@
                (erlang:raise class reason trace))))))
 
 (defun rows (_ key)
+  ;; FIXME: rows is currently eager. Use qlc.
   (lc ((<- (tuple 'sakura_facts _ row) (mnesia:dirty_read 'sakura_facts key))) row))
 
 (defun close
