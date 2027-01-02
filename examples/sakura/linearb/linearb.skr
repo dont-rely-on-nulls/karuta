@@ -1,4 +1,4 @@
-:- module[linear_b] {
+:- module[corpus] {
    :- sakura:substantial {
       sign[Glyph, Syllable].
       place[Name, Spelling].
@@ -7,7 +7,7 @@
    sign["𐀀", a].
    sign["𐀖", mi].
    sign["𐀛", ni].
-   sign["𐀛", ko].
+   sign["𐀒", ko].
    sign["𐀜", no].
    sign["𐀶", tu].
    sign["𐀪", ri].
