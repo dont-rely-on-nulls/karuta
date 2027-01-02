@@ -15,16 +15,30 @@ let formatted_supported_directives =
   @@ List.map (fun directive_str -> "'" ^ directive_str ^ "'")
   @@ BatSet.String.to_list supported_directives
 
-(* TODO: replace string with a proper type type (sic) *)
-type argument_type = String
-type relation_signature = argument_type BatMap.String.t
-type relations = relation_signature BatMap.String.t
+(* Attributes are untyped for now. The signature preserves declaration order
+   for positional calls. Facts associate values with attribute names. *)
+type argument_type = Any
 
-module Schema = BatMap.Make (struct
-  type t = directive [@@deriving show, ord]
-end)
+type relation_signature = {
+  types : argument_type BatMap.String.t;
+  order : string FT.t;
+}
 
-type inner_state = { schemas : relations Schema.t BatMap.String.t }
-type state = inner_state Atomic.t
+type fact = Ast.Expr.t BatMap.String.t
+type relation = { signature : relation_signature; facts : fact BatSet.t }
+type relations = relation Shared.Compiler.PredicateMap.t
 
-let init_state () = Atomic.make { schemas = BatMap.String.empty }
+module Schema = struct
+  type t = { path : string FT.t; relations : relations }
+end
+
+type state = {
+  relations : relations;
+  schemas : Schema.t FT.t Atomic.t (* Should this really be a sequence?  *);
+}
+
+let init_state () =
+  {
+    relations = Shared.Compiler.PredicateMap.empty;
+    schemas = Atomic.make FT.empty;
+  }

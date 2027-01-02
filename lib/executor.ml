@@ -36,46 +36,23 @@ let bind (beam_files : BatSet.String.t) (runtime_library_path : string)
 (*       Some (compiler, computer) *)
 
 (* TODO: compilation cache *)
-let compile ({ sakura; artifact; output_path } : Shared.Compiler.Options.t)
+let compile_with (module Backend : Sakura.Module.BACKEND)
+    ({ sakura; artifact; output_path } : Shared.Compiler.Options.t)
     (persist : Shared.Compiler.Persist.both) (filepaths : string list) : unit =
   let sakura_files, karuta_files =
     BatSet.String.partition Sakura.Preprocessor.is_sakura_file
     @@ BatSet.String.of_list filepaths
   in
-  let module Sakura : Shared.Compiler.COMPILER =
-    Shared.Compiler.Make (Sakura.Module)
-  in
+  let module Sakura = Sakura.Module.Make (Backend) in
   let module Karuta :
     Shared.Compiler.COMPILER with type state = Karuta.Types.state =
     Shared.Compiler.Make (Karuta.Module)
   in
-  let sakura_modules : Shared.Compiler.externals =
-    if BatSet.String.is_empty sakura_files then BatMap.String.empty
-    else
-      match sakura with
-      | None ->
-          Logger.simply_error
-            "Tried to compile Sakura files without a configuration";
-          exit 1
-      | Some { root_module; _ } ->
-          let create_builtin modules =
-            Shared.Compiler.builtin_module ~name:root_module ~predicates:[]
-              ~modules
-          in
-          let eager_create_module =
-            let create_module = function
-              | None -> exit 1
-              | Some v -> Shared.Compiler.Module v
-            in
-            Location.fmap @@ Fun.compose create_module Lazy.force
-          in
-          (try Sakura.compile_files persist sakura_files BatMap.String.empty
-           with Exit -> exit 1)
-          |> snd
-          |> BatMap.String.map eager_create_module
-          |> create_builtin
-          |> Location.fmap (Fun.compose Lazy.from_val Option.some)
-          |> BatMap.String.singleton root_module
+  let root_module =
+    match sakura with None -> "db" | Some config -> config.root_module
+  in
+  let sakura_modules, run =
+    try Sakura.prepare ~root_module persist sakura_files with Exit -> exit 1
   in
   let karuta_state, compiled_modules =
     try Karuta.compile_files persist karuta_files sakura_modules
@@ -104,9 +81,7 @@ let compile ({ sakura; artifact; output_path } : Shared.Compiler.Options.t)
               Executable.emit
                 {
                   persist = persist.executable;
-                  sakura =
-                    (if BatSet.String.is_empty sakura_files then None
-                     else sakura);
+                  run;
                   filename;
                   root_module;
                   imports =
@@ -115,6 +90,8 @@ let compile ({ sakura; artifact; output_path } : Shared.Compiler.Options.t)
                     |> Fun.flip FT.cons output_path;
                 }
           | None -> exit 1))
+
+let compile = compile_with (module Sakura.Mnesia)
 
 let run ?(limit : int option = None)
     (executable : Shared.Compiler.Options.executable)

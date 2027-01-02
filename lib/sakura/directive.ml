@@ -1,15 +1,24 @@
 open Shared.Compiler
 
-let compile :
+let compile ~compile_relation :
     (Types.state, Types.directives) runner ->
     Types.state t ->
     Types.directives Ast.Module.directive Location.with_location ->
     Types.state t =
- fun runner
-     ({ env = { modules = _; _ } as _env; state; _ } as compiler :
-       Types.state t) { content = directive; loc = directive_loc } ->
+ fun runner compiler { content = directive; loc = directive_loc } ->
   match directive with
-  | Module _ -> Shared.Directive.compile directive_loc directive compiler runner
+  | Module _ ->
+      (* A nested schema may define the same relation as its parent. *)
+      let initialize_nested init parent name =
+        let nested = runner.initialize_nested init parent name in
+        {
+          nested with
+          state = { nested.state with relations = PredicateMap.empty };
+          env = { nested.env with predicates = PredicateMap.empty };
+        }
+      in
+      Shared.Directive.compile directive_loc directive compiler
+        { runner with initialize_nested }
   | Signature _ ->
       Logger.error directive_loc
         "TODO: Sakura has special treatment for signatures";
@@ -23,4 +32,6 @@ let compile :
         "TODO: constraint directive is not yet implemented";
       raise Exit
   | DialectSpecific (Persisted declarations) ->
-      BatMap.foldi Declaration.compile_persisted declarations compiler
+      BatMap.foldi
+        (Declaration.compile_persisted ~compile_relation)
+        declarations compiler

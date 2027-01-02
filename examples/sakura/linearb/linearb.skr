@@ -1,0 +1,32 @@
+:- module[corpus] {
+   :- sakura:persisted {
+      sign[Glyph, Syllable].
+      place[Name, Spelling].
+   }.
+
+   sign["𐀀", a].
+   sign["𐀖", mi].
+   sign["𐀛", ni].
+   sign["𐀒", ko].
+   sign["𐀜", no].
+   sign["𐀶", tu].
+   sign["𐀪", ri].
+   sign["𐀰", so].
+
+   place[amnisos, [a, mi, ni, so]].
+   place[knossos, [ko, no, so]].
+   place[tylissos, [tu, ri, so]].
+}.
+
+:- module[dig] {
+   :- sakura:persisted {
+      fragment[Tag, UpperSigns, UpperCount, LowerSigns, LowerCount].
+      notebook[Tablet, UpperStart, Total].
+   }.
+
+   notebook[t4, ["𐀀", "𐀖"], 37].
+
+   fragment[r7, ["𐀛", "𐀰"], 16, ["𐀜", "𐀰"], 20].
+   fragment[r12, ["𐀛", "𐀰"], 18, ["𐀪", "𐀰"], 19].
+   fragment[r19, ["𐀪", "𐀰"], 20, ["𐀜", "𐀰"], 17].
+}.

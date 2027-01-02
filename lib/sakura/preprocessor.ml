@@ -4,16 +4,21 @@ open Shared.Preprocessor
 let is_sakura_file filepath = Filename.extension filepath = ".skr"
 let init_imports () = BatMap.String.empty
 
-let preprocess_declaration
-    ({ loc; _ } : Ast.ParserClause.decl Location.with_location) _ =
-  Logger.error loc "Declarations are only allowed inside Sakura directives";
-  raise Exit
-
 let parser_to_internal (declaration : Ast.ParserClause.decl) :
     string * Ast.Module.decl =
   ( Ast.Expr.extract_func_label declaration.head,
     { body = declaration.body; original_arg_list = declaration.head.elements }
   )
+
+let preprocess_declaration
+    ({ loc; content } : Ast.ParserClause.decl Location.with_location)
+    declarations =
+  let name, decl = parser_to_internal content in
+  if not (FT.is_empty decl.body) then begin
+    Logger.error loc "Sakura facts cannot have a body";
+    raise Exit
+  end;
+  group_declaration name (Location.add_loc decl loc) declarations
 
 let report_error_cases (directive_loc : Location.region)
     ((qualifiers, name) :
@@ -70,16 +75,22 @@ let preprocess_directive :
              BatMap.empty body.content
   in
   DialectSpecificDirective
-    (if Ast.Expr.match_func head.content [ "sakura"; "persisted" ] then
+    (if Ast.Expr.match_func head.content [ "sakura"; "persisted" ] then begin
+       if not (FT.is_empty head.content.elements) then begin
+         Logger.error head.loc "The persisted directive takes no arguments";
+         raise Exit
+       end;
        preprocess_bodies (fun env ->
            Persisted (Ast.Module.multi_declaration_env_to_declaration_env env))
+     end
      else if Ast.Expr.match_func head.content [ "sakura"; "ephemeral" ] then
        preprocess_bodies (fun env -> Ephemeral env)
      else if Ast.Expr.match_func head.content [ "sakura"; "constraint" ] then
        preprocess_bodies (fun env -> Constraint env)
-     else (
+     else begin
        report_error_cases head.loc head.content.name;
-       raise Exit))
+       raise Exit
+     end)
 
 let preprocess_query (loc : Location.region)
     (_ : Ast.Expr.func Location.with_location FT.t)
